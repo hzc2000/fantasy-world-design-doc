@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raw file - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Raw_file" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Raw_file.html">英文原页</a></nav>
+<h1>Raw file<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 324450（2026-11-01T22:51:19Z）· <a href="https://dwarffortresswiki.org/index.php/Raw_file" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="padding:0.2em; border:1px solid #db8; border-radius: 2px; background:#FFE0CC; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Raw_file" title="DF2014:Raw file"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="floatright"><a href="https://dwarffortresswiki.org/index.php/File:Raw_preview.png" class="image"><span class="img-ph">🖼 Raw preview.png</span></a></div>
+<p><b><a href="../pages/RAW.html">Raw</a> <a href="../pages/File.html">file</a>（原始文件）</b>是 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 里 <code><a href="Game_folder.html" class="mw-redirect" title="Game folder">&lt;Dwarf Fortress&gt;</a>\data\vanilla\</code> 子目录中找到的文本文件（用于<a href="World_generation.html" title="World generation">世界生成</a>），以及已生成世界存档（<a href="Save.html" class="mw-redirect" title="Save">saved game</a>）文件夹里的文件。人们可以翻查这些文件，了解游戏物品、材料与生物的各种细节，也可修改它们来改变游戏行为。玩家有时把它们简称为 “the <a href="../pages/Raws.html">raws</a>”（那些 <a href="../pages/RAW.html">raw</a> 文件）。
+</p><p><code>data\vanilla\*_graphics</code> 子文件夹用于存放用户可自定义的<a href="Graphics_set_repository.html" class="mw-redirect" title="Graphics set repository">图形集</a>。 <code>data\vanilla\<a href="Interaction_examples.html" title="Interaction examples">interaction examples</a></code> 文件夹包含对模组有用、却被 <i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 完全忽略的示例。
+</p><p><i>Dwarf Fortress</i> 目前不是开源程序，所以游戏的大多数<a href="Modding.html" title="Modding">模组</a>只能通过改 raws 或<a href="Memory_hacking.html" title="Memory hacking">内存修改</a>来实现。
+</p><p><a href="Duplicated_raws.html" title="Duplicated raws">复制 raw 文件</a>可能导致奇怪、难以诊断的问题，某些情况下甚至崩溃。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Syntax_of_raw_files"><span class="tocnumber">1</span> <span class="toctext">raw 文件语法</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Types_of_content"><span class="tocnumber">1.1</span> <span class="toctext">内容类型</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-3"><a href="#Parsing"><span class="tocnumber">2</span> <span class="toctext">解析</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Required_objects"><span class="tocnumber">3</span> <span class="toctext">必需对象</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Examples"><span class="tocnumber">4</span> <span class="toctext">示例</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Syntax_of_raw_files">raw 文件语法</span></h2>
+<pre>filename
+
+[OBJECT:TYPE]
+
+[TYPE:ID] 
+&lt;...contents...&gt;
+</pre>
+<p><i>filename</i> 是 raw 文件名的副本，去掉 .txt 扩展名；每个 raw 都须以此开头。它必须按 TYPE 以某种特定前缀开头（见下文）。
+</p><p><i>TYPE</i> 是告诉游戏该 raw 里定义的是何种对象的关键字（见下文）。单个 raw 文件只能（且必须）有一个 OBJECT:TYPE。
+</p><p><i>ID</i> 是你的类型所用的唯一标识符（如 [<a href="Creature.html">CREATURE</a>:<a href="../pages/Dog.html">DOG</a>]，ID=<a href="Dog.html">DOG</a>，或 [<a href="../pages/Item.html">ITEM</a>:ITEM_WEAPON_SWORD]，ID=ITEM_WEAPON_SWORD）。
+</p>
+<h3><span class="mw-headline" id="Types_of_content">内容类型</span></h3>
+<ul><li><a href="../pages/Body.html">BODY</a> —— 身体部位与结构；文件名前缀 <code>body_</code>。</li>
+<li>BODY_DETAIL_PLAN —— 类似 CREATURE_VARIATION，但用于定义与身体部位相关的标记（具体是材料、组织、其指派，以及身体部位位置、相对大小等）；文件名前缀 <code>b_detail_plan_</code>。</li>
+<li><a href="../pages/Building.html">BUILDING</a> —— 自定义工坊与熔炉；文件名前缀 <code>building_</code>。</li>
+<li>CREATURE —— <a href="Creature.html" title="Creature">生物</a>；文件名前缀 <code>creature_</code>。</li>
+<li>CREATURE_VARIATION —— 可施加到生物上的变体（如让它们变成巨人，或拟人化）。技术上是一组加到生物上或从生物上移除的标记（本质上是一套模板化改动）；文件名前缀 <code>c_variation_</code>。</li>
+<li>DESCRIPTOR_COLOR（标记为 <a href="Color.html">COLOR</a>）—— 供 DESCRIPTOR_PATTERN 对象（其他用途未知）使用的命名颜色；文件名前缀 <code>descriptor_color_</code>。</li>
+<li>DESCRIPTOR_PATTERN（标记为 COLOR_PATTERN）—— 供生物使用的带颜色组合的图案；文件名前缀 <code>descriptor_pattern_</code>。</li>
+<li>DESCRIPTOR_SHAPE（标记为 <a href="../pages/Shape.html">SHAPE</a>）—— 带描述与变体的形状，用于雕刻；文件名前缀 <code>descriptor_shape_</code>。</li>
+<li><a href="../pages/Entity.html">ENTITY</a> —— 文明类型，带指派的种族、语言、文化、伦理与社会结构；文件名前缀 <code>entity_</code>。</li>
+<li><a href="../pages/Graphics.html">GRAPHICS</a> —— 生物的图形块。它们不在 raw/<a href="../pages/Objects.html">objects</a> 文件夹里；文件名前缀 <code>graphics_</code>。</li>
+<li><a href="../pages/Interaction.html">INTERACTION</a> —— 互动定义；文件名前缀 <code>interaction_</code>。</li>
+<li>INORGANIC —— 无机材料定义；文件名前缀 <code>inorganic_</code>。</li>
+<li>ITEM —— 从弹药到食物类型不等的物品，就 [TYPE:ID] 而言有次级类型；文件名前缀 <code>item_</code>。
+<ul><li>ITEM_AMMO —— 远程武器的弹药。</li>
+<li>ITEM_ARMOR —— 身体衣物，包括甲胄。</li>
+<li>ITEM_FOOD —— 成品食物定义。</li>
+<li>ITEM_GLOVES —— 手部衣物，包括甲胄。</li>
+<li>ITEM_HELM —— 头部衣物，包括甲胄。</li>
+<li>ITEM_INSTRUMENT —— 乐器定义。</li>
+<li>ITEM_PANTS —— 下半身衣物，包括甲胄。</li>
+<li>ITEM_SHIELD —— 盾牌。</li>
+<li>ITEM_SHOES —— 足部衣物，包括甲胄。</li>
+<li>ITEM_SIEGEAMMO —— <a href="Ballista.html" class="mw-redirect" title="Ballista">弩炮</a>发射的攻城武器弹药。</li>
+<li>ITEM_TOOL —— 多用途物品，可作<a href="Weapon.html" title="Weapon">武器</a>、食物储存容器等。</li>
+<li>ITEM_TOY —— 玩具定义。</li>
+<li>ITEM_TRAPCOMP —— 可用于武器陷阱的组件（两个特殊标记定义可用于其他建筑的陷阱组件：IS_SCREW 与 IS_SPIKE）。</li>
+<li>ITEM_WEAPON —— 供士兵使用、以及挖掘工具的武器。</li></ul></li>
+<li><a href="../pages/Language.html">LANGUAGE</a> —— ENTITY 对象所用语言的单词定义；文件名前缀 <code>language_</code>。
+<ul><li>以 [<a href="../pages/Symbol.html">SYMBOL</a>:ID] 开头的条目：把单词按象征/诗意分组，供 ENTITY 偏好引用。</li>
+<li>以 [WORD:ID] 开头的条目：定义单词及其替代形式（英文）。</li></ul></li>
+<li>MATERIAL_TEMPLATE —— 一组材料共用信息的定义（到处都被引用）；文件名前缀 <code>material_template_</code>。</li>
+<li><a href="../pages/Music.html">MUSIC</a> —— 把音乐文件赋给背景与事件音乐提示，模组目前非常有限；文件名前缀 <code>music_</code>。</li>
+<li><a href="../pages/Palette.html">PALETTE</a> —— 定义颜色调色板，并把这些颜色关联到一张含色卡的图片文件；文件名前缀 <code>palette_</code>。</li>
+<li><a href="Plant.html">PLANT</a> —— 植物、其材料及衍生物的定义；文件名前缀 <code>plant_</code>。</li>
+<li><a href="Reaction.html">REACTION</a> —— 反应/自定义工坊工作（通过矮人或冒险者劳力把物品变成其他物品）；文件名前缀 <code>reaction_</code>。</li>
+<li><a href="../pages/Sound.html">SOUND</a> —— 把声音文件关联到游戏内事件提示；文件名前缀 <code>sound_</code>。</li>
+<li>TEXT_SET —— 对话文本，主要用于冒险模式；文件名前缀 <code>text_</code>。示例：<a href="Text_dwarf.txt.html" title="Text dwarf.txt">text_dwarf.txt</a></li>
+<li>TILE_PAGE —— 给图片文件分配 ID，并为在 <a href="Graphics.html">GRAPHICS</a> raws 中使用建立其参数；文件名前缀 <code>tile_page_</code>。</li>
+<li>TISSUE_TEMPLATE —— 定义模板化组织，供 BODY_DETAIL_PLAN 对象或生物使用；文件名前缀 <code>tissue_template_</code>。</li></ul>
+<p>通常用空行来分隔不同类型的结构，如文件名与 [OBJECT:] 或不同条目，不过除第一串（即文件名）外，非标记的一切都被理解为注释，不予考虑。
+</p><p>标记用方括号括起来（[<a href="Token.html">TOKEN</a>:<a href="../pages/Values.html">VALUES</a>]）。
+</p><p>标记列表见 <a href="https://dwarffortresswiki.org/index.php/Category:Tokens" title="Category:Tokens">Category:Tokens</a>。
+</p>
+<h2><span class="mw-headline" id="Parsing">解析</span></h2>
+<table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><a href="https://dwarffortresswiki.org/index.php/File:Announce_migrant_icon.png" class="image"><span class="img-ph">🖼 Announce migrant icon.png</span></a></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本节从 <a href="https://dwarffortresswiki.org/index.php/DF2014:Raw_file" title="DF2014:Raw file">DF2014:Raw file</a> 迁入，对当前版 DF（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table>
+<p><i>Dwarf Fortress</i> 解析 raw 文件的顺序由 raw 文件第一行决定（<i>未必</i>是文件名）。这种解析顺序对某些标记（如 [COPY_TAGS_FROM]）很重要，但对大多数其他标记不重要。
+</p><p>raw 文件名完全无关紧要——创建新生物时，你可把它放进任何文件（哪怕是崭新文件），游戏行为不会有任何不同。你甚至可以给所有现有 raw 文件改名，游戏也不会在意（当然，前提是你先生成一个新世界）。
+</p>
+<h2><span class="mw-headline" id="Required_objects">必需对象</span></h2>
+<table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><a href="https://dwarffortresswiki.org/index.php/File:Announce_migrant_icon.png" class="image"><span class="img-ph">🖼 Announce migrant icon.png</span></a></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本节从 <a href="https://dwarffortresswiki.org/index.php/DF2014:Raw_file" title="DF2014:Raw file">DF2014:Raw file</a> 迁入，对当前版 DF（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table>
+<p>尽管大多数 raw 文件可被替换或移除，有些包含被程序生成生物（如 <a href="Forgotten_beast.html" title="Forgotten beast">FB 遗忘兽</a>与<a href="Experiment.html" title="Experiment">实验体</a>）使用的 raw 对象。具下列 ID 的 raws 必须存在，才能支撑那些生物。下面所列文件名是这些对象默认所在，本身无关紧要，只要对象存在于游戏可能用到的 raws 中某处即可。这份列表是查阅那些发出各种 “Cannot generate random <a href="../pages/Creatures.html">creatures</a> -- missing *” 错误的代码后编纂的。
+</p><p>material_template_default.txt：
+</p>
+<pre>SKIN_TEMPLATE
+FAT_TEMPLATE
+MUSCLE_TEMPLATE
+SINEW_TEMPLATE
+BONE_TEMPLATE
+CARTILAGE_TEMPLATE
+HAIR_TEMPLATE
+FEATHER_TEMPLATE
+SCALE_TEMPLATE
+NAIL_TEMPLATE
+TOOTH_TEMPLATE
+EYE_TEMPLATE
+NERVE_TEMPLATE
+BRAIN_TEMPLATE
+LUNG_TEMPLATE
+HEART_TEMPLATE
+LIVER_TEMPLATE
+GUT_TEMPLATE
+STOMACH_TEMPLATE
+PANCREAS_TEMPLATE
+SPLEEN_TEMPLATE
+KIDNEY_TEMPLATE
+LEATHER_TEMPLATE
+HORN_TEMPLATE
+PEARL_TEMPLATE
+SILK_TEMPLATE
+BLOOD_TEMPLATE
+ICHOR_TEMPLATE
+GOO_TEMPLATE
+SLIME_TEMPLATE
+SHELL_TEMPLATE
+SOAP_TEMPLATE
+TALLOW_TEMPLATE
+CHITIN_TEMPLATE
+MILK_TEMPLATE
+CREATURE_CHEESE_TEMPLATE
+STRUCTURAL_PLANT_TEMPLATE
+SEED_TEMPLATE
+LEAF_TEMPLATE
+THREAD_PLANT_TEMPLATE
+PLANT_ALCOHOL_TEMPLATE
+PLANT_POWDER_TEMPLATE
+PLANT_EXTRACT_TEMPLATE
+CREATURE_EXTRACT_TEMPLATE
+FLAME_TEMPLATE
+</pre>
+<p>tissue_template_default.txt：
+</p>
+<pre>SKIN_TEMPLATE
+FAT_TEMPLATE
+MUSCLE_TEMPLATE
+BONE_TEMPLATE
+SHELL_TEMPLATE
+HORN_TEMPLATE
+CARTILAGE_TEMPLATE
+HAIR_TEMPLATE
+CHEEK_WHISKERS_TEMPLATE
+CHIN_WHISKERS_TEMPLATE
+MOUSTACHE_TEMPLATE
+SIDEBURNS_TEMPLATE
+EYEBROW_TEMPLATE
+EYELASH_TEMPLATE
+FEATHER_TEMPLATE
+SCALE_TEMPLATE
+NAIL_TEMPLATE
+CLAW_TEMPLATE
+TALON_TEMPLATE
+TOOTH_TEMPLATE
+EYE_TEMPLATE
+NERVE_TEMPLATE
+BRAIN_TEMPLATE
+LUNG_TEMPLATE
+HEART_TEMPLATE
+LIVER_TEMPLATE
+GUT_TEMPLATE
+STOMACH_TEMPLATE
+PANCREAS_TEMPLATE
+SPLEEN_TEMPLATE
+KIDNEY_TEMPLATE
+FLAME_TEMPLATE
+</pre>
+<p>b_detail_plan_default.txt：
+</p>
+<pre>STANDARD_MATERIALS
+STANDARD_TISSUES
+CHITIN_MATERIALS
+CHITIN_TISSUES
+FACIAL_HAIR_TISSUES
+HEAD_HAIR_TISSUE_LAYERS
+FACIAL_HAIR_TISSUE_LAYERS
+BODY_HAIR_TISSUE_LAYERS
+BODY_FEATHER_TISSUE_LAYERS
+VERTEBRATE_TISSUE_LAYERS
+EXOSKELETON_TISSUE_LAYERS
+STANDARD_HEAD_POSITIONS
+HUMANOID_HEAD_POSITIONS
+HUMANOID_RIBCAGE_POSITIONS
+SHELL_POSITIONS
+HUMANOID_RELSIZES
+</pre>
+<p>c_variation_default.txt：
+</p>
+<pre>STANDARD_BIPED_GAITS
+STANDARD_QUADRUPED_GAITS
+STANDARD_WALKING_GAITS
+STANDARD_CLIMBING_GAITS
+STANDARD_SWIMMING_GAITS
+STANDARD_CRAWLING_GAITS
+STANDARD_FLYING_GAITS
+STANDARD_WALK_CRAWL_GAITS
+</pre>
+<p>body_rcp.txt：
+</p>
+<pre>RCP_BASIC_BODY
+RCP_BASIC_BODY_STANCE
+RCP_BASIC_BODY_STANCE_WITH_HEAD_FLAG
+RCP_UPPER_BODY
+RCP_LOWER_BODY
+RCP_THORAX
+RCP_ABDOMEN
+RCP_CEPHALOTHORAX
+RCP_HEAD
+RCP_NECK
+RCP_TWO_PART_ARMS
+RCP_PINCERS
+RCP_CLAW_ARMS
+RCP_FIRST_SIMPLE_LEGS
+RCP_FIRST_SIMPLE_LEGS_GRASP
+RCP_SECOND_SIMPLE_LEGS
+RCP_THIRD_SIMPLE_LEGS
+RCP_FOURTH_SIMPLE_LEGS
+RCP_FIFTH_SIMPLE_LEGS
+RCP_SIMPLE_FRONT_LEGS
+RCP_SIMPLE_FRONT_LEGS_GRASP
+RCP_SIMPLE_REAR_LEGS
+RCP_TWO_PART_LEGS
+RCP_FRONT_FLIPPER
+RCP_REAR_FLIPPER
+RCP_TWO_FLIGHTLESS_WINGS
+RCP_TWO_WINGS
+RCP_TAIL
+RCP_2_TAILS
+RCP_3_TAILS
+RCP_TAIL_STINGER
+RCP_LOWER_BODY_STINGER
+RCP_PROBOSCIS
+RCP_TRUNK
+RCP_SHELL
+RCP_ANTENNAE
+RCP_1_HEAD_HORN
+RCP_2_HEAD_HORNS
+RCP_3_HEAD_HORNS
+RCP_4_HEAD_HORNS
+RCP_LARGE_MANDIBLES
+RCP_5_FINGERS
+RCP_4_FINGERS
+RCP_3_FINGERS
+RCP_2_FINGERS
+RCP_5_TOES
+RCP_4_TOES
+RCP_3_TOES
+RCP_2_TOES
+RCP_5_FRONT_TOES
+RCP_4_FRONT_TOES
+RCP_3_FRONT_TOES
+RCP_2_FRONT_TOES
+RCP_5_REAR_TOES
+RCP_4_REAR_TOES
+RCP_3_REAR_TOES
+RCP_2_REAR_TOES
+RCP_1_EYE
+RCP_2_EYES
+RCP_3_EYES
+RCP_BEAK
+RCP_NOSE
+RCP_CHEEKS
+RCP_LUNGS
+RCP_HEART
+RCP_GUTS
+RCP_THROAT
+RCP_SPINE
+RCP_UPPER_SPINE
+RCP_BRAIN
+RCP_SKULL
+RCP_MOUTH
+RCP_TEETH
+RCP_RIBS
+RCP_RIBS_EXTERNAL
+RCP_LIPS
+RCP_1_EYELID
+RCP_2_EYELIDS
+RCP_3_EYELIDS
+RCP_GLOSS_HOOF
+RCP_GLOSS_PAW
+RCP_5_FRONT_FINGERS*
+RCP_4_FRONT_FINGERS*
+RCP_3_FRONT_FINGERS*
+RCP_2_FRONT_FINGERS*
+RCP_TONGUE*
+</pre>
+<dl><dd>* - 游戏不会确认这些对象的存在，但它<i>会</i>仍尝试使用它们（若缺失则失败）</dd></dl>
+<p>对象 RCP_FORKED_TONGUE、RCP_BILL 与 RCP_2_HEAD_ANTLERS 目前<b>不</b>被游戏使用，可以安全移除。
+</p>
+<h2><span class="mw-headline" id="Examples">示例</span></h2>
+<ul><li><a href="Creature_examples.html" title="Creature examples">Creature examples</a></li>
+<li><a href="Interaction_examples.html" title="Interaction examples">Interaction examples</a></li>
+<li><a href="Reaction_Examples.html" title="Reaction examples">Reaction examples</a></li>
+<li><a href="Syndrome_examples.html" title="Syndrome examples">Syndrome examples</a></li></ul>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

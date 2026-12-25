@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine component - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Machine_component" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Machine_component.html">英文原页</a></nav>
+<h1>Machine component<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 314522（2026-01-29T07:49:28Z）· <a href="https://dwarffortresswiki.org/index.php/Machine_component" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_migrant_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文由 <a href="https://dwarffortresswiki.org/index.php/DF2014:Machine_component" title="DF2014:Machine component">DF2014:Machine component</a> 迁移而来，对当前 DF 版本（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。</span></td></tr></tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Machine_component" title="DF2014:Machine component"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="text-decoration:none; color:#ff0000">!!UNKNOWN!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<div class="floatright"><span class="img-ph">🖼 Gears_icon.png</span></div><p><b>机器（<a href="Machines.html">Machines</a>）</b>是 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中的高级概念，但尽管它们可以做到<a href="https://dwarffortresswiki.org/index.php/User:BaronW" title="User:BaronW">无限复杂</a>，没有任何基础部件特别复杂。机械部件有几种不同类型，都可从 <kbd>M</kbd>achine Components（机械部件）界面（在 <kbd>b</kbd>uild 建造菜单中）获得。这些部件可用来按情境和玩家设计，创建或简单或复杂的定制机械。
+</p><p>按机械部件子菜单中的顺序，它们是：
+</p>
+<dl><dd><ul><li><a href="Screw_pump.html" title="Screw pump">Screw pump（螺杆泵）</a></li>
+<li><a href="Water_wheel.html" title="Water wheel">Water wheel（水轮）</a></li>
+<li><a href="Windmill.html" title="Windmill">Windmill（风车）</a></li>
+<li><a href="Gear_assembly.html" title="Gear assembly">Gear assembly（齿轮组）</a></li>
+<li><a href="Axle.html" title="Axle">Horizontal and Vertical axle（水平与垂直轴）</a></li>
+<li><a href="Roller.html" title="Roller">Rollers（滚筒）</a></li></ul></dd></dl>
+<p>大多数机器还有另一个重要部件：<a href="Lever.html" title="Lever">拉杆（levers）</a>，但技术上它们不是“<a href="../pages/Machine_components.html">machine components</a>”（机械部件），许多“常开”机器设计也不需要它们。（不过，有一个能快速关掉机器的方法——“以防万一”——通常是好计划。）
+</p><p>机器要运转，你必须有某种<a href="Power.html" title="Power">动力（power）</a>来源（<a href="Windmill.html" title="Windmill">风</a>、<a href="Water_wheel.html" title="Water wheel">水</a>或<a href="Pump_operator.html" title="Pump operator">矮人</a>）。动力可通过<a href="Axle.html" title="Axle">轴（axles）</a>和<a href="Gear_assembly.html" title="Gear assembly">齿轮组（gear assemblies）</a>系统传输到需要它的机械部件。
+</p><p>机器主要用于抽<a href="Water.html" title="Water">水</a>或<a href="Magma.html" title="Magma">岩浆</a>，或驱动<a href="Minecart.html" title="Minecart">轨道系统（rail systems）</a>。有些复杂的<a href="Trap_design.html" title="Trap design">陷阱设计</a>会用到机械部件。你<i>不</i>需要这种复杂度的机械来操作可伸缩<a href="Bridge.html" title="Bridge">桥</a>、<a href="Bridge.html#Drawbridges" title="Bridge">吊桥（drawbridges）</a>、<a href="Lever.html#Linking" title="Lever">联动的（linked）</a><a href="Door.html" title="Door">门</a>、<a href="Hatch.html" class="mw-redirect" title="Hatch">舱口</a>或<a href="Floodgate.html" title="Floodgate">防洪闸</a>，或简单的单格<a href="Trap.html" title="Trap">陷阱</a>，也不需要手动操作<a href="Pump.html" class="mw-redirect" title="Pump">泵</a>。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Nuts_and_bolts_-_the_basics"><span class="tocnumber">1</span> <span class="toctext">基础知识</span></a><ul><li class="toclevel-2 tocsection-2"><a href="#Power_generators"><span class="tocnumber">1.1</span> <span class="toctext">动力发电机</span></a></li><li class="toclevel-2 tocsection-3"><a href="#Uses_for_power"><span class="tocnumber">1.2</span> <span class="toctext">动力的用途</span></a></li><li class="toclevel-2 tocsection-4"><a href="#Power_conduits"><span class="tocnumber">1.3</span> <span class="toctext">动力导管</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-5"><a href="#Construction"><span class="tocnumber">2</span> <span class="toctext">建造</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Machinery_overview"><span class="tocnumber">3</span> <span class="toctext">机械系统总览</span></a><ul><li class="toclevel-2 tocsection-7"><a href="#Your_friend.2C_the_mechanism"><span class="tocnumber">3.1</span> <span class="toctext">你的朋友：机关</span></a></li><li class="toclevel-2 tocsection-8"><a href="#Triggers"><span class="tocnumber">3.2</span> <span class="toctext">触发器</span></a><ul><li class="toclevel-3 tocsection-9"><a href="#Levers"><span class="tocnumber">3.2.1</span> <span class="toctext">拉杆</span></a></li><li class="toclevel-3 tocsection-10"><a href="#Pressure_plates"><span class="tocnumber">3.2.2</span> <span class="toctext">压力板</span></a></li><li class="toclevel-3 tocsection-11"><a href="#Connection_and_activation"><span class="tocnumber">3.2.3</span> <span class="toctext">连接与激活</span></a></li><li class="toclevel-3 tocsection-12"><a href="#On.2Foff.2C_open.2Fclose"><span class="tocnumber">3.2.4</span> <span class="toctext">开/关、启/闭</span></a></li><li class="toclevel-3 tocsection-13"><a href="#Activation_lag_time"><span class="tocnumber">3.2.5</span> <span class="toctext">激活延迟时间</span></a></li></ul></li><li class="toclevel-2 tocsection-14"><a href="#Machine_power"><span class="tocnumber">3.3</span> <span class="toctext">机械动力</span></a><ul><li class="toclevel-3 tocsection-15"><a href="#Windmills"><span class="tocnumber">3.3.1</span> <span class="toctext">风车</span></a></li><li class="toclevel-3 tocsection-16"><a href="#Water_wheels"><span class="tocnumber">3.3.2</span> <span class="toctext">水轮</span></a></li><li class="toclevel-3 tocsection-17"><a href="#Power_connection_-_gears_.26_axles"><span class="tocnumber">3.3.3</span> <span class="toctext">动力连接——齿轮与轴</span></a></li><li class="toclevel-3 tocsection-18"><a href="#Power_consumption"><span class="tocnumber">3.3.4</span> <span class="toctext">功耗</span></a></li><li class="toclevel-3 tocsection-19"><a href="#Turning_powered_machinery_on.2Foff"><span class="tocnumber">3.3.5</span> <span class="toctext">开/关动力机械</span></a></li><li class="toclevel-3 tocsection-20"><a href="#Weather"><span class="tocnumber">3.3.6</span> <span class="toctext">天气</span></a></li></ul></li></ul></li>
+<li class="toclevel-1 tocsection-21"><a href="#Building.2Fconnection_limitations"><span class="tocnumber">4</span> <span class="toctext">建造/连接限制</span></a><ul><li class="toclevel-2 tocsection-22"><a href="#Unusual_windmill_behavior_examples"><span class="tocnumber">4.1</span> <span class="toctext">不寻常风车行为示例</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-23"><a href="#See_also"><span class="tocnumber">5</span> <span class="toctext">参见</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Nuts_and_bolts_-_the_basics">基础知识</span></h2>
+<h3><span class="mw-headline" id="Power_generators">动力发电机</span></h3>
+<p><a href="Windmill.html" title="Windmill">风车（Windmills）</a> <kbd>m</kbd> 和<a href="Water_wheel.html" title="Water wheel">水轮</a> <kbd>w</kbd> 是提供有限动力的机械部件。动力发电机可用轴或齿轮组串联，把动力沿同一动力导管合并。此外，水轮可并排放置、并联组合，无需额外材料即可完成连接。
+</p>
+<h3><span class="mw-headline" id="Uses_for_power">动力的用途</span></h3>
+<p>目前，<a href="Screw_pump.html" title="Screw pump">螺杆泵</a> <kbd>s</kbd> 和<a href="Minecart.html#Roller" title="Minecart">滚筒（roller）</a> <kbd>r</kbd> 是仅有的为达成目的而消耗动力的机械部件。<a href="Millstone.html" title="Millstone">磨坊石（millstone）</a>运转也需要动力，尽管它被归类为<a href="Workshop.html" title="Workshop">工坊</a>而非机械部件。
+</p><p>螺杆泵也可用矮人力代替机械动力操作。磨坊石同样有无动力替代品：<a href="Quern.html" title="Quern">手推磨（quern）</a>。
+</p>
+<h3><span class="mw-headline" id="Power_conduits">动力导管</span></h3>
+<p><a href="Gear_assembly.html" title="Gear assembly">齿轮组</a> <kbd>g</kbd> 用于把多个机械部件连在一起。此外，齿轮组可连接到<a href="Lever.html" title="Lever">拉杆</a>和压力板上，后者可用来把变速箱从任意已连接物品上脱开。例如，螺杆泵可用这种方式开关。
+</p><p><a href="Axle.html" title="Axle">轴（Axles）</a>用于长距离传输动力。水平轴（<kbd>h</kbd>）在一个 <a href="Z-level.html" title="Z-level">z 层</a>内传输动力，垂直轴（<kbd>v</kbd>）跨 <a href="../pages/Z.html">z</a> 层传输动力。
+</p>
+<h2><span class="mw-headline" id="Construction">建造</span></h2>
+<p>机械部件建造时有两种基本状态：“stable foundation”（稳固地基）或 “hanging”（悬挂）。用 <kbd>q</kbd> 查看已建机器时就能看到这种状态。
+</p><p>“stable foundation”（稳固地基）的机器顾名思义：机械部件建在坚实地面上，有坚实基座支撑。“hanging”（悬挂）部件不是建在坚实地面上，而是建在已有机器或部件旁边或顶部。其唯一支撑来自相邻部件。这可以串联（daisy-chained），即机器只有一个部件在坚实地面上，其余都悬挂在空中。
+</p><p>这样做的一个可能优点是防止入侵敌人破坏（若敌人够不到机械部件，就毁不了它们）。不过这有风险：若坚实地面上的部件被毁，其余部件都会塌。
+</p><p>拉杆可钩到动力导管（又称 “<a href="../pages/Power.html">power</a> <a href="../pages/Train.html">train</a>” 动力列）中的齿轮组上，拉动时使通过它的任何动力“断开（disconnect）”。若齿轮以这种方式断开、且它正支撑着悬挂的机械部件，那些悬挂部件会自动拆成基础部件，因为不再有支撑。与任何被拆建筑一样，可以重建它们。
+</p>
+<h2><span class="mw-headline" id="Machinery_overview">机械系统总览</span></h2>
+<p><i>这是对不同机械部件如何工作、如何协同工作的总览，附各部件的基础知识。它们都有更多细节——掌握基础后，请参考<b>主文章（main articles）</b>作更完整的讨论——这些链接将以<b>粗体</b>列出。</i>
+</p><p><b>机械（<a href="../pages/Machinery.html">Machinery</a>）</b>不只是<a class="mw-selflink selflink">机械部件</a>。它是这样的系统：触发器（拉杆或压力板）控制提供动力的<a href="Windmill.html" title="Windmill">风车</a>和<a href="Water_wheel.html" title="Water wheel">水轮</a>，风车水轮给<a href="Gear_assembly.html" title="Gear assembly">齿轮组</a>和<a href="Axle.html" title="Axle">轴</a>供能，轴和齿轮组传输动力，<a href="Pump.html" class="mw-redirect" title="Pump">泵（pumps）</a>和<a href="Millstone.html" title="Millstone">磨坊石（millstones）</a>使用动力；再加上<a href="Bridge.html" title="Bridge">桥</a>，因为它们会动、迟早要讨论。没有任何部件很复杂，但组合起来可以复杂到难以想象。你做不到用 DF 机械做一切，但有创意就能接近一切。
+</p>
+<h3><span class="mw-headline" id="Your_friend.2C_the_mechanism">你的朋友：机关</span></h3>
+<p>基础部件是<a href="Mechanism.html" title="Mechanism">机关（mechanism）</a>，同一东西让你能建落石<a href="Trap.html" title="Trap">陷阱</a>——它也能变成<a href="Lever.html" title="Lever">拉杆</a>、<a href="Pressure_Plate.html" title="Pressure plate">压力板</a>或<a href="Gear_assembly.html" title="Gear assembly">齿轮组</a>——以及其他各种简单单格陷阱。机关用<a href="Mechanic.html" title="Mechanic">机械师（mechanic）</a>劳作，在<a href="Mechanic's_Workshop.html" title="Mechanic's workshop">机械师工坊</a>用<a href="Stone.html" title="Stone">石头</a>制成，或在<a href="Forge.html" class="mw-redirect" title="Forge">锻炉（forge）</a>用武器级金属制成。制作 DF 机械时，机关“品质”未观察到任何影响，因此任何机关效果都一样好*，包括极罕见但可能的神器机关。
+</p>
+<dl><dd><i>（* <a href="Magma.html" title="Magma">岩浆</a>除外，它要求<a href="Magma_safe.html" class="mw-redirect" title="Magma safe">耐岩浆（magma safe）</a>机关——那是另一个话题，但基本就这些。）</i></dd></dl>
+<dl><dd>主文章：<b><a href="Mechanism.html" title="Mechanism">Mechanism</a></b>、<a href="Trap.html" title="Trap">Trap</a></dd></dl>
+<h3><span class="mw-headline" id="Triggers">触发器</span></h3>
+<p>机关最简单的机械用途是触发器，通常是拉杆。拉杆和压力板都是“触发器”——它们触发别的某事发生。那个“某事”由你在把两者“连接（<a href="../pages/Link.html">link</a>）”——触发器和待激活物体——时决定。
+</p>
+<h4><span class="mw-headline" id="Levers">拉杆</span></h4>
+<p>机关用 <kbd>b</kbd>uild <kbd>T</kbd>raps/Levers <kbd>l</kbd>ever 放置为拉杆，完成后进入该“建筑”的菜单（<kbd>q</kbd>），把它链接到其他东西上——这需要再用 2 个机关：物体端一个（先选）、拉杆端一个（后选），总共用 3 个机关：一个拉杆加两端各一个链接。同一个拉杆链接到另一个东西则需再用 2 个机关，等等。没有上限。拉一次，全部激活。
+</p>
+<dl><dd>主文章：<b><a href="Lever.html" title="Lever">Lever</a></b></dd></dl>
+<h4><span class="mw-headline" id="Pressure_plates">压力板</span></h4>
+<p>压力板像拉杆一样工作，但基于被踩上、或流体达到一定深度。触发过程（和问题）相同，但放置时你有可指定的变量——是否让友方/敌方触发、其体型必须多大（最小和最大），或流体深度（1/7、2/7、7/7 等）。
+</p><p>压力板用 <kbd>b</kbd>uild <kbd>T</kbd>raps/Levers <kbd>p</kbd>ressure <a href="../pages/Plate.html">plate</a> 放置，其余与拉杆相同——一个机关，链接再用两个，等等。
+</p>
+<dl><dd>主文章：<b><a href="Pressure_Plate.html" title="Pressure plate">Pressure plate</a></b></dd></dl>
+<h4><span class="mw-headline" id="Connection_and_activation">连接与激活</span></h4>
+<p>若你只是把拉杆连到一个物体上，矮人拉动拉杆即可激活该物体。若是压力板，则被踩上或流体达到指定深度——就这么简单。
+</p><p>连到<a href="Support.html" title="Support">支撑物（support）</a>上时，支撑物坍塌（并拉倒它所支撑的一切，~IF~（如果）那确实是与它连接的最后一样东西！）连到<a href="Cage.html" title="Cage">笼子</a>或<a href="Chain.html" title="Chain">链条</a>上时，会释放其中的乘员。两者都是一次性使用。
+</p><p>连到屏障上——门、舱口、防洪闸或桥——它就成为那些的唯一激活手段。矮人不能打开或关闭已联动的门/舱口（且无拉杆不能启闭防洪闸或桥）。
+</p>
+<dl><dd>主文章：<b><a href="Door.html" title="Door">Door</a></b>、<b><a href="Hatch.html" class="mw-redirect" title="Hatch">Hatch</a>、<a href="Floodgate.html" title="Floodgate">Floodgate</a></b></dd></dl>
+<h4><span class="mw-headline" id="On.2Foff.2C_open.2Fclose">开/关、启/闭</span></h4>
+<p>注意触发器不会只是“切换（toggle）”屏障——它并不<i>总是</i>“拉一下就开、再拉一下就关”。拉杆必须处于正确的“相位（phase）”——左或右——才能开或关，若屏障相位不对，什么都不会发生。这对你的意思是：你不能连一扇门、打开它、再连另一扇，让二者保持相反状态（一开一关）——它们会几乎立刻回到“同相”，一起开、一起关。* 不过齿轮组<i>可以</i>保持相反状态，只要第二个组件在第一个脱开时建成并链接。
+</p><p>完整清单<b>见<a href="Trigger.html#On_2FOff_states" class="mw-redirect" title="Trigger">这里</a>。</b>
+</p>
+<dl><dd><i>（* 但有办法实现——完整讨论读主文章。）</i></dd></dl>
+<h4><span class="mw-headline" id="Activation_lag_time">激活延迟时间</span></h4>
+<p>还要注意，少数屏障即时响应“immediately”，而其他有延迟——（同样详情见<b><a href="Trigger.html#On_2FOff_states" class="mw-redirect" title="Trigger">同份清单</a></b>）。若有延迟且你快速开关触发器，它会失相，在等第一条命令时错过第二条。还有，若门、舱口或防洪闸在收到“close”（关）信号那一刻正被撑开，它不会关上，再次失相。此时拉杆必须拉两次：一次让它回到同相，一次按你想要的方式激活。矮人或其他生物穿过时会把上述每种构造撑开、防止关闭，门和防洪闸还可能被其方格内躺着的物品堵住。
+</p>
+<h3><span class="mw-headline" id="Machine_power">机械动力</span></h3>
+<p>你可以手动运行<b><a href="Pump.html" class="mw-redirect" title="Pump">泵</a></b>（或用<a href="Quern.html" title="Quern">手推磨</a>代替<a href="Millstone.html" title="Millstone">磨坊石</a>作<a href="Milling.html" class="mw-redirect" title="Milling">碾磨</a>），但有两种<a href="Power.html" title="Power">动力</a>系统可驱动泵和磨坊石：<b><a href="Windmill.html" title="Windmill">风车</a></b>和<b><a href="Water_wheel.html" title="Water wheel">水轮</a></b>。两者都是建筑——像工坊一样建造。有一些限制和注意事项——若建错（无支撑）它们会塌。
+</p>
+<h4><span class="mw-headline" id="Windmills">风车</span></h4>
+<p>风车提供 0、20 或 40 动力——这取决于你地图上的“<a href="../pages/Wind.html">wind</a>”（风），有就是有、没有就是没有——全图全时恒定，不建第一座风车前你不知道。<kbd>q</kbd> 会显示你地图上该风车的动力。动力从底部经齿轮或轴输出。或可直接建在待供能物品上方——也可行（但那时无法关掉它——见下）。
+</p>
+<dl><dd>主文章：<b><a href="Windmill.html" title="Windmill">Windmill</a></b></dd></dl>
+<h4><span class="mw-headline" id="Water_wheels">水轮</span></h4>
+<p>水轮若下方有“<a href="Flow.html">flow</a>”（水流）（例如来自河流）则提供 100 动力（但水轮自己消耗 10，包括第一个被点亮的，所以算 90）。你也可以在自挖渠道中造人造水流（随你喜好）。排几个，你就有任意多的动力。动力从侧面输出。
+</p><p>（注——太多流水会让帧率掉。小心别过量。）
+</p>
+<dl><dd>主文章：<b><a href="Water_wheel.html" title="Water wheel">Water wheel</a></b>、<b><a href="Power.html" title="Power">Power</a></b></dd></dl>
+<h4><span class="mw-headline" id="Power_connection_-_gears_.26_axles">动力连接——齿轮与轴</span></h4>
+<p>连接很容易，尤其如果你玩过组装玩具。若你把泵或磨坊石建在动力源旁、侧面相贴，它们会自动连接。（在两层之间“over”（上方）另一物建造很棘手——见文章。）若动力源与目的地之间有距离（水平或垂直），就需要轴和齿轮组。轴就是原木——1 根原木水平可走最远 3 格直线（不过 3 根可延伸到 10 格），垂直 1 格，且可彼此直接连接。已放置的齿轮组（更多机关）可改变轴线方向，无论水平还是垂直。
+</p>
+<dl><dd>主文章：<b><a href="Axle.html" title="Axle">Axle</a>、<a href="Gear_assembly.html" title="Gear assembly">Gear assembly</a></b></dd></dl>
+<h4><span class="mw-headline" id="Power_consumption">功耗</span></h4>
+<p>泵和磨坊各消耗 10 动力（水轮也如此，是否被点亮都消耗）。齿轮组各用 5 动力，轴每格 1。于是你可以有座提供 40 动力的风车，4 格轴过去，一个齿轮，向上 3 格轴，另一个齿轮，再一个紧挨该齿轮的泵和磨坊——那是 4+5+3+5+(10+10) = 37——没问题。若你想要更多动力，就再建一座风车或一个水轮，并接入电网。
+</p><p>用 <kbd>q</kbd> 查看时，水轮、风车、泵、磨坊、轴和齿轮都会显示它们有多少动力、该组件需要多少动力。若无动力，说明你做错了什么。
+</p>
+<h4><span class="mw-headline" id="Turning_powered_machinery_on.2Foff">开/关动力机械</span></h4>
+<p>现在，你也可以把触发器连到齿轮组上，使该齿轮在动力列中脱开——这就是你如何开关接了动力的泵，以及如何让流体陷阱在目标到达所需位置时自动“turn on”（开启）的方式。
+</p><p>注意：若给泵供能，先建齿轮和拉杆并链接它们<b>先行</b>，在连接动力前先拉下拉杆脱开齿轮——否则你只建好的东西会把你选的流体欢快地泵进你的要塞，直到你找到关掉它的方法。</p>
+<p>另外注意，脱开风车正下方的齿轮会使风车塌陷，若脱开齿轮组而它又是水轮的唯一支撑，水轮也会如此。一个“disengaging”（脱开中）的齿轮必须位于动力列中靠后位置，或水轮必须从另一侧得到支撑，例如靠一根轴。
+</p><p>若在泵或磨坊上方建齿轮组，那也行，但中间地板必须<i>先</i>开渠。
+</p>
+<dl><dd>主文章：<b><a href="Gear_assembly.html" title="Gear assembly">Gear assembly</a></b></dd></dl>
+<p>哪些算 “adjacent”（相邻）物品也有一些怪癖——有时地板挡路，有时不挡，取决于建筑——每件机械的细节读对应文章。
+</p><p>这些都不难建或连接，实际做是最好的学习方式。稍作规划，预期第一次不会 100% 最优，第二次你就做对了。
+</p>
+<ul><li><b>用 “Load”（负载）开关</b></li></ul>
+<p>由于功耗高于所供动力时，所有已连接机械都会立即关机或无法启动，你也可以通过“overtaxing”（过载系统）来关掉机械。例如，你可把一座 20 动力的风车直接建在它驱动的两个泵顶部，给其中一个泵装一个齿轮，接合时把“load”（负载）增加到 25，通过切换那个齿轮来开关泵。这个方案有点风险，因为部件被摧毁或拆解时机械可能自发激活、负载降低。
+</p><p>由于此法会关掉连到同一电源的所有机械，它只在电源基础设施高度分散时才真正可行——你会想让小阵列机械由各自直连的风车供能。从大型集中式装置（例如大阵列水轮）取电时，唯一实际可行的办法就是用前段所述方式启用和切断连接。
+</p>
+<h4><span class="mw-headline" id="Weather">天气</span></h4>
+<p>可以预见，浸在<a href="Water.html" title="Water">水</a>中的机械，若水<a href="Ice.html" title="Ice">结冻</a>，就会停转。可能不那么显而易见的是，建在天然冰地板上（如冻住的池塘表面）的机械也会结冻。此类部件的信息界面会显示 “Frozen Here”（此处已冻），而与其连接的部件会显示 “Frozen Elsewhere”（别处已冻）。
+</p>
+<h2><span class="mw-headline" id="Building.2Fconnection_limitations">建造/连接限制</span></h2>
+<p><b>机械（Machinery）</b>（包括<a href="Axle.html" title="Axle">轴</a>、<a href="Gear_assembly.html" title="Gear assembly">齿轮组</a>和<a href="Screw_pump.html" title="Screw pump">螺杆泵</a>）与其他建造物行为不同。它可建为以下两种状态之一：
+</p>
+<dl><dd><ul><li><b>Stable Foundation（稳固地基）</b>——机械建在一层地板顶部，自然地板或建造地板皆可。</li>
+<li><b>Hanging（悬挂）</b>——机械附着在另一件机械上建成，通常架在齿轮组顶部（向下或水平传动力）或泵上。除<a href="Screw_pump.html" title="Screw pump">螺杆泵</a>外不需要额外支撑（螺杆泵有自己的支撑要求——见下）。支撑机械只需已被指定，悬挂机械就可建成——不必先完成，但动力连接完成前可能需要它完成（取决于你的设计）。若支撑机械被取消、禁用或移除，悬挂机械会塌成基础材料。</li></ul></dd></dl>
+<ul><li><b>Windmills（风车）</b>只能连到其中心方格正下方的机械，或相邻的风车。</li></ul>
+<dl><dd><ul><li>建在地板上的风车有时会透过地板传动力，但似乎取决于建造顺序——为最大可靠性，把地板开渠掉。</li></ul></dd></dl>
+<ul><li><b><a href="../pages/Water.html">Water</a> wheels（水轮）</b>只能连到其中心方格两侧的机械。</li>
+<li><b>Screw pumps（螺杆泵）</b>可从任意方格向任意方向连到机械。（不过，螺杆泵的可行走方格下方必须有地板，所以不能直接在其可行走方格下方连接）</li>
+<li><b><a href="../pages/Gear_assemblies.html">Gear assemblies</a>（齿轮组）</b>向所有方向连接。</li></ul>
+<dl><dd><ul><li>被拉杆脱开的齿轮组不再支撑机械。任何机械都不能挂在它上面，已挂在上面的任何东西都会散架。在下文 #2 中，脱开齿轮组会拆掉风车，且在重新连上之前不能再建另一座。</li></ul></dd></dl>
+<ul><li><b>Horizontal axles（水平轴）</b>连到任一端、或齿轮组或机械。</li>
+<li><b>Vertical axles（垂直轴）</b>直上直下连接、或齿轮组或机械。</li></ul>
+<h4><span class="mw-headline" id="Unusual_windmill_behavior_examples">不寻常风车行为示例</span></h4>
+<p>在下图中，棕色是风车及其所站地板，黑色是另一层的地板，星号是齿轮组。风车只向其中心点正下方一格供能。
+</p>
+<dl><dd><ul><li>#1 若齿轮组在风车完工前安装则不工作。若齿轮组晚装<b>或</b>被脱开再重新接合（例如用拉杆），它从风车得到动力。未破的地板始终支撑风车，并意味着入侵者无法利用磨坊-机械连接进入要塞。</li>
+<li>#2 只要矮人能抵达工地就能工作——风车任意相邻方格都行。它和 1) 一样，但属于 “hanging”（悬挂），风车由齿轮组支撑。你不能在不使风车拆解的情况下“disengage”（脱开）这个齿轮，且会飞或爬的攻击者可利用那格空地进入你的机械。</li></ul></dd></dl>
+<dl><dd><dl><dd><table style="border: 1px solid #0b0; background: #dfd">
+<caption><b>侧视图（Side view）</b>
+</caption>
+<tbody><tr style="font-family: monospace; font-weight: bold; font-size: 135%">
+<td style="color: #970; text-decoration: underline">-</td><td style="color: #970; text-decoration: underline">=</td><td style="color: #970; text-decoration: underline">-</td><td>&#160;</td><td style="color: #970">-</td><td style="color: #970">=</td><td style="color: #970">-</td><td>&#160;</td><td>&#160;</td></tr>
+<tr style="font-family: monospace; font-weight: bold; font-size: 135%">
+<td style="text-decoration: underline">&#160;</td><td style="text-decoration: underline">*</td><td style="text-decoration: underline">&#160;</td><td></td><td style="text-decoration: underline">&#160;</td><td style="text-decoration: underline">*</td><td style="text-decoration: underline">&#160;</td></tr>
+<tr style="font-family: monospace; font-weight: bold; font-size: 135%">
+<td></td><td>1</td><td></td><td></td><td></td><td>2</td><td></td></tr></tbody></table></dd></dl></dd></dl>
+<h2><span class="mw-headline" id="See_also">参见</span></h2>
+<dl><dd><ul><li><a href="Trigger.html" class="mw-redirect" title="Trigger">Trigger（触发器）</a></li>
+<li><a href="Repeater.html" title="Repeater">Repeater（继电器）</a></li>
+<li><a href="Computing.html" title="Computing">Computing（计算）</a></li>
+<li><a href="Trap_design.html" title="Trap design">Trap design（陷阱设计）</a></li></ul></dd></dl>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

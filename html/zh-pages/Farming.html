@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farming - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Farming" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Farming.html">英文原页</a></nav>
+<h1>Farming<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 319185（2026-08-21T05:34:57Z）· <a href="https://dwarffortresswiki.org/index.php/Farming" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; -webkit-border-radius: 2px; -moz-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Farming" title="DF2014:Farming"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="thumb tright"><div class="thumbinner" style="width:202px;"><a href="https://dwarffortresswiki.org/index.php/File:Df-crops-diagram.png" class="image"><span class="img-ph">🖼 Df-crops-diagram.png</span></a>  <div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Df-crops-diagram.png" class="internal" title="Enlarge"></a></div>通用农耕流程图。</div></div></div>
+<p><b>Farming（农耕）</b>是指种植<a href="Crop.html" title="Crop">作物</a>，用于生产<a href="Food.html" title="Food">食物</a>、<a href="Alcohol.html" title="Alcohol">酒精</a>、制造<a href="Cloth.html" title="Cloth">布料</a>和制作<a href="Paper.html" class="mw-redirect" title="Paper">纸</a>。小要塞可以靠采集植物、<a href="Hunting.html" class="mw-redirect" title="Hunting">狩猎</a>和贸易轻松维持，但农耕对大型聚居点至关重要。
+</p><p>农耕在 <b><a href="../pages/Farm_plot.html">farm plot</a>（农田地块）</b>建筑中进行（<span class="img-ph">🖼 Ui b.png</span><kbd>b</kbd> <span class="img-ph">🖼 Ui bo.png</span><kbd>o</kbd> <span class="img-ph">🖼 Ui bof.png</span><kbd>f</kbd> <span class="img-ph">🖼 Ui bofp.png</span><kbd>p</kbd> | Build-&gt;Workshops-&gt;Farming-&gt;<a href="../pages/Farm.html">Farm</a> <a href="../pages/Plot.html">Plot</a>，然后拖选要建造地块的区域）。建造不消耗资源，且只能在土壤或覆有泥浆的岩石上进行。没有泥浆的石头上不能建造农田地块。农耕需要启用 “<a href="../pages/Farming_(fields).html">Farming (Fields</a>)” 劳动，并使用 <a href="../pages/Planter.html">Planter</a> 技能。选中农田地块时，它只会显示自己能够生长的作物种类。
+</p><p>根据<a href="Tile_attributes.html" title="Tile attributes">农田地块建造的位置</a>，可以种植不同的作物。在地面上（<span style="color: #13FD65; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Above_ground.html">Above Ground</a></span>）建造的农田地块不适合种植地下（<span style="color: #A0A0A0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Subterranean.html">Subterranean</a></span>）作物，反之亦然。请注意，<span style="color: #D79B2D; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Inside.html">Inside</a></span>（室内）、<span style="color: #12FECF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Outside.html">Outside</a></span>（室外）这两个属性与此无关。你可以在室内种植地表植物：先挖掉选定地块上方的屋顶，再在其上方开口处建造地板（<span class="img-ph">🖼 Ui b.png</span><kbd>b</kbd> <span class="img-ph">🖼 Ui bn.png</span><kbd>n</kbd> <span class="img-ph">🖼 Ui bnf.png</span><kbd>f</kbd> | Build-&gt;Constructions-&gt;<a href="../pages/Floor.html">Floor</a>）。这样做会把该格从 <a href="../pages/Dark.html">Dark</a>（黑暗）变为 <a href="../pages/Light.html">Light</a>（明亮），尽管上方仍有屋顶（不必用玻璃做屋顶也能实现）。一个同时包含明亮格和黑暗格的地块，可能会把某些植物显示为“可种植”，而实际上农田中只有极小一部分格子适合种植它们。
+</p><p>请注意，虽然只要有土壤地板或泥浆覆层，任何地方都可建造农田地块，但这并不总是意味着你所拥有的种子——尤其是进口种子——都能种在那里。并非所有作物都能在给定的<a href="Biome.html" title="Biome">生物群系</a>中生长，有些生物群系会阻止种植<b>所有</b>地上作物。即使是<a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">采集植物</a>得到的种子，如果来自不同的生物群系，也可能无法种在你选定的农场位置。
+</p><p>黄色的警告信息 <span style="color: #FFE111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">No <a href="../pages/Mud.html">mud</a>/<a href="../pages/Soil.html">soil</a> for <a href="../pages/Farm.html">farm</a>, Mud is left by <a href="../pages/Water.html">water</a></span> 会显示在<b>所有</b>地上格子上，无论农田能否运转——此警告可以忽略。真正缺少泥浆或土壤的格子会被完全排除在建造之外，并显示红色警告信息（<span style="color: #FF7111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Blocked</span> 或 <span style="color: #FF7111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Needs.html">Needs</a> soil or mud</span>）。关于种植可用植物所需的条件，详见<a href="Crop.html" title="Crop">作物</a>一文。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Introduction_to_Farming"><span class="tocnumber">1</span> <span class="toctext">农耕简介</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Building_a_farm"><span class="tocnumber">1.1</span> <span class="toctext">建造农场</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-3"><a href="#Yield_and_fertilization"><span class="tocnumber">2</span> <span class="toctext">产量与施肥</span></a>
+<ul>
+<li class="toclevel-2 tocsection-4"><a href="#Exact_yield_mechanics"><span class="tocnumber">2.1</span> <span class="toctext">精确的产量机制</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-5"><a href="#Subterranean_farming"><span class="tocnumber">3</span> <span class="toctext">地下农耕</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Above-ground_farming"><span class="tocnumber">4</span> <span class="toctext">地上农耕</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Farm_plots_in_action"><span class="tocnumber">5</span> <span class="toctext">农田地块的运作</span></a>
+<ul>
+<li class="toclevel-2 tocsection-8"><a href="#Farm_size"><span class="tocnumber">5.1</span> <span class="toctext">农场规模</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-9"><a href="#Management"><span class="tocnumber">6</span> <span class="toctext">管理</span></a>
+<ul>
+<li class="toclevel-2 tocsection-10"><a href="#Managing_seeds"><span class="tocnumber">6.1</span> <span class="toctext">种子管理</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Managing_crops"><span class="tocnumber">6.2</span> <span class="toctext">作物管理</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-12"><a href="#Adventure_mode"><span class="tocnumber">7</span> <span class="toctext">冒险模式</span></a></li>
+<li class="toclevel-1 tocsection-13"><a href="#Bugs"><span class="tocnumber">8</span> <span class="toctext">已知问题</span></a></li>
+<li class="toclevel-1 tocsection-14"><a href="#Caveats_.28warnings.29"><span class="tocnumber">9</span> <span class="toctext">注意事项（警告）</span></a>
+<ul>
+<li class="toclevel-2 tocsection-15"><a href="#Red_crops"><span class="tocnumber">9.1</span> <span class="toctext">红色作物</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-16"><a href="#See_also"><span class="tocnumber">10</span> <span class="toctext">另见</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Introduction_to_Farming">农耕简介</span></h2>
+<h3><span class="mw-headline" id="Building_a_farm">建造农场</span></h3>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><a href="https://dwarffortresswiki.org/index.php/File:Farm_view.jpg" class="image"><span class="img-ph">🖼 Farm_view.jpg</span></a>  <div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Farm_view.jpg" class="internal" title="Enlarge"></a></div>够养活 1 名矮人 2 天！</div></div></div>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><a href="https://dwarffortresswiki.org/index.php/File:Champignonniere_meules.jpg" class="image"><span class="img-ph">🖼 Champignonniere_meules.jpg</span></a>  <div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Champignonniere_meules.jpg" class="internal" title="Enlarge"></a></div>蘑菇种植</div></div></div>
+<p>首先，为农场选定一片区域。在<a href="Soil.html" title="Soil">土壤</a>层上建造农场最ง่าย（在非土壤层农耕需要<a href="Irrigation.html" title="Irrigation">灌溉</a>）。地上农场可以直接建在地表（不过这会让你的农民暴露在攻击之下）；地下农场则需要在地下挖出合适的区域。选定地点后，打开 <kbd>b</kbd>uild（建造）菜单，依次选择 W<kbd>o</kbd>rkshops（工坊）、<kbd>f</kbd>arming（农耕），然后选择 <a href="Farm.html">Farm</a> <kbd>p</kbd>lot（农田地块）来建造农场。
+</p><p>要确定农田地块的宽和高，点击第一个想要的角点，再点第二个角点，如同建造地板和墙壁一样。让农场保持<i>小规模</i>——2×2，最大到 4×4 左右。农场出产惊人地多。如果日后植物不够用，可以随时再建更多农场；有多个小农场也能让你多样化作物。（每块农田地块每季只能种一种植物。）随后，一名拥有 Planters 工作明细（默认设置为 “everybody does this”，即任何有空的矮人都会来）的矮人便会前来准备地块播种。
+</p><p>农田地块建成后，你必须选择要种的作物。点击该农田——你将看到在本地生物群系和当前季节可以选择种植的作物列表。接着在该季节点击你想种的<a href="Crop.html" title="Crop">作物</a>。让某块地块在某个季节休耕，就是告诉矮人们该季节不要在该地块播种。目前与现实生活不同，不需要作物轮作；土壤肥力只受施肥影响，同一作物可以无限期种植而不会减产，即便不施肥也是如此。
+</p><p>在同一菜单中，你可以勾选 “Not set to <a href="../pages/Fertilize.html">fertilize</a>”（未设置为施肥）旁的框，文本会改为 “Set to fertilize”（已设置为施肥）。施肥后的作物每堆产量更高，这在前期扩充<a href="Seed.html" title="Seed">种子</a>储备、后期扩充食物储备时都很有用。在地块上种作物必须有相应的<a href="Seed.html" title="Seed">种子</a>。要方便地查看你每种种子有多少，可以进入 <span><span class="img-ph">🖼 Ui y.png</span><kbd>y</kbd></span> <a href="Labor.html">Labor</a>（劳动）菜单，点击 <a href="../pages/Kitchen.html">Kitchen</a>（厨房）标签，再点击 Seeds（种子）。
+</p><p>由于你的矮人需要食物、酒和衣物，你应当配置一套植物组合来供应全部这些。<a href="Plump_helmet.html" title="Plump helmet">Plump helmets</a> 是第一个洞穴农场不错的起步作物，<a href="Strawberry.html" title="Strawberry">strawberries</a> 是户外田地的好选择——两者都可生吃或酿造。<a href="Pig_Tail.html" title="Pig tail">Pig tails</a> 出产布料，当你的衣物开始<a href="Wear.html" title="Wear">磨损</a>时它就会变得重要。关于不同种子的详情，请查看<a href="Crop.html" title="Crop">作物</a>页面。烹饪植物会毁掉其种子，因此你应在 <a href="Kitchen.html">Kitchen</a> 菜单中禁用烹饪植物。吃掉它们、酿造它们，或用 <a href="../pages/Farmer&#x27;s_Workshop.html">farmer's workshop</a>、<a href="../pages/Quern.html">quern</a> 或 <a href="../pages/Millstone.html">millstone</a> 加工它们，都会产生种子。
+</p><p><b>求助，我的农民不干活！</b>
+</p>
+<ul><li>确认你的 Planter 工作明细设置为 “Everybody does this”（人人都要做）或 “Only selected do this”（仅选中者做），且在后一种情况下你已选中矮人。如果被选中的矮人仍不播种，试着点击绿色锤子/锁图标让他们专精于此。
+<ul><li>建造农田地块也使用 Planter 工种。如果工作明细设置为 “Only selected do this”，请确保至少有一名 Planter 被指派。</li></ul></li>
+<li>确认该农田地块为当前季节选了作物。（每个季节必须单独设置，有些作物只在特定季节生长。）</li>
+<li>确认你有该作物的<a href="Seed.html" title="Seed">种子</a>，并且这些种子农民能拿到（没有被<a href="Forbid.html" title="Forbid">禁止使用</a>、锁在门后、被某个搬运工带到地图另一头等）。</li>
+<li>确认你的农民能到达农田地块（没有锁上的门、断开的楼梯等）。</li>
+<li>确认你的农田地块合格。一块曾暴露在阳光下的地下地块，将再也无法种地下植物。可能需要拆除该地块并重建，才能选择地上作物种植。部分位于地下、部分位于地上的农田地块永远无法被完全播种。此外，有些地上<a href="Biome.html" title="Biome">生物群系</a>（如<a href="Mountain.html" title="Mountain">山地</a>和<a href="Glacier.html" title="Glacier">冰川</a>）不适合农耕，永远长不出作物。</li></ul>
+<h2><span class="mw-headline" id="Yield_and_fertilization">产量与施肥</span></h2>
+<table class="wikitable sortable" style="float:right; margin: 1em">
+<tbody><tr>
+<th>农场大小</th>
+<th><a href="../pages/Potash.html">Potash</a></th>
+<th>每格
+</th></tr>
+<tr><td>1 (1×1)</td><td>1</td><td><i>1.000</i></td></tr>
+<tr><td>2 (1×2)</td><td>1</td><td>0.500</td></tr>
+<tr><td>3 (1×3)</td><td>1</td><td><b>0.333</b></td></tr>
+<tr><td>4 (2×2)</td><td>2</td><td><i>0.500</i></td></tr>
+<tr><td>5 (1×5)</td><td>2</td><td>0.400</td></tr>
+<tr><td>6 (2×3)</td><td>2</td><td>0.333</td></tr>
+<tr><td>7 (1×7)</td><td>2</td><td><b>0.286</b></td></tr>
+<tr><td>8 (2×4)</td><td>3</td><td><i>0.375</i></td></tr>
+<tr><td>9 (3×3)</td><td>3</td><td>0.333</td></tr>
+<tr><td>10 (2×5)</td><td>3</td><td>0.300</td></tr>
+<tr><td>11 (1×11)</td><td>3</td><td><b>0.272</b></td></tr>
+<tr><td>12 (2×6, 3×4)</td><td>4</td><td><i>0.333</i></td></tr>
+<tr><td>15 (3×5)</td><td>4</td><td><b>0.267</b></td></tr>
+<tr><td>16 (2×8, 4×4)</td><td>5</td><td><i>0.312</i></td></tr>
+<tr><td>18 (2×9, 3×6)</td><td>5</td><td>0.278</td></tr>
+<tr><td>19 (1×19)</td><td>5</td><td><b>0.263</b></td></tr>
+<tr><td>20 (2×10, 4×5)</td><td>6</td><td><i>0.300</i></td></tr>
+<tr><td>21 (3×7)</td><td>6</td><td>0.286</td></tr>
+<tr><td>23 (1×23)</td><td>6</td><td><b>0.261</b><i></i></td></tr>
+<tr><td>24 (3×8, 4×6)</td><td>7</td><td><i>0.292</i></td></tr>
+<tr><td>25 (5×5)</td><td>7</td><td>0.280</td></tr>
+<tr><td>27 (3×9)</td><td>7</td><td><b>0.259</b></td></tr>
+<tr><td>30 (2×15, 3×10, 5×6)</td><td>8</td><td><b>0.266</b></td></tr>
+<tr><td>31 (<i>n/a</i>)</td><td>8</td><td><i><b>0.257</b></i></td></tr>
+<tr><td>35 (5×7)</td><td>9</td><td><b>0.257</b></td></tr>
+<tr><td>39 (3×13)</td><td>10</td><td><b>0.256</b></td></tr>
+<tr><td>42 (2×21, 3×14, 6×7)</td><td>11</td><td><b>0.262</b></td></tr>
+<tr><td>43 (<i>n/a</i>)</td><td>11</td><td><i><b>0.262</b></i></td></tr>
+<tr><td>45 (5×9)</td><td>12</td><td>0.267</td></tr>
+<tr><td>46 (2×23)</td><td>12</td><td><b>0.261</b></td></tr>
+<tr><td>47 (<i>n/a</i>)</td><td>12</td><td><i><b>0.255</b></i></td></tr>
+<tr><td>49 (7×7)</td><td>13</td><td>0.265</td></tr>
+<tr><td>50 (5×10)</td><td>13</td><td>0.260</td></tr>
+<tr><td>51 (3×17)</td><td>13</td><td><b>0.255</b></td></tr>
+<tr><td>55 (5×11)</td><td>14</td><td><b>0.254</b></td></tr>
+<tr><td>63 (3×21, 7×9)</td><td>16</td><td><b>0.254</b></td></tr>
+<tr><td>75 (3×25, 5×15)</td><td>19</td><td><b>0.253</b></td></tr>
+<tr><td>87 (3×29)</td><td>22</td><td><b>0.252</b></td></tr>
+<tr><td>90 (9×10)</td><td>23</td><td>0.256</td></tr>
+<tr><td>91 (7×13)</td><td>23</td><td><b>0.252</b></td></tr>
+<tr><td>95 (5×19)</td><td>24</td><td><b>0.252</b></td></tr>
+<tr><td>99 (9×11)</td><td>25</td><td><b>0.252</b></td></tr>
+<tr><td>100 (10×10)</td><td>26</td><td><i>0.260</i></td></tr></tbody></table>
+<p>每块农田格上要种一粒种子。未施肥的农田格收获时可产出一堆 0–6 株植物，具体取决于播种者的<a href="Grower.html" class="mw-redirect" title="Grower">技能</a>和随机运气。给农田地块施肥，每次收获每堆可多产至多 4 株。对不熟练的播种者来说，使用肥料可使产量有效翻倍。这在要塞种子储备有限的前期尤其重要，因为多出的植物意味着下一季有更多种子可种。许多作物，如 <a href="../pages/Quarry_bushes.html">quarry bushes</a>，没有肥料在初期根本无法高效耕种。更大的收获堆尺寸还能大幅提高下游产业效率；详见 <a href="Grower.html" class="mw-redirect" title="Grower">grower</a> 一文的更多讨论。要给农田地块施肥，需要 <a href="Potash.html" title="Potash">potash</a>，它由加工 <a href="Ash.html" title="Ash">ash</a> 制得。每块地块每季都要重新施肥，且种子成熟时肥料必须到位。临近季末才施肥只会浪费 potash。播种时地块是否已施肥并不重要。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=139382.msg5375231#msg5375231">&#91;1&#93;</a></sup>
+</p><p>给农田地块施肥需要 <i><a href="Floor.html">floor</a>(plot_size / 4) + 1</i> 份 potash。右边的表格显示了 potash 效率随地块大小的变化——最有效率的（每一份 potash 产出而言）以<b>粗体</b>显示，最低效的以<b>斜体</b>显示，而既最高效又在游戏中极难建造的大小（边长不超过 30 的非矩形数）则同时为 <i><b>粗体加斜体</b></i>。一般而言，大农场用量更省，趋近于每格四分之一条的极限。每格产量最差的是 4 的倍数；如果要优化收获产量，大小为 <i>4n - 1</i> 的地块最有效率，其中 n 为所用 potash 的数量。合适的大小有 1×3、1×7、3×5、3×9、5×7 和 7×9。如果要优化农民经验，大小为 2 或 4 的地块施肥和播种最快，经验也能分配给更多农民。这样一来，日后若需要丰收，你的农民无需 potash 也能多产、更快地播种收获，中间还有更多时间做其他工作。当然，你付出的代价是每次都要花更多时间逐个点选每块农田、更改作物，如果你想调整种植计划的话。
+</p><p>在农田地块菜单中勾选 “Not set to fertilize” 旁的框，或勾选 “Fertilize every <a href="../pages/Season.html">season</a>”（每季施肥），即可给地块施肥。只有拥有 Planting 工作订单的矮人会施加肥料；每使用一份 potash，施肥者获得 30 点农耕经验。注意，如果农田地块附近没有 potash 储备库，你的传奇农民可能会花光所有时间从要塞另一头搬运单条 potash，而不是种粮食。
+</p><p><b>Potash Production <a href="../pages/Chain.html">Chain</a>（potash 生产链）：</b>
+<a href="Wood.html">Wood</a> <a href="Stockpile.html" title="Stockpile">Stockpile</a> &gt; <a href="Wood_furnace.html" title="Wood furnace">Wood furnace</a> 生产 <a href="Ash.html" title="Ash">Ash</a>（以 <a href="Bar.html" title="Bar">bars</a> 形式）&gt; <a href="Ashery.html" title="Ashery">Ashery</a> 生产 <a href="Potash.html" title="Potash">potash</a>（以 <a href="Bar.html" title="Bar">bars</a> 形式）。
+注：5 条存放在一个 <a href="Bin.html" title="Bin">bin</a> 中。一个 <a href="Ashery.html" title="Ashery">Ashery</a> 需要一个 <a href="Block.html" title="Block">block</a>、<a href="../pages/Barrel.html">barrel</a> 和 <a href="../pages/Bucket.html">bucket</a> 作为组件。
+</p>
+<h3><span class="mw-headline" id="Exact_yield_mechanics">精确的产量机制</span></h3>
+<p>至少总会收获一株植物。下列每个条件若成立，都有 50% 机会多产一株：
+</p>
+<ul><li>农田地块至少施肥 25%。</li>
+<li>农田地块至少施肥 50%。</li>
+<li>农田地块至少施肥 75%。</li>
+<li>农田地块施肥 100%。</li>
+<li>随机判定，概率为 (<a href="Skill.html">skill</a> in 5)——此处技能指种子被种下时 <a href="Farmer.html">Farmer</a> 的技能等级。<a href="../pages/Proficient.html">Proficient</a>（5 级）或更高时必定通过。</li>
+<li>随机判定，概率为 (skill in 10)。Accomplished 或更高时必定通过。</li>
+<li>随机判定，概率为 (skill in 15)。<a href="../pages/Legendary.html">Legendary</a> 时必定通过。</li>
+<li>随机判定，概率为 (skill in 20)。Legendary+5 或更高时必定通过。</li>
+<li>随机判定，概率为 (skill in 75)。最后这次判定的技能等级上限为 Legendary+10（25 级）。</li></ul>
+<p>一名在完全施肥地块中工作的 Legendary+10 农民，前八个条件必定满足，最后一次判定有 33.3% 机会通过。即便如此，每次判定也只有 50% 机会增加产量，所以理论上结果可能低至 1！但平均而言，这样一名农民每粒种子可期望收获 5.17 株作物。
+</p><p>如果你在地下的 “poor soil”（贫瘠土壤）上农耕，所有产量都会减少 75%（至少保留 1 株）。详情见下文。
+</p>
+<h2><span class="mw-headline" id="Subterranean_farming">地下农耕</span></h2>
+<p>要种植六种 <a href="Crop.html#Dwarven_crops" title="Crop">“dwarven” 植物</a>，你需要一块<a href="Tile_attributes.html" title="Tile attributes">地下</a>农田地块。你的矮人在<a href="Embark.html" title="Embark">出发（Embark）</a>时获得的种子和菌种只会生长在地下。地下农田地块必须建在土壤或<a href="Mud.html" title="Mud">覆泥</a>石层上。位于土壤层中的农田格，除了属于<a href="Cavern.html" title="Cavern">洞穴</a>的一部分者外，都算作 “poor”（贫瘠），即使覆有泥浆也会使所有产量减少 75%；在地下其他任何地方农耕，包括在<b>任何</b>石层中覆泥的石头上，都不会减产。<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=180689.msg8448153#msg8448153">[1]</a> 格子本身由什么构成并不重要，只看位置；即便你在土壤层中铸造<a href="Obsidian.html" title="Obsidian">obsidian</a>、挖掉它并灌溉，它仍会被算作 “poor”。
+</p><p>给石地板覆泥需要暂时用水覆盖它；常见方法包括接力水桶（<a href="Bucket.html">bucket</a> brigade）或<b>受控</b><a href="Flood.html" title="Flood">洪水</a>——暂时引开一条河流或水洼，用<a href="Floodgate.html" title="Floodgate">水闸</a>或<a href="Door.html" title="Door">门</a>阻挡水流。你也可能在洞穴中找到已覆泥的区域，但请注意农田地块下方的每一格都必须覆泥。大多数洞穴有大片会被永久覆泥的开阔区域，但如果你挖掘洞穴墙壁或凿掉一根石柱，新切开的地板区域在沾水之前不会有泥。地下洞穴又脏又乱，经常堆积着成堆的泥浆，非常适合快速建农场。不过，考虑到<a href="Creature.html#Subterranean" title="Creature">洞穴里形形色色的生物</a>，你或许要采取预防措施。考虑让一支<a href="Squad.html" title="Squad">小队</a>守在附近保护农场，或者把一块覆泥区域用墙围起来供矮人专享。
+</p><p>地下农耕不限于土壤层和洞穴；任何材料的地下地板——粗糙石头、打磨过的石头、矿石、宝石——只要覆上一层泥浆，就能支撑地下农田地块。关于如何把适量的水弄到农田地块上，技巧见<a href="Irrigation.html" title="Irrigation">灌溉</a>。
+</p>
+<h2><span class="mw-headline" id="Above-ground_farming">地上农耕</span></h2>
+<p>地上作物的农耕只可能在支持其生长的生物群系的格子上进行。哪些作物可耕种取决于生物群系——只有<i>原产</i>于某个生物群系的植物才能真正种在该地点：你不能在<a href="Taiga.html" class="mw-redirect" title="Taiga">泰加林</a>里种<a href="Yam.html" title="Yam">yams</a>，也不能在<a href="Tropical.html" title="Tropical">热带</a>雨林种<a href="Hemp.html" title="Hemp">hemp</a>。还有一些生物群系完全不可能地上农耕，因为没有任何作物原产于此：臭名昭著的寒冷<a href="Glacier.html" title="Glacier">冰川</a>和<a href="Tundra.html" title="Tundra">苔原</a>，以及所有<a href="Lake.html" title="Lake">湖泊</a>、<a href="Mountain.html" title="Mountain">山地</a>和<a href="Ocean.html" title="Ocean">海洋</a><a href="Biome.html" title="Biome">生物群系</a>。分布最广的作物可在除上述例外外的所有陆地生物群系中耕种；这种无处不在的可用性用内部引用 NOT_FREEZING 表示，但该标签有点误导，因为它是<a href="Biome_token.html" title="Biome token">简写</a>，代表一组特定生物群系，并不意味着任何关于实际温度的信息——山地和海洋一般贫瘠，无论出发界面列出什么温度范围，<a href="Taiga.html" class="mw-redirect" title="Taiga">Taiga</a> 中标为 “<a href="../pages/Freezing.html">freezing</a>”（严寒）的地带仍允许种植地上植物。一次出发若跨越多个生物群系，不同生物群系中地上农场的可用作物列表不同，这并不罕见。
+</p><p>地上农耕基本与地下农耕相同，简化之处在于地上地块通常不需要准备工作。但也有一些麻烦，第一个是种子不能在出发时选择，因为矮人文明接触不到那类植物。它们可以从<a href="Elves.html" class="mw-redirect" title="Elves">精灵</a>和<a href="Human.html" title="Human">人类</a>商队购买；地上植物可以用<a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">Plant gathering</a> 标记采集，然后（依植物而定）<a href="Brewer.html" title="Brewer">酿造</a>、<a href="Miller.html" title="Miller">磨碎</a>、<a href="Thresher.html" title="Thresher">脱粒</a>或直接<a href="Food.html" title="Food">食用</a>以产生种子。
+</p><p>第二个麻烦是农耕必须在<a href="Soil.html" title="Soil">土壤</a>或覆泥岩石上进行，而这类土壤必须位于<a href="Above_ground.html" class="mw-redirect" title="Above ground">地面上方</a>。通常是在地表进行，这很危险（会遇到凶猛动物、伏击和围攻）。然而，任何曾暴露在阳光下的土地都会被永久标记为 “above <a href="../pages/Ground.html">ground</a>”（地面上方）。于是，如果你有多个 <a href="../pages/Z.html">Z</a> 层土壤，你可以挖掉一些地上土地、移除形成的坡道，然后在原地表上方建造地板。这样，处于室内并受保护的下方土壤，仍适合种植 <a href="Strawberry.html" title="Strawberry">strawberries</a>、<a href="Longland_Grass.html" title="Longland grass">longland grass</a>、<a href="Rope_reed.html" title="Rope reed">rope reed</a> 以及其他任何你可能找到的户外植物。如果土壤不够厚，你也可以对任何石头做同样的处理并覆泥，同样能得到安全的地上农场。另外，你也可以用<a href="Wall.html" title="Wall">砌墙</a>围住一些土壤来建温室。
+</p><p>请注意，建造地上地块时，界面可能会错误地显示 “No mud/soil for farm”，即便泥浆确实存在。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=249">249</a></sup></span> 该信息可以忽略。
+</p>
+<h2><span class="mw-headline" id="Farm_plots_in_action">农田地块的运作</span></h2>
+<table class="wikitable" style="float:right;margin:1em;width:35%">
+<caption>地下作物的生长周期
+</caption>
+<tbody><tr>
+<th>作物</th>
+<th>收获前的游戏 <a href="Time.html" title="Time">ticks</a></th>
+<th>收获前的天数
+</th></tr>
+<tr>
+<td><a href="../pages/Plump_helmet.html">Plump helmet</a>, <a href="../pages/Pig_Tail.html">pig tail</a></td>
+<td>30000</td>
+<td>25 天
+</td></tr>
+<tr>
+<td><a href="../pages/Cave_Wheat.html">Cave wheat</a>, <a href="../pages/Sweet_Pod.html">sweet pod</a>, <a href="../pages/Quarry_Bush.html">quarry bush</a>, <a href="../pages/Dimple_cup.html">dimple cup</a></td>
+<td>50000</td>
+<td>41.666 天
+</td></tr></tbody></table>
+<p>农田地块建成、并为当前季节选好作物后，启用了 “<a href="Grower.html" class="mw-redirect" title="Grower">Farming (Fields)</a>” 劳动的矮人便会开始播种选定的种子。每格用一粒种子。矮人的 <a href="../pages/Grower.html">grower</a> 播种技能越高，每粒种子收获的植物就越多。农耕劳动的优先级相当低，所以如果你想要一名全职农民，最好禁用他所有的其他劳动。
+</p><p>植物生长需要时间，具体取决于其种类。植物完全长成后，一名矮人会去收获它；默认任何矮人都会做。收获植物不受任何技能影响，不过会提供少量 grower 经验，所以最好只让你的播种者收获，而不要让任何人随便收获。要做到这一点，进入 <span><span class="img-ph">🖼 Ui y.png</span><kbd>y</kbd></span> Labor，然后点击 <a href="../pages/Standing_orders.html">Standing Orders</a>，再点击 Other，再点击 “Everybody Harvests”。这仅在用于更快训练你的播种者时才有用；一旦他们足够熟练，就可以再次允许所有人收获，让搬运工分担一半农活。
+</p>
+<div style="float:right">
+<table style="border-spacing: 0">
+<tbody><tr>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>`</code></td>
+<td style="padding: 0; line-height: 1;"><code>τ</code></td>
+<td style="padding: 0; line-height: 1;"><code>═</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td></tr>
+<tr>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>τ</code></td>
+<td style="padding: 0; line-height: 1;"><code>═</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td></tr>
+<tr>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>τ</code></td>
+<td style="padding: 0; line-height: 1;"><code>═</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td></tr>
+<tr>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>τ</code></td>
+<td style="padding: 0; line-height: 1;"><code>═</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td></tr>
+<tr>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>τ</code></td>
+<td style="padding: 0; line-height: 1;"><code>═</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td>
+<td style="padding: 0; line-height: 1;"><code>≈</code></td></tr></tbody></table>
+</div>
+<p>在右所示的农田地块中，<code>≈</code> 表示等待播种的格子，<code>═</code> 表示已播种、正在生长的格子，<code>τ</code> 表示可收获的 <a href="Longland_Grass.html" title="Longland grass">longland grass</a> 植株。
+</p><p>如果收获的植物没能及时搬到仓库，它们会枯萎，最终<a href="Rot.html" class="mw-redirect" title="Rot">腐烂</a>消失。枯萎的植物毫无用处。如果季节变换时上季作物已无法生长，所有未成熟的植物都会被毁掉，既不产种子也不产植物。如果农民“意识到”这一限制，他们会自动停止种下尚无足够时间成熟的作物，但第一年你可能会损失几粒种子——技能不足的种植者在临近截止时间时种下种子。取决于种植者的数量与经验以及植物的生长速度，大型地块可能并非每一格都会被用上。任何同时含有 Above Ground 和 Subterranean 格子属性的农田地块，只会被部分播种，甚至完全不播。
+</p>
+<h3><span class="mw-headline" id="Farm_size">农场规模</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Farm_size_calculations.html" title="Farm size calculations">Farm size calculations</a></i></div></dd></dl>
+<div class="thumb tright"><div class="thumbinner" style="width:100px;"><div class="mw-collapsible" id="mw-customcollapsible-classicimage"><a href="https://dwarffortresswiki.org/index.php/File:DFwiki5by53by3farm.png" class="image"><span class="img-ph">🖼 DFwiki5by53by3farm.png</span></a></div><div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-classicimage"><a href="https://dwarffortresswiki.org/index.php/File:Quickstart_layout_3.png" class="image"><span class="img-ph">🖼 Quickstart layout 3.png</span></a></div><div class="thumbcaption"><span class="mw-customtoggle-classicimage mw-ui-button mw-ui-progressive" style="float:right; padding:0px; user-select: none;">切换</span>一间 5×5 的房间，里面有一块 3×3 的农田地块</div></div></div>
+<p>一个起始要塞有 7 名矮人，每名矮人每季消耗 7 单位食物和饮料，全要塞全年需要 196 单位。这批人理论上可由一块农田格供养，但实际上需要更大的农场，因为年轻要塞无法充分利用农田格的潜力。
+</p><p>一块管理得当、充分利用、种 <a href="../pages/Plump_helmets.html">plump helmets</a> 的 3×3 地块，每年平均可产至多 2700 单位酒精，足够为 95 名矮人的要塞提供食物（通过用种子煮酒）和饮料。类似的 5×5 地块每年可产至多 7500 单位食物和饮料，足够供养 265 名矮人。
+</p>
+<h2><span class="mw-headline" id="Management">管理</span></h2>
+<p>使用<a href="Labor.html" title="Labor">劳动</a>菜单，进入 Kitchen 标签。在这里你可以看到每种食物有多少。如果某类种子快用完了，把对应植物的 “<a href="Cook.html">Cook</a>”（烹饪）设置切换为红色。<a href="Cooking.html" class="mw-redirect" title="Cooking">烹饪</a>植物不会留下种子。如果你某类种子太多，或 plump helmet 太多（如上所述），把该种子的 “Cook” 设置切换为绿色。务必注意数量，在用完之前切回。也建议每种作物各留几粒种子并<a href="Forbid.html" title="Forbid">禁止使用</a>，作为种子库，以备<a href="Fun.html" class="mw-redirect" title="Fun">“乐子时刻”</a>到来。
+</p>
+<h3><span class="mw-headline" id="Managing_seeds">种子管理</span></h3>
+<p><a href="Seed.html" title="Seed">种子</a>用于种植<a href="Crop.html" title="Crop">作物</a>。游戏开始时你可能自带一定数量的种子，可以通过<a href="Trade.html" class="mw-redirect" title="Trade">贸易</a>获得，或<a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">采集</a>得到。除此之外，<a href="Food.html" title="Food">食用</a>、<a href="Milling.html" class="mw-redirect" title="Milling">磨制</a>和<a href="Brewing.html" class="mw-redirect" title="Brewing">酿造</a>植物通常都会产出一粒种子（前提是你的要塞还没达到该植物的种子上限）。<a href="Cooking.html" class="mw-redirect" title="Cooking">烹饪</a>植物不产种子，而烹饪种子会使种子无法再种植，所以你要留心，不要把最后的植物都变成 +<a href="../pages/Strawberry.html">strawberry</a> roast+，却没有能力再造。
+</p><p>你可以在<a href="Farm.html" class="mw-redirect" title="Farm">农场</a>附近建一个自定义<a href="Stockpile.html" title="Stockpile">仓库</a>，只接收<a href="Seed.html" title="Seed">种子</a>。这样就能把种子集中放在一处，而不是散落满<a href="Dining_Room.html" title="Dining room">餐厅</a>。种子存放在<a href="Bag.html" title="Bag">袋子</a>里（每袋至多 100 粒），种子袋可以放在桶里。不过不建议在种子仓库使用桶，因为搬运习惯会让桶被到处搬走去装每一粒散落的种子，打断播种工作；应对办法见下文<a href="#Bugs">已知问题</a>一节。
+</p><p><small>对 DF2014 而言，种子仓库理论最大规模为 31 格，可放 155 种作物每种 200 粒，但实际需要的最大规模远小于此，因为没有要塞会恰好位于能种下全部这些作物的位置。四格就足够存放 20 种不同作物。</small>
+</p><p>每种植物都有全要塞种子上限，默认 200（可在<a href="Settings.html#Population_and_seed_capacities" title="Settings">设置</a>中调整）。达到上限后，<a href="Brewing.html" class="mw-redirect" title="Brewing">酿造</a>、<a href="Milling.html" class="mw-redirect" title="Milling">磨制</a>和生<a href="Food.html" title="Food">吃</a>植物都不会再产生新种子，不过通过<a href="Trading.html" title="Trading">贸易</a>仍可获得额外种子袋，从而突破该上限。种子数量降到 200 以下后，新种子又会开始产生。还有一个全要塞种子总数上限，初始设为 3000（同样可在设置中调整）。要塞达到该上限后，新种子仍会产生，但地图上最旧的种子会消失。
+</p><p>在<a href="Labor.html" title="Labor">劳动</a>菜单的 Kitchen 标签上，可以切换种子的<a href="Cooking.html" class="mw-redirect" title="Cooking">烹饪</a>开关。禁用种子烹饪可保住种子不被饿肚子的矮人吃掉。虽然物品属性把它们标为 EDIBLE_RAW，但 <a href="Quarry_Bush.html" title="Quarry bush">rock nuts</a> 和其他所有种子一样，并<i>不会</i>被直接食用。
+</p>
+<h3><span class="mw-headline" id="Managing_crops">作物管理</span></h3>
+<p>当你的<a href="Crop.html" title="Crop">作物</a>成熟后，矮人会从农田地块中收获。这会产出一堆或多堆<a href="Plant.html" title="Plant">植物</a>（<a href="Stack.html" title="Stack">stacks</a>），随后被<a href="Hauling.html" title="Hauling">搬运</a>到相应的<a href="Stockpile.html" title="Stockpile">仓库</a>。一般最好备足<a href="Barrel.html" title="Barrel">桶</a>来存放食物，因为<a href="Food.html" title="Food">食物</a>会受<a href="Wear.html" title="Wear">枯萎</a>和<a href="Vermin.html" title="Vermin">害虫</a>侵害。<a href="Metal.html" title="Metal">金属</a>桶对防害虫特别有效。你可以建一个只接收<a href="Plant.html" title="Plant">植物</a>的自定义仓库，避免它们与<a href="Meat.html" title="Meat">肉</a>和<a href="Drink.html" class="mw-redirect" title="Drink">饮料</a>混在一起。这个仓库最好设在<a href="Still.html" title="Still">still</a>、<a href="Farmer's_Workshop.html" title="Farmer&#39;s workshop">farmer's workshop</a>、<a href="Kitchen.html" title="Kitchen">kitchen</a> 等附近。你也可以建更专业化的仓库，例如如果你的<a href="Windmill.html" title="Windmill">windmill</a>离农场很远，你可能在附近建小仓库专门存放可磨植物和<a href="Flour.html" title="Flour">flour</a>，以便省下搬运工夫。
+</p><p><a href="Labor.html" title="Labor">劳动</a>菜单上的 Kitchen 标签可控制矮人烹饪时选用哪些作物（如果有的话）。在栽培新作物或某些作物告罄时要小心，确保你没有把最后一批作物烹饪掉，而不是挽回宝贵的种子。请注意，经验丰富的<a href="Farmer.html" title="Farmer">农民</a>和作物<a href="#Yield_and_fertilization">施肥</a>能显著提高已播种种子的回报，在建立种子储备时非常有用。
+</p><p>如果 plump helmet 溢出了，就建一个只存 plump helmet 的仓库，在所有其他食物仓库中禁止 plump helmets，让田里收不完的作物自然死去。枯萎的作物不会产生瘴气（<a href="Miasma.html">miasma</a>）。
+</p>
+<h2><span class="mw-headline" id="Adventure_mode">冒险模式</span></h2>
+<p>有趣的是，农耕在冒险模式中确实可行，不过需要使用 <a href="DFHack.html" class="mw-redirect" title="DFHack">DFHack</a> 的 advfort 插件——在市场买水果，把它们酿成酒和种子，建农田地块，种下种子。不幸的是，作物生长时间是按要塞模式设定的，你的冒险者完成一次收获要花上漫长的时间。
+</p>
+<h2><span class="mw-headline" id="Bugs">已知问题</span></h2>
+<ul><li>“Store <a href="../pages/Item.html">item</a> in <a href="../pages/Container.html">container</a>”（把物品存入容器）工作会阻断对容器内已有物品的访问。这会导致已存的种子不可用，不断刷出工作取消消息。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=9004">9004</a></sup></span>
+<ul><li>应对办法 #1：将种子仓库设置为只从链接处取货。种子供应不足时，临时切回 “anywhere”（任意处），把所有散落的种子收起来。</li>
+<li>应对办法 #2：在种子仓库中将所需桶数设为 0。这意味着要把仓库建大些，因为每格只放一个种子袋。不过每袋 100 粒种子、每种种子上限 200 粒（见<a href="Seed.html" title="Seed">种子</a>），地下作物种子仓库最多也只需 12 格，前提是每种种子只存 2 袋。搬运工仍会锁住整袋去收集单粒种子，但这比锁住装满种子袋的整桶要好。</li>
+<li>应对办法 #3：建两个只接收<a href="Seed.html" title="Seed">种子</a>的自定义<a href="Stockpile.html" title="Stockpile">仓库</a>。第一个仓库禁用桶，并设置为把货物交给第二个仓库。第二个设置为只从链接处取货。</li>
+<li>应对办法 #4：在所有仓库中禁用种子，并多招几名农民。没有被搬运的种子，就没有播种工作取消的刷屏。</li></ul></li>
+<li>某些作物无法加工，因此无法使用或重新播种<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=6940">6940</a></sup></span>
+<ul><li>通过编辑 <a href="../pages/Bitter_vetch.html">bitter vetch</a> 的 <a href="../pages/Raws.html">raws</a> 实现的<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=162231.msg7321878#msg7321878">部分应对办法</a>（可能对其他作物也有效）</li></ul></li></ul>
+<h2><span id="Caveats_(warnings)"></span><span class="mw-headline" id="Caveats_.28warnings.29">注意事项（警告）</span></h2>
+<h3><span class="mw-headline" id="Red_crops">红色作物</span></h3>
+<p>作物有时会在田间列表中显示为红色。这意味着种植该作物毫无收获，因为它活不到收获之时（因为下一季无法播种）。请注意，这只有当你的矮人确实<b>知道</b>该作物会死时才会发生；他们或通过观察得知（即种子在季节变换时死亡），或由技能足够高的 Farmer 播种后得知。
+</p>
+<h2><span class="mw-headline" id="See_also">另见</span></h2>
+<ul><li><a href="Irrigation.html" title="Irrigation">Irrigation</a></li>
+<li><a href="Tile_attributes.html" title="Tile attributes">Tile attributes</a></li>
+<li><a href="Crops.html" class="mw-redirect" title="Crops">Crops</a></li>
+<li><a href="How_large_a_farm_do_I_need.html" class="mw-redirect" title="How large a farm do i need">How large a farm do I need?</a></li></ul>
+<table class="wikitable floatright" style="text-align:center;">
+<tbody><tr>
+<td>其它<a href="Language.html" title="Language">语言</a>中的 “Farming” <span class="img-ph">🖼 Story tell <a href="../pages/Indicator.html">indicator</a>.png</span>
+<table style="text-align:left;">
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">Dwarven</a></b>:
+</th>
+<td>ivom
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">Elven</a></b>:
+</th>
+<td>tòbafí
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">Goblin</a></b>:
+</th>
+<td>gotåm
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">Human</a></b>:
+</th>
+<td>ab
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background-color: #ccc;padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_industry" title="Template:V50 industry"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_industry" class="new" title="Template talk:V50 industry (page does not exist)"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_industry"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Industry.html" title="Industry">产业导航</a></div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ccc;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">主要</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Beekeeping_Industry.html" title="Beekeeping industry">Beekeeping</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a class="mw-selflink selflink">Farming</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Fishing_industry.html" title="Fishing industry">Fishing</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">Gathering</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Meat_industry.html" title="Meat industry">Meat</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Poultry_industry.html" class="mw-redirect" title="Poultry industry">Poultry</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Stone_Industry.html" title="Stone industry">Stone</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Wood_industry.html" title="Wood industry">Wood</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ccc;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">次要</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Alcohol.html" title="Alcohol">Alcohol</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Armor.html" title="Armor">Armor</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Arms_industry.html" title="Arms industry">Arms</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Ceramic_industry.html" title="Ceramic industry">Ceramic</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Extract.html" class="mw-redirect" title="Extract">Extract</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Finished_Goods.html" title="Finished goods">Finished goods</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Fuel_industry.html" title="Fuel industry">Fuel</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Furniture_Industry.html" title="Furniture industry">Furniture</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Gem_Industry.html" title="Gem industry">Gem</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Glass_Industry.html" title="Glass industry">Glass</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Metal_Industry.html" title="Metal industry">Metal</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Paper_industry.html" title="Paper industry">Paper</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Soap.html" title="Soap">Soap</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Textile_industry.html" title="Textile industry">Textile</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ccc;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">第三</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Military.html" title="Military">Military</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Health_Care.html" title="Health care">Health care</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Noble.html" title="Noble">Noble</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Trade.html" class="mw-redirect" title="Trade">Trade</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Tavern.html" title="Tavern">Tavern</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ccc;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">第四</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Library.html" title="Library">Library</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Temple.html" title="Temple">Temple</a></div></td></tr></tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background-color: #ead3c3;padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_workshops" title="Template:V50 workshops"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_workshops" class="new" title="Template talk:V50 workshops (page does not exist)"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_workshops"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Workshop.html" title="Workshop">工坊</a>、<a href="Furnace.html" title="Furnace">熔炉</a>与农场</div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ead3c3;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="https://dwarffortresswiki.org/index.php/Category:Workshops" title="Category:Workshops">工坊</a> <span><span class="img-ph">🖼 Ui b.png</span><kbd>b</kbd> <span class="img-ph">🖼 Ui bo.png</span><kbd>o</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Ashery.html" title="Ashery">Ashery</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Bowyer's_Workshop.html" title="Bowyer's workshop">Bowyer</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Carpenter's_Workshop.html" title="Carpenter's workshop">Carpenter</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Craftsdwarf's_Workshop.html" title="Craftsdwarf's workshop">Crafts</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Jeweler's_Workshop.html" title="Jeweler's workshop">Jeweler</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Stoneworker's_workshop.html" title="Stoneworker's workshop">Stoneworker</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Mechanic's_Workshop.html" title="Mechanic's workshop">Mechanic</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Metalsmith's_forge.html" title="Metalsmith's forge">Metalsmith's forge</a> (<a href="Magma_Forge.html" title="Magma forge">Magma</a>)<span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Screw_press.html" title="Screw press">Screw press</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Siege_Workshop.html" title="Siege workshop">Siege workshop</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Soap_maker's_workshop.html" title="Soap maker's workshop">Soap shop</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ead3c3;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="https://dwarffortresswiki.org/index.php/Category:Clothing_and_Leather_Workshops" title="Category:Clothing and Leather Workshops">服装与皮革</a> <span><span class="img-ph">🖼 Ui b.png</span><kbd>b</kbd> <span class="img-ph">🖼 Ui bo.png</span><kbd>o</kbd> <span class="img-ph">🖼 Ui bol.png</span><kbd>l</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Clothier's_shop.html" title="Clothier's shop">Clothier</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Dyer's_shop.html" title="Dyer's shop">Dyer</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Leather_works.html" title="Leather works">Leather</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Loom.html" title="Loom">Loom</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ead3c3;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="https://dwarffortresswiki.org/index.php/Category:Farming_Workshops" title="Category:Farming Workshops">农耕</a> <span><span class="img-ph">🖼 Ui b.png</span><kbd>b</kbd> <span class="img-ph">🖼 Ui bo.png</span><kbd>o</kbd> <span class="img-ph">🖼 Ui bof.png</span><kbd>f</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a class="mw-selflink selflink">Farm plot</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Butcher's_Shop.html" title="Butcher's shop">Butcher</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Farmer's_Workshop.html" title="Farmer's workshop">Farmer</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Fishery.html" title="Fishery">Fishery</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Kitchen.html" title="Kitchen">Kitchen</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Quern.html" title="Quern">Quern</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Still.html" title="Still">Still</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Tanner's_Shop.html" title="Tanner's shop">Tanner</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Vermin_catcher's_shop.html" title="Vermin catcher's shop">Vermin catcher's shop</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Nest_box.html" title="Nest box">Nest box</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Hive.html" title="Hive">Hive</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ead3c3;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="https://dwarffortresswiki.org/index.php/Category:Furnaces" title="Category:Furnaces">熔炉</a> <span><span class="img-ph">🖼 Ui b.png</span><kbd>b</kbd> <span class="img-ph">🖼 Ui bo.png</span><kbd>o</kbd> <span class="img-ph">🖼 Ui bou.png</span><kbd>u</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Glass_furnace.html" title="Glass furnace">Glass furnace</a> (<a href="Magma_Glass_Furnace.html" title="Magma glass furnace">Magma</a>)<span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Kiln.html" title="Kiln">Kiln</a> (<a href="Magma_Kiln.html" title="Magma kiln">Magma</a>)<span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Smelter.html" title="Smelter">Smelter</a> (<a href="Magma_Smelter.html" title="Magma smelter">Magma</a>)<span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Wood_furnace.html" title="Wood furnace">Wood furnace</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #ead3c3;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">其它</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Building_token.html" title="Building token">Building token</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Clutter.html" title="Clutter">Clutter</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Millstone.html" title="Millstone">Millstone</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Trade_Depot.html" title="Trade depot">Trade depot</a></div></td></tr></tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background-color: #cebedf;padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_menus" title="Template:V50 menus"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_menus" title="Template talk:V50 menus"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_menus"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Menu.html" title="Menu">菜单标签页</a></div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Unit_list.html" title="Unit list">生物</a> <span><span class="img-ph">🖼 Ui u.png</span><kbd>u</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Unit_list.html#Citizens_tab" title="Unit list">Citizens</a> • <a href="Unit_list.html#Pets_2FLivestock_tab" title="Unit list">Pets/Livestock</a> • <a href="Unit_list.html#Others_tab" title="Unit list">Others</a> • <a href="Unit_list.html#Dead_2FMissing_tab" title="Unit list">Dead/Missing</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="https://dwarffortresswiki.org/index.php/Tasks" class="new" title="Tasks (page does not exist)">任务</a> <span><span class="img-ph">🖼 Ui t.png</span><kbd>t</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="https://dwarffortresswiki.org/index.php/Tasks" class="new" title="Tasks (page does not exist)">Tasks</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Places.html" title="Places">地点</a> <span><span class="img-ph">🖼 Ui P.png</span><kbd>P</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Zone.html" title="Zone">Zones</a> • <a href="Location.html" title="Location">Locations</a> • <a href="Stockpile.html" title="Stockpile">Stockpiles</a> • <a href="Workshop.html" title="Workshop">Workshops</a> • <a class="mw-selflink selflink">Farm plots</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Labor.html" title="Labor">劳动</a> <span><span class="img-ph">🖼 Ui y.png</span><kbd>y</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Labor.html#Work_details" title="Labor">Work details</a> • <a href="Standing_orders.html" title="Standing orders">Standing orders</a> • <a href="Labor.html#Kitchen" title="Labor">Kitchen</a> • <a href="Labor.html#Stone_use" title="Labor">Stone use</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Work_orders.html" title="Work orders">工作订单</a> <span><span class="img-ph">🖼 Ui o.png</span><kbd>o</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Work_orders.html" title="Work orders">Work orders</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Noble.html" title="Noble">贵族与行政官</a> <span><span class="img-ph">🖼 Ui n.png</span><kbd>n</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Noble.html#Menu" title="Noble">Nobles and Administrators</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Objects.html" title="Objects">物体</a> <span><span class="img-ph">🖼 Ui O.png</span><kbd>O</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Artifacts.html" class="mw-redirect" title="Artifacts">Artifacts</a> • <a href="Symbol_of_office.html#Symbols" title="Symbol of office">Symbols</a> • <a href="Symbol_of_office.html#Named_objects" title="Symbol of office">Named objects</a> • <a href="Book.html" title="Book">Written content</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Justice.html" title="Justice">司法</a> <span><span class="img-ph">🖼 Ui j.png</span><kbd>j</kbd></span></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Justice.html#Open_cases_tab" title="Justice">Open cases</a> • <a href="Justice.html#Closed_cases_tab" title="Justice">Closed cases</a> • <a href="Justice.html#Cold_cases_tab" title="Justice">Cold cases</a> • <a href="Justice.html#Fortress_guard_tab" title="Justice">Fortress Guard</a> • <a href="Justice.html#Convicts_tab" title="Justice">Convicts</a> • <a href="Justice.html#Intelligence_tab" title="Justice">Intelligence</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #cebedf;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">其它</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Civilization_and_World_Info.html" title="Civilization and World Info">Civilization and World Info</a> • <a href="Designations_menu.html" title="Designations menu">Designations menu</a> • <a href="Status.html" title="Status">Status</a> • <a href="Stocks.html" title="Stocks">Stocks</a> • <a href="Squad.html" title="Squad">Squads</a></div></td></tr></tbody></table>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventurer mode gameplay - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Adventurer_mode_gameplay" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Adventurer_mode_gameplay.html">英文原页</a></nav>
+<h1>Adventurer mode gameplay<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325241（2026-11-21T01:55:48Z）· <a href="https://dwarffortresswiki.org/index.php/Adventurer_mode_gameplay" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p><span class="img-ph">🖼 Announce <a href="../pages/Migrant.html">migrant</a> <a href="../pages/Icon.html">icon</a>.png</span> 本条目自 DF2014:Adventurer mode gameplay 迁移而来，对 DF 当前版本（v53.17）可能不准确。更多信息见相应页面。</p>
+<p>这是冒险者模式玩法的详细说明。冒险者模式的概述见 <a href="Adventurer_mode.html">Adventurer mode</a> 条目。</p>
+<p>版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p><b>目录</b>：<a href="#Common_UI_concepts">1 通用界面概念</a>（<a href="#About_key_symbols">1.1 按键符号</a>、<a href="#Menu_navigation_and_selection">1.2 菜单导航</a>）· <a href="#Moving_around">2 移动</a>（<a href="#Local_movement">2.1 局部移动</a>、<a href="#Fast_travel">2.2 快速旅行</a>）· <a href="#Status_and_information">3 状态与信息</a>（<a href="#Looking_around">3.1 查看</a>、<a href="#Messages">3.2 消息</a>、<a href="#Status_screen">3.3 状态界面</a>、<a href="#Saving_the_game">3.4 保存</a>）· <a href="#Searching_and_manipulating">4 搜索与操作</a> · <a href="#Managing_equipment">5 管理装备</a>（<a href="#Inventory">5.1 物品栏</a>、<a href="#Getting.2Fdropping_things">5.2 拾取/丢弃</a>、<a href="#Containers.2Fwearing">5.3 容器/穿戴</a>、<a href="#Wielding">5.4 使用武器</a>、<a href="#Advanced_interaction">5.5 高级交互</a>、<a href="#Sheathing">5.6 收武器</a>）· <a href="#Time_and_weather">6 时间与天气</a> · <a href="#Sleep">7 睡眠</a> · <a href="#Food_and_drink">8 食物与饮料</a>（<a href="#Announcements_when_eating">8.1 进食公告</a>）· <a href="#Combat">9 战斗</a> · <a href="#Talking">10 交谈</a> · <a href="#Companions">11 同伴</a>（<a href="#Party_members">11.1 队伍成员</a>、<a href="#Hearthpeople">11.2 壁炉人</a>、<a href="#NPC_companions">11.3 NPC 同伴</a>、<a href="#Undead_followers">11.3.1 不死追随者</a>、<a href="#General_information">11.4 一般信息</a>）· <a href="#Personal_finance">12 个人财务</a>（<a href="#Trading_.28barter.29">12.1 贸易</a>、<a href="#Theft">12.2 盗窃</a>、<a href="#Managing_coins">12.3 硬币</a>、<a href="#Where_to_get_items_to_sell">12.4 可卖物品来源</a>）· <a href="#Quest_log">13 任务日志</a> · <a href="#Create">14 制作</a>（<a href="#Crafting">14.1 锻造</a>、<a href="#Butchery">14.2 屠宰</a>、<a href="#Composing">14.3 创作</a>）· <a href="#Natural_abilities_and_acquired_powers">15 自然能力</a> · <a href="#Woodcutting.2C_building_and_site_management">16 伐木与站点管理</a>（<a href="#Faction_management">16.1 派系管理</a>）· <a href="#Sites">17 站点</a> · <a href="#FAQ">18 FAQ</a></p>
+<h2><span class="mw-headline" id="Common_UI_concepts">通用界面概念</span></h2>
+<h3><span class="mw-headline" id="About_key_symbols">关于按键符号</span></h3>
+<p>本 Wiki 使用像 t 或 <span class="img-ph">🖼 Ui t.png</span> t 这样的符号，表示操作所用的按键或界面按钮。注意按键区分大小写，为节省空间，Shift + t 显示为 T。所以 t 表示“按‘t’键而不带 shift”，T 表示“按住 shift 再按‘t’键”。小写与大写键常执行不同功能，务必使用正确按键。按键序列会放在单独框中，如 a b C 表示“按‘a’，再按‘b’，再按住 shift 按‘c’”；而 <span class="img-ph">🖼 Ui b.png</span> b <span class="img-ph">🖼 Ui bT.png</span> T 表示“按‘b’，再按住 shift 按‘T’”。框之间的加号‘+’表示同时按下，如 Shift + Enter 表示按住 shift 按‘Enter’。其他分隔符如‘,’或‘-’也可能使用，但意义与无分隔符相同：依次按这些键。</p>
+<p>按键绑定可以在 <a href="../pages/Settings.html">Settings</a>（设置）菜单的 <a href="../pages/Keybindings.html">Keybindings</a>（按键绑定）标签页查看与更改。</p>
+<h3><span class="mw-headline" id="Menu_navigation_and_selection">菜单导航与选择</span></h3>
+<table class="wikitable"><tbody>
+<tr><td><kbd>Esc</kbd> 或鼠标右键</td><td>返回上一屏/菜单</td></tr>
+<tr><td>鼠标滚轮</td><td>菜单滚动一行</td></tr>
+<tr><td>Shift + 鼠标滚轮</td><td>菜单滚动一页</td></tr>
+<tr><td>鼠标左键</td><td>选择菜单选项</td></tr></tbody></table>
+<p>Esc 或鼠标右键几乎总是返回上一屏，直到你到达 UI 的顶层，此时 Esc 会显示选项菜单。</p>
+<h2><span class="mw-headline" id="Moving_around">移动</span></h2>
+<h3><span class="mw-headline" id="Local_movement">局部移动</span></h3>
+<p><span class="img-ph">🖼 Advmode_normaltravel_DF2014.png</span> 普通旅行模式的图像。左上角是最近站点列表（但不一定很近）。右侧是相对玩家再往下两层的小地图。底部是关于玩家的信息。</p>
+<table class="wikitable"><tbody>
+<tr><td>8 2 4 6 7 9 1 3</td><td>移动（Move）</td></tr>
+<tr><td>↑ ↓ ← →</td><td>移动</td></tr>
+<tr><td>Alt 加方向键</td><td>小心移动 / 慎入危险地形（Move carefully / Deliberately enter <a href="../pages/Dangerous_terrain.html">dangerous terrain</a>）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui ascend.png</span> Shift + &lt; 或 Shift + 5（数字锁定关）</td><td>上升（Ascend）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui ascend.png</span> Shift + &gt; 或 Ctrl + 5（数字锁定关）</td><td>下降（Descend）</td></tr>
+<tr><td>.</td><td>等待 10 个瞬间（instants）</td></tr>
+<tr><td>,</td><td>等待 1 个瞬间</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui <a href="../pages/%s.html">s</a>.png</span> s</td><td>站立或躺下</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui m.png</span> m</td><td>打开移动速度菜单</td></tr></tbody></table>
+<p>除非你的角色是外来者（且你选的种族本身甚至就是 OUTSIDER_CONTROLLABLE，即你没有在 <a href="../pages/Creature_Tokens.html">creature tokens</a> 中事先模入此事），你会一开始就身处适合种族的城镇或村庄；在标准字符集中，@ 符号是你的角色。方向键允许移动，Diagonal <a href="../pages/Movement.html">movement</a>（斜向移动）尤其重要，尤其在追赶或逃离事物时。用 Alt+方向键进入水、跳下悬崖，或尝试进入任何你用普通移动命令无法进入的东西。注意进入水时，最好进入实际的水，而不是水面上方的空位，后者你会掉进去，导致眩晕，可能导致溺亡（如果你不是至少 Adequate 的游泳者）。按 <span class="img-ph">🖼 Adv ui j.png</span> j 可以跳跃，主要用于到达峡谷和裂缝的另一边。有时你能跳到对手身上并 tackling（擒抱）他们，这通常使他们飞出去一小段距离。注意并非所有生物都能跳跃。按 . 让你停留在原地等待其他事物移动。 , 做同样的事，但为 . 所需时间的十分之一。</p>
+<p>用 <span class="img-ph">🖼 Adv ui s.png</span> s 坐下/躺下。躺着移动（爬行）会让你从挡路的 NPC 身边爬过去。另请注意你在战斗中常会被击倒，如果你不按 <span class="img-ph">🖼 Adv ui s.png</span> s 站起来，你就会缓慢地在地上爬，给对手大量攻击你的机会。</p>
+<p>你可以按 <span class="img-ph">🖼 Adv ui m.png</span> m 设置步态（<a href="../pages/Gait.html">gait</a>），按 <span class="img-ph">🖼 Adv ui S.png</span> S 开关潜行模式（sneak mode）——它会让你隐形地移动，这受你的 <a href="../pages/Ambusher.html">Ambusher</a>（埋伏者）技能与附近生物的 <a href="../pages/Observer.html">Observer</a>（观察者）技能限制。敌人会有 sight cones（视野锥）表明他们能侦测到潜行的冒险者的区域——中央视野区（红色、紫色或青色）里他们会立刻看见你并开始追赶你；周边视觉（黄色）里他们可能看见你。紫色与青色中央区表示敌人在与你不同的层面上，红色表示在同一层面。躲在视线外能让你悄悄刺杀敌人，因为他们似乎很少能及时注意到背后的一刀。注意潜行模式还受 <span class="img-ph">🖼 Adv ui m.png</span> m 移动界面详述的其他多种因素影响，如光照等级与天气。</p>
+<p>如果你按 <span class="img-ph">🖼 Adv ui h.png</span> h 抓墙或树，你可以用移动键攀爬墙或树——在城镇与较温顺的乡野，这没什么用；然而在战斗情境中，爬树或墙能给你高度优势，可能让你 dive-tackle（俯冲擒抱）对手。有时山坡太陡无法走上边缘，或者你会发现一道深入 ravine（峡谷）的落差。这种情况下，你必须爬上去到顶，或者跳下或爬下一面，再爬上另一面。</p>
+<h3><span class="mw-headline" id="Fast_travel">快速旅行</span></h3>
+<p><span class="img-ph">🖼 Advmode_fasttravel_DF2014.png</span> 快速旅行界面。玩家在村庄中，右侧是房屋，左上角区域是蜂蜜酒大厅。星号代表一群生物（此处是不友善的哥布林）。世界地图（深褐色）位于最右侧。</p>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui T.png</span> T</td><td>快速旅行（Fast Travel）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui Td.png</span> d</td><td>退出快速旅行模式</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui TK.png</span> K</td><td>显示侦测到的足迹与气味</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui Tc.png</span> c</td><td>开关区域地图上的云显示</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui S.png</span> S</td><td>以潜行模式行走。退出快速旅行会以潜行模式开始。</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui T.png</span> m</td><td>循环切换地图与重要建筑</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui Q.png</span> Q</td><td>查看任务日志（<a href="../pages/Quest.html">Quest</a> <a href="../pages/Log.html">Log</a>）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui TZ.png</span> <a href="../pages/Z.html">Z</a></td><td>打开睡眠菜单</td></tr>
+<tr><td>h</td><td>隐藏底部栏的部分内容</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui descend.png</span> &gt; 与 <span class="img-ph">🖼 Adv ui ascend.png</span> &lt;</td><td>进入/退出隧道</td></tr></tbody></table>
+<p>进入快速旅行模式会让你一次按键移动大段距离。当然，同样的时间会流逝，你在快速旅行移动时也可能被打断（伏击）。地图顶部有一条线显示天空，以及太阳和（或）月亮从西到东的位置——这主要帮助你确定天黑前还剩多久，天黑后你就看不远，在黑暗或噩梦（<a href="../pages/Nightmare.html">nightmare</a>）属性区域还会冒被夜魔人（<a href="../pages/Bogeymen.html">bogeymen</a>）攻击的风险，而且总的来说更易受攻击。如果你不在任何站点附近，m 键会切换出世界地图，以深褐色（sepia）着色（与任务日志中看到的地图一致）。如果你在站点附近，m 会在你玩家所在的重要建筑列表、区域地图（离开站点时旅行的地图）和前述世界地图之间循环。c 键只会在区域地图上显示云（郊外旅行的那张）。有些云无论此选项状态如何都会可见。</p>
+<p>h 键会循环隐藏底部栏内容的不同程度。每次按的效果为：<br>1 次：隐藏按键参考。让你看到被按键列表遮住的角色状态效果。<br>2 次：隐藏大部分本地名称，把栏缩减为一行文本。<br>3 次：隐藏较少本地名称，完全消除该栏。<br>4 次：显示所有信息。</p>
+<h2><span class="mw-headline" id="Status_and_information">状态与信息</span></h2>
+<table class="wikitable"><tbody>
+<tr><td>l</td><td>四处查看（Look around）</td></tr>
+<tr><td>Space（空格）</td><td>推进/清除消息</td></tr>
+<tr><td><span class="img-ph">🖼 Ui N.png</span> a</td><td>查看公告（<a href="../pages/Announcements.html">Announcements</a>）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui z.png</span> z</td><td>状态（<a href="../pages/Status.html">Status</a>）</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Looking_around">四处查看</span></h3>
+<p><span class="img-ph">🖼 Announce research icon.png</span> 本条目或本节因近期变化可能需要更新。</p>
+<p>如果你不确定某个图块是什么，look 命令会告诉你。除了能识别图块与生物，你还能查看生物的装备、以及某图块地上有什么物品。如有疑问，就试试 look 命令。</p>
+<p>用方向键与 Shift+方向键把光标移到你想看的图块。可以向上向下查看 z 层（假设你有视线） using &lt; 与 &gt; 键。例如这能让你知道你上方是否有会飞的生物。按 <span class="img-ph">🖼 Ui Esc.png</span> Esc 退出查看模式，回到移动模式。</p>
+<h3><span class="mw-headline" id="Messages">消息</span></h3>
+<p>游戏频繁用屏幕上的消息告诉你正在发生什么。如果消息很多，你可能需要用 Space 显示放不下屏幕的其余消息。你随时可以按 <span class="img-ph">🖼 Ui N.png</span> a 回去查看旧公告。</p>
+<h3><span class="mw-headline" id="Status_screen">状态界面</span></h3>
+<p>状态界面 <span class="img-ph">🖼 Adv ui z.png</span> z 显示你的技能、属性、受伤的身体部位、健康（以及伤口的更详细描述），让你查看描述，并在需要时更改昵称。</p>
+<h3><span class="mw-headline" id="Saving_the_game">保存游戏</span></h3>
+<p>随时按 <span class="img-ph">🖼 Ui Esc.png</span> Esc 键并选择 <a href="../pages/Save.html">Save</a> Game（保存游戏）来保存游戏。之后你可用主菜单的 Continue Playing（继续游戏）选项回来继续。</p>
+<h2><span class="mw-headline" id="Searching_and_manipulating">搜索与操作</span></h2>
+<table class="wikitable"><tbody>
+<tr><td>u</td><td>与建筑、家具或机关互动</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui L.png</span> L</td><td>非常仔细地搜索附近区域</td></tr></tbody></table>
+<p>u 键可用于做事，如在废弃要塞中拉杠杆。它也用于站在水井旁时放下和抬起水桶，你可以由此取水装满水袋。你也可以通过上下文菜单访问它。</p>
+<p><span class="img-ph">🖼 Adv ui L.png</span> L 会仔细搜索你所站的区域，可能revealing（揭示）一些小生物。</p>
+<h2><span class="mw-headline" id="Managing_equipment">管理装备</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui i.png</span> i</td><td>显示物品栏（Inventory）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui d.png</span> d</td><td>丢弃物品</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui g.png</span> g</td><td>从地上拾取物品</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui p.png</span> p</td><td>把物品放入容器</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui r.png</span> r</td><td>脱下你穿的物品或从容器中取出</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui w.png</span> w</td><td>穿上物品</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui I.png</span> I</td><td>以高级方式与物品互动（拔出卡住的武器、灌满水袋等）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui q.png</span> q</td><td>收起你的武器与盾牌。（双手空出来做攀爬或抓取等任务）</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Inventory">物品栏</span></h3>
+<p>按 <span class="img-ph">🖼 Adv ui i.png</span> i 显示你当前携带物品的列表。按 - + * / 在列表中滚动。此列表会显示物品是被穿着、拿在手中、卡在身上，还是在容器里。按与物品关联的键可以查看物品的详细信息。</p>
+<h3><span class="mw-headline" id="Getting.2Fdropping_things">拾取/丢弃物品</span></h3>
+<p>你可以用 <span class="img-ph">🖼 Adv ui d.png</span> d 从物品栏丢下物品，用 g 拾取你所站同一图块地上的物品。如果不止一件物品，会列出菜单。若列表太长放不下屏幕，用 - + * / 滚动列表。注意拾取东西会使你的冒险者用手拿起某物。这常意味着你必须用 <span class="img-ph">🖼 Adv ui q.png</span> q 先收起手中之物才能拾起其他东西。如果没有背包或其他存放物的方法，冒险者不会拾起该物品。</p>
+<p><span class="img-ph">🖼 Adv ui g.png</span> g 还能让你点燃你相邻的植被/任意易燃物。营火还不（像想象中）那样毁灭性，但它们会使（大多数）敌人绕路<a href="../pages/Path.html">path</a> around它们，这让你的 crowd control（控场）技巧在对付多个敌人时稍更有效。作为额外好处，它也必然会惹怒精灵。</p>
+<h3><span class="mw-headline" id="Containers.2Fwearing">容器/穿戴</span></h3>
+<p>物品可以用 <span class="img-ph">🖼 Adv ui p.png</span> p 放入容器，用 <span class="img-ph">🖼 Adv ui r.png</span> r 取出。物品可以用 <span class="img-ph">🖼 Adv ui w.png</span> w 穿上，用 <span class="img-ph">🖼 Adv ui r.png</span> r 脱下（与从容器取出同一命令）。如果你想穿的物品没有作为选项显示，意味着你已经在该物品所用位置穿了太多东西。试着用 <span class="img-ph">🖼 Adv ui r.png</span> r 脱下该位置的物品，然后按优先级重新穿上。</p>
+<p>注意“large（大号）”或“small（小号）”衣物对你的种族太大/太小（例如一只大号巨型洞穴蜘蛛丝袜子）。如有此问题，试着从别的来源弄衣服。查看条目会揭示它为哪个种族量身定做的。</p>
+<p>从某来源获得盔甲后，你多半想装备它。为此，先确保它在你手里——不在地上。之后你可以 w 穿上，只要该装备槽位还没有太多东西。你可以根据需要 r 脱下或 d 丢弃劣等装备。</p>
+<p>穿戴事物的更多信息见 <a href="Armor.html">Armor</a>（盔甲）。特别注意，穿在同一位置的物品在许多情形下可以叠加使用，例如一件铜锁子甲加一件铜胸甲。</p>
+<h3><span class="mw-headline" id="Wielding">使用武器</span></h3>
+<p>没有 specific hands（指定手）使用武器等物品的命令。相反，当你用 <span class="img-ph">🖼 Adv ui g.png</span> g 从地上拾起，或用 <span class="img-ph">🖼 Adv ui r.png</span> r 从背包取出时，它们会被自动装备——前提是本应挥舞它们的手空着。因此要更换武器或盾牌，应丢下物品或把它们放入容器（如背包）直到双手空着，然后从地上拾起物品或从容器取出，使其落入手中。例如，把所有物品放入背包，从背包取出剑，从背包取出盾。物品会落入右手与左手。记住 <span class="img-ph">🖼 Adv ui r.png</span> r 取出命令和 <span class="img-ph">🖼 Adv ui p.png</span> p 放入容器命令即可。</p>
+<p>通常情况下，每只手只能装备一件物品，但从物品栏取出物品会使它们被 wielded（使用），无论你的手是否已满。错误：9817。这对盾牌尤其有用，因为每面盾牌都会对每次来袭攻击贡献一次格挡几率（<a href="../pages/Block.html">block</a> chance）。</p>
+<p>装备后，武器与盾牌可以用 <span class="img-ph">🖼 Adv ui q.png</span> q 快速拔出和收起，瞬间做好攻击准备或空出双手。可以系任意数量的武器，但每只手只会拔出一件。其余的可以手动用 <span class="img-ph">🖼 Adv ui r.png</span> r 取下使用，再收起而不占用其他物品栏容器。</p>
+<p>应注意，<a href="Dwarf_Fortress.html">Dwarf Fortress</a> 不强制每个人有一只 dominant hand（主手）（例如有些角色可能是左撇子），所以如果你的角色把武器与盾牌拿在你自己不会拿的手中，不要吃惊。</p>
+<p>在高级战斗交互中，值得注意的是，你空手拾起的第一件物品会出现在交互菜单顶部。这意味着先拾盾牌，按 a 就会用盾牌砸。装备武器顺序保持一致，能让你轻松记住攻击。</p>
+<h3><span class="mw-headline" id="Advanced_interaction">高级交互</span></h3>
+<p><span class="img-ph">🖼 Adv ui I.png</span> I 键允许对物品栏中物品进行“complex <a href="../pages/Interaction.html">interaction</a>（复杂交互）”，用于拔出卡在伤口里的箭和武器，它们卡在你身上时会出现于物品栏中。</p>
+<p>拔出卡住的箭可能导致出血，所以战斗中不总是好主意，但卡住的物体会因重量拖你变慢。最好在安全且无失血致死危险时尽快拔出。</p>
+<p>高级交互也可用于偷敌方装备。用 <a href="../pages/Wrestling.html">wrestling</a>（摔角）抓住敌人的一件装备，如其武器，或保护其软弱头脑的头盔，它会出现在高级交互菜单中。 Simply（简单地）用空闲手抓住该物品并拉开。如果成功，现在你在手中握着那件物品。</p>
+<p>这个命令对取水特别有用。站在水井旁按 u 键放桶，再抬桶，在桶里得到 10 单位水。之后你可按 <span class="img-ph">🖼 Adv ui I.png</span> I 键从满桶中灌满你的水袋（或者按 <span class="img-ph">🖼 Adv ui e.png</span> e 键直接从桶里喝）。</p>
+<p>营火旁的高级交互可用于加热东西，如物品栏中任意冻着的液体（或地上的雪），你需要喝它们。你也可以从附近液体源灌满水袋。</p>
+<h3><span class="mw-headline" id="Sheathing">收武器</span></h3>
+<p><span class="img-ph">🖼 Adv ui q.png</span> q 键让你把武器系到背上，这有用，因为手里拿着武器或其它物体时你无法攀爬或摔角。如果看起来不像准备攻击，人们第一次见到你时也更不容易害怕。</p>
+<p>请记住，系起来会收起你手中一切，再按一次只会把物品放入当前空着的手，也就是说如果一只手里有多个物品，你必须手动用 <span class="img-ph">🖼 Adv ui r.png</span> r 才能再次使用它们。</p>
+<h2><span class="mw-headline" id="Time_and_weather">时间与天气</span></h2>
+<table class="wikitable"><tbody>
+<tr><td>D</td><td>日期（<a href="../pages/Date.html">Date</a>）</td></tr>
+<tr><td>P</td><td>温度（<a href="../pages/Temperature.html">Temperature</a>）</td></tr>
+<tr><td>W</td><td>天气/时间（<a href="../pages/Weather.html">Weather</a>/<a href="../pages/Time.html">Time</a>）</td></tr></tbody></table>
+<p>游戏有昼夜循环，随着各种行动进行时间流逝。使用快速旅行模式时，屏幕顶行会以黄色“☼”指示太阳在天上的位置；屏幕越靠右越是白天早些时候，越靠左越晚。在局部旅行模式中，你得在能看见太阳的地方用 W 命令了解太阳位置。夜里你看东西差得多，也更易受伏击。游戏还有天气与温度。你最常遇到的天气是雨，在局部旅行界面显示为蓝色移动的点，不出所料，它会使外面一切变湿。温度很重要，因为如果你在水中游泳时温度恰好降到冰点以下，你会瞬间因被冰封而死。因此游泳时要留意温度，尤其天冷时。另外与要塞模式不同，河流/其他水体白天可以是液态，夜里结冰。冻融循环白天之间还可能不稳定。严寒天气还能把物品栏中的液体冻实，使其无法饮用。如果你的水结冰又口渴，生一堆营火，用 I 与水袋交互加热它来融冰。</p>
+<h2><span class="mw-headline" id="Sleep">睡眠</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui Z.png</span> Z</td><td>睡眠（<a href="../pages/Sleep.html">Sleep</a>）</td></tr></tbody></table>
+<p>最终，你的角色会变得 Drowsy（困倦），不睡够就会越来越严重。</p>
+<p><span class="img-ph">🖼 Announce research icon.png</span> 本条目或本节因近期变化可能需要更新。夜魔人（Bogeymen）在 0.47.01 更新，现在被限制在某些邪恶区域，并获得新能力。</p>
+<p>睡眠不必与夜晚重合，但如果你独自旅行时夜幕降临，你有被夜魔人攻击的危险。独自旅行时避免此事，需要在入夜前赶到庇护所并在建筑或废弃巢穴内睡过夜。进入建筑，用 <span class="img-ph">🖼 Adv ui k.png</span> k 与某能说话的人交谈，请他们允许你留宿。接着按 <span class="img-ph">🖼 Adv ui Z.png</span> Z 睡眠，d 睡到黎明，然后 Enter 确认。（注意：如果你在城堡过夜，必须睡在住着城堡 lord/lady（领主/夫人）的主堡（<a href="../pages/Keep.html">keep</a>）里。睡在城堡内但主堡外仍易受攻击。）在海滩睡觉也能防止夜魔人攻击。（如果你不想应付夜魔人，可用高级世界生成生成世界并把“Number of Bogeymen（夜魔人数）”设为 0 来禁用他们。）</p>
+<p>尽管室内睡觉可以安全，但也有局限：你想去的任何任务地点，都必须在从安全住地出发的白天往返时间内，而且你得在住地之间跳跃赶路，沿途在每处睡觉。旅行时带同伴可避免这一点。只要有同伴跟随，夜魔人就不会攻击你。不过你夜里仍须睡觉，既为了避免缺觉，也因为夜里没有能见度。你夜里仍可能被野生动物伏击，但这比独自旅行被夜魔人伏击的可能性小得多。如果你夜里独自一人、无处安全睡觉，最安全的办法是一直旅行到黎明，哪怕绕圈子也行。你最终会因缺觉而不适，但可能需要相当长时间。找到安全地后可以补觉。注意在巢穴、神殿与迷宫中睡觉让你免于伏击，前提是你或他人已经杀死了曾住在那里面的东西。如果你和目标之间有足够的神殿/巢穴等，且它们无人居住或里面的东西你能杀，那么你可以从一个巢穴旅行到另一个，把每个当安全住处。这比无论白天黑夜露天睡觉（即使有同伴）安全得多。</p>
+<p>如果没有其他选项，完全用营火围住自己能挡住夜袭者，因为他们无法穿过火焰；火焰数小时后会熄灭，让你能继续前进（也许你还能跳过火焰 <span class="img-ph">🖼 Adv ui s.png</span> s 或等待 10 ticks 。）。夜魔人或其他敌人可能在你视线之外，这会阻止你向他们射箭或投掷东西。这种情况下，你必须表演音乐，最好是演奏吉他站起来躺下，反复等待直到敌人wander（游荡）进你的射程、火焰熄灭敌人能寻路到你、或黎明降临。应注意，截至 DF2014，爬树睡觉有时也能防止夜魔人攻击。这对偏好单人游玩、不想雇一大群跟随者的人尤其有用。如果你偏好按自己的节奏交战（如通过潜行），而不想让整个队伍立即冲向任何对你有敌意的东西，这也很有用。不过当心，夜魔人仍可能通过攀爬或飞行够到你。</p>
+<h2><span class="mw-headline" id="Food_and_drink">食物与饮料</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui e.png</span> e</td><td>吃或喝某物</td></tr></tbody></table>
+<p>要找水，你必须在城镇中找到河流、溪流或水井，从中灌满你的水袋（或任意容器），或直接从中饮水。覆盖你或你物品的水无法满足你的口渴。注意，喝吸血鬼的血会瞬间把你变成吸血鬼。你只能吃喝到胃容量；之后你会越来越恶心，无法保留胃内容物（不过如果你需要呕吐物作来源，那是一个办法。）通过 offloading 地图（旅行、休息、等待等）可以重置胃容量，这只能在安全地点与情形下进行。随时间，食物内容会被转化为储存脂肪，即使你保持活跃，这会增加你的脂肪层质量并可能降低你的速度。快速旅行也会重置食物内容（截至 v43.03），尽管饥渴计时仍由进食满足。如果你同时需要食物与水，先处理最紧急的问题，因为如果你中度饥饿但严重脱水并吃三顿，你可能在有机会喝水前就死了。如果温度低到你可能找不到液态水，可先用 <span class="img-ph">🖼 Adv ui g.png</span> g 生营火，再对物品栏中的冰或雪用 <span class="img-ph">🖼 Adv ui I.png</span> I 高级交互加热成水。对水袋（或任意容器）的高级交互也可用于从水源取水，或从地上取雪。</p>
+<h3><span class="mw-headline" id="Announcements_when_eating">进食时的公告</span></h3>
+<p>进食或饮水时，会显示以下公告：<br>（无）：你能无问题地继续进食或饮水。<br>You are starting to feel full（你开始觉得饱了）：你还能再吃喝一次，但再多就会有问题。<br>You feel really full（你感到很饱）：（字面意思。此刻你已吃喝到上限。）<br>It's too much! You might not be able to keep it down（太多了！你可能留不住）：你吃/喝太多了，很可能会呕吐。</p>
+<h2><span class="mw-headline" id="Combat">战斗</span></h2>
+<p>主页面：<a href="Combat.html" title="Combat">Combat（战斗）</a></p>
+<h2><span class="mw-headline" id="Talking">交谈</span></h2>
+<p>主页面：<a href="Talking.html" title="Talking">Talking（交谈）</a></p>
+<h2><span class="mw-headline" id="Companions">同伴</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui c.png</span> c</td><td>查看同伴界面</td></tr>
+<tr><td>TAB</td><td>切换到另一名队伍成员</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui E.png</span> E</td><td>激活队伍战术模式（<a href="../pages/Party.html">party</a> tactical mode）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui k.png</span> k</td><td>交谈（Talk）</td></tr></tbody></table>
+<p>主要有三种同伴：队伍成员（party members）、壁炉人（<a href="../pages/Hearthpeople.html">hearthpeople</a>）与普通 NPC 同伴。坐骑与宠物是其他类型的同伴。</p>
+<p>用 <span class="img-ph">🖼 Adv ui c.png</span> c 键打开列表，显示你的同伴及其相对你的位置。该位置以罗盘方向显示，颜色表示粗略距离，绿色最近。（*** 表示它们与你在同一图块。）方向后的 - 或 + 表示它们在你下方或上方的 z 层面。这在其中一人跑开、你想找到他们时很有用。你可以选择视野范围内的具体同伴来查看他们，这类似用 look 选择他们，有助于看其伤口或携带物。</p>
+<p>如果某同伴离你太远，他们就不再显示在列表中。你可能用 <span class="img-ph">🖼 Adv ui K.png</span> K 与查看显示的足迹来追踪他们。你可以试着等待一小时 <span class="img-ph">🖼 Adv ui Z.png</span> Z -( w - / - / - Enter ) 看他们是否赶上你。或者你可以 <span class="img-ph">🖼 Adv ui T.png</span> T 快速旅行，看它们是否在你附近显示为 *。如果你向 * 移动而它消失，可能意味着它们在同一区域图块——停止旅行（<span class="img-ph">🖼 Adv ui Td.png</span> d）并试着找他们。</p>
+<p>如果你在过河时不断丢失同伴，试着找一座桥，或沿河流上游走，直到在快速旅行模式中可渡过。</p>
+<h3><span class="mw-headline" id="Party_members">队伍成员</span></h3>
+<p>队伍成员是开始冒险前创建的角色。要添加另一名成员，在角色创建最后一页（Mounts and <a href="../pages/Pets.html">pets</a>，坐骑与宠物）按 N。可创建多少名上限未知。队伍成员仅限你创建的那些，NPC 不能在游戏后期加入你的队伍。</p>
+<p>游戏中，你可以用 TAB 切换控制下一名成员，用 <span class="img-ph">🖼 Adv ui c.png</span> c 再 TAB 选具体成员来控制。当前受控成员的名字显示在屏幕底部状态栏（左侧顶行）。屏幕也会以当前角色为中心，按 l 查看时，闪烁的 X 光标会从当前角色开始。</p>
+<p>你可以用 <span class="img-ph">🖼 Adv ui E.png</span> E 激活队伍战术模式。通常你控制一名成员，其余自行行动；在战术模式你可以控制全部或部分队伍成员。你可以用 <span class="img-ph">🖼 Adv ui c.png</span> c 再 <span class="img-ph">🖼 Adv ui E.png</span> E 设定控制哪些。在战术模式中，你为当前成员选定行动后，控制权自动传给下一名玩家控制成员。一旦所有玩家控制成员都选定行动，时间推进。一名或多名角色的行动完成时，控制权传给其中第一个。战术模式虽最有用作战斗，也可随时使用。例如在战术模式中让两名玩家控制的队伍成员对话，能让你控制双方。（尽管这可能有点 confusing，因为所说的一切都会标记为“You: …”所说。）</p>
+<h3><span class="mw-headline" id="Hearthpeople">壁炉人</span></h3>
+<p>主条目：<a href="Hearthperson.html" title="Hearthperson">Hearthperson（壁炉人）</a></p>
+<p>壁炉人是向你宣誓效忠的 NPC，与普通同伴（通常通过互惠协议加入你队伍）和队伍成员（你控制）相对。要获得壁炉人，你应成为某种领主，这通常意味着 <a href="../pages/Claim.html">claim</a>（宣称）一个无其他竞争宣称的站点。最容易的办法是建一个 <a href="../pages/Camp.html">camp</a>（营地）并宣称；一旦你是站点 lord 或 lady，你就能招募壁炉人加入你的事业。壁炉人不会跟随你冒险，而是巡逻你的站点。他们还会为你建造[<a href="../pages/Verify.html">Verify</a>]，并在冲突时站在你一方。</p>
+<p>如果你让某位贵族头衔者为你放弃头衔，你也能获得壁炉人，他们可通过常见的对话漏洞（dialogue <a href="Exploit.html">exploit</a>）被迫如此。</p>
+<h3><span class="mw-headline" id="NPC_companions">NPC 同伴</span></h3>
+<p>NPC 同伴是接受你让他们加入邀请后跟随你的那些。你的角色同时最多能有同伴数量有上限，基于其声誉等级与 <a href="../pages/Social_awareness.html">Social Awareness</a>（社交意识）属性。当前不在你身边的同伴不计入该上限。社交意识为平均、名望达最大值时，上限为 19 名同伴。没有军事技能的生物，或技能比你高的生物，不太可能同意加入你。不过普通士兵会因为“if you <a href="../pages/Lead.html">lead</a> [them] to glory and <a href="../pages/Death.html">death</a>（如果你带他们走向荣耀与死亡）”而加入你。不过当心，加入你并不立即意味着他们忠于你；如果你转头开始攻击他们的朋友，他们会取消协议。同伴关系似乎最终会改写旧的忠诚，尽管需要时间。[Verify]</p>
+<p>同伴保留忠诚有个不幸副作用：他们很少尊重停火，所以投降的敌人基本上注定要死。好的一面是，至少同伴杀人时你不太可能被责怪。</p>
+<p>你可以通过选择与 NPC 同伴交谈并选择 Exchange, give or take personal <a href="../pages/Items.html">items</a>（交换、给予或收取个人物品）来与他们互赠装备。重要的是，他们偏好把交换来的物品存入个人容器而非装备。必须说服同伴交出任何容器（pouches 肩包、quivers 箭袋、backpacks 背包等）以及你要替换的装备。一旦你让同伴几乎没有选择余地，他们会装备新物品，并显示类似“The <a href="../pages/Swordsman.html">Swordsman</a> reorganizes his possessions（剑客重新整理了他的物品）”的消息。</p>
+<p>在你说服 NPC 相信你的技能后，你可让他们作为表演者加入你。这可用来招募你通常招不到的人，如平民与更强的士兵。说服某人加入具体需要什么尚不清楚，但声誉似乎起作用。甚至完全没技能的表演者最终也能反复在他们面前表演来 convincing（说服）符合资格的 NPC。（NPC 不会远离表演，事实上他们若在你开始表演时移动，开始时他们会退回此前位置。不过他们可能会睡着。）足够多的表演，即使从未得到“pretty <a href="../pages/Good.html">good</a>（相当不错）”以上的一个反应，也应能说服几乎任何人。此方法让获得最大数量同伴容易得多，让你能有一群跳舞的同伴。</p>
+<h4><span class="mw-headline" id="Undead_followers">不死追随者</span></h4>
+<p>如果你有死灵术士（<a href="../pages/Necromancer.html">necromancer</a>）能力，你可以复活尸体为不死生物（<a href="../pages/Undead.html">undead</a>），它们随后会列在同伴列表中。没有灵魂的基础不死生物无法交谈、建造，实际上除了松散地跟随你、见到任何活物就攻击（包括你的其他活着同伴）外什么都做不了。由于你的能力赋予你夜之生物（<a href="../pages/Night_creature.html">night creature</a>）身份，不死追随者永不会攻击你，即使你攻击它们——相反它们都会变中立。如果你把尸体复活为有智慧不死生物（<a href="../pages/Intelligent_undead.html">intelligent undead</a>），它会保留其生前已有的忠诚联系，不一定忠于你——这意味着你在战斗中杀死的敌人若被如此复活，会再次攻击你。要覆盖此行为，你应先把它们复活为基础不死生物，这会毁掉其灵魂（及关联联系），再‘杀死’它们再重新复活。</p>
+<h3><span class="mw-headline" id="General_information">一般信息</span></h3>
+<p>本节信息适用于所有类型的同伴。如果活得够久，同伴能提升属性与技能，并有职位头衔变化；声誉足够时也会发生。</p>
+<p>你的同伴会继续跟随你并与你周围的敌对生物战斗，直到他们死亡（如果你让他们加入冒险）或带你到地点（如果你让他们引导到某处）。如果你想随时摆脱同伴，安全做法是与每个同伴交谈，询问他们跟随你的旅程，然后取消协议。</p>
+<p>同伴可通过与他们交谈并在 Ask favor, <a href="../pages/Place.html">place</a> request, make <a href="../pages/Demand.html">demand</a> or issue <a href="../pages/Order.html">order</a>（询问恩惠、提出请求、提出要求或下达命令）菜单中选择 Ask listener to wait here（请听者在此等待）来指示留在原地。你的同伴会停止跟随并在原地等待，直到你再次与他们交谈并选择 Ask listener to follow you（请听者跟随你）。这在需要暂时留下一名同伴时有用，如进入你知道对追随者过于危险的区域。注意你的宠物也会服从此指令。</p>
+<p>在营地中，同伴可通过 b - z - a 被分配到区域（<a href="../pages/Zones.html">zones</a>）。这是他们在站点且不与你旅行时待的地方。</p>
+<h2><span class="mw-headline" id="Personal_finance">个人财务</span></h2>
+<h3><span class="mw-headline" id="Trading_.28barter.29">贸易（易货）</span></h3>
+<p>在人类城镇（非村庄或城堡）中，你能找到商店；在精灵贸易橡树（trading-trees）中，你能找到市场；在矮人要塞的 <a href="../pages/Depot.html">depot</a>（仓库）中，你能遇到 <a href="Broker.html">broker</a>（经纪人）。进入商店并站在任一 NPC 旁，你可以用 <span class="img-ph">🖼 Adv ui k.png</span> k 与他们贸易。用 Enter 选择要交易的物品，左右箭头在商店物品列表与你的物品之间切换，上下箭头滚动列表。过程中你也可以 a 索要或 o 提供货币。完成后按 t 贸易。店主不会因你提供不足而生气，所以你可以先只报几件物品，不停略加一点直到交易被接受。贸易后，你给出的东西会出现在你脚边的地上，你得到的东西在你的物品栏里。</p>
+<h3><span class="mw-headline" id="Theft">盗窃</span></h3>
+<p>你也可以在买之前拿起物品，但你绝不应带着未购买的物品走出商店，因为那是盗窃，若被抓获可处死，未被抓获会被流放。任何时候你从商店偷了东西（物品栏中物品两侧有美元符号 $ 标示），游戏要求你离开站点并移动相当距离才能允许你快速旅行。如果你的冒险者还不比任何人都快，这会使逃脱更难。这只适用于商店货物；杀死镇民并拿走其私人物品（包括店主的），仍只需离开站点即可。一脱离视线，你就能像往常一样‘warp（传送）’出去。盗窃与谋杀仍限于各实体内部；即使清空一国人口并偷走其所有东西，也不会在另一国产生恶名。有些情形商店会被遗弃。这会由未购买物品的存在与区域内商人的缺乏而清楚表明。拿走废弃商店的东西不会被相关实体视为窃贼，但离开站点前仍被剥夺快速旅行特权。如果物品名称没有被美元符号包围，它永远不被视为偷窃，即使在现实生活中会是。</p>
+<h3><span class="mw-headline" id="Managing_coins">管理硬币</span></h3>
+<p>你会发现某文明的硬币在其他文明几乎无值（除金属价值外，大概如此推测）。这通常导致冒险者携带大量部分无用的硬币。硬币能并会负重你的冒险者，最终降低其速度。为减少此效应，你可以试着把铜与银币换成金币，并把所有战利品直接卖成金币。记住，商人总会先试着用更高等面值货币支付你，但他们没高的时便会用低值硬币。首先，查看商人的箱子，看他们各有多少硬币。</p>
+<p>标准硬币值如下：<br><a href="../pages/Copper.html">Copper</a> <a href="../pages/Coin.html">Coin</a>（铜币）== 1☼<br><a href="../pages/Silver.html">Silver</a> Coin（银币）== 5☼<br><a href="Gold.html">Gold</a> Coin（金币）== 15☼</p>
+<p>要从该商人那里得到尽可能多的金币，确保贸易中它们欠你的金额等于（商店所有的金币总数）*15☼。如果你在卖战利品，简单地确保只交易这个价值的货物，其余去其他商人那里。如果你想把铜币与银币换成金币，从商人那里买些随机货物直到价格约在这个值，再按原价但以金币形式卖回全部货物。或者，你可以拿多余硬币在首饰店买大宝石。大宝石是好投资，因为它们 1) 轻，2) 价格可变，3) 在不同文明间一样值钱。少数商品作为价值储存严格优于所有形式的硬币，最显著的是 <a href="Giant_cave_spider.html">giant cave spider</a> <a href="../pages/Silk.html">silk</a>（巨型洞穴蜘蛛丝）物品。足够 sneaky（狡猾）或强大的冒险者可以杀几名矮人或哥布林，夺取这种物品_for 贸易并卖给人类货物。巨型洞穴蜘蛛丝在任一世界是非可再生资源——请负责任地采收。</p>
+<h3><span class="mw-headline" id="Where_to_get_items_to_sell">去哪弄可卖物品</span></h3>
+<p>拿到可卖物品最好的地方是 <a href="../pages/Bandit.html">bandit</a> camps（强盗营地），在你屠杀所有强盗之后。你可以从强盗尸体上扒掉衣服与装备（还有你阵亡的同伴身上），营地正中央还有几件散落的武器与几个装着各类货物的袋子/箱子。次好的办法是杀死一只生物，屠宰其尸体（方法见下文），并拾取可食部分。人们（矮人、精灵、人类等）尸体的屠宰品有时可在怪物巢穴中找到，店主们似乎一样 desired（渴求）它们，与你自己屠宰得到的产品无异。记住你也可以雕刻动物的骨头，让它们成为 desirable（抢手）的贸易品。另一个良好的早期收入来源是房屋与商店里留下的袋子，通常装着植物与食物。无人会抱怨，里面的植物可按每件约 2☼ 加袋子价值出售。列表底部是 <span class="img-ph">🖼 Adv ui L.png</span> L 仔细查看并出售可能找到的任何小生物。不过，商店不会接受活生物，除非它们在笼子里。一些石头、沙堆和其他几乎随处可见的地面物也可按每件 1☼ 出售。</p>
+<p>你也可以试着从河里灌满你的背包——它能装多达 100 单位水，总值 100☼。卖掉后，水会掉到地板上成一摊水池，背包可从那里 instantly（立刻）免费灌满。实际上，你可以无限地从任意水池/堆中灌满任意容器任意液体/粉末，所以如你恰好找到某种 precious substance 如阳光或矮人糖（<a href="../pages/Dwarven_sugar.html">dwarven sugar</a>），钱将不再是你的问题。这当然是一个 exploit（利用漏洞），随时可能被修复。紧急时有用，但不要依赖。另一个狡猾的方法是走到店外，<span class="img-ph">🖼 Adv ui g.png</span> g 抓几把泥扔进背包，再按每件 1☼ 卖掉。商人们会 happily（乐意地）买下你的稀有珍贵泥土，尽管店外就有无限免费泥土。</p>
+<h2><span class="mw-headline" id="Quest_log">任务日志</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui Q.png</span> Q</td><td>打开任务日志</td></tr>
+<tr><td>Esc</td><td>退出任务日志</td></tr>
+<tr><td>a e p s g r b A i</td><td>访问各种列表</td></tr>
+<tr><td>z</td><td>在位置与上次听说它的地方间切换</td></tr>
+<tr><td>o</td><td>切换列表显示模式：全部或仅重要条目；在 events 标签页按已钉选条目或类型/日期切换排序</td></tr>
+<tr><td>l</td><td>开关你与地图上某其他点之间连线的可见性</td></tr>
+<tr><td>f</td><td>过滤列表</td></tr></tbody></table>
+<p>任务日志包含你对世界所知的一切，如正在发生的各种事件、你认识的人和各个站点。</p>
+<p>任务日志中可查看的各种列表：<br>• Agreements（协议）——你的各种协议；包括领主给你的任务、人们为何与你旅行，以及你协议的历史。<br>• Events（事件）——正在发生或已发生的事件列表。列表格式为（type 类型）/（description 描述）。若你知道位置，可以以事件地点为中心。此列表是你能得到的最近似正式任务系统的东西。<br>• People（人物）——你认识的人的列表。游戏开始时，此列表包含你站点的人。<br>• Sites（地点）——世界各地站点的列表。<br>• Groups（群体）——你知道的群体列表及你与它们的关系。<br>• <a href="../pages/Regions.html">Regions</a>（区域）——区域列表。附加信息列出某区域拥有的生态群系。<br>• <a href="../pages/Bestiary.html">Bestiary</a>（生物图鉴）——生物、其特征以及在哪能找到它们的列表。<br>• <a href="../pages/Artifacts.html">Artifacts</a>（神器）——神器、其描述，以及在哪能找到它们的传闻列表。<br>• <a href="../pages/Intrigue.html">Intrigue</a>（阴谋）——已知阴谋列表，含 3 个子标签页：Actors（行动者）、Organizations（组织）与 Plots（阴谋）。</p>
+<h2><span class="mw-headline" id="Create">制作</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui x.png</span> x</td><td>制作（屠宰、造物品……）</td></tr>
+<tr><td><span class="img-ph">🖼 Adv ui P.png</span> P</td><td>创作或表演</td></tr></tbody></table>
+<p>冒险者可以进行有限的制作，可进行屠宰与可模组反应。要进入制作菜单，按 <span class="img-ph">🖼 Adv ui x.png</span> x。除了制作，还可执行其他行动。</p>
+<h3><span class="mw-headline" id="Crafting">锻造/制作</span></h3>
+<p><a href="../pages/Knapping.html">Knapping</a>（敲击制石）让冒险者磨尖一块石头。Knapping 只对地上的石头或手中的石头有效。选择“Make sharp <a href="../pages/Rock.html">rock</a>（制作锋利的石头）”时，会提示你选要磨尖的石头（“<a href="../pages/Tool.html">tool</a> <a href="../pages/Stone.html">stone</a>”工具石），再选作 hammerstone（锤石）的石头。工具石会在你手中被替换为锋利版本，它足够好用，可制作一些……</p>
+<p>Helves（柄，hafts），由可从树上拔的树枝雕成。要这样做需要一件锋利物品，可以是武器或箭，一路到磨尖的石头（你早先 Knapping 的产物这种情况通常最好）。Helves 目前只用于制作……</p>
+<p><a href="Stone.html">Stone</a> Axes（石斧）——组装石斧需要 <a href="../pages/Helve.html">helve</a> 加一块锋利石头作组件。石斧武器方面劣于战斧，但砍树一样好用。</p>
+<p>Carve <a href="../pages/Bone.html">Bone</a>（雕骨）与要塞模式的 <a href="../pages/Bone_carver.html">Bone carver</a> 类似，允许冒险者把骨头雕成各类物体与小雕像。雕骨选项因数量多，包含在制作菜单的一个子部分中。</p>
+<p><a href="../pages/Carpentry.html">Carpentry</a>（木工）是另一个制作菜单，但使用它要求站在 <a href="../pages/Carpenter&#x27;s_Workshop.html">carpenter's workshop</a>（木匠作坊）中，要么是要塞中的现成作坊，要么是角色自己建的。菜单包括各种家具（并非全部都能在 build 菜单放置）以及各种容器、桶、盾牌与训练武器。这些都需要一根原木与一件锋利物体。</p>
+<h3><span class="mw-headline" id="Butchery">屠宰</span></h3>
+<p><a href="Butcher.html">Butcher</a>（屠宰）与要塞模式的屠宰类似，把尸体转化为可食产品、骨头与兽皮。尸体必须在地上或你手中。手中拿着一件锋利物（例如大匕首或 knapped stone 石头，甚至弩箭/箭）、或与尸体在同一图块时，按 <span class="img-ph">🖼 Adv ui x.png</span> x 打开制作菜单，再选择 butcher 选项，然后可以选择要屠宰的尸体与屠宰用的锋利工具。尸体会替换为其屠宰产物。</p>
+<h3><span class="mw-headline" id="Composing">创作</span></h3>
+<p><span class="img-ph">🖼 Adv ui P.png</span> P 表演菜单让你创作音乐作品（musical compositions）、诗歌（poetry）、编舞（choreography）或写作（writing）。之后你便能从冒险者已经知道的一种艺术形式中作选择，具体某首歌、某首诗或某支舞将是其例子。</p>
+<p>Writing 允许冒险者写书与卷轴，让人创造各类文献。写作需要阅读或写作技能为前提，连同可用的空白卷轴或 <a href="../pages/Quire.html">quire</a>（一叠纸）。每种选项产生不同结果。<br>• Guide（指南）——关于具体站点的一般写作，一般描述为“concerning（关于）”该城镇、黑暗深坑等而不展开细节。<br>• Essay（散文）——关于个人历史事件的写作，无关者一般与冒险者个人相关。例如：该冒险者升为领主、同伴加入队伍等其他事件。<br>• Manual（手册）——写下冒险者所知的、随机选定的一种知识，供将来读者学习。最常见的是冒险者知道或作出的音乐、诗歌与舞蹈形式。这还可以包括冒险者学到的科学研究，死灵术士冒险者可通过写关于它们的手册来传播生与死的秘密。<br>• Chronicle（编年史）——深入写作某个特定站点、群体或文明。将呈现为多章作品，每章与写作主题相关的历史事件有关。<br>• Letters（书信）、short <a href="../pages/Stories.html">stories</a>（短篇小说）、novels（小说）与 plays（戏剧）会写一般散文，通常描述为没有特定主题。此外，书信通常产生 untitled（无题）。<br>• Composition（作品）——写新歌。这与创作新歌功能相似，额外好处是把它写下来供他人学习。不过与普通创作不同，你不能选择以哪种音乐形式为基础写这首歌。<br>• Choreography（编舞）——与上文创作一样，它写下一支基于冒险者所知随机选定舞蹈形式的新舞蹈。</p>
+<p>你也可以通过去图书馆阅读不同体裁的书籍（如传记（biographies））来解锁更多写作类型。</p>
+<p>此外，在写作菜单底部，你可选择写下冒险者所知的具体歌曲与舞蹈。</p>
+<h2><span class="mw-headline" id="Natural_abilities_and_acquired_powers">自然能力与获得的超能力</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui X.png</span> X</td><td>使用能力</td></tr></tbody></table>
+<p>Spitting（吐口水）让你吐（如果你是能吐的生物），可以像任何投射物一样瞄准某人。要得到它，在交互菜单中选择自然能力再选 <a href="../pages/Spit.html">spit</a>。其他自然能力存在（如 breathing <a href="Fire.html">fire</a> 喷火），但只有少数可用，因为有些属于不可玩的生物。</p>
+<p>当你成为夜之生物，如死灵术士或有智慧不死生物时，你还可能获得习得能力。</p>
+<h2><span class="mw-headline" id="Woodcutting.2C_building_and_site_management">伐木、建造与站点管理</span></h2>
+<table class="wikitable"><tbody>
+<tr><td><span class="img-ph">🖼 Adv ui b.png</span> b</td><td>建立站点并建造</td></tr></tbody></table>
+<p>冒险者可以砍树取资源——这需要一把非木斧。在树旁按 <span class="img-ph">🖼 Adv ui g.png</span> g，你可以砍倒它并收集原木。</p>
+<p>然而建造不再可用。</p>
+<h3><span class="mw-headline" id="Faction_management">派系管理</span></h3>
+<p>虽然建造个人站点与建造机制在冒险者模式中不再可用，派系管理仍可用。在 claim（宣称）一座蜂蜜酒大厅或其他类似建筑（并让所有先前的贵族消失）后，你会得到一个文本弹窗，告诉你现在由你控制，你的头衔变为 lord；此时你可以接管站点并作为其领袖管理它。这包括通过 Invite listener to become a <a href="../pages/Hearthperson.html">hearthperson</a>（邀请听者成为壁炉人）雇佣卫兵。卫兵若不是你的同伴，会自动巡逻你的站点，或者待在你给他们分配的区域里。</p>
+<p>此外，作为站点领主，你可通过 submit and pay <a href="../pages/Tribute.html">tribute</a> <a href="Demand.html">demand</a>（提交并缴纳贡金要求），迫使附近村庄的领袖向你缴纳贡金。不过，他们不太可能在不艰难的情形下提交。</p>
+<h2><span class="mw-headline" id="Sites">站点</span></h2>
+<p>主条目：<a href="Site.html" title="Site">Site（站点）</a></p>
+<p>每类站点的更多信息见该站点的具体条目。</p>
+<p>这些站点你可以进行贸易、接任务或与人交谈：</p>
+<table class="wikitable"><tbody>
+<tr><th>图块（<a href="../pages/Tile.html">Tile</a>）</th><th>名称（<a href="../pages/Name.html">Name</a>）</th><th>居住者（Inhabitated by）</th></tr>
+<tr><td>Ω</td><td><a href="../pages/Mountain_halls.html">Mountain halls</a>（山地大厅）</td><td><a href="../pages/Dwarves.html">Dwarves</a>（矮人）</td></tr>
+<tr><td>Ω</td><td><a href="../pages/Hillocks.html">Hillocks</a>（丘陵聚落）</td><td>Dwarves</td></tr>
+<tr><td>Ω</td><td><a href="../pages/Fortress.html">Fortress</a>（要塞）</td><td>Dwarves</td></tr>
+<tr><td>○</td><td><a href="../pages/Castle.html">Castle</a>（城堡）</td><td><a href="../pages/Humans.html">Humans</a>（人类）</td></tr>
+<tr><td>î ¶ ₧</td><td><a href="../pages/Forest_retreat.html">Forest retreat</a>（森林隐居地）</td><td><a href="../pages/Elves.html">Elves</a>（精灵）</td></tr>
+<tr><td>= ≡ æ Æ</td><td><a href="../pages/Hamlet.html">Hamlet</a>（村庄）</td><td>Humans</td></tr>
+<tr><td>+ * # ☼</td><td><a href="../pages/Town.html">Town</a>（城镇）</td><td>Humans</td></tr>
+<tr><td>○</td><td><a href="../pages/Monastery.html">Monastery</a>（修道院）</td><td>?</td></tr></tbody></table>
+<p>这些站点由哥布林、怪物或不死生物占据。你可能想去那里完成任务，或者只是为了好玩：</p>
+<table class="wikitable"><tbody>
+<tr><th>图块（Tile）</th><th>名称（Name）</th><th>居住者（Inhabitated by）</th></tr>
+<tr><td>☼</td><td><a href="Camp.html">Camp</a>（营地）</td><td><a href="../pages/Bandits.html">Bandits</a>（强盗）</td></tr>
+<tr><td>○</td><td><a href="../pages/Fort.html">Fort</a>（堡垒）</td><td>Bandits</td></tr>
+<tr><td>º</td><td><a href="../pages/Dark_pits.html">Dark pits</a>（黑暗深坑）</td><td><a href="../pages/Goblins.html">Goblins</a>（哥布林）</td></tr>
+<tr><td>Π Π</td><td><a href="../pages/Dark_fortress.html">Dark fortress</a>（黑暗要塞）</td><td>Goblins</td></tr>
+<tr><td>•</td><td><a href="../pages/Cave.html">Cave</a>（洞穴）</td><td>Monsters（怪物）</td></tr>
+<tr><td>#</td><td><a href="../pages/Labyrinth.html">Labyrinth</a>（迷宫）</td><td>Monsters</td></tr>
+<tr><td>• •</td><td><a href="../pages/Lair.html">Lair</a>（巢穴）</td><td>Monsters</td></tr>
+<tr><td>μ μ μ μ μ</td><td><a href="../pages/Ruins.html">Ruins</a>（遗迹）</td><td>Monsters?</td></tr>
+<tr><td>Å</td><td><a href="../pages/Shrine.html">Shrine</a>（神殿）</td><td>Monsters</td></tr>
+<tr><td>0</td><td><a href="../pages/Tomb.html">Tomb</a>（墓穴）</td><td>Undead（不死）</td></tr>
+<tr><td>I</td><td><a href="../pages/Tower.html">Tower</a>（高塔）</td><td>Undead</td></tr></tbody></table>
+<h2><span class="mw-headline" id="FAQ"><a href="../pages/FAQ.html">FAQ</a></span></h2>
+<p>主页面：<a href="Adventurer_mode_F.A.Q..html" title="Adventurer mode F.A.Q.">Adventurer mode F.A.Q.（冒险者模式常见问题）</a></p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

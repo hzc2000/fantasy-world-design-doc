@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frames per second - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Frames_per_second" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Frames_per_second.html">英文原页</a></nav>
+<h1>Frames per second<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 319192（2026-08-21T14:05:55Z）· <a href="https://dwarffortresswiki.org/index.php/Frames_per_second" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Frames_per_second" title="DF2014:Frames per second"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p>Dwarf Fortress 中的每秒帧数（Frames per second，常称 FPS 或 framerate 帧率），是游戏在一秒内计算的计算 tick（tick）量。每 tick 需要计算单位移动、流体移动与许多不同事件检查，如塌方（cave-ins）、潮湿/温暖石头（damp/warm stone）、天气条件等。图形帧率（frames per second 的典型定义）是显示刷新速度，通常慢于计算帧率。（新要塞默认设置中，一图形帧每两计算帧发生一次。）
+</p><p>Tick 也称游戏计算步（game calculation steps），但请注意这些不等同于生物移动步。
+</p>
+<h2><span class="mw-headline" id="Maximizing_FPS">最大化 FPS</span></h2>
+<p>有许多方法提高帧率，可在最大化帧率页找到。它们可能至关重要，因放弃要塞的常见原因是帧率因所有矮人、动物和已探索地块每 tick 都需计算而变得太低。若一或多个洞穴被揭露，尤其如此。
+</p>
+<h2><span class="mw-headline" id="Controlling_FPS">控制 FPS</span></h2>
+<p>欲在 Dwarf Fortress 中显示 FPS（每秒帧数），在设置 games 下把“Show frames-per-second”（显示每秒帧数）从 No 改 Yes，或在 init.txt 中把 [FPS:NO] 改 [FPS:YES]，FPS 会显示在屏幕底部。第一个数字是当前帧率，括号内数字是当前图形帧刷新率。
+</p><p>默认帧率设为不超过 100。此可在设置 games 下编辑“Game frames-per-second cap”（游戏每秒帧数上限），或在 init.txt 文件 [FPS_CAP] 下更改。提高或禁用（[FPS_CAP:0]）此设置会让要塞推进更快，尽管最终会因 CPU 速度限制达到最大值。这也需玩家更多注意，指定工作完成或取消更快，潜在有害事件——如野兽、窃贼和入侵——在给定真实时间跨度内更频发生，潜在比玩家反应更快。
+</p><p>降低 FPS 上限会减慢要塞推进，尽管若帧率有大而快变化，它可能有用，因它会平滑游玩体验。它也可在让要塞完成此前指派任务的同时减慢游戏以处理其它活动，减少看管游戏需要。
+</p>
+<h2><span class="mw-headline" id="Keybindings">键位</span></h2>
+<p>默认可用游戏内 Alt + = 提高 FPS 上限，Alt + - 降低它。
+</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

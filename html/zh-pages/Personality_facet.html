@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personality facet - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Personality_facet" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Personality_facet.html">英文原页</a></nav>
+<h1>Personality facet<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325658（2026-12-05T14:51:25Z）· <a href="https://dwarffortresswiki.org/index.php/Personality_facet" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>页面质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。🖼 <a href="../pages/File.html">File</a>:Catback.png <a href="https://dwarffortresswiki.org/index.php/Category:Personality" title="Category:Personality">查看相关分类（View the related category）</a>。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V">更多信息（More Info）</a></p>
+<p><b><a href="Modding.html" title="Modding">Modding（模组）</a> 导航：<a href="Token.html" title="Token">Tokens（标记）</a></b>：<a href="Audio.html" title="Audio">Audio</a> · <a href="Biome_token.html" title="Biome token">Biome</a> · <a href="Graphics_token.html" title="Graphics token">Graphics</a> · <a href="Graphics.html#Tile_Page" title="Graphics">Tile page</a> · <a href="Interaction_token.html" title="Interaction token">Interaction</a> · <a href="Mod_info_token.html" title="Mod info token">Mod info</a> · <a href="Plant_token.html" title="Plant token">Plant</a> · <a href="Speech_file.html" title="Speech file">Speech</a> · <a href="Sphere.html#Sphere_tokens" title="Sphere">Sphere</a> · <a href="Syndrome.html#The_anatomy_of_a_syndrome" title="Syndrome">Syndrome</a> · <a href="World_token.html" title="World token">World</a>。<b><a href="../pages/Body_Tokens.html">Body tokens</a>（身体标记）</b>：<a href="Body_token.html" title="Body token">Body</a> · <a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan</a> · <a href="Bodygloss.html" title="Bodygloss">Bodygloss</a> · <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue</a>。<b><a href="../pages/Creature_Tokens.html">Creature tokens</a>（生物标记）</b>：<a href="Creature_Token.html" title="Creature token">Creature</a> · <a href="Creature_mannerism_token.html" title="Creature mannerism token">Creature mannerism</a> · <a class="mw-selflink selflink">Personality facet</a> · <a href="Creature_variation_token.html" title="Creature variation token">Creature variation</a> · <a href="Procedural_graphics_layer.html" title="Procedural graphics layer">Procedural graphics layer</a>。<b>Descriptor <a href="../pages/Tokens.html">tokens</a>（描述标记）</b>：<a href="Descriptor_color_token.html" title="Descriptor color token">Descriptor color</a> · <a href="Color.html" title="Color">Color</a> · <a href="Descriptor_pattern_token.html" title="Descriptor pattern token">Descriptor pattern</a> · <a href="Descriptor_shape_token.html" title="Descriptor shape token">Descriptor shape</a>。<b><a href="../pages/Entity_tokens.html">Entity tokens</a>（实体标记）</b>：<a href="Entity_token.html" title="Entity token">Entity</a> · <a href="Ethic.html" title="Ethic">Ethic</a> · <a href="Language_token.html" title="Language token">Language</a> · <a href="Personality_value.html" title="Personality value">Value</a> · <a href="Position_token.html" title="Position token">Position</a>（<a href="Variable_positions.html" title="Variable positions">Variable positions</a>）。<b><a href="../pages/Job.html">Job</a> tokens（工种标记）</b>：<a href="Building_token.html" title="Building token">Building</a> · <a href="Labor_token.html" title="Labor token">Labor</a> · <a href="Reaction.html" title="Reaction">Reaction</a> · <a href="Skill_token.html" title="Skill token">Skill</a> · <a href="Unit_type_token.html" title="Unit type token">Unit type</a>。<b><a href="../pages/Item_tokens.html">Item tokens</a>（物品标记）</b>：<a href="Item_token.html" title="Item token">Item type</a> · <a href="Item_definition_token.html" title="Item definition token">Item definition</a> · <a href="Ammo_token.html" title="Ammo token">Ammo</a> · <a href="Armor_token.html" title="Armor token">Armor</a> · <a href="Instrument_token.html" title="Instrument token">Instrument</a> · <a href="Tool_token.html" title="Tool token">Tool</a> · <a href="Trap_component_token.html" title="Trap component token">Trap component</a> · <a href="Weapon_token.html" title="Weapon token">Weapon</a>。<b><a href="../pages/Material_tokens.html">Material tokens</a>（材料标记）</b>：<a href="Material_token.html" title="Material token">Material type</a> · <a href="Material_definition_token.html" title="Material definition token">Material definition</a> · <a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">Inorganic material definition</a>。<b><a href="../pages/Lua.html">Lua</a></b>：<a href="Lua_scripting.html" title="Lua scripting">Scripting</a> · <a href="Lua_script_examples.html" title="Lua script examples">Examples</a> · <a href="Lua_functions.html" title="Lua functions">Functions</a></p>
+<p><b>性格侧面（<a href="../pages/Personality.html">Personality</a> <a href="../pages/Facets.html">facets</a>）</b>，区别于<a href="Attributes.html" class="mw-redirect" title="Attributes">属性（attributes）</a>和<a href="Mannerism.html" title="Mannerism">举止（mannerisms）</a>（<i>以及<a href="Personality_value.html" title="Personality value">价值观（values）</a>和<a href="Personality_goal.html" title="Personality goal">目标（goals）</a></i>），可以在生物角色表的“Personality（性格）”标签页第一个子标签中找到。一般而言，它们对玩法的影响不如属性重要，尽管性格侧面的许多玩法效果尚不明确。</p>
+<p>侧面会影响在社交互动中学习哪些社交技能，并决定某些行为是否会带来好或坏的<a href="Thought.html" title="Thought">想法（thought）</a>。侧面可能对生物行为还有其他更微妙的影响，目前尚不完全了解。与信念（<a href="../pages/Beliefs.html">beliefs</a>）一样，记忆会随时间改变生物的侧面。</p>
+<p>侧面也受物种影响，途径是使用 PERSONALITY <a href="Creature_Token.html" title="Creature token">生物标记（creature token）</a>。例如，矮人比平均水平稍微贪婪一些，该侧面的中位数为 55，而哥布林不太可能帮助他人——他们的利他主义（altruism）中位数仅为 25，且上限为 50。</p>
+<h2><span class="mw-headline" id="Measurement">测量</span></h2>
+<p>每个性格侧面的数值范围为 0–100。该数值根据其落在七个等级中的哪一个，在 Traits（特质）性格标签页触发一份报告。（40−60 区间不会触发报告。）</p>
+<table class="wikitable" style="margin-left: auto; margin-right: auto;">
+<tbody><tr>
+<th>数值区间</th>
+<th>区间内的数值个数</th>
+<th>概率</th>
+<th>效果</th></tr>
+<tr><td>91-100</td><td>10</td><td>0.4%</td><td>最高（Highest）</td></tr>
+<tr><td>76-90</td><td>15</td><td>2%</td><td>非常高（Very High）</td></tr>
+<tr><td>61-75</td><td>15</td><td>8.5%</td><td>高（High）</td></tr>
+<tr><td>40-60</td><td>21</td><td>78%</td><td>中性（<a href="../pages/Neutral.html">Neutral</a>）</td></tr>
+<tr><td>25-39</td><td>15</td><td>8.5%</td><td>低（Low）</td></tr>
+<tr><td>10-24</td><td>15</td><td>2%</td><td>非常低（Very Low）</td></tr>
+<tr><td>0-9</td><td>10</td><td>0.4%</td><td>最低（Lowest）</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Facet_list">侧面列表</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:202px;"><span class="img-ph">🖼 File:Facets_v50_preview.png</span><div class="thumbcaption">Traits 标签页 Facets 一节的放大视图。（点击放大）</div></div></div>
+<p>下方标有“†”的侧面还对<a href="Relationship.html" title="Relationship">关系（relationships）</a>有所贡献——数值差异显著的侧面（即某生物大于 60 而另一生物小于 40）会促成<a href="Grudge.html" title="Grudge">怨恨（grudges）</a>的形成。</p>
+<p>某些侧面会与生物的信念冲突。其效果尚不明确。</p>
+<p>除了出现在 <a href="../pages/Personality_traits.html">Personality Traits</a>（性格特质）标签页上的冗长描述外，每个侧面还可以在 Overview（概览）标签页显示一个简短的概括短语（例如 LOVE_PROPENSITY 数值极高/极低时的“Quick to love（迅速爱上）”或“Slow to love（缓慢爱上）”）。</p>
+<p>下表格式：每条 <a href="../pages/Facet.html">facet</a> 先列标记（<a href="Token.html">Token</a>，原样）、上限/下限概括短语（中译＋英文原文括注）、与价值观的冲突（如有）及“†”关系标记，然后逐行列出 7 个数值区间（区间原样）与对应描述（中译＋英文原文括注）；40-60 中性区间无描述。</p>
+<h3 id="LOVE_PROPENSITY"><a href="#LOVE_PROPENSITY">LOVE_PROPENSITY</a>（迅速爱上 / Quick to love — 缓慢爱上 / Slow to love；与 <a href="Personality_value.html#ROMANCE" title="Personality value">ROMANCE</a> 冲突）</h3>
+<ul><li>91-100：总爱着某个人，并容易产生正面情感（is always in love with somebody and easily develops positive <a href="../pages/Feelings.html">feelings</a>）</li>
+<li>76-90：非常容易坠入爱河并产生正面情感（very easily falls into love and develops positive feelings）</li>
+<li>61-75：能轻易坠入爱河或产生正面情感（can easily <a href="../pages/Fall.html">fall</a> in love or develop positive sentiments）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不容易坠入爱河，很少产生正面情感（does not easily fall in love and rarely develops positive sentiments）</li>
+<li>10-24：不是会坠入爱河、甚至产生正面情感的类型（is not the type to fall in love or even develop positive feelings）</li>
+<li>0-9：从不坠入爱河，也不对任何事物产生正面情感（never falls in love or develops positive feelings toward anything）</li></ul>
+<h3 id="HATE_PROPENSITY"><a href="#HATE_PROPENSITY">HATE_PROPENSITY</a>（仇恨 / Hateful — 缓慢仇恨 / Slow to hate）</h3>
+<ul><li>91-100：常被仇恨点燃，容易对事物产生仇恨（is often inflamed by hatred and easily develops hatred toward things）</li>
+<li>76-90：易产生仇恨，常产生负面情感（is prone to hatreds and often develops negative feelings）</li>
+<li>61-75：会迅速对事物形成负面看法（is quick to form negative views <a href="../pages/About.html">about</a> things）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不容易仇恨或产生负面情感（does not easily hate or develop negative feelings）</li>
+<li>10-24：非常少对事物产生负面情感（very rarely develops negative feelings toward things）</li>
+<li>0-9：从不对任何人或事物产生仇恨（never feels hatred toward anyone or anything）</li></ul>
+<h3 id="ENVY_PROPENSITY"><a href="#ENVY_PROPENSITY">ENVY_PROPENSITY</a>（嫉妒 / Envious — 不嫉妒 / Not envious）</h3>
+<ul><li>91-100：被强烈的嫉妒感吞噬（is consumed by overpowering feelings of jealousy）</li>
+<li>76-90：易产生强烈的嫉妒感（is prone to strong feelings of jealousy）</li>
+<li>61-75：常嫉妒他人（often feels envious of others）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不常嫉妒他人（doesn't often feel envious of others）</li>
+<li>10-24：很少嫉妒（is rarely jealous）</li>
+<li>0-9：从不嫉妒他人的地位、处境或财产（never envies others their <a href="../pages/Status.html">status</a>, situation or possessions）</li></ul>
+<h3 id="CHEER_PROPENSITY"><a href="#CHEER_PROPENSITY">CHEER_PROPENSITY</a>（开朗 / Cheerful — 不快乐 / Cheerless；与 <a href="Personality_value.html#MERRIMENT" title="Personality value">MERRIMENT</a> 冲突）</h3>
+<ul><li>91-100：常感到充满喜悦（often feels filled with joy）</li>
+<li>76-90：可能非常开心乐观（can be very <a href="../pages/Happy.html">happy</a> and optimistic）</li>
+<li>61-75：常开朗乐观（is often cheerful）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：很少开心或热情（is rarely happy or enthusiastic）</li>
+<li>10-24：通常满面愁容（is dour as a <a href="../pages/Rule.html">rule</a>）</li>
+<li>0-9：对任何事物从没有丝毫开朗（is never the slightest bit cheerful <a href="About.html">about</a> anything）</li></ul>
+<p><b>效果（Effects）：</b>醉酒时不会产生正面想法（Will not generate a positive <a href="Thought.html">thought</a> while <a href="../pages/Drunk.html">drunk</a>）。“<span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">didn't feel anything due to inebriation.</span>”</p>
+<h3 id="DEPRESSION_PROPENSITY"><a href="#DEPRESSION_PROPENSITY">DEPRESSION_PROPENSITY</a>（易抑郁 / Depression-prone — 不易抑郁 / Not easily depressed）</h3>
+<ul><li>91-100：经常抑郁（is frequently depressed）</li>
+<li>76-90：常悲伤沮丧（is often sad and dejected）</li>
+<li>61-75：常感到气馁（often feels discouraged）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：很少感到气馁（rarely feels discouraged）</li>
+<li>10-24：几乎从不感到气馁（almost never feels discouraged）</li>
+<li>0-9：从不感到气馁（never feels discouraged）</li></ul>
+<p><b>效果（Effects）：</b>更可能陷入<a href="Depression.html" class="mw-redirect" title="Depression">抑郁（depression）</a>并被<a href="Insane.html" class="mw-redirect" title="Insane">忧郁击倒（stricken by melancholy）</a>。</p>
+<h3 id="ANGER_PROPENSITY"><a href="#ANGER_PROPENSITY">ANGER_PROPENSITY</a>（易怒 / Anger-prone — 缓慢生气 / Slow to anger）</h3>
+<ul><li>91-100：始终处于内心的狂怒状态（is in a constant state of internal rage）</li>
+<li>76-90：非常容易动怒（is very quick to anger）</li>
+<li>61-75：容易动怒（is quick to anger）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：缓慢动怒（is slow to anger）</li>
+<li>10-24：非常缓慢动怒（is very slow to anger）</li>
+<li>0-9：从不变得愤怒（never becomes angry）</li></ul>
+<p><b>效果（Effects）：</b>更可能发<a href="Tantrum.html" class="mw-redirect" title="Tantrum">脾气（tantrums）</a>并<a href="Insane.html" class="mw-redirect" title="Insane">狂暴（berserk）</a>。未满足的需求可能触发负面想法“<span style="color: #D79B2D; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">frustration</span>”。争吵可能触发负面想法“<span style="color: #FF7111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">angry</span><span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"> after getting into an argument.</span>”（受 PRIDE、DISCORD 影响）</p>
+<h3 id="ANXIETY_PROPENSITY"><a href="#ANXIETY_PROPENSITY">ANXIETY_PROPENSITY</a>（焦虑 / Anxious — 不焦虑 / Not anxious）</h3>
+<ul><li>91-100：是紧张的废墟（is a nervous wreck）</li>
+<li>76-90：总是紧张焦躁（is always tense and jittery）</li>
+<li>61-75：常感到紧张（is often nervous）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：举止冷静（has a <a href="../pages/Calm.html">calm</a> demeanor）</li>
+<li>10-24：举止非常冷静（has a very calm demeanor）</li>
+<li>0-9：举止极其冷静（has an incredibly calm demeanor）</li></ul>
+<p><b>效果（Effects）：</b>更可能<a href="Oblivious.html" class="mw-redirect" title="Oblivious">茫然失措（stumble obliviously）</a>并<a href="Insane.html" class="mw-redirect" title="Insane">彻底发疯（go stark raving mad）</a>。</p>
+<h3 id="LUST_PROPENSITY"><a href="#LUST_PROPENSITY">LUST_PROPENSITY</a>（好色 / Lustful — 不好色 / Not lustful）</h3>
+<ul><li>91-100：时刻被欲望的火焰燃烧（is constantly ablaze with feelings of lust）</li>
+<li>76-90：易产生强烈的欲望（is prone to strong feelings of lust）</li>
+<li>61-75：常感到色欲（often feels lustful）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不常感到色欲（does not often feel lustful）</li>
+<li>10-24：很少以色眼看待他人（rarely looks on others with lust）</li>
+<li>0-9：从不产生欲望激情（never feels lustful passions）</li></ul>
+<h3 id="STRESS_VULNERABILITY"><a href="#STRESS_VULNERABILITY">STRESS_VULNERABILITY</a>（容易有压力 / Easily stressed — 有韧性 / Resilient）</h3>
+<ul><li>91-100：在压力情境下变得完全无助（becomes completely helpless in stressful situations）</li>
+<li>76-90：在压力下容易崩溃（cracks easily under <a href="../pages/Pressure.html">pressure</a>）</li>
+<li>61-75：不善于应对压力（doesn't handle <a href="Stress.html">stress</a> <a href="../pages/Well.html">well</a>）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：能够应付压力（can handle stress）</li>
+<li>10-24：在压力下自信（is confident under pressure）</li>
+<li>0-9：对压力的影响完全免疫（is impervious to the effects of stress）</li></ul>
+<h3 id="GREED"><a href="#GREED">GREED</a>（贪婪 / Greedy — 不贪婪 / Not greedy）</h3>
+<ul><li>91-100：贪得无厌，痴迷于积聚财富（is as avaricious as they come, obsessed with acquiring <a href="Wealth.html">wealth</a>）</li>
+<li>76-90：非常贪婪（is very greedy）</li>
+<li>61-75：有贪婪的倾向（has a greedy streak）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不关注物质财物（doesn't <a href="../pages/Focus.html">focus</a> on <a href="Material.html">material</a> <a href="../pages/Goods.html">goods</a>）</li>
+<li>10-24：对自身财产没什么欲望（desires little for [him/her]self in the way of possessions）</li>
+<li>0-9：常忽视自身安康，对物质财物没有兴趣（often neglects [his/her] own wellbeing, having no interest in material goods）</li></ul>
+<h3 id="IMMODERATION"><a href="#IMMODERATION">IMMODERATION</a>（不节制 / Intemperate — 节制 / <a href="../pages/Temperate.html">Temperate</a>；与 <a href="Personality_value.html#SELF_CONTROL" title="Personality value">SELF_CONTROL</a> 冲突）</h3>
+<ul><li>91-100：被不可抗拒的渴望与冲动所主宰（is ruled by irresistible cravings and urges）</li>
+<li>76-90：有强烈的冲动，追求短期回报（feels strong urges and seeks short-term rewards）</li>
+<li>61-75：偶尔过度放纵（occasionally overindulges）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不常经历强烈的渴望或冲动（doesn't often <a href="../pages/Experience.html">experience</a> strong cravings or urges）</li>
+<li>10-24：很少感受到强烈的渴望或冲动（only rarely feels strong cravings or urges）</li>
+<li>0-9：从不被诱惑去过度放纵任何事物（never feels tempted to overindulge in anything）</li></ul>
+<h3 id="VIOLENT"><a href="#VIOLENT">VIOLENT</a>†（好斗 / Brawler — 躲避打斗 / Avoid fights；与 <a href="Personality_value.html#TRANQUILITY" title="Personality value">TRANQUILITY</a> 和 <a href="Personality_value.html#MARTIAL_PROWESS" title="Personality value">MARTIAL_PROWESS</a> 冲突）</h3>
+<ul><li>91-100：喜欢蛮横斗殴，甚至无缘无故挑起打斗（is given to rough-and-tumble brawling, even to the point of starting fights for no reason）</li>
+<li>76-90：从不错过一场好拳脚的机会（would never pass up a chance for a <a href="../pages/Good.html">good</a> fistfight）</li>
+<li>61-75：喜欢斗殴（<a href="../pages/Likes.html">likes</a> to brawl）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于避免任何身体冲突（tends to avoid any physical confrontations）</li>
+<li>10-24：不喜欢参加身体冲突（does not enjoy participating in physical confrontations）</li>
+<li>0-9：为避免任何身体冲突，甚至逃离最必要的战斗（would flee even the most necessary battle to avoid any form of physical confrontation）</li></ul>
+<p><b>效果（Effects）：</b>这不影响士兵的战斗意志，但会使平民从危险中逃离。<sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Personality_facet" title="Talk:Personality facet"><span title="该标签附近的页面内容可能不准确或不属实。">Verify</span></a>]</sup></p>
+<h3 id="PERSEVERANCE"><a href="#PERSEVERANCE">PERSEVERANCE</a>（固执 / Stubborn — 轻易放弃 / Quick to give up；与价值观 <a href="Personality_value.html#PERSEVERANCE" title="Personality value">PERSEVERANCE</a> 冲突）</h3>
+<ul><li>91-100：难以置信地固执，一旦下定决心，即使做最徒劳的事也坚持下去（is unbelievably stubborn and will stick with even the most futile action once [his/her] mind is made up）</li>
+<li>76-90：非常固执（is very stubborn）</li>
+<li>61-75：固执（is stubborn）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：明显缺乏毅力（has a noticeable lack of perseverance）</li>
+<li>10-24：稍有困难就坚持不下去（doesn't stick with things if even minor difficulties arise）</li>
+<li>0-9：一有困难迹象、甚至有人暗示需要努力，就放弃任何活动（drops any activity at the slightest hint of <a href="Difficulty.html">difficulty</a> or even the suggestion of effort being required）</li></ul>
+<h3 id="WASTEFULNESS"><a href="#WASTEFULNESS">WASTEFULNESS</a>†（浪费 / Wasteful — 不浪费 / Not wasteful）</h3>
+<ul><li>91-100：完成项目时完全不关心资源，必然浪费大量时间和精力（is completely careless with resources when completing projects and invariable(sic) wastes a lot of <a href="../pages/Time.html">time</a> and effort）</li>
+<li>76-90：工作时不注意节约资源，常做无谓努力（is not careful with resources when working on projects and often spends unnecessary effort）</li>
+<li>61-75：工作时倾向于有点浪费（tends to be a little wasteful when working on projects）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：工作时倾向于有点抠资源（tends to be a little tight with resources when working on projects）</li>
+<li>10-24：对项目资源吝啬，拒绝付出任何额外努力（is stingy with resources on projects and refuses to expend any extra effort）</li>
+<li>0-9：做项目时尽可能偷工减料，无论后果如何，只为不浪费努力或资源（cuts any corners possible when working on a project, regardless of the consequences, rather than wasting effort or resources）</li></ul>
+<h3 id="DISCORD"><a href="#DISCORD">DISCORD</a>†（易生不和 / Prone to discord — 追求和谐 / Seeks harmony；与 <a href="Personality_value.html#HARMONY" title="Personality value">HARMONY</a> 冲突）</h3>
+<ul><li>91-100：沉迷于混乱与不和，并尽可能煽动之（revels in chaos and discord, and [he/she] encourages it whenever possible）</li>
+<li>76-90：觉得混乱胜过和谐生活的无聊（finds a chaotic mess preferable to the boredom of harmonious living）</li>
+<li>61-75：不介意日常生活中有一点喧闹和不和（doesn't mind a little tumult and discord in day-to-day living）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：希望每个人都尽可能和谐地相处（prefers that everyone live as harmoniously as possible）</li>
+<li>10-24：当人人相处融洽、无任何纷争时最自在（feels best when everyone gets along without any strife or contention）</li>
+<li>0-9：如果人人能完全和谐地如一家生活，会深感满足（would be deeply satisfied if everyone could live as one in complete harmony）</li></ul>
+<p><b>效果（Effects）：</b>争吵能触发正面想法“<span style="color: #13FD65; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">satisfied</span>/<span style="color: #8C66FF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">exhilarated</span><span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"> after getting into an argument.</span>”。能学习 <a href="../pages/Consoler.html">Consoler</a>（受 STOICISM、CRUELTY 与 SWAYED_BY_EMOTIONS 影响）；能学习 <a href="../pages/Pacifier.html">Pacifier</a>（受 PEACE 影响）；能学习 <a href="../pages/Intimidator.html">Intimidator</a>（受 HARMONY、<a href="../pages/Power.html">POWER</a> 与 TRANQULITY 影响，受 ASSERTIVENESS 影响）（原文 can <a href="../pages/Learn.html">learn</a> Consoler / Pacifier / Intimidator）</p>
+<h3 id="FRIENDLINESS"><a href="#FRIENDLINESS">FRIENDLINESS</a>†（奉承者 / <a href="../pages/Flatterer.html">Flatterer</a> — 爱吵架者 / Quarreler；与 <a href="Personality_value.html#HARMONY" title="Personality value">HARMONY</a> 和 <a href="Personality_value.html#FRIENDSHIP" title="Personality value">FRIENDSHIP</a> 冲突）</h3>
+<ul><li>91-100：非常大胆的奉承者，极为友好但有点令人受不了（is quite a bold flatterer, extremely friendly but just a little insufferable）</li>
+<li>76-90：非常友好，总是试图对他人说好话（is very friendly and always tries to say nice things to others）</li>
+<li>61-75：是友好的人（is a friendly individual）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：有点爱吵架（is somewhat quarrelsome）</li>
+<li>10-24：不友好且难相处（is unfriendly and disagreeable）</li>
+<li>0-9：是根深蒂固的吵架者，从不放过言语攻击的机会（is a dyed-in-the-wool quarreler, never missing a chance to lash out in verbal hostility）</li></ul>
+<p><b>效果（Effects）：</b>无法学习 Flatterer（cannot learn Flatterer）。</p>
+<h3 id="POLITENESS"><a href="#POLITENESS">POLITENESS</a>†（礼貌 / Polite — 粗鲁 / Rude；与 <a href="Personality_value.html#DECORUM" title="Personality value">DECORUM</a> 冲突）</h3>
+<ul><li>91-100：表现出精致的礼貌，仿佛生命攸关般决意遵守礼仪与体统的准则（exhibits a refined politeness and is determined to <a href="../pages/Keep.html">keep</a> the guiding <a href="../pages/Rules.html">rules</a> of etiquette and decorum as if life itself depended on it）</li>
+<li>76-90：非常礼貌，尽可能遵守适当的体统规则（is very polite and observes appropriate rules of decorum when possible）</li>
+<li>61-75：相当礼貌（is quite polite）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：可能被视为粗鲁（could be considered rude）</li>
+<li>10-24：非常不礼貌，不考虑体面（is very impolite and inconsiderate of propriety）</li>
+<li>0-9：是个粗俗的存在，一点都不在乎文明生活最基本的规则（is a vulgar being who does not care a lick for even the most basic rules of civilized living）</li></ul>
+<h3 id="DISDAIN_ADVICE"><a href="#DISDAIN_ADVICE">DISDAIN_ADVICE</a>（蔑视建议 / Disdains advice — 过度依赖建议 / Overreliant on advice）</h3>
+<ul><li>91-100：蔑视亲友同僚即使最好的建议，严格只靠自己的判断（disdains even the best advice of associates and family, relying strictly on [his/her] own counsel）</li>
+<li>76-90：不喜欢接受建议，偏好靠自己的判断（dislikes receiving advice, preferring to keep [his/her] own counsel）</li>
+<li>61-75：倾向于独断独行，不考虑他人建议（has a tendency to go it alone, without considering the advice of others）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于在困难决定时向他人求助（tends to ask others for <a href="../pages/Help.html">help</a> with difficult decisions）</li>
+<li>10-24：决策时依赖他人的建议（relies on the advice of others during decision making）</li>
+<li>0-9：没有大量他人的意见就无法做决定（is unable to make decisions without a great deal of input from others）</li></ul>
+<h3 id="BRAVERY"><a href="#BRAVERY">BRAVERY</a>（无畏 / Fearless — 胆小 / Fearful）</h3>
+<ul><li>91-100：面对危险时完全无畏，甚至缺乏常识（is utterly fearless when confronted with danger, to the point of lacking common sense）</li>
+<li>76-90：面对迫近的危险极其勇敢，或许有点鲁莽（is incredibly brave in the face of looming danger, perhaps a bit foolhardy）</li>
+<li>61-75：面对迫近危险时勇敢（is brave in the face of imminent danger）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：面对迫近危险时有点胆怯（is somewhat fearful in the face of imminent danger）</li>
+<li>10-24：面对危险时很难克服恐惧（has great trouble mastering fear when confronted by danger）</li>
+<li>0-9：是个懦夫，面对危险时被恐惧完全压倒（is a coward, completely overwhelmed by fear when confronted with danger）</li></ul>
+<h3 id="CONFIDENCE"><a href="#CONFIDENCE">CONFIDENCE</a>（过度自信 / Overconfident — 胆小卑怯 / Pusillanimous）</h3>
+<ul><li>91-100：对需要其技能的任何事业都假定能成功，可谓盲目过度自信（presupposes success in any venture requiring [his/her] <a href="../pages/Skills.html">skills</a> with what could be called <a href="../pages/Blind.html">blind</a> overconfidence）</li>
+<li>76-90：在需要其技能的情境中对自己极其自信（is extremely confident of [him/her]self in situations requiring [his/her] skills）</li>
+<li>61-75：在从事特定事业时通常相当自信自己的能力（is generally quite confident of [his/her] abilities when undertaking specific ventures）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：有时行事缺乏决心与信心（sometimes acts with little determination and confidence）</li>
+<li>10-24：缺乏对自己能力的信心（lacks confidence in [his/her] abilities）</li>
+<li>0-9：对自己的天赋与能力毫无信心（has no confidence at all in [his/her] talent and abilities）</li></ul>
+<h3 id="VANITY"><a href="#VANITY">VANITY</a>†（虚荣 / Vain — 不虚荣 / Not vain）</h3>
+<ul><li>91-100：完全缠绕于自己的外貌、能力及其他个人事务（is completely wrapped up in [his/her] own appearance, abilities and other personal matters）</li>
+<li>76-90：非常喜爱自己的外貌与成就（is greatly pleased by [his/her] own looks and accomplishments）</li>
+<li>61-75：对自己的外貌与才能感到满意（is pleased by [his/her] own appearance and talents）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：本质上不为自己的才能与成就自豪（is not inherently proud of [his/her] talents and accomplishments）</li>
+<li>10-24：不从自己的才能与外貌中获得愉悦（takes no pleasure in [his/her] talents and appearance）</li>
+<li>0-9：丝毫不关心自己的外貌、才能或其他个人虚荣（could not care less about [his/her] appearance, talents or other personal vanities）</li></ul>
+<h3 id="AMBITION"><a href="#AMBITION">AMBITION</a>†（有野心 / Ambitious — 无野心 / Not ambitious）</h3>
+<ul><li>91-100：有不懈的驱动力，完全被野心吞噬（has a relentless drive, completely consumed by ambition）</li>
+<li>76-90：非常有野心，总在寻找改善处境的方法（is very ambitious, always looking for a way to better [his/her] situation）</li>
+<li>61-75：相当有野心（is quite ambitious）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不是特别有野心（isn't particularly ambitious）</li>
+<li>10-24：没有动力，很少觉得需要追求哪怕 modest 的成功（is not driven and rarely feels the <a href="../pages/Need.html">need</a> to pursue even a modest success）</li>
+<li>0-9：毫无野心（has no ambition whatsoever）</li></ul>
+<h3 id="GRATITUDE"><a href="#GRATITUDE">GRATITUDE</a>†（感恩 / Gracious — 不感恩 / Ungrateful）</h3>
+<ul><li>91-100：总是回报恩惠，对他人的善意有深切感激（unerringly returns favors and has a profound sense of gratitude for the kind actions of others）</li>
+<li>76-90：强烈感到需要回报为自己所做的任何恩惠（feels a strong need to reciprocate any favor done for [him/her]）</li>
+<li>61-75：当他人帮助自己时心怀感激，并努力回报（is grateful when others help [him/her] out and tries to return favors）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：接受帮助与礼物时并不特别感激（takes offered help and gifts without <a href="../pages/Feeling.html">feeling</a> particularly grateful）</li>
+<li>10-24：接受恩惠而不产生回报义务感，偏好按当前情境行事（accepts favors without developing a sense of obligation, preferring to act as the current situation <a href="../pages/Demands.html">demands</a>）</li>
+<li>0-9：对他人的恩惠丝毫不觉得需要回报，无论帮助多大或自己多么需要（does not feel the slightest need to reciprocate favors that others do for [him/her], no matter how major the help or how much [he/she] needed it）</li></ul>
+<h3 id="IMMODESTY"><a href="#IMMODESTY">IMMODESTY</a>†（奢华张扬 / Extravagant — 朴素 / Austere）</h3>
+<ul><li>91-100：总是尽可能奢华地展示自己，向世人展现宏伟形象（always presents [him/her]self as extravagantly as possible, displaying a magnificent <a href="../pages/Image.html">image</a> to the <a href="../pages/World.html">world</a>）</li>
+<li>76-90：喜欢大胆展示自己，即使冒犯了平均的谦逊感（likes to present [him/her]self boldly, even if it would offend an average sense of modesty）</li>
+<li>61-75：不介意偶尔穿点特别的（doesn't mind wearing something special now and again）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：偏好谦逊地呈现自己（prefers to present [him/her]self modestly）</li>
+<li>10-24：谦逊地呈现自己，不赞成任何花哨的配饰（presents [him/her]self modestly and frowns on any flashy accoutrements）</li>
+<li>0-9：坚持朴素的生活方式，蔑视外貌上哪怕轻微的不谦逊（cleaves to an austere lifestyle, disdaining even minor immodesties in appearance）</li></ul>
+<h3 id="HUMOR"><a href="#HUMOR">HUMOR</a>†（滑稽 / Zany — 无幽默感 / Humorless）</h3>
+<ul><li>91-100：在一切事物中都能找到笑点，无论多么严肃或不合时宜（finds something humorous in everything, no matter how serious or inappropriate）</li>
+<li>76-90：能发现大多数情境中的幽默（finds the humor in most situations）</li>
+<li>61-75：有活跃的幽默感（has an active sense of humor）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：对开玩笑没什么兴趣（has little interest in joking around）</li>
+<li>10-24：觉得大多数笑话不好笑（does not find most jokes humorous）</li>
+<li>0-9：完全没有幽默感（is utterly humorless）</li></ul>
+<p><b>效果（Effects）：</b>能学习 <a href="../pages/Comedian.html">Comedian</a>（受 MERRIMENT 影响）（can learn Comedian）。</p>
+<h3 id="VENGEFUL"><a href="#VENGEFUL">VENGEFUL</a>†（复仇心 / Vengeful — 不复仇 / Not vengeful）</h3>
+<ul><li>91-100：爱复仇，从不忘却或原谅过去的 grievance（积怨）（is vengeful and never forgets or forgives past grievances）</li>
+<li>76-90：没什么时间宽恕，一般会寻求报复（has little time for forgiveness and will generally seek retribution）</li>
+<li>61-75：倾向于记着积怨不放（tends to hang on to grievances）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不倾向于记着积怨（doesn't tend to hold on to grievances）</li>
+<li>10-24：一般不为过去的错寻求报复（does not generally seek retribution for past wrongs）</li>
+<li>0-9：没有复仇或报复之感（has no sense of vengeance or retribution）</li></ul>
+<h3 id="PRIDE"><a href="#PRIDE">PRIDE</a>（自豪 / Proud — 自卑 / Low self esteem）</h3>
+<ul><li>91-100：沉溺于自我重要性的妄想（is absorbed in delusions of self-importance）</li>
+<li>76-90：有夸大的自尊感（has an overinflated sense of self-worth）</li>
+<li>61-75：认为自己在大局中相当重要（thinks [he/she] is fairly important in the grand scheme of things）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：非常谦逊（is very humble）</li>
+<li>10-24：自尊感低（has a low sense of self-esteem）</li>
+<li>0-9：完全确信自己毫无价值（is completely convinced of [his/her] own worthlessness）</li></ul>
+<p><b>效果（Effects）：</b>争吵可能触发负面想法“<span style="color: #D79B2D; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">insulted</span><span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"> after getting into an argument.</span>”（受 DISCORD 影响）。在行会大厅教学可能触发正面想法“<span style="color: #12FECF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">proud</span><span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"> after teaching &lt;<a href="Skill.html">skill</a>&gt;.</span>”</p>
+<h3 id="CRUELTY"><a href="#CRUELTY">CRUELTY</a>†（残忍 / Cruel — 仁慈 / Merciful；与 <a href="Personality_value.html#POWER" title="Personality value">POWER</a> 冲突）</h3>
+<ul><li>91-100：故意对不幸成为其施虐对象的人残忍（is deliberately cruel to those unfortunate enough to be subject to [his/her] sadism）</li>
+<li>76-90：有时残忍（is sometimes cruel）</li>
+<li>61-75：一般行事公正，很少被仁慈之心触动（generally acts impartially and is rarely moved to mercy）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：常以同情心行事（often acts with compassion）</li>
+<li>10-24：容易被仁慈之心触动（is easily moved to mercy）</li>
+<li>0-9：总是把仁慈与同情放在首要考虑中行事（always acts with mercy and compassion at the forefront of [his/her] considerations）</li></ul>
+<p><b>效果（Effects）：</b>能学习 Consoler（受 STOICISM 影响，受 DISCORD 与 SWAYED_BY_EMOTIONS 影响）（can learn Consoler）。</p>
+<h3 id="SINGLEMINDED"><a href="#SINGLEMINDED">SINGLEMINDED</a>（专一 / Single-minded — 心不在焉 / Scatterbrained）</h3>
+<ul><li>91-100：以单一专注的心态追求事务，常忽视其他事务（pursues matters with a single-minded focus, often overlooking other matters）</li>
+<li>76-90：可能非常专一（can be very single-minded）</li>
+<li>61-75：一般对当前活动保持狭窄的专注（generally acts with a narrow focus on the current activity）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：偶尔会对眼前的事失去专注（can occasionally lose focus on the matter at hand）</li>
+<li>10-24：有点心不在焉（is somewhat scatterbrained）</li>
+<li>0-9：完全是个散漫的脑子，无法专注于单一事务超过片刻（is a complete scatterbrain, unable to focus on a single matter for more than a passing moment）</li></ul>
+<h3 id="HOPEFUL"><a href="#HOPEFUL">HOPEFUL</a>†（有希望 / Hopeful — 迅速绝望 / Quick to despair）</h3>
+<ul><li>91-100：有如此发达的乐观感，无论发生什么总假定最终会有最好的结果（has such a developed sense of optimism that [he/she] always assumes the best outcome will eventually occur, no matter what）</li>
+<li>76-90：是个乐观主义者（is an optimist）</li>
+<li>61-75：通常对未来相当有希望（generally finds [him/her]self quite hopeful about the future）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于假定两个结果中更糟的一个会发生（tends to assume the worst of two outcomes will be the one that comes to pass）</li>
+<li>10-24：是个悲观主义者（is a pessimist）</li>
+<li>0-9：对未来任何正面的事都绝望，活着没有希望感（despairs of anything positive happening in the future and lives without feelings of hope）</li></ul>
+<h3 id="CURIOUS"><a href="#CURIOUS">CURIOUS</a>†（好奇 / Curious — 不好奇 / Incurious）</h3>
+<ul><li>91-100：好奇心无法满足，对体面或隐私毫无尊重（is implacably curious, without any respect for propriety or privacy）</li>
+<li>76-90：非常好奇，有时对自己不利（is very curious, sometimes to [his/her] detriment）</li>
+<li>61-75：好奇且渴望学习（is curious and eager to learn）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：对世界不是特别好奇（isn't particularly curious about the world）</li>
+<li>10-24：很少被好奇心驱动（is very rarely moved by curiosity）</li>
+<li>0-9：不好奇，从不寻求知识或信息来满足自己（is incurious and never seeks out <a href="../pages/Knowledge.html">knowledge</a> or information to satisfy [him/her]self）</li></ul>
+<h3 id="BASHFUL"><a href="#BASHFUL">BASHFUL</a>（害羞 / Bashful — 不知廉耻 / Shameless）</h3>
+<ul><li>91-100：被致残性的羞怯所控制（is gripped by a crippling shyness）</li>
+<li>76-90：害羞（is bashful）</li>
+<li>61-75：倾向于考虑别人对自己的看法（tends to consider what others think of [him/her]）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：对别人怎么看自己不是特别在意（is not particularly interested in what others think of [him/her]）</li>
+<li>10-24：一般不受他人对其行为看法的阻碍（is generally unhindered by the <a href="../pages/Thoughts.html">thoughts</a> of others concerning [his/her] actions）</li>
+<li>0-9：不知廉耻，对他人的想法完全无动于衷（is shameless, absolutely unfazed by the thoughts of others）</li></ul>
+<p><b>效果（Effects）：</b>能学习 <a href="../pages/Conversationalist.html">Conversationalist</a>（受信念影响，受 GREGARIOUSNESS 影响）（can learn Conversationalist）。</p>
+<h3 id="PRIVACY"><a href="#PRIVACY">PRIVACY</a>（私密 / Private — 过度分享 / Overshares；与 <a href="Personality_value.html#STOICISM" title="Personality value">STOICISM</a> 冲突）</h3>
+<ul><li>91-100：私密到偏执，不愿透露关于自己的基本信息（is private to the point of paranoia, unwilling to <a href="../pages/Reveal.html">reveal</a> even basic information about [him/her]self）</li>
+<li>76-90：有强烈的私密倾向（has a strong tendency toward privacy）</li>
+<li>61-75：倾向于不透露个人信息（tends not to reveal personal information）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于与他人分享自己的经历和想法（tends to share [his/her] own experiences and thoughts with others）</li>
+<li>10-24：不是私密的人，自由分享自己生活的细节（is not a private <a href="../pages/Person.html">person</a> and freely shares details of [his/her] life）</li>
+<li>0-9：不考虑后果或体面就分享生活的亲密细节（shares intimate details of [his/her] life without sparing a thought to repercussions or propriety）</li></ul>
+<h3 id="PERFECTIONIST"><a href="#PERFECTIONIST">PERFECTIONIST</a>†（完美主义 / Perfectionist — 不注意细节 / Inattentive）</h3>
+<ul><li>91-100：痴迷细节，常花大量额外时间确保事物以正确方式完成（is obsessed with details and will often take a great deal of extra time to make sure things are done the right way）</li>
+<li>76-90：是完美主义者（is a perfectionist）</li>
+<li>61-75：每次都努力把事情做对（tries to do things correctly each time）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不努力把事情做得完美（doesn't try to get things done perfectly）</li>
+<li>10-24：对自己工作中的细节不注意（is inattentive to detail in [his/her] own work）</li>
+<li>0-9：对所承担的每项任务都令人沮丧地马虎粗心（is frustratingly sloppy and careless with every <a href="../pages/Task.html">task</a> [he/she] sets to carry out）</li></ul>
+<h3 id="CLOSEMINDED"><a href="#CLOSEMINDED">CLOSEMINDED</a>（固执己见 / Obstinate — 随和顺从 / Acquiescing）</h3>
+<ul><li>91-100：完全心胸狭窄，形成初始想法后从不改变主意（is completely closed-minded and never changes [his/her] mind after forming an initial idea）</li>
+<li>76-90：智识上固执，无论理由如何，辩论中很少改变主意（is intellectually stubborn, rarely changing [his/her] mind during a debate regardless of the merits）</li>
+<li>61-75：改变主意时倾向于有点固执（tends to be a bit stubborn in changing [his/her] mind about things）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不紧抱想法，乐于改变主意（doesn't cling tightly to ideas and is open to changing [his/her] mind）</li>
+<li>10-24：常发现自己改变主意去同意别人（often finds [him/her]self changing [his/her] mind to agree with somebody else）</li>
+<li>0-9：容易改变主意，一般随任何事的主流看法走（easily changes [his/her] mind and will generally go with the prevailing view on anything）</li></ul>
+<h3 id="TOLERANT"><a href="#TOLERANT">TOLERANT</a>†（宽容 / Tolerant — 不宽容 / Intolerant）</h3>
+<ul><li>91-100：对偏离常态的事情、甚至生活方式或外貌的极端差异丝毫不困扰（is not bothered in the slightest by deviations from the norm or even extreme differences in lifestyle or appearance）</li>
+<li>76-90：在与和自己不同的人相处时非常自在（is very comfortable around others that are different from [him/her]）</li>
+<li>61-75：对与自己外貌或文化不同的人相当自在（is quite comfortable with others that have a different appearance or <a href="../pages/Culture.html">culture</a>）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：在外貌怪异或生活方式不同的人周围有点不自在（is somewhat uncomfortable around those that appear unusual or live differently from [him/her]）</li>
+<li>10-24：因文化或外貌差异深感不自在（is made deeply uncomfortable by differences in culture or appearance）</li>
+<li>0-9：无法容忍文化、生活方式或外貌的差异（cannot tolerate differences in culture, lifestyle or appearance）</li></ul>
+<h3 id="EMOTIONALLY_OBSESSIVE"><a href="#EMOTIONALLY_OBSESSIVE">EMOTIONALLY_OBSESSIVE</a>（情感执着 / Emotional obsessive — 情感疏离 / Emotionally distant）</h3>
+<ul><li>91-100：情感执着，形成终身依恋，即使对方不回应（is emotionally obsessive, forming life-long attachments even if they aren't reciprocated）</li>
+<li>76-90：与他人形成强烈的情感纽带，有时对自己不利（forms strong emotional bonds with others, at times to [his/her] detriment）</li>
+<li>61-75：倾向于与他人形成深厚的情感纽带（has a tendency toward forming deep emotional bonds with others）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于只与他人形成松散的情感纽带（tends to form only tenuous emotional bonds with others）</li>
+<li>10-24：只与他人形成短暂而罕见的情感纽带（forms only fleeting and rare emotional bonds with others）</li>
+<li>0-9：没有情感依恋感，从未感受到与另一个存在哪怕片刻的连接（does not have feelings of emotional <a href="../pages/Attachment.html">attachment</a> and has never felt even a moment's connection with another being）</li></ul>
+<h3 id="SWAYED_BY_EMOTIONS"><a href="#SWAYED_BY_EMOTIONS">SWAYED_BY_EMOTIONS</a>（受情感摆布 / Swayed by emotions — 不受情感摆布 / Unswayed by emotions）</h3>
+<ul><li>91-100：被他人的情绪左右，忍不住要回应（is buffeted by others' emotions and can't help but to respond to them）</li>
+<li>76-90：受情感诉求的影响（is swayed by emotional appeals）</li>
+<li>61-75：倾向于受他人情绪的影响（tends to be swayed by the emotions of others）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于不被情感诉求影响（tends not to be swayed by emotional appeals）</li>
+<li>10-24：一般不回应情感诉求（does not generally respond to emotional appeals）</li>
+<li>0-9：从不被他人的情绪打动（is never moved by the emotions of others）</li></ul>
+<p><b>效果（Effects）：</b>能学习 Consoler（受 STOICISM、CRUELTY 与 DISCORD 影响）（can learn Consoler）。</p>
+<h3 id="ALTRUISM"><a href="#ALTRUISM">ALTRUISM</a>†（利他 / Altruistic — 不利他 / Not altruistic；与 <a href="Personality_value.html#SACRIFICE" title="Personality value">SACRIFICE</a> 冲突）</h3>
+<ul><li>91-100：帮助有需要的人时真正感到满足（is truly fulfilled by assisting those in need）</li>
+<li>76-90：帮助他人时感到非常情感回报（finds helping others very emotionally rewarding）</li>
+<li>61-75：帮助他人时感到情感回报（finds helping others emotionally rewarding）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不特意去帮助别人（does not go out of [his/her] way to help others）</li>
+<li>10-24：不喜欢帮助别人（dislikes helping others）</li>
+<li>0-9：觉得帮助别人是对自己时间的占用（feels helping others is an imposition on [his/her] time）</li></ul>
+<p><b>效果（Effects）：</b>从伤员康复中获得开心的<a href="Thought.html" title="Thought">想法（thought）</a>（Receives happy thought from <a href="../pages/Recovering_wounded.html">recovering wounded</a>）。</p>
+<h3 id="DUTIFULNESS"><a href="#DUTIFULNESS">DUTIFULNESS</a>†（尽责 / Dutiful — 不尽责 / Not dutiful；与 <a href="Personality_value.html#LAW" title="Personality value">LAW</a>、<a href="Personality_value.html#LOYALTY" title="Personality value">LOYALTY</a> 和 <a href="Personality_value.html#INDEPENDENCE" title="Personality value">INDEPENDENCE</a> 冲突）</h3>
+<ul><li>91-100：有深切的责任与义务感（has a profound sense of duty and obligation）</li>
+<li>76-90：有强烈的责任感（has a strong sense of duty）</li>
+<li>61-75：有责任感（has a sense of duty）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：觉得义务是一种束缚（finds obligations confining）</li>
+<li>10-24：不喜欢义务，会努力避免被其束缚（dislikes obligations and will try to avoid being bound by them）</li>
+<li>0-9：讨厌誓言、义务、承诺及其他可能限制自己生活的绑定要素（hates vows, obligations, promises and other binding elements that could restrict [his/her] life）</li></ul>
+<h3 id="THOUGHTLESSNESS"><a href="#THOUGHTLESSNESS">THOUGHTLESSNESS</a>†（欠考虑 / Thoughtless — 过度谨慎 / Overcautious）</h3>
+<ul><li>91-100：行动前从不 deliberation（慎重考虑），到会被视为欠考虑（never deliberates before acting, to the point of being considered thoughtless）</li>
+<li>76-90：一般行动前不思考（doesn't generally think before acting）</li>
+<li>61-75：有时可能不经考虑就行动（can sometimes act without deliberation）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于先思考再行动（tends to think before acting）</li>
+<li>10-24：需要行动时可能陷入内心的反复权衡（can get caught up in internal deliberations when action is necessary）</li>
+<li>0-9：从不在长时间权衡后才行动，即使对自己和周围人有害（never acts without prolonged deliberation, even to [his/her] own detriment and the harm of those around [him/her]）</li></ul>
+<h3 id="ORDERLINESS"><a href="#ORDERLINESS">ORDERLINESS</a>†（整齐有序 / Orderly — 邋遢 / Sloppy）</h3>
+<ul><li>91-100：痴迷自己生活的秩序与结构，一切都保持在恰当位置（is obsessed with <a href="../pages/Order.html">order</a> and <a href="../pages/Structure.html">structure</a> in [his/her] own life, with everything kept in its proper <a href="../pages/Place.html">place</a>）</li>
+<li>76-90：生活有序，条理整洁（lives an orderly life, organized and neat）</li>
+<li>61-75：努力保持自己的物品整齐有序（tries to keep [his/her] things orderly）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于把自己的物品弄得有点乱（tends to make a small mess with [his/her] own possessions）</li>
+<li>10-24：对自己的生活空间邋遢（is sloppy with [his/her] living space）</li>
+<li>0-9：完全没有整洁的概念，东西乱扔毫不-care（is completely <a href="../pages/Oblivious.html">oblivious</a> to any conception of neatness and will just leave things strewn about without a care）</li></ul>
+<p><b>效果（Effects）：</b>换衣服后会把衣服收好（Will store <a href="../pages/Clothes.html">clothes</a> after changing clothes）；换衣服后会留下散乱的衣服（Will leave scattered clothes after changing clothes）。</p>
+<h3 id="TRUST"><a href="#TRUST">TRUST</a>（信任 / Trusting — 不信任 / Distrustful）</h3>
+<ul><li>91-100：天生信任每个人（is naturally trustful of everybody）</li>
+<li>76-90：非常信任他人（is very trusting）</li>
+<li>61-75：信任他人（is trusting）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：缓慢信任他人（is slow to trust others）</li>
+<li>10-24：不信任他人（does not trust others）</li>
+<li>0-9：将他人视为自私且狡诈（sees others as selfish and conniving）</li></ul>
+<h3 id="GREGARIOUSNESS"><a href="#GREGARIOUSNESS">GREGARIOUSNESS</a>（合群 / Gregarious — 独行者 / Loner）</h3>
+<ul><li>91-100：真正珍视他人的陪伴（truly treasures the <a href="../pages/Company.html">company</a> of others）</li>
+<li>76-90：喜欢身处人群之中（enjoys being in crowds）</li>
+<li>61-75：喜欢他人的陪伴（enjoys the company of others）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：倾向于避开人群（tends to avoid crowds）</li>
+<li>10-24：偏好独处（prefers to be alone）</li>
+<li>0-9：认为独处比与他人交往重要得多（considers spending time alone much more important than associating with others）</li></ul>
+<p><b>效果（Effects）：</b>能学习 Conversationalist（受信念影响，受 BASHFUL 影响）（can learn Conversationalist）。</p>
+<h3 id="ASSERTIVENESS"><a href="#ASSERTIVENESS">ASSERTIVENESS</a>（强势 / Overbearing — 不强势 / Unassertive）</h3>
+<ul><li>91-100：强势到具攻击性，当自己有话要说时不愿让别人插嘴（is assertive to the point of aggression, unwilling to let others get a word in edgewise when [he/she] has something to say）</li>
+<li>76-90：个性强势压人（has an overbearing personality）</li>
+<li>61-75：强势（is assertive）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：讨论中倾向于被动（tends to be passive in discussions）</li>
+<li>10-24：很少在谈话中试图表达自己（only rarely tries to assert [him/her]self in conversation）</li>
+<li>0-9：在任何情况下都绝不会发言或表达自己的观点（would never under any circumstances speak up or otherwise put forth [his/her] point of view in a discussion）</li></ul>
+<p><b>效果（Effects）：</b>能学习 Intimidator（受 HARMONY、POWER 与 TRANQULITY 影响，受 DISCORD 影响）；能学习 <a href="../pages/Persuader.html">Persuader</a>（受 ELOQUENCE 影响）（can learn Intimidator / Persuader）。</p>
+<h3 id="ACTIVITY_LEVEL"><a href="#ACTIVITY_LEVEL">ACTIVITY_LEVEL</a>（狂热活跃 / Frenetic — 悠闲缓慢 / Leisurely）</h3>
+<ul><li>91-100：被跳跃狂热的精力所驱使（is driven by a bouncing frenetic energy）</li>
+<li>76-90：以高能动能节奏生活（lives at a high-energy kinetic pace）</li>
+<li>61-75：生活节奏快（lives a fast-paced life）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：喜欢悠闲轻松（likes to take it easy）</li>
+<li>10-24：以缓慢悠闲的节奏生活（lives at a slow-going and leisurely pace）</li>
+<li>0-9：以完全慵懒的慢节奏生活， calm and slow（安静缓慢）（has an utterly languid pace of easy living, calm and slow）</li></ul>
+<h3 id="EXCITEMENT_SEEKING"><a href="#EXCITEMENT_SEEKING">EXCITEMENT_SEEKING</a>†（寻求刺激 / Thrill-seeker — 躲避刺激 / Avoids excitement；与 <a href="Personality_value.html#TRANQUILITY" title="Personality value">TRANQUILITY</a> 冲突）</h3>
+<ul><li>91-100：从不放过寻求最有压力甚至危险的情境（never fails to seek out the most stressful and even dangerous situations）</li>
+<li>76-90：寻求刺激冒险的情境（seeks out exciting and adventurous situations）</li>
+<li>61-75：偶尔喜欢一点刺激（likes a little excitement now and then）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不寻求刺激（doesn't seek out excitement）</li>
+<li>10-24：主动避免刺激或有压力的情境（actively avoids exciting or stressful situations）</li>
+<li>0-9：竭尽全力避免刺激与压力（does everything in [his/her] power to avoid excitement and stress）</li></ul>
+<h3 id="IMAGINATION"><a href="#IMAGINATION">IMAGINATION</a>†（幻想飘逸 / Flights of fancy — 面向事实 / Fact-oriented）</h3>
+<ul><li>91-100：对现实感到无聊，宁愿彻底永远消失于虚构的幻想世界（is bored by reality and would rather disappear utterly and forever into a world of made-up fantasy）</li>
+<li>76-90：沉迷于幻想飘逸，以至于分心（is given to flights of fancy to the point of distraction）</li>
+<li>61-75：有活跃的想象力（has an active imagination）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：不沉迷幻想（isn't given to flights of fancy）</li>
+<li>10-24：脚踏实地于现实（is grounded in reality）</li>
+<li>0-9：只对事实和真实世界感兴趣（is interested only in facts and the real world）</li></ul>
+<h3 id="ABSTRACT_INCLINED"><a href="#ABSTRACT_INCLINED">ABSTRACT_INCLINED</a>†（倾向抽象 / Inclined to abstract — 不倾向抽象 / Not inclined to abstract）</h3>
+<ul><li>91-100：避开实际事务，偏爱哲学讨论、谜题、谜语与观念世界（eschews practical concerns for philosophical discussion, puzzles, riddles and the world of ideas）</li>
+<li>76-90：强烈偏好讨论观念与抽象概念，而非处理具体的实际问题（strongly prefers discussions of ideas and abstract concepts over handling specific practical issues）</li>
+<li>61-75：倾向于在实际应用之上考虑观念与抽象（has a tendency to consider ideas and abstractions over practical applications）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：喜欢保持实际，不深入抽象（likes to keep things practical, without delving too deeply into the abstract）</li>
+<li>10-24：不喜欢抽象讨论，更愿专注实际例子（dislikes abstract discussions and would much rather focus on practical examples）</li>
+<li>0-9：只关心眼下情境的实际事务，完全没有抽象讨论的倾向（is concerned only with matters practical to the situation at hand, with absolutely no inclination toward abstract discussion）</li></ul>
+<h3 id="ART_INCLINED"><a href="#ART_INCLINED">ART_INCLINED</a>†（倾向艺术 / Artistically inclined — 不倾向创作艺术 / Not inclined to create <a href="../pages/Art.html">art</a>；与 <a href="Personality_value.html#ARTWORK" title="Personality value">ARTWORK</a> 和 <a href="Personality_value.html#NATURE" title="Personality value">NATURE</a> 冲突）</h3>
+<ul><li>91-100：容易沉浸于艺术与自然世界的美（can easily become absorbed in <a href="Art.html">art</a> and the beauty of the natural world）</li>
+<li>76-90：深受艺术与自然之美触动（is greatly moved by art and natural beauty）</li>
+<li>61-75：受艺术与自然之美触动（is moved by art and natural beauty）</li>
+<li>40-60：（无描述）</li>
+<li>25-39：没有强烈的审美敏感（does not have a great aesthetic sensitivity）</li>
+<li>10-24：不易被艺术或自然之美触动（is not readily moved by art or natural beauty）</li>
+<li>0-9：完全不被艺术或自然之美触动（is completely unmoved by art or the beauty of nature）</li></ul>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

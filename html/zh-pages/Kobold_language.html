@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kobold language - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Kobold_language" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Kobold_language.html">英文原页</a></nav>
+<h1>Kobold language<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 308741（2025-03-23T10:09:01Z）· <a href="https://dwarffortresswiki.org/index.php/Kobold_language" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<dl><dd><div class="noprint relarticle mainarticle"><i>勿与<a href="http://en.wikipedia.org/wiki/COBOL" class="extiw" title="wikipedia:COBOL">那门糟糕的编程语言</a>（the terrible programming <a href="Language.html">language</a>）混淆。</i></div></dd></dl>
+<p><b>狗头人语</b>（Kobold language）是玩家会遇到的<a href="Language.html" title="Language">语言</a>之一。此语言在游戏内用于<a href="Kobold.html" title="Kobold">狗头人</a>（<a href="../pages/Kobolds.html">kobolds</a>）的名称、群体与文明。
+</p><p>狗头人语遵循与其它主要语言不同的规则。狗头人带有 <code><a href="Creature_Token.html#UTTERANCES" title="Creature token">[UTTERANCES]</a></code> 生物 <a href="Token.html">token</a>，这意味着它们的语言没有预定义词汇。相反，该语言完全由按硬编码规则构建的专名（proper names）组成，详见下文。
+</p><p>狗头人语单词实际上没有恰当的英文译法（<i>因为并不基于任何特定语言——见灵感来源一节</i>）；不过，狗头人语对象与单个狗头人会随时间保持同一名称。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Alphabet_and_Graphemics">1 字母表与字形学</a><ul><li><a href="#Letter_Frequency">1.1 字母频率</a></li></ul></li><li><a href="#Phonotactics">2 音位配列</a><ul><li><a href="#Syllables">2.1 音节</a><ul><li><a href="#Primary_Syllables">2.1.1 主要音节</a></li><li><a href="#Secondary_Syllables">2.1.2 次要音节</a></li><li><a href="#Final_Syllables">2.1.3 结尾音节</a></li></ul></li></ul></li><li><a href="#Vocabulary">3 词汇</a></li><li><a href="#Inspiration">4 灵感来源</a></li></ul></details>
+<h2><span class="mw-headline" id="Alphabet_and_Graphemics">字母表与字形学</span></h2>
+<p>狗头人字母表的字母为：
+</p>
+<center>
+<table class="wikitable" style="border-collapse:collapse;">
+<tbody><tr>
+<td width="2%" align="center">1</td>
+<td width="2%" align="center">2</td>
+<td width="2%" align="center">3</td>
+<td width="2%" align="center">4</td>
+<td width="2%" align="center">5</td>
+<td width="2%" align="center">6</td>
+<td width="2%" align="center">7</td>
+<td width="2%" align="center">8</td>
+<td width="2%" align="center">9</td>
+<td width="2%" align="center">10</td>
+<td width="2%" align="center">11</td>
+<td width="2%" align="center">12</td>
+<td width="2%" align="center">13</td>
+<td width="2%" align="center">14</td>
+<td width="2%" align="center">15</td>
+<td width="2%" align="center">16</td>
+<td width="2%" align="center">17</td>
+<td width="2%" align="center">18</td>
+<td width="2%" align="center">19</td>
+<td width="2%" align="center">20</td>
+<td width="2%" align="center">21</td></tr>
+<tr>
+<td bgcolor="#EFEFEF" align="center" colspan="34"><b>大写形式</b>（Majuscule forms，也称 uppercase 或 <a href="../pages/Capital.html">capital</a> letters）
+</td></tr>
+<tr>
+<td width="2%" align="center">A</td>
+<td width="2%" align="center">B</td>
+<td width="2%" align="center">C</td>
+<td width="2%" align="center">D</td>
+<td width="2%" align="center">E</td>
+<td width="2%" align="center">F</td>
+<td width="2%" align="center">G</td>
+<td width="2%" align="center">H</td>
+<td width="2%" align="center">I</td>
+<td width="2%" align="center">J</td>
+<td width="2%" align="center">K</td>
+<td width="2%" align="center">L</td>
+<td width="2%" align="center">M</td>
+<td width="2%" align="center">N</td>
+<td width="2%" align="center">O</td>
+<td width="2%" align="center">P</td>
+<td width="2%" align="center">R</td>
+<td width="2%" align="center"><a href="../pages/%s.html">S</a></td>
+<td width="2%" align="center">T</td>
+<td width="2%" align="center">U</td>
+<td width="2%" align="center">Y</td></tr>
+<tr>
+<td bgcolor="#EFEFEF" align="center" colspan="34"><b>小写形式</b>（Minuscule forms，也称 lowercase 或 small letters）
+</td></tr>
+<tr>
+<td align="center">a</td>
+<td align="center">b</td>
+<td align="center">c</td>
+<td align="center">d</td>
+<td align="center">e</td>
+<td align="center">f</td>
+<td align="center">g</td>
+<td align="center">h</td>
+<td align="center">i</td>
+<td align="center">j</td>
+<td align="center">k</td>
+<td align="center">l</td>
+<td align="center">m</td>
+<td align="center">n</td>
+<td align="center">o</td>
+<td align="center">p</td>
+<td align="center">r</td>
+<td align="center">s</td>
+<td align="center">t</td>
+<td align="center">u</td>
+<td align="center">y</td></tr></tbody></table>
+</center>
+<p>这 21 个字母中，六个（A、E、I、O、U 和 Y）是元音，其余十五个是辅音。
+</p><p>特殊之处：
+</p>
+<ul><li>字母 <i>h</i> 只出现在二合字母 <i>sh</i>、<i>th</i> 和 <i>ch</i> 中。</li>
+<li>字母 <i>n</i> 只出现在二合字母 <i>ng</i>、<i>nk</i> 和 <i>in</i> 中，以及三合字母 <i>rsn</i> 中。</li>
+<li>字母 <i>y</i> 只出现在二合字母 <i>ay</i> 中。</li></ul>
+<p><a href="http://en.wikipedia.org/wiki/ISO_basic_Latin_alphabet" class="extiw" title="wikipedia:ISO basic Latin alphabet">ISO 基本拉丁字母表</a>的 Q、V、W、X 和 <a href="../pages/Z.html">Z</a> 不出现在狗头人字母表中。
+</p>
+<h3><span class="mw-headline" id="Letter_Frequency">字母频率</span></h3>
+<p>基于一百万条狗头人名称的样本，可得出字母频率：
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th style="text-align: center; font-weight: bold;">字母
+</th>
+<th>频率
+</th></tr>
+<tr><td style="text-align: center; font-weight: bold;">a</td><td>6.11%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">b</td><td>4.48%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">c</td><td>1.28%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">d</td><td>3.17%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">e</td><td>5.23%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">f</td><td>1.86%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">g</td><td>3.82%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">h</td><td>3.83%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">i</td><td>9.60%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">j</td><td>1.28%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">k</td><td>3.17%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">l</td><td>10.25%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">m</td><td>1.96%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">n</td><td>3.72%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">o</td><td>4.37%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">p</td><td>1.28%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">r</td><td>9.67%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">s</td><td>11.47%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">t</td><td>3.84%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">u</td><td>7.86%</td></tr>
+<tr><td style="text-align: center; font-weight: bold;">y</td><td>1.75%</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Phonotactics">音位配列</span></h2>
+<p>狗头人语有 16 个可区分的辅音音位，构成其音系辅音系统：
+</p>
+<center>
+<table class="wikitable">
+<tbody><tr>
+<th style="text-align: center;">
+</th>
+<th style="text-align: center; font-weight: bold;">Labial（唇音）
+</th>
+<th style="text-align: center; font-weight: bold;">Dental（齿音）
+</th>
+<th style="text-align: center; font-weight: bold;">Alveolar（齿龈音）
+</th>
+<th style="text-align: center; font-weight: bold;">Post-alveolar（齿龈后音）
+</th>
+<th style="text-align: center; font-weight: bold;">Velar（软腭音）
+</th></tr>
+<tr>
+<td style="text-align: center; font-weight: bold;">Nasal（鼻音）
+</td>
+<td style="text-align: center;"><i>m</i> [m]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;"><i>n</i> [n*]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td></tr>
+<tr>
+<td style="text-align: center; font-weight: bold;">Plosive（爆破音）
+</td>
+<td style="text-align: center;"><i>p</i> [p], <i>b</i> [b]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;"><i>t</i> [t], <i>d</i> [d]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;"><i>k</i> [k], <i>g</i> [g]
+</td></tr>
+<tr>
+<td style="text-align: center; font-weight: bold;">Affricate（塞擦音）
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;"><i>ch</i> [t͡ʃ], <i>j</i> [d͡ʒ]
+</td>
+<td style="text-align: center;">
+</td></tr>
+<tr>
+<td style="text-align: center; font-weight: bold;">Fricative（摩擦音）
+</td>
+<td style="text-align: center;"><i>f</i> [f]
+</td>
+<td style="text-align: center;"><i>th</i> [θ]
+</td>
+<td style="text-align: center;"><i>s</i> [s]
+</td>
+<td style="text-align: center;"><i>sh</i> [ʃ]
+</td>
+<td style="text-align: center;">
+</td></tr>
+<tr>
+<td style="text-align: center; font-weight: bold;">Approximant（近音）
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;"><i>r</i> [r]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td></tr>
+<tr>
+<td style="text-align: center; font-weight: bold;">Lateral（边音）
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;"><i>l</i> [l]
+</td>
+<td style="text-align: center;">
+</td>
+<td style="text-align: center;">
+</td></tr></tbody></table>
+</center>
+<p>*<i>n</i> 所代表的音位在 <i>g</i> 和 <i>k</i> 之前很可能有<a href="http://en.wikipedia.org/wiki/Allophone" class="extiw" title="wikipedia:Allophone">同位异音</a> [ŋ]。
+</p>
+<h3><span class="mw-headline" id="Syllables">音节</span></h3>
+<p>狗头人语有三种音节：<i>主要音节</i>（primary）、<i>次要音节</i>（secondary）和<i>结尾音节</i>（final）。每个词由一或两个主要音节、零到两个次要音节和一个结尾音节组成。词必须以主要音节开头、以结尾音节结尾，倒数第二个音节必须是主要音节，其余都必须是次要音节。因此，允许以下结构：
+</p>
+<center>
+<table class="wikitable">
+<tbody><tr>
+<th>音节数（No. of syllables）
+</th>
+<th>结构（<a href="../pages/Structure.html">Structure</a>）
+</th></tr>
+<tr>
+<td>2 syllables（2 音节）
+</td>
+<td>1-F
+</td></tr>
+<tr>
+<td>3 syllables（3 音节）
+</td>
+<td>1-1-F
+</td></tr>
+<tr>
+<td>4 syllables（4 音节）
+</td>
+<td>1-2-1-F
+</td></tr>
+<tr>
+<td>5 syllables（5 音节）
+</td>
+<td>1-2-2-1-F
+</td></tr></tbody></table>
+</center>
+<h4><span class="mw-headline" id="Primary_Syllables">主要音节</span></h4>
+<p>每个主要音节都是<a href="http://en.wikipedia.org/wiki/Syllable#Components" class="extiw" title="wikipedia:Syllable">音节结构</a> C<sub>1</sub>(C<sub>2</sub>)V。C<sub>1</sub> 必需，可为众多辅音之一；C<sub>2</sub> 是可选的<a href="http://en.wikipedia.org/wiki/Approximant_consonant" class="extiw" title="wikipedia:Approximant consonant">近音</a>（approximant），可为 <i>r</i> 或 <i>l</i>；V 是元音。
+</p>
+<ul><li>C<sub>1</sub> 允许的辅音为：<i>b</i>、<i>d</i>、<i>st</i>、<i>sh</i>、<i>s</i>、<i>t</i>、<i>th</i>、<i>ch</i>、<i>l</i>、<i>f</i>、<i>g</i>、<i>k</i>、<i>p</i> 和 <i>j</i>。</li>
+<li>C<sub>2</sub> 允许的辅音为 <i>r</i>、<i>l</i> 或无。<ul><li><b>例外</b>：辅音簇 <i>ll</i> 被禁止。</li></ul></li>
+<li>V 允许的元音为 <i>a</i>、<i>o</i>、<i>u</i>、<i>ay</i>、<i>ee</i> 和 <i>i</i>。<ul><li><b>例外</b>：二合元音 <i>ay</i> 和 <i>ee</i> 只能出现在词的倒数第二个音节中（若它同时是首音节，仍允许）。</li></ul></li></ul>
+<h4><span class="mw-headline" id="Secondary_Syllables">次要音节</span></h4>
+<p>每个次要音节都是简单形式 CV。C 是少数辅音之一，V 是元音。
+</p>
+<ul><li>C 允许的辅音为 <i>b</i>、<i>d</i>、<i>l</i>、<i>f</i>、<i>g</i> 和 <i>k</i>。</li>
+<li>V 允许的元音为 <i>a</i>、<i>i</i>、<i>o</i> 和 <i>u</i>。<ul><li><b>注</b>：全部次要音节使用与第一音节相同的元音。</li></ul></li></ul>
+<h4><span class="mw-headline" id="Final_Syllables">结尾音节</span></h4>
+<p>每个结尾音节都是结构 CR。C 是若干辅音或辅音簇之一，R 是<a href="http://en.wikipedia.org/wiki/Syllable#Rime" class="extiw" title="wikipedia:Syllable">韵核</a>（rime），限于四个结尾 <i>-is</i>、<i>-us</i>、<i>-er</i> 或 <i>-in</i> 之一。
+</p>
+<ul><li>C 允许的辅音为 <i>m</i>、<i>r</i>、<i>ng</i>、<i>b</i>、<i>rb</i>、<i>mb</i>、<i>g</i>、<i>lg</i>、<i>l</i>、<i>lb</i>、<i>lm</i>、<i>k</i>、<i>nk</i>、<i>ld</i>、<i>d</i> 和 <i>rsn</i>。</li>
+<li>R 允许的韵核为 <i>is</i>、<i>us</i>、<i>er</i> 和 <i>in</i>。<ul><li><b>例外：</b>若倒数第二音节的元音是 <i>ee</i> 或 <i>i</i>，韵核 <i>er</i> 与 <i>in</i> 不允许。</li></ul></li></ul>
+<p>请注意，辅音 C 很可能并非真正开启结尾音节，而是附在倒数第二音节之后。例如，狗头人名字 <i>Krudulugrilgus</i> 应念作 <i>Kru-du-lu-<b>gril</b>-gus</i>，而非 <i>Kru-du-lu-gri-<b>lgus</b></i>。
+</p>
+<h2><span class="mw-headline" id="Vocabulary">词汇</span></h2>
+<p>狗头人语中唯一实际具体的词是 “AUGIS”、“STORKIS” 和 “STRANGUS”——在冒险模式中遇到杀了著名生物的狗头人时，它们会说这 3 个词之一，在攻击你之前炫耀战绩。
+</p><p>除此之外，狗头人语没有固定词汇，完全由程序生成的专名构成。最短的词是 5 字母、2 音节，如 <i><a href="https://dwarffortresswiki.org/index.php/File:Sober.jpg" title="File:Sober.jpg">Sober</a></i>，最长的词是 18 字母、5 音节，如 <i>Stribikistreersnis</i>。
+</p><p>你可在 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 之外用在线程序 <a rel="nofollow" class="external text" href="http://web.archive.org/web/20230712185300/https://collinbrennan.github.io/GenGo/index.html">GenGo</a> 生成遵循上文<i>多数</i>规则的狗头人名称（“all secondary syllables use the same vowel as the <a href="../pages/First.html">first</a> syllable（全部次要音节用与第一音节相同的元音）”不被强制执行）。点击链接后，把下文内容逐项复制进相应框（覆盖任何已有默认值），再点生成。
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th>字符（<a href="../pages/Characters.html">Characters</a>）
+</th>
+<th>改写（Rewrites）
+</th></tr>
+<tr>
+<td>
+<p>C: b d st sh s t th ch l f g k p j,<br />
+L: r l,<br />
+V: a o u i,<br />
+D: b d l f g k,<br />
+W: a o u i ay ee,<br />
+F: m r ng b rb mb g lg l lb lm k nk ld d rsn,<br />
+R: is us er in
+</p>
+</td>
+<td>ll: l
+</td></tr>
+<tr>
+<td><b>Patterns（模式）</b>
+</td>
+<td>[C(L)V(DV(DV))(C(L)W)FR C(L)WFR]
+</td></tr>
+<tr>
+<td><b>Filters（过滤器）</b>
+</td>
+<td>
+</td></tr>
+<tr>
+<td><b>Syllable Min（最少音节）</b>
+</td>
+<td>1
+</td></tr>
+<tr>
+<td><b>Syllable Max（最多音节）</b>
+</td>
+<td>1
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Inspiration">灵感来源</span></h2>
+<p><a href="../pages/Toady.html">Toady</a> 在一次采访中说，狗头人语是摹仿他和 <a href="../pages/ThreeToe.html">Threetoe</a> 童年时为与猫说话而发展的语言创造的。(BlindIRL interview, 2020/06/11, <a rel="nofollow" class="external autonumber" href="https://www.youtube.com/watch?v=9xsv9JQ3X5w">[1]</a> )
+</p>
+<table class="collapsible autocollapse infobox"><tbody><tr><th colspan="2" style="text-align: center;">语言（<a href="../pages/Languages.html">Languages</a>）</th></tr>
+<tr><th>种族语言</th><td>Divine · <a href="../pages/Dwarven.html">Dwarven</a> · Elvish · <a href="Goblin.html">Goblin</a> · <a href="../pages/Human.html">Human</a> · Kobold</td></tr><tr><th>模组</th><td>language_words.txt · language_SYM.txt · <a href="../pages/Language_token.html">Language token</a></td></tr><tr><th>文本集</th><td>text_book_instruction.txt · <a href="../pages/Text_dwarf.txt.html">Text dwarf.txt</a> · text_curse.txt · text_general.txt</td></tr></tbody></table>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

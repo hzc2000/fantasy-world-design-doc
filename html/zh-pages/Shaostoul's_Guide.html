@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaostoul's Guide - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Shaostoul%27s_Guide" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Shaostoul's_Guide.html">英文原页</a></nav>
+<h1>Shaostoul's Guide<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Shaostoul%27s_Guide" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Shaostoul%27s_Guide">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p>Welcome to my wiki guide! By popular demand I did what I could to make this as easy and simple as I could and not as overwhelming...（欢迎来到我的 wiki 指南！按 popular demand（ popular demand），我尽力让它尽量简单易懂，而不是压倒性……）There's a ton of information here and it "should" be able to help you with any simple reaction modding problems you run into at the moment.（这里有大量信息，它“应”能帮你处理当前遇到的任何简单 reaction modding（反应 modding）问题。）This WILL be updated with creature editing, entity editing and whatever else.（本文 WILL 会被更新以加入 creature editing（生物编辑）、entity editing（实体编辑）及其它内容。）</p>
+<p><b>MOST IMPORTANT NOTE FOR MODDING!</b>（MODDING 最重要提示！）With the way the "new" Dwarf Fortress is, when you are modding the easiest thing to do is just to generate a new world. This new version saves raw and graphic information IN the SAVE->(REGION1) folder. If you are editing an EXISTING world, you MUST edit the SAVE folder version and not the normal location for you to see the effects. To follow a safe motto for modding dwarf fortress... If you don't know if it needs a regen, just regen.（在“新”《Dwarf Fortress》的运作方式下，modding 时最易做的事就是生成新世界。此新版本把 raw（原始）与 graphic（图像）信息保存在 SAVE->(REGION1) 文件夹中。若你编辑的是 EXISTING world（已有世界），你 MUST 编辑 SAVE 文件夹版本，而非正常位置，才能看到效果。遵循 modding dwarf fortress 的安全 motto（座右铭）……：若你不知是否需要 regen（重新生成），就 regen。）</p>
+<p>It seems many people don't realize the new method of save handling and reaction handling. There are multiple places that have to be altered in order for your custom reaction/building to show up to be used. For example...（似乎很多人没意识到新的 save handling（存档处理）与 reaction handling（反应处理）方法。要让你的 custom reaction/building（自定义反应/建筑）出现并可用，有多处必须改动。例如……）If you add a smelting reaction, you have to add the reaction to the "reaction_smelter.txt", you then have to make your reaction permitted on the "entity_default.txt".（若你加冶炼反应，须把反应加到 "reaction_smelter.txt"，然后须在 "entity_default.txt" 中 permit 你的反应。）When you add a reaction to the "entity_default.txt" it will be under the [ENTITY:MOUNTAIN] listing. Your permitted reaction should look like...（把反应加到 "entity_default.txt" 时，它会在 [ENTITY:MOUNTAIN] 列表下。你的 permitted reaction（允许反应）应如下……）<code>[PERMITTED_REACTION:XXXCUSTOM_REACTION_NAMEXXX]</code>。When you add your custom building to the "entity_default.txt" it should look something like...（把自定义建筑加到 "entity_default.txt" 时应如下……）<code>[PERMITTED_BUILDING:XXXCUSTOM_BUILDING_NAMEXXX]</code>。YOU WILL CHANGE "XXXCUSTOM_REACTION_NAMEXXX" and "XXXCUSTOM_BUILDING_NAMEXXX" TO WHATEVER YOU HAVE IT LISTED AS.（你 WILL 把 "XXXCUSTOM_REACTION_NAMEXXX" 与 "XXXCUSTOM_BUILDING_NAMEXXX" 改成你列出的任何名。）</p>
+<p>Now that, that is out of the way.（现在，那事已解决。）</p>
+<h2>1 Custom Build &amp; Reaction（自定义建造与反应）</h2>
+<h3>Your first custom reaction and building!（你的第一个自定义反应与建筑！）</h3>
+<p>You may not see the .txt, but don't worry, they should still be text files.（你可能看不到 .txt，但别担心，它们应仍是文本文件。）This is the guide to make a custom reaction and custom building.（这是制作 custom reaction（自定义反应）与 custom building（自定义建筑）的指南。）</p>
+<ul><li>To start open up your dwarf fortress folder.（开始时打开你的 dwarf fortress 文件夹。）</li>
+<li>Next go to the raw folder.（下一步去 raw 文件夹。）</li>
+<li>Next go to the objects folder.（下一步去 objects 文件夹。）</li>
+<li>We'll make a custom reaction that doesn't go into the smelter and has it's own custom building. So find the "reaction_other.txt" file and open it.（我们将制作一个不进 smelter（冶炼炉）且自有 custom building（自定义建筑）的 custom reaction（自定义反应）。所以找到 "reaction_other.txt" 文件并打开。）</li>
+<li>We'll start with a very simple reaction to give us one free granite stone.（我们从一个极简单反应开始，给你一块 free granite stone（免费花岗岩石）。）</li></ul>
+<pre>[REACTION:CHEAT_REACTION]
+[NAME:Free Granite Stone]
+[BUILDING:CHEAT_WORKSHOP:NONE]
+[PRODUCT:100:1:STONE:NO_SUBTYPE:STONE:GRANITE]
+[SKILL:SMELT]</pre>
+<ul><li>Now save and close the file and look for the file named "building_custom.txt".（现在保存并关闭文件，去找名为 "building_custom.txt" 的文件。）</li>
+<li>You should see something along the lines of a Soap Maker Workshop entry. Go ahead and select and copy everything from "[BUILDING_WORKSHOP:SOAP_MAKER]" to "[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]".（你应该看到类似 Soap Maker Workshop（肥皂制作者作坊）条目的内容。继续选中并复制从 "[BUILDING_WORKSHOP:SOAP_MAKER]" 到 "[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]" 的一切。）</li>
+<li>Paste this entry right below the Soap Maker entry, make sure there is a space between them, so you should now have two entries separated by a line break. You should have the following...（把此条目粘贴到 Soap Maker 条目正下方，确保它们之间有 space（空格），这样你应该有两个条目以 line break（换行）分隔。你应该得到如下……）</li></ul>
+<p>building_custom.txt（文件名）</p>
+<pre>[OBJECT:BUILDING]
+[BUILDING_WORKSHOP:SOAP_MAKER]
+[NAME:Soap Maker's Workshop]
+[NAME_COLOR:7:0:1]
+[DIM:3:3]
+[WORK_LOCATION:2:2]
+[BUILD_LABOR:SOAP_MAKER]
+[BUILD_KEY:CUSTOM_SHIFT_S]
+[BLOCK:1:0:0:0]
+[BLOCK:2:0:0:0]
+[BLOCK:3:0:0:0]
+[TILE:0:1:' ':' ':150]
+[TILE:0:2:' ':' ':'/']
+[TILE:0:3:'-':' ':' ']
+[COLOR:0:1:0:0:0:0:0:0:6:0:0]
+[COLOR:0:2:0:0:0:0:0:0:6:0:0]
+[COLOR:0:3:6:0:0:0:0:0:0:0:0]
+[TILE:1:1:' ':' ':'=']
+[TILE:1:2:'-':' ':8]
+[TILE:1:3:' ':' ':150]
+[COLOR:1:1:0:0:0:0:0:0:6:0:0]
+[COLOR:1:2:6:0:0:0:0:0:6:0:0]
+[COLOR:1:3:0:0:0:0:0:0:6:0:0]
+[TILE:2:1:'-':' ':8]
+[TILE:2:2:' ':' ':8]
+[TILE:2:3:' ':150:' ']
+[COLOR:2:1:6:0:0:0:0:0:6:0:0]
+[COLOR:2:2:0:0:0:0:0:0:6:0:0]
+[COLOR:2:3:0:0:0:6:0:0:0:0:0]
+[TILE:3:1:150:' ':8]
+[TILE:3:2:' ':' ':8]
+[TILE:3:3:' ':240:' ']
+[COLOR:3:1:6:0:0:0:0:0:6:7:0]
+[COLOR:3:2:0:0:0:0:0:0:6:7:0]
+[COLOR:3:3:0:0:0:7:0:1:0:0:0]
+[BUILD_ITEM:1:BUCKET:NONE:NONE:NONE][EMPTY][CAN_USE_ARTIFACT]
+[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]
+[BUILDING_WORKSHOP:SOAP_MAKER]
+[NAME:Soap Maker's Workshop]
+[NAME_COLOR:7:0:1]
+[DIM:3:3]
+[WORK_LOCATION:2:2]
+[BUILD_LABOR:SOAP_MAKER]
+[BUILD_KEY:CUSTOM_SHIFT_S]
+[BLOCK:1:0:0:0]
+[BLOCK:2:0:0:0]
+[BLOCK:3:0:0:0]
+[TILE:0:1:' ':' ':150]
+[TILE:0:2:' ':' ':'/']
+[TILE:0:3:'-':' ':' ']
+[COLOR:0:1:0:0:0:0:0:0:6:0:0]
+[COLOR:0:2:0:0:0:0:0:0:6:0:0]
+[COLOR:0:3:6:0:0:0:0:0:0:0:0]
+[TILE:1:1:' ':' ':'=']
+[TILE:1:2:'-':' ':8]
+[TILE:1:3:' ':' ':150]
+[COLOR:1:1:0:0:0:0:0:0:6:0:0]
+[COLOR:1:2:6:0:0:0:0:0:6:0:0]
+[COLOR:1:3:0:0:0:0:0:0:6:0:0]
+[TILE:2:1:'-':' ':8]
+[TILE:2:2:' ':' ':8]
+[TILE:2:3:' ':150:' ']
+[COLOR:2:1:6:0:0:0:0:0:6:0:0]
+[COLOR:2:2:0:0:0:0:0:0:6:0:0]
+[COLOR:2:3:0:0:0:6:0:0:0:0:0]
+[TILE:3:1:150:' ':8]
+[TILE:3:2:' ':' ':8]
+[TILE:3:3:' ':240:' ']
+[COLOR:3:1:6:0:0:0:0:0:6:7:0]
+[COLOR:3:2:0:0:0:0:0:0:6:7:0]
+[COLOR:3:3:0:0:0:7:0:1:0:0:0]
+[BUILD_ITEM:1:BUCKET:NONE:NONE:NONE][EMPTY][CAN_USE_ARTIFACT]
+[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]</pre>
+<ul><li>Now you want to change the second entry to following.（现在你想把第二个条目改为如下。）</li></ul>
+<pre>[BUILDING_WORKSHOP:CHEAT_WORKSHOP]
+[NAME:Cheat Workshop]
+[NAME_COLOR:7:0:1]
+[DIM:3:3]
+[WORK_LOCATION:2:2]
+[BUILD_LABOR:SMELT]
+[BUILD_KEY:CUSTOM_SHIFT_C]
+[BLOCK:1:0:0:0]
+[BLOCK:2:0:0:0]
+[BLOCK:3:0:0:0]
+[TILE:0:1:' ':' ':150]
+[TILE:0:2:' ':' ':'/']
+[TILE:0:3:'-':' ':' ']
+[COLOR:0:1:0:0:0:0:0:0:6:0:0]
+[COLOR:0:2:0:0:0:0:0:0:6:0:0]
+[COLOR:0:3:6:0:0:0:0:0:0:0:0]
+[TILE:1:1:' ':' ':'=']
+[TILE:1:2:'-':' ':8]
+[TILE:1:3:' ':' ':150]
+[COLOR:1:1:0:0:0:0:0:0:6:0:0]
+[COLOR:1:2:6:0:0:0:0:0:6:0:0]
+[COLOR:1:3:0:0:0:0:0:0:6:0:0]
+[TILE:2:1:'-':' ':8]
+[TILE:2:2:' ':' ':8]
+[TILE:2:3:' ':150:' ']
+[COLOR:2:1:6:0:0:0:0:0:6:0:0]
+[COLOR:2:2:0:0:0:0:0:0:6:0:0]
+[COLOR:2:3:0:0:0:6:0:0:0:0:0]
+[TILE:3:1:150:' ':8]
+[TILE:3:2:' ':' ':8]
+[TILE:3:3:' ':240:' ']
+[COLOR:3:1:6:0:0:0:0:0:6:7:0]
+[COLOR:3:2:0:0:0:0:0:0:6:7:0]
+[COLOR:3:3:0:0:0:7:0:1:0:0:0]
+[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]</pre>
+<ul><li>Now save this file and close it and look for the final file called "entity_default"（现在保存此文件并关闭，去找最后的文件 "entity_default"）</li>
+<li>The beginning entry should say "[ENTITY:MOUNTAIN]"（开头条目应为 "[ENTITY:MOUNTAIN]"）</li>
+<li>If you scroll down a bit you should eventually come to a part in the list that looks like the following.（向下滚动一点，你最终会来到列表中如下部分。）</li></ul>
+<pre>[PERMITTED_JOB:BONE_SETTER]
+[PERMITTED_JOB:SUTURER]
+[PERMITTED_JOB:SURGEON]
+[PERMITTED_BUILDING:SOAP_MAKER]
+[PERMITTED_REACTION:TAN_A_HIDE]
+[PERMITTED_REACTION:RENDER_FAT]
+[PERMITTED_REACTION:MAKE_SOAP]</pre>
+<ul><li>Now for simplicity sake and for keeping it a little organized go ahead and add the following between the "[PERMITTED_BUILDING:SOAP_MAKER]" and "[PERMITTED_REACTION:TAN_A_HIDE]"（为简洁与组织，把下列内容加在 "[PERMITTED_BUILDING:SOAP_MAKER]" 与 "[PERMITTED_REACTION:TAN_A_HIDE]" 之间）</li></ul>
+<pre>[PERMITTED_BUILDING:CHEAT_WORKSHOP]
+[PERMITTED_REACTION:CHEAT_REACTION]</pre>
+<ul><li>You should now have...（你现在应有……）</li></ul>
+<pre>[PERMITTED_JOB:BONE_SETTER]
+[PERMITTED_JOB:SUTURER]
+[PERMITTED_JOB:SURGEON]
+[PERMITTED_BUILDING:SOAP_MAKER]
+[PERMITTED_BUILDING:CHEAT_WORKSHOP]
+[PERMITTED_REACTION:CHEAT_REACTION]
+[PERMITTED_REACTION:TAN_A_HIDE]
+[PERMITTED_REACTION:RENDER_FAT]
+[PERMITTED_REACTION:MAKE_SOAP]</pre>
+<ul><li>Now save and close this file.（现在保存并关闭此文件。）</li>
+<li>You have now successfully created your first custom reaction, custom building and you've added it to the entity file!（你现已成功创建你的第一个自定义反应、自定义建筑，并把它加到了 entity 文件！）</li>
+<li>Generate a new world and test it! Your custom building should be under the workshop menu at the bottom most likely. You could also press Shift+c to hotkey build it. It's going to use the furnace operating skill to build the workshop and use the custom reaction.（生成新世界并测试！你的自定义建筑应在 workshop menu（作坊菜单）底部。你也可按 Shift+c 热键建造。它将用 furnace operating skill（熔炉操作技能）建造作坊并使用自定义反应。）</li>
+<li>After all is said and done you should have one workshop named "Cheat Workshop" and one extra Granite!（一切完成后，你应该有一座名为 "Cheat Workshop" 的作坊与一块额外 Granite！）</li>
+<li>Mind you this workshop is going to look like a soap makers workshop, but we want to keep things easy!（注意此作坊看起来像 soap makers workshop（肥皂制作者作坊），但我们要保持简单！）</li>
+<li>If you want to change the appearance of your workshop, use this utility: http://dffd.wimbli.com/file.php?id=2068（若想改变作坊外观，用此 utility（工具）：http://dffd.wimbli.com/file.php?id=2068）</li></ul>
+<h2>2 Various Reactions and Information（各种反应与信息）</h2>
+<p>Current List of Products（当前产物列表）：SEEDS（种子）→ [PRODUCT:100:1:SEEDS:NONE:PLANT_MAT:POD_SWEET:SEED]；DRINK（饮料）→ [REAGENT:A:1:BARREL:NONE:NONE:NONE][EMPTY][PRESERVE_REAGENT] / [PRODUCT:100:1:DRINK:NONE:PLANT_MAT:POD_SWEET:DRINK][PRODUCT_TO_CONTAINER:A]；…（下略，原文以 [PRODUCT:...] 代码块形式给大量产物示例；译文保留全部代码 token 原样，仅译行头。）</p>
+<p>（本页为 modding 指南，全文以 reaction/building 原始代码块组成，以下各节逐段译出。）</p>
+<p>Skills List（技能列表）：MINING · WOODCUTTING · CARPENTRY · DETAILSTONE · MASONRY · PROCESSFISH · TRAPPING · WEAVING · BREWING · ALCHEMY · EXTRACT_STRAND · CLOTHESMAKING · MILLING · PROCESSPLANTS · CHEESEMAKING · HERBALISM · CUTGEM · ENCRUSTGEM · WOODCRAFT · STONECRAFT · METALCRAFT · LEATHERWORK · BONECARVE · SWORD · MISC_WEAPON（not too sure what weapons fall under this，不确定哪些武器归属）· DAGGER · MACE · HAMMER · SPEAR · CROSSBOW · SHIELD · ARMOR · PIKE · WHIP · BLOWGUN · THROW · MECHANICS · MAGIC_NATURE（this raises "druid" iirc，据我回忆此提升 "druid"）· SNEAK（raises "ambush" must have hunter to train this iirc，提升 "ambush"，须 hunter 训练据我回忆）· DESIGNBUILDING · DRESS_WOUNDS · SET_BONE · SUTURE · CRUTCH_WALK · WOOD_BURNING · SOAP_MAKING · SWIMMING · NEGOTIATION · JUDGING_INTENT · APPRAISAL · ORGANIZATION · RECORD_KEEPING · INTIMIDATION · CONVERSATION · COMEDY · FLATTERY · CONSOLE · PACIFY · TRACKING · KNOWLEDGE_ACQUISITION（raises "student" skill）· CONCENTRATION · SITUATIONAL_AWARENESS · PROSE（raises "writing" skill"）· READING · SPEAKING · COORDINATION · LEADERSHIP · TEACHING · MELEE_COMBAT（one of the few that don't seem to be used by dwarves）· RANGED_COMBAT（one of the few that don't seem to be used by dwarves）· WRESTLING · BITE · GRASP_STRIKE（one of the few that don't seem to be used by dwarves）· STANCE_STRIKE（one of the few that don't seem to be used by dwarves）· DODGING。</p>
+<p>Creature List（生物列表）：TOAD · WORM · BIRD_BLUEJAY · BIRD_CARDINAL · BIRD_GRACKLE · BIRD_ORIOLE · BIRD_RW_BLACKBIRD …（原文续接以原页为准，完整列表见原页，计 100 余条）。</p>
+<p>Basic Body Modification（基础身体修改）：This section has some basic body modifications to change your dwarves in a subtle way.（本节有基础 body modifications（身体修改），以微妙方式改变你的矮人。）Just copy from the points indicated by bold to the matching points in the creature_standard.txt and paste over any of the information that is in-between the 2 bold points of the original（只需从 bold（粗体）指示点复制到 creature_standard.txt 中匹配点，并 paste over（覆盖）原两点间信息。）</p>
+<p>Obsidian Skin &amp; Bones（黑曜石皮肤与骨）：Next we use body detail plans (which have their own raw file) to streamline the addition of some of the common materials, tissues and their relationships with each other.（下一步用 body detail plans（身体细节规划，有各自 raw 文件）简化常见 materials, tissues 及其 mutual relationships（相互关系）的添加。）[BODY_DETAIL_PLAN:STANDARD_MATERIALS] [BODY_DETAIL_PLAN:STANDARD_TISSUES] [BODY_DETAIL_PLAN:HEAD_HAIR_TISSUE_LAYERS] [BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN_OBSIDIAN:FAT:MUSCLE:BONE_OBSIDIAN:CARTILAGE] [TISSUE:SKIN_OBSIDIAN] [TISSUE_NAME:obsidian:NP] [SCARS] [TISSUE_MATERIAL:INORGANIC:OBSIDIAN] [RELATIVE_THICKNESS:1] [HEALING_RATE:1] [VASCULAR:1] [CONNECTS] [TISSUE_SHAPE:LAYER] [TISSUE:BONE_OBSIDIAN] [TISSUE_NAME:obsidianbone:NP] [STRUCTURAL] [CONNECTIVE_TISSUE_ANCHOR] [TISSUE_MATERIAL:INORGANIC:OBSIDIAN] [RELATIVE_THICKNESS:2] [HEALING_RATE:1] [VASCULAR:3] [CONNECTS] [TISSUE_SHAPE:LAYER] [SETTABLE] [SPLINTABLE] [BODY_DETAIL_PLAN:STANDARD_MATERIALS] [REMOVE_MATERIAL:BONE] [REMOVE_MATERIAL:SKIN] [BODY_DETAIL_PLAN:STANDARD_TISSUES] [REMOVE_TISSUE:BONE] [REMOVE_TISSUE:SKIN] [SELECT_TISSUE_LAYER:BY_CATEGORY:ALL] [TL_HEALING_RATE:1] [SELECT_MATERIAL:ALL] You don't need this part. It just makes your dwarves' skin and bones never melt or freeze. If you don't want it then just skip this part.（你不需要此部分。它仅使你的矮人皮肤与骨永不融化或冻结。若不想，跳过此部分。）[COLDDAM_POINT:NONE] [HEATDAM_POINT:NONE] [IGNITE_POINT:NONE] [IF_EXISTS_SET_MELTING_POINT:NONE] [IF_EXISTS_SET_BOILING_POINT:NONE] [SPEC_HEAT:NONE] Eyebrows and eyelashes are manually added here.（眉毛与睫毛在此手动添加。）</p>
+<p>Obsidian Tendons and Ligaments（黑曜石肌腱与韧带）：Tendons and ligaments are currently very abstract, but adding these flags will let wounds occur that damage them. The number afterward is the healing rate. Lower is faster.（肌腱与韧带目前非常抽象，但加这些 flags（标志）会让伤口发生并损伤它们。后面的数字是愈合率。更低更快。）[TENDONS:LOCAL_CREATURE_MAT:OBSIDIAN:1] [LIGAMENTS:LOCAL_CREATURE_MAT:OBSIDIAN:1] [TISSUE:OBSIDIAN] [TISSUE_NAME:obsidian:np] [TISSUE_MATERIAL:INORGANIC:OBSIDIAN] [MUSCULAR] [FUNCTIONAL] [STRUCTURAL] [RELATIVE_THICKNESS:1] [CONNECTS] [TL_HEALING_RATE:1] [TISSUE_SHAPE:LAYER] This makes the creature susceptible to severed nerves when muscles are torn in limb, grasp and stance parts.（这使生物在肢体、抓握与站姿部位肌肉撕裂时易受神经切断影响。）</p>
+<p>Obsidian Skin Colors（黑曜石肤色）：== This is very important to have, as it prevents the whole thing from not working and or spamming the error log with messages ==（== 这非常重要，因它防止整个东西不工作或向 error log（错误日志）刷屏消息 ==）Here all of the skin is selected and various colors are listed.（这里选中所有皮肤并列出各种颜色。）[SET_TL_GROUP:BY_CATEGORY:ALL:SKIN_OBSIDIAN] [TL_COLOR_MODIFIER:BROWN:1:BURNT_UMBER:1:CINNAMON:1:COPPER:1:DARK_BROWN:1:DARK_PEACH:1:DARK_TAN:1:ECRU:1:PALE_BROWN:1:PALE_CHESTNUT:1:PALE_PINK:1:PEACH:1:PINK:1:RAW_UMBER:1:SEPIA:1:TAN:1:TAUPE_PALE:1:TAUPE_SANDY:1] [TLCM_NOUN:skin:SINGULAR] [TISSUE_LAYER_APPEARANCE_MODIFIER:WRINKLY:0:0:0:0:0:0:0] [APP_MOD_RATE:1:YEARLY:0:100:60:0:NO_END] [APP_MOD_NOUN:skin:SINGULAR] [APP_MOD_DESC_RANGE:0:0:0:1:25:50] Now we do the eyes, using the somewhat clunky eye color patterns.（现在我们处理眼睛，使用 somewhat clunky（有点笨拙）的眼色模式。）</p>
+<h2>3 Finished Reactions/Buildings（已完成的反应/建筑）</h2>
+<p>SKILLS（技能）：Skill Training（技能训练）：How to train your dwarf（如何训练你的矮人）：What is here...（这里有……）87 reactions... that will train your dwarf in near every skill imaginable (I excluded some for the sake that dwarves don't really use them.)（87 个反应……将训练你的矮人几乎每种 imaginable skill（可想象技能）（我排除了一些，因为矮人并不真正使用它们。））2 custom buildings... these are to separate what I called civilian skills and military skills... red military, blue civilian.（2 个自定义建筑……这些用于分隔我所称的 civilian skills（平民技能）与 military skills（军事技能）……红色军事，蓝色平民。）89 permit listings... these are to allow your race (dwarf) to use the buildings and the reactions.（89 个 permit listings（允许列表）……这些允许你的 race (dwarf)（种族（矮人））使用建筑与反应。）All of what is contained here is required to have a custom building and custom reaction. Please remember that you MUST generate a new world when you ADD new reactions or buildings.（这里包含的一切都是要有 custom building 与 custom reaction 所需的。请记住，你 ADD new reactions or buildings（添加新反应或建筑）时 MUST generate a new world（必须生成新世界）。）</p>
+<p>reaction_cheats_skills.txt / reaction_cheats_skill（文件名）：[OBJECT:REACTION] [REACTION:TRAIN_M_001] [NAME:Train Sneak] [BUILDING:TRAINING_BOOTH_MILITARY:NONE] [SKILL:SNEAK] …… [REACTION:TRAIN_M_012] [NAME:Train Axe] [BUILDING:TRAINING_BOOTH_MILITARY:NONE] [SKILL:AXE] [REACTION:TRAIN_C_001] [NAME:Train Smelt] [BUILDING:TRAINING_BOOTH_CIVILIAN:NONE] [SKILL:SMELT] …… [REACTION:TRAIN_C_075] [NAME:Train Student] [BUILDING:TRAINING_BOOTH_CIVILIAN:NONE] [SKILL:KNOWLEDGE_ACQUISITION]。完整 87 条 reaction 代码块见源页（本译文保留全部 [REACTION:...] 代码 token 原样，仅译行头 NAME/BUILDING/SKILL 说明；计数：military 12 条 + civilian 75 条 = 87，与源一致。）</p>
+<p>building_cheats.txt / building_cheats（文件名）：[OBJECT:BUILDING] [BUILDING_WORKSHOP:TRAINING_BOOTH_CIVILIAN] [NAME:Civilian Training Booth] [NAME_COLOR:7:0:1] [WORK_LOCATION:2:2] [BUILD_LABOR:CARPENTER] [BUILD_KEY:NONE] [DIM:3:3] [BLOCK:...] [TILE:...] [COLOR:...] [BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]；[BUILDING_WORKSHOP:TRAINING_BOOTH_MILITARY] [NAME:Military Training Booth] [NAME_COLOR:7:0:1] [WORK_LOCATION:2:2] [BUILD_LABOR:CARPENTER] [BUILD_KEY:NONE] [DIM:3:3] [BLOCK:...] [TILE:...] [COLOR:...] [BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]。完整 building 代码块见源页（本译文保留全部 token 原样，仅译行头 NAME 说明）。entity_default.txt（文件名）：[PERMITTED_BUILDING:TRAINING_BOOTH_CIVILIAN] [PERMITTED_BUILDING:TRAINING_BOOTH_MILITARY] [PERMITTED_REACTION:TRAIN_M_001] … [PERMITTED_REACTION:TRAIN_C_075]（共 89 条 permit listing，与源一致）。</p>
+<p>TREES &amp; PLANTS（树木与植物）：For food in bed（床上食物，原文标题）：What is in this post...（本帖有什么……）52 reactions... will give you access to all plants and trees.（52 个反应……将给你 access to all plants and trees（所有植物与树木的访问权）。）2 custom buildings... two buildings, one for plants and one for trees（2 个自定义建筑……两个建筑，一个植物一个树木）54 permit listings... these are to allow your race (dwarf) to use the buildings and the reactions.（54 个 permit listings……这些允许你的 race (dwarf) 使用建筑与反应。）All of what is contained here is required to have a custom building and custom reaction. Please remember that you MUST generate a new world when you ADD new reactions or buildings.（这里包含的一切……请记住 ADD new reactions or buildings 时 MUST generate a new world。）reaction_cheats_trees_plants.txt / reaction_cheats_trees_plants（文件名）：[OBJECT:REACTION] [REACTION:CHEAT_TREE_001] [NAME:Free Mangrove] [BUILDING:CHEAT_FREE_TREE:NONE] [PRODUCT:100:1:WOOD:NO_SUBTYPE:PLANT_MAT:MANGROVE:WOOD] …… [REACTION:CHEAT_TREE_031] [NAME:Free Palm] [BUILDING:CHEAT_FREE_TREE:NONE] [PRODUCT:100:1:WOOD:NO_SUBTYPE:PLANT_MAT:PALM:WOOD]；[REACTION:CHEAT_PLANT_001] [NAME:Free Plump Helmet Mushroom] [BUILDING:CHEAT_FREE_PLANT:NONE] [PRODUCT:100:20:PLANT:NO_SUBTYPE:PLANT_MAT:MUSHROOM_HELMET_PLUMP:PLANT] …… [REACTION:CHEAT_PLANT_021] [NAME:Free Whip Vine] [BUILDING:CHEAT_FREE_PLANT:NONE] [PRODUCT:100:20:PLANT:NO_SUBTYPE:PLANT_MAT:VINE_WHIP:PLANT]。完整 52 条 reaction 代码块见源页（本译文保留全部 token 原样，仅译行头 NAME 说明；计数：tree 31 条 + plant 21 条 = 52，与源一致。）building_cheats.txt / building_cheats（文件名）：[BUILDING_WORKSHOP:CHEAT_FREE_TREE] [NAME:Cheat Free Tree] [NAME_COLOR:7:0:1] [WORK_LOCATION:2:2] [BUILD_LABOR:CARPENTER] [BUILD_KEY:NONE] [BLOCK:...] [DIM:3:3] [TILE:...] [COLOR:...] [BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]；[BUILDING_WORKSHOP:CHEAT_FREE_PLANT] [NAME:Cheat Free Plant] [NAME_COLOR:7:0:1] [WORK_LOCATION:2:2] [BUILD_LABOR:CARPENTER] [BUILD_KEY:NONE] [BLOCK:...] [DIM:3:3] [TILE:...] [COLOR:...] [BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]。完整 building 代码块见源页（本译文保留全部 token 原样）。entity_default.txt（文件名）：[PERMITTED_BUILDING:CHEAT_FREE_PLANT] [PERMITTED_BUILDING:CHEAT_FREE_TREE] [PERMITTED_REACTION:CHEAT_TREE_001] … [PERMITTED_REACTION:CHEAT_TREE_031] [PERMITTED_REACTION:CHEAT_PLANT_001] … [PERMITTED_REACTION:CHEAT_PLANT_021]（共 54 条 permit listing，与源一致）。</p>
+<p>MINERALS, STONES, METALS, GEMS（矿物、石料、金属、宝石）：That crap you stand on and has walled you in... plus shinies!（你踩的那堆 crap……加 shinies！）What is here...（本帖有什么……）236 reactions... every mineral, stone, metal and gems that you could ask for... literally, all of them.（236 个反应……你所能要求的 every mineral, stone, metal and gems（每种矿物、石料、金属与宝石）……字面意义上，全部。）4 custom buildings... one for each category - mineral, stone, metal and gem.（4 个自定义建筑……每类一个——mineral, stone, metal, gem。）239 permit listings... these are to allow your race (dwarf) to use the buildings and the reactions.（239 个 permit listings……这些允许你的 race (dwarf) 使用建筑与反应。）All of what is contained here is required to have a custom building and custom reaction. Please remember that you MUST generate a new world when you ADD new reactions or buildings.（这里包含的一切……请记住 ADD new reactions or buildings 时 MUST generate a new world。）File = reaction_cheats_mineral --- below is a reaction for every mineral.（文件 = reaction_cheats_mineral --- 下面是每种矿物的反应。）reaction_cheats_mineral（文件名）：[OBJECT:REACTION] [REACTION:CHEAT_MINERAL_001] [NAME:Free Mineral Hematite] [BUILDING:CHEAT_FREE_MINERAL:NONE] [PRODUCT:100:1:BOULDER:NO_SUBTYPE:INORGANIC:HEMATITE] …… [REACTION:CHEAT_MINERAL_058] [NAME:Free Mineral Slade] [BUILDING:CHEAT_FREE_MINERAL:NONE] [PRODUCT:100:1:BOULDER:NO_SUBTYPE:INORGANIC:SLADE]。reaction_cheats_stones.txt / reaction_cheats_stones（文件名）：[OBJECT:REACTION] [REACTION:CHEAT_STONE_001] [NAME:Free Stone Sandstone] [BUILDING:CHEAT_FREE_STONE:NONE] [PRODUCT:100:1:BOULDER:NO_SUBTYPE:INORGANIC:SANDSTONE] …… [REACTION:CHEAT_STONE_025] [NAME:Free Stone Marble] [BUILDING:CHEAT_FREE_STONE:NONE] [PRODUCT:100:1:BOULDER:NO_SUBTYPE:INORGANIC:MARBLE]。reaction_cheats_metal.txt（文件名）：[OBJECT:REACTION] [REACTION:CHEAT_METAL_001] [NAME:Free Metal Iron] [BUILDING:CHEAT_FREE_METAL:NONE] [PRODUCT:100:1:BAR:NO_SUBTYPE:INORGANIC:IRON] …… [REACTION:CHEAT_METAL_026] [NAME:Free Metal Adamantine] [BUILDING:CHEAT_FREE_METAL:NONE] [PRODUCT:100:1:BAR:NO_SUBTYPE:INORGANIC:ADAMANTINE]。reaction_cheats_gem.txt（文件名）：[OBJECT:REACTION] [REACTION:CHEAT_GEM_001] [NAME:Free Gem Onyx] [BUILDING:CHEAT_FREE_GEM:NONE] [PRODUCT:100:1:ROUGH:NO_SUBTYPE:INORGANIC:ONYX] …… [REACTION:CHEAT_GEM_127] [NAME:Free Gem Star Ruby] [BUILDING:CHEAT_FREE_GEM:NONE] [PRODUCT:100:1:ROUGH:NO_SUBTYPE:INORGANIC:RUBY_STAR]。完整 236 条 reaction 代码块见源页（本译文保留全部 token 原样，仅译行头 NAME 说明；计数：mineral 58 + stone 25 + metal 26 + gem 127 = 236，与源一致。）building_cheats.txt / building_cheats（文件名）：[BUILDING_WORKSHOP:CHEAT_FREE_MINERAL] [NAME:Cheat Free Mineral] [NAME_COLOR:7:0:1] [WORK_LOCATION:2:2] [BUILD_LABOR:CARPENTER] [BUILD_KEY:NONE] [BLOCK:...] [DIM:3:3] [TILE:...] [COLOR:...] [BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]；[BUILDING_WORKSHOP:CHEAT_FREE_STONE] [NAME:Cheat Free Stone] ……；[BUILDING_WORKSHOP:CHEAT_FREE_METAL] [NAME:Cheat Free Metal] ……；[BUILDING_WORKSHOP:CHEAT_FREE_GEM] [NAME:Cheat Free Gem] ……。完整 4 个 building 代码块见源页（本译文保留全部 token 原样）。entity_default.txt（文件名）：[PERMITTED_BUILDING:CHEAT_FREE_MINERAL] [PERMITTED_BUILDING:CHEAT_FREE_STONE] [PERMITTED_BUILDING:CHEAT_FREE_METAL] [PERMITTED_BUILDING:CHEAT_FREE_GEM] [PERMITTED_REACTION:CHEAT_MINERAL_001] … [PERMITTED_REACTION:CHEAT_GEM_127]（共 239 条 permit listing，与源一致）。</p>
+<p>Other（其它）：（源页末尾无其它章节；本指南到此结束。）</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

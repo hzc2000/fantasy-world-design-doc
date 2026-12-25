@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modding - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Modding" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Modding.html">英文原页</a></nav>
+<h1>Modding<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 324449（2026-11-01T22:50:13Z）· <a href="https://dwarffortresswiki.org/index.php/Modding" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="padding:0.2em; border:1px solid #db8; border-radius: 2px; background:#FFE0CC; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Modding" title="DF2014:Modding"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<dl><dd><i>有关 <a href="Dwarf_Fortress.html">Dwarf Fortress</a> 模组列表，见 <a href="List_of_mods.html" title="List of mods">模组列表</a>（<a href="../pages/List_of_mods.html">List of mods</a>）。</i></dd></dl>
+<p><span style="margin-top:5px"></span></p>
+<table class="vertical-navbox nowraplinks" cellspacing="5" cellpadding="0" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><th class="" style="padding:0.2em 0.4em 0.2em;font-size:145%;line-height:1.2em;"><a class="mw-selflink selflink">Modding</a><hr /></th></tr><tr>
+<th class="" style="padding:0.1em;"><big><a href="Token.html" title="Token">Tokens</a></big></th>
+</tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Audio.html" title="Audio">Audio</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Biome_token.html" title="Biome token">Biome</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Graphics_token.html" title="Graphics token">Graphics</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Graphics.html#Tile_Page" title="Graphics">Tile page</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Interaction_token.html" title="Interaction token">Interaction</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Mod_info_token.html" title="Mod info token">Mod info</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Plant_token.html" title="Plant token">Plant</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Speech_file.html" title="Speech file">Speech</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Sphere.html#Sphere_tokens" title="Sphere">Sphere</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Syndrome.html#The_anatomy_of_a_syndrome" title="Syndrome">Syndrome</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="World_token.html" title="World token">World</a></td></tr><tr>
+<th class="" style="padding:0.1em;">身体 <a href="Token.html">token</a></th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Body_token.html" title="Body token">Body</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Bodygloss.html" title="Bodygloss">Bodygloss</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue</a></td></tr><tr>
+<th class="" style="padding:0.1em;">生物 token</th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Creature_Token.html" title="Creature token">Creature</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Creature_mannerism_token.html" title="Creature mannerism token">Creature mannerism</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Personality_facet.html" title="Personality facet">Personality facet</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Creature_variation_token.html" title="Creature variation token">Creature variation</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Procedural_graphics_layer.html" title="Procedural graphics layer">Procedural graphics layer</a></td></tr><tr>
+<th class="" style="padding:0.1em;">描述 token</th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Descriptor_color_token.html" title="Descriptor color token">Descriptor color</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Color.html" title="Color">Color</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Descriptor_pattern_token.html" title="Descriptor pattern token">Descriptor pattern</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Descriptor_shape_token.html" title="Descriptor shape token">Descriptor shape</a></td></tr><tr>
+<th class="" style="padding:0.1em;">实体 token</th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Entity_token.html" title="Entity token">Entity</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Ethic.html" title="Ethic">Ethic</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Language_token.html" title="Language token">Language</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Personality_value.html" title="Personality value">Value</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Position_token.html" title="Position token">Position</a> (<a href="Variable_positions.html" title="Variable positions">Variable positions</a>)</td></tr><tr>
+<th class="" style="padding:0.1em;">工种 token</th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Building_token.html" title="Building token">Building</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Labor_token.html" title="Labor token">Labor</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Reaction.html" title="Reaction">Reaction</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Skill_token.html" title="Skill token">Skill</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Unit_type_token.html" title="Unit type token">Unit type</a></td></tr><tr>
+<th class="" style="padding:0.1em;">物品 token</th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Item_token.html" title="Item token">Item type</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Item_definition_token.html" title="Item definition token">Item definition</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Ammo_token.html" title="Ammo token">Ammo</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Armor_token.html" title="Armor token">Armor</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Instrument_token.html" title="Instrument token">Instrument</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Tool_token.html" title="Tool token">Tool</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Trap_component_token.html" title="Trap component token">Trap component</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Weapon_token.html" title="Weapon token">Weapon</a></td></tr><tr>
+<th class="" style="padding:0.1em;">材料 token</th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Material_token.html" title="Material token">Material type</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Material_definition_token.html" title="Material definition token">Material definition</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">Inorganic material definition</a></td></tr><tr>
+<th class="" style="padding:0.1em;"><hr /><big><a href="../pages/Lua.html">Lua</a></big></th></tr><tr><td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<a href="Lua_scripting.html" title="Lua scripting">Scripting</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Lua_script_examples.html" title="Lua script examples">Examples</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Lua_functions.html" title="Lua functions">Functions</a></td></tr><tr><td style="text-align:right;font-size:115%;"><div class="noprint plainlinks hlist navbar mini" style="text-transform:uppercase; font-size:80%;"><div><span class="nv-view"><a href="https://dwarffortresswiki.org/index.php/Template:V50_modding" title="Template:V50 modding"><span title="View this template" style="">v</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-talk"><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_modding" class="new" title="Template talk:V50 modding (page does not exist)"><span title="Discuss this template" style="">t</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-edit"><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_modding"><span title="Edit this template" style="">e</span></a></span></div></div></td></tr>
+</tbody></table>
+<p><br />
+
+<b>模组开发</b>（Modding），即制作<a href="Mod.html" title="Mod">模组</a>（<a href="../pages/Mods.html">mods</a>），指修改原版游戏（vanilla）的行为。<i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 非常适合模组开发。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Resource_Overview"><span class="tocnumber">1</span> <span class="toctext">资源总览</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Documentation"><span class="tocnumber">1.1</span> <span class="toctext">文档</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Best_practice"><span class="tocnumber">1.2</span> <span class="toctext">最佳实践</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-4"><a href="#Guide"><span class="tocnumber">2</span> <span class="toctext">指南</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Token_reference"><span class="tocnumber">2.1</span> <span class="toctext">Token 参考</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Basics_of_DF_modding"><span class="tocnumber">2.2</span> <span class="toctext">DF 模组开发基础</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Modifying_the_vanilla_objects"><span class="tocnumber">2.3</span> <span class="toctext">修改 vanilla 对象</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Modding_civilizations_.28entities.29"><span class="tocnumber">2.4</span> <span class="toctext">模组开发文明（实体）</span></a>
+<ul><li class="toclevel-3 tocsection-9"><a href="#Trade"><span class="tocnumber">2.4.1</span> <span class="toctext">贸易</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-10"><a href="#Modding_creatures"><span class="tocnumber">2.5</span> <span class="toctext">模组开发生物</span></a>
+<ul>
+<li class="toclevel-3 tocsection-11"><a href="#Creature_materials_and_tissues"><span class="tocnumber">2.5.1</span> <span class="toctext">生物材料与组织</span></a></li>
+<li class="toclevel-3 tocsection-12"><a href="#Creature_castes"><span class="tocnumber">2.5.2</span> <span class="toctext">生物种姓</span></a></li>
+</ul></li>
+<li class="toclevel-2 tocsection-13"><a href="#Modding_items"><span class="tocnumber">2.6</span> <span class="toctext">模组开发物品</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Modding_language_files"><span class="tocnumber">2.7</span> <span class="toctext">模组开发语言文件</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Modding_body_parts"><span class="tocnumber">2.8</span> <span class="toctext">模组开发身体部位</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Modding_plants"><span class="tocnumber">2.9</span> <span class="toctext">模组开发植物</span></a>
+<ul><li class="toclevel-3 tocsection-17"><a href="#Trees"><span class="tocnumber">2.9.1</span> <span class="toctext">树木</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-18"><a href="#Workshops"><span class="tocnumber">2.10</span> <span class="toctext">工坊</span></a></li>
+<li class="toclevel-2 tocsection-19"><a href="#Reactions"><span class="tocnumber">2.11</span> <span class="toctext">反应</span></a></li>
+<li class="toclevel-2 tocsection-20"><a href="#Materials"><span class="tocnumber">2.12</span> <span class="toctext">材料</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-21"><a href="#Selecting_and_Cutting"><span class="tocnumber">3</span> <span class="toctext">选取与剪切</span></a></li>
+<li class="toclevel-1 tocsection-22"><a href="#Examples"><span class="tocnumber">4</span> <span class="toctext">示例</span></a></li>
+<li class="toclevel-1 tocsection-23"><a href="#See_also"><span class="tocnumber">5</span> <span class="toctext">另见</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Resource_Overview">资源总览</span></h2>
+<div class="floatright"><span class="img-ph">🖼 Modding_icon.png</span></div><p>本节是 Wiki 上所有模组开发相关页面的入口。
+</p><dl><dt>使用模组</dt><dd></dd></dl>
+<ul><li><a href="Mod.html#Downloading_mods" title="Mod">下载模组</a></li>
+<li><a href="Mod.html#Enabling_2Finstalling_mods" title="Mod">在游戏内启用模组</a></li></ul>
+<dl><dt>指南与参考</dt><dd></dd></dl>
+<ul><li><a href="Modding_guide.html" class="mw-redirect" title="Modding guide">DF RAWs 模组开发指南</a></li>
+<li>排障用 <a href="Modding_pitfalls.html" title="Modding pitfalls">模组开发陷阱</a>（<a href="../pages/Modding_pitfalls.html">Modding pitfalls</a>）</li></ul>
+<ul><li><a href="Mod.html#Mod_format" title="Mod">模组格式</a>与<a href="Game_folders_and_files.html" title="Game folders and files">游戏文件夹与文件</a></li>
+<li><a rel="nofollow" class="external text" href="https://github.com/Putnam3145/DF-Raws/tree/master">官方 DFRaws 仓库</a>与<a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions">Wiki 镜像</a></li>
+<li><a href="Mod.html#Publishing_on_Steam_Workshop" title="Mod">在 Steam 工坊发布</a></li>
+<li><a href="Character_table.html" title="Character table">字符表</a></li>
+<li><a href="String_dump.html" title="String dump">String dump</a>（字符串转储）</li></ul>
+<ul><li><a rel="nofollow" class="external text" href="https://github.com/Putnam3145/Dwarf-Fortress--libgraphics--">Dwarf Fortress 图形/输入/声音源码</a></li>
+<li><a rel="nofollow" class="external text" href="https://docs.dfhack.org/en/latest/docs/guides/modding-guide.html#dfhack-modding-guide">DFHack 模组开发指南</a></li>
+<li><a href="Memory_hacking.html" title="Memory hacking">内存修改</a>、<a href="Offset_Finding_Methods.html" title="Offset Finding Methods">偏移查找方法</a></li></ul>
+<dl><dt>哪里获得帮助？</dt></dl>
+<ul><li><a href="Bay_12_Forums.html" title="Bay 12 Forums">Bay 12 Forums</a>（论坛）上的官方<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?board=13.0">模组开发专区</a>。</li>
+<li><a href="Kitfox_Games.html" title="Kitfox Games">Kitfox Games</a> 的 Discord 上的 <a rel="nofollow" class="external text" href="https://discord.com/channels/329272032778780672/629902895138996264">#modding-discussion</a> 与 <a rel="nofollow" class="external text" href="https://discord.com/channels/329272032778780672/1069640085718450218">#modding-technical</a> 频道。</li>
+<li><a rel="nofollow" class="external text" href="https://docs.dfhack.org/en/stable/docs/Introduction.html#getting-help">DFHack 问题</a></li></ul>
+<dl><dt>模组工具</dt></dl>
+<ul><li>有几种专门的<a href="Utilities.html#Modding_tools" title="Utilities">工具</a>协助模组开发。<a href="../pages/Bay_12_Forums.html">Bay 12 Forums</a> 上有一份<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=28829.0">更长的它们清单</a>。
+<ul><li><a href="https://dwarffortresswiki.org/index.php/User:Putnam3145" title="User:Putnam3145">User:Putnam3145</a> 的 <a rel="nofollow" class="external text" href="https://putnam3145.github.io/helper">Material Helper</a>（材料助手），用于计算<a href="Material_definition_token.html" title="Material definition token">材料性质</a>。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Jose96xd" class="new" title="User:Jose96xd (page does not exist)">User:Jose96xd</a> 的 <a rel="nofollow" class="external text" href="https://jose96xd.github.io/DF_Tools/index.html">DF Tools</a>，一个网页工具集合。</li>
+<li><a rel="nofollow" class="external text" href="https://dffd.bay12games.com/file.php?id=1738">DFLang</a>（作者 Igfig）与 <a rel="nofollow" class="external text" href="https://dffd.bay12games.com/file.php?id=7174">LangCreate</a>（作者 Talvieno），用于生成<a href="Language_token.html" title="Language token">翻译</a>。</li>
+<li>Rose 的 <a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=158930.0">Dwarf Portrait</a>，用于可视化单位<a href="Body_token.html" title="Body token">身体</a>。</li></ul></li>
+<li>文本编辑器用于模组开发的各个方面。用一个好的文本编辑器编辑文件并在多个文件中搜索（例如免费的 <a rel="nofollow" class="external text" href="https://notepad-plus-plus.org/">Notepad++</a>），或用能高亮和格式化显示文本的更高级编辑器（如 <a href="Utilities.html#DF_RAW_Language_server" title="Utilities">DF RAW Language server</a>）</li>
+<li>制作自定义图形需要图像编辑器。最常用的是 <a rel="nofollow" class="external text" href="https://www.getpaint.net/">Paint.NET</a>、Photoshop 和 GIMP，但任何支持 .png 格式的都行。</li></ul>
+<h3><span class="mw-headline" id="Documentation">文档</span></h3>
+<dl><dt><a href="Raw_file.html" title="Raw file">Raw 文件</a></dt></dl>
+<p>这些对象文件存放在 <code>/data/vanilla/*/objects/</code>，定义游戏物品、材料和生物的各种细节，可用模组改变来改变游戏行为。它们是文本格式，可用任何文本编辑器编辑，不过现在不鼓励编辑 vanilla <a href="../pages/RAW.html">raw</a> 文件。
+</p><p>见 <a href="Token.html" title="Token">Token 参考</a>——查 Wiki 上的 token 总是好事。就连经验丰富的模组作者也得查 token！token 文章列表在此处可找到。
+</p>
+<dl><dt><a href="Graphics.html" title="Graphics">图形文件</a></dt><dd></dd></dl>
+<p>Dwarf Fortress 的 <code>/data/art/</code> 子文件夹用于存放用户自定义的<a href="Tileset.html" class="mw-redirect" title="Tileset">瓦片图集</a>，而模组可包含自己的<a href="Graphics.html#Premium_Graphics" title="Graphics">图形文件</a>。
+</p>
+<dl><dt><a href="Reaction.html" title="Reaction">反应</a></dt><dd></dd></dl>
+<dl><dt><a href="Language_token.html" title="Language token">语言</a>与<a href="Speech_file.html" title="Speech file">对话文件</a></dt><dd></dd></dl>
+<dl><dt><a href="Audio.html" title="Audio">声音与音乐文件</a></dt><dd></dd></dl>
+<p><i>Dwarf Fortress</i> 用到的所有声音和音乐文件都以 <a href="http://en.wikipedia.org/wiki/Ogg" class="extiw" title="wikipedia:Ogg">.ogg</a> 格式存放在 <code>/data/sound/</code> 子文件夹中。模组可以加载新的音频文件。你也可以用 raw 文件中可用的 <a href="Music_token.html" class="mw-redirect" title="Music token">music token</a>（音乐 token）和 <a href="Sound_token.html" class="mw-redirect" title="Sound token">sound token</a>（声音 token），改变某些音乐提示播放时机的一部分定义。
+</p><p><a href="https://dwarffortresswiki.org/index.php/User:Putnam3145" title="User:Putnam3145">User:Putnam3145</a> 的一个示例模组可在 <a rel="nofollow" class="external text" href="https://github.com/Putnam3145/dwarf-fortress-example-sound-mod">Github</a> 上获得。
+</p>
+<dl><dt><a href="Lua_scripting.html" title="Lua scripting">Lua 脚本</a></dt><dd></dd></dl>
+<p>一个用于程序生成的实验性功能。
+</p>
+<h3><span class="mw-headline" id="Best_practice">最佳实践</span></h3>
+<p>当前最佳实践是不要修改原始 raw 文件，因为大多数修改都可通过模组完成。模组可以添加新对象、给已有对象添加 token，并完全剪掉对象。你应优先用 <code>SELECT</code> 而不是 <code>CUT</code>，并优先用 <code>CUT</code> 而不是卸载（<a href="Mod_info_token.html" title="Mod info token">与……冲突</a>）vanilla <a href="../pages/Raws.html">raws</a>。
+</p>
+<h2><span class="mw-headline" id="Guide">指南</span></h2>
+<p>本指南旨在告诉刚接触 <i>Dwarf Fortress</i> 模组开发的人，游戏的哪些元素可以修改、如何修改。读完本指南后，用户应能编辑生物、实体、材料等，并创建自己的。
+</p><p>一般来说，搞坏东西没关系——任何可更改的东西都不会影响 DF 可执行文件，新添加的东西也很容易移除。
+</p><p>本指南基于 <a href="https://dwarffortresswiki.org/index.php/40d:Modding_guide" title="40d:Modding guide">Teldin 的指南</a>，最初为 0.27.176.39c 版本创建。按 Wiki 传统，它已随此后的所有主要版本更新；希望它反映了当前知识。
+</p>
+<h3><span class="mw-headline" id="Token_reference">Token 参考</span></h3>
+<p>查 Wiki 上的 token 总是好事。就连经验丰富的模组作者也得查 token！token 文章列表见<a href="Token.html" title="Token">此处</a>。
+</p>
+<h3><span class="mw-headline" id="Basics_of_DF_modding">DF 模组开发基础</span></h3>
+<p>要制作模组，必须把一个文件夹放入游戏 AppData <a href="File.html" class="mw-redirect" title="File">文件夹</a>或便携目录中的 <code>/mods/</code> 目录。模组第一次安装时，它被复制到 <code>/data/installed_mods/</code>，游戏从安装副本加载所有数据。改动<i>不会</i>立即从 <code>/mods/</code> 传播到 <code>/data/installed_mods/</code>。你可以通过删除旧副本或递增<a href="Mod_info_token.html" title="Mod info token">版本信息</a>来创建新的安装副本——更多信息见<a href="Modding_pitfalls.html" title="Modding pitfalls">模组开发陷阱</a>。游戏绝大多数修改都可通过此方法完成。
+</p><p>你的模组文件夹必须包含一个名为 “<a href="../pages/Info.txt.html">info.txt</a>” 的文件和视模组内容而定的子文件夹。大多数模组会想要有一个 <code>objects/</code> 文件夹，它可定义大多数种类的<a href="Raw_file.html" title="Raw file">游戏内容</a>，以及一个 <code>graphics/</code> 文件夹来添加<a href="Graphics.html" title="Graphics">图形</a>。
+</p>
+<pre>🖼 Mod Name
+ ├ 🖼 <a href="Graphics.html" title="Graphics">graphics</a>
+ ├ 🖼 <a href="Raw_file.html" title="Raw file">objects</a>
+ ├ 🖼 <a href="Lua_scripting.html" title="Lua scripting">scripts</a>
+ ├   🖼 init.lua
+ ├ 🖼 <a href="Audio.html" title="Audio">sound</a>
+ ├ 🖼 <a href="Info.txt.html" class="mw-redirect" title="Info.txt">info.txt</a>
+ └ 🖼 preview.png
+</pre>
+<p><a href="Info.txt.html" class="mw-redirect" title="Info.txt">info.txt</a> 格式如下：
+</p>
+<pre>[ID:my_first_mod]
+[NUMERIC_VERSION:1]
+[DISPLAYED_VERSION:1.0.0]
+[EARLIEST_COMPATIBLE_NUMERIC_VERSION:1]
+[EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0.0]
+[AUTHOR:Your Name Here]
+[NAME:My First Mod]
+[DESCRIPTION:A cool mod I made!]
+</pre>
+<p>一个模组应包含以上全部。还有<a href="Mod_info_token.html" title="Mod info token">几个更多 token</a>，但上面是重要的那些。
+</p><p>游戏 vanilla 内容的大多数与模组格式相同。许多文本文件位于 <code>/data/vanilla</code> 文件夹的子文件夹中——这些是 <a href="Raw_file.html" title="Raw file">raw 文件</a>，以它们为基础修改相当容易。现在我们来看一个已有文件。例如，如果你打开 <code>/data/vanilla/vanilla_creatures/objects/creature_standard.txt</code>，它大致应像这样：
+</p>
+<pre> creature_standard
+ 
+ [OBJECT:CREATURE]
+ 
+ [CREATURE:DWARF]
+     [DESCRIPTION:A short, sturdy creature fond of drink and industry.]
+     [NAME:dwarf:dwarves:dwarven]
+     [CASTE_NAME:dwarf:dwarves:dwarven]
+     [CREATURE_TILE:1][COLOR:3:0:0]
+     [CREATURE_SOLDIER_TILE:2]
+ ...
+</pre>
+<p>如你所见，每个文件由一个声明文件名的标题字符串、一个声明其包含对象数据类型的第二个标题、再加上文件本身的内容组成。这些都是文件的必要元素，没有它们，文件会被游戏忽略。
+</p><p><b>换句话说，要被游戏识别，一个 raw 文件必须有以下全部：</b>
+</p>
+<ol><li>一个指明其中所含对象类型的文件名。<b>生物文件必须以 creature_ 开头，实体文件必须以 entity_ 开头，等等。</b></li>
+<li>文件第一行有该文件名。</li>
+<li><code>[OBJECT:type]</code>，其中 “type” 被替换为相关对象类型。</li></ol>
+<p>标题下方，开始的是一个条目列表。每个条目由它自己的标题组成（在此例中是 <code>[CREATURE:DWARF]</code>），再次声明对象类型，然后是对象的唯一标识符——如果标识符不唯一，游戏会乱套，你会得到一些严重、可能很疯狂的错误。（<a href="Duplicated_raws.html" title="Duplicated raws">例如……</a>）其下是条目的正文，它决定条目的具体属性。
+</p><p>一个条目的正文由一系列 “token” 组成，本质上是能添加或移除以影响条目属性的标志。这些效果大多数是硬编码的：例如，用 <code><a href="Creature_Token.html#CARNIVOROUS" title="Creature token">[CARNIVOROUS]</a></code> token 可以让生物只吃肉，但不可能创建你自己的 token 来详述生物的特定食谱。
+</p><p>继续之前，修改 raw 文件时应记住几件关键事：
+</p>
+<ul><li>尽可能避免修改已有的 raw 文件。你应该改做模组！
+</li><li>添加文件时，只需包含 token 标识符就能确保引用正确维护。游戏会通过 token 在所有已加载的 raw 文件中搜索。
+<ul><li>例如，你可以新增一双皮靴，甚至不必把它加到名为 <code>item_shoes.txt</code> 的文件中，而是你自己的文件，比如说 <code>item_shoes_new.txt</code>。</li>
+<li>所有对象都必须有唯一的 token 标识符。给模组的对象加一致的前缀或后缀（即：<code>[ITEM_SHOES:ITEM_SHOES_BOOTS_NEW]</code>），能大大降低另一个模组使用同一 token 的概率。如果两个模组在不剪掉对方的情况下定义了同一 token 的对象，它们会因<a href="Duplicated_raws.html" title="Duplicated raws">重复的 raws</a>而不兼容。</li></ul></li>
+<li>生成新世界时，包含的模组会被“烘焙”进去，不能修改，只能更新——为此，游戏会检查存档所用的模组具有兼容的 <code><a href="Mod_info_token.html#NUMERIC_VERSION" title="Mod info token">[NUMERIC_VERSION]</a></code>。</li>
+<li>没什么能阻止你直接复制一只已有生物/实体/其他对象，改标识符，然后修改它。这能省你很多时间，尤其是实体方面。</li>
+<li><b>每次加载模组时都检查游戏基础文件夹中的 <a href="../pages/Errorlog.txt.html">errorlog.txt</a></b>。许多问题会出现在那里，带着错误发布模组是不礼貌的。</li></ul>
+<h3><span class="mw-headline" id="Modifying_the_vanilla_objects">修改 vanilla 对象</span></h3>
+<p>如有可能，你不应在原位置修改 vanilla raws。相反，使用自 v50.01 起 <i>Dwarf Fortress</i> 提供的修补函数来修补它们。
+</p><p>有两种修补函数：<code>SELECT</code> 与 <code>CUT</code>。使用 <code>SELECT</code> 时，它让你在无需把整个条目放进模组文件的情况下对对象做改动。用 <code>CUT</code> 时，它强迫游戏不使用该对象，即使它仍存在于 vanilla raws 中（或加载顺序更靠前的任何其他模组中）。这两个函数都以 token 的形式出现。这些函数并非普遍适用于任何条目中的任何 token，只能用于以下基础对象列表：
+</p>
+<ul><li><a href="Creature_Token.html" title="Creature token">CREATURE</a></li>
+<li><a href="Entity_token.html" title="Entity token">ENTITY</a></li>
+<li><a href="Interaction_token.html" title="Interaction token">INTERACTION</a></li>
+<li><a href="Item_definition_token.html" title="Item definition token">ITEM</a></li>
+<li><a href="Language_token.html" title="Language token">WORD, TRANSLATION, SYMBOL</a></li>
+<li><a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">INORGANIC</a></li>
+<li><a href="Plant_token.html" title="Plant token">PLANT</a></li>
+<li><a href="Audio.html" title="Audio">MUSIC, SOUND</a></li>
+<li><a href="Reaction_token.html" class="mw-redirect" title="Reaction token">REACTION</a></li></ul>
+<p>这些函数所需语法为：<code>[&lt;function&gt;_&lt;object&gt;:&lt;specific object being affected&gt;]</code>。例如，<code>[CUT_PLANT:MUSHROOM_HELMET_PLUMP]</code> 会剪掉 vanilla 文件 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/plant_standard.txt">plant_standard.txt</a></code> 中最初定义的 <a href="../pages/Plump_helmet.html">plump helmet</a> 对象，所以游戏完全不会使用该对象。但 <code>[SELECT_ITEM_HELM:ITEM_HELM_HELM]</code> 并不会从 vanilla 文件 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/item_helm.txt">item_helm.txt</a></code> 中选出头盔对象，尽管对象在该文件中就是这样出现的，因为那里没有 <code>[SELECT_ITEM_HELM]</code> token。头盔应改用 <code>[SELECT_ITEM:ITEM_HELM_HELM]</code> 选取。
+</p><p>例如，如果你想给矮人女性加上胡子，同时把象从游戏中移除：
+</p>
+<pre>creature_mypatch
+
+[OBJECT:CREATURE]
+
+[SELECT_CREATURE:DWARF] starts editing DWARF from the end of the entry
+    [SELECT_CASTE:FEMALE]
+        [BODY_DETAIL_PLAN:FACIAL_HAIR_TISSUE_LAYERS]
+
+[CUT_CREATURE:ELEPHANT] removes the ELEPHANT creature
+</pre>
+<p>或者说，给矮人添加你自己的反应和建筑：
+</p>
+<pre>entity_mypatch
+
+[OBJECT:ENTITY]
+
+[SELECT_ENTITY:MOUNTAIN]
+    [PERMITTED_REACTION:MY_REACTION]
+    [PERMITTED_BUILDING:MY_BUILDING]
+</pre>
+<p>在以上任何文件中，都可以在文件某个对象下方加上 token <code>[LOG_CURRENT_ENTRY]</code>，它会把该对象完整内容记录到 <code>logs\current_entry.txt</code>。这可用于确认修补做的正是你以为它做的事。例如如果在模组文件的 <code>[CREATURE:DWARF]</code> 后下一行加上 <code>[LOG_CURRENT_ENTRY]</code>，那么日志条目中详述的对象就是矮人对象。
+</p><p>请注意，仅用 <code>SELECT</code> 或 <code>CUT</code> 不可能从大多数对象上移除已有 token。生物可使用 <code><a href="Creature_variation_token.html#CV_REMOVE_TAG" title="Creature variation token">[CV_REMOVE_TAG]</a></code>；对其他对象，目前有必要 <code>CUT</code> 整个对象并重新定义它。
+</p><p>……说到这里，我们转到修改与添加实体。
+</p>
+<h3><span id="Modding_civilizations_(entities)"></span><span class="mw-headline" id="Modding_civilizations_.28entities.29">模组开发文明（实体）</span></h3>
+<p>实体（<a href="../pages/Entities.html">Entities</a>）——决定文明如何运作的对象——存放在 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/entity_default.txt">vanilla_entities/objects/entity_default.txt</a></code>（不过，和其他所有文件一样，你可以添加更多）。它们遵循与任何其他 raw 文件相同的格式：
+</p>
+<pre> entity_default
+ 
+ [OBJECT:ENTITY]
+ 
+ [ENTITY:ENTITYNAME]
+     [CREATURE:CREATURETYPE]
+     [TRANSLATION:LANGUAGETYPE]
+     [BIOME_SUPPORT:BIOMETOKEN:FREQUENCY]
+     ...[OTHER TAGS]...
+</pre>
+<p>大多数时候，这些 token 的顺序或放置位置无关紧要，只要它们位于 <code>[ENTITY:]</code> 标识符下方即可，但其他文件（尤其是生物）中有一些重要例外，它们可能包含大量“嵌套”token。
+</p><p><code><a href="Entity_token.html#CREATURE" title="Entity token">[CREATURE]</a></code> 把文明与生物文件中定义的某个特定生物相连。这是构成实体人口的生物，因此，如果该实体可玩，你在要塞模式或冒险模式中玩的就是它。例如，如果想搞点滑稽的事，你可以把 <code>entity_default.txt</code> 中的 <code>[<a href="Entity_token.html#CREATURE" title="Entity token">CREATURE</a>:DWARF]</code> 条目换成 <code>[<a href="Entity_token.html#CREATURE" title="Entity token">CREATURE</a>:ELF]</code>，你就会在要塞模式中指挥精灵到处走，虽然它们仍使用矮人科技、<a href="Dwarven_language.html" title="Dwarven language">语言</a>和<a href="Name.html" title="Name">名称</a>等等。哦，在你有任何奇怪想法之前——<i>确实</i>可以为一个文明定义多于一种生物，但不会按你大概期望的方式工作；它会随机从所定义的生物中只挑一种用于该文明。稍后在生物章节中，你会了解种姓（castes），它能提供更可行的替代方案，所以请耐心等到那里。
+</p><p><code><a href="Entity_token.html#TRANSLATION" title="Entity token">[TRANSLATION]</a></code> 定义该实体将使用的语言文件，它决定它们对事物的原生单词。这并不决定它们起名时用什么词，只决定那些词的拼法。默认语言文件有 <code>HUMAN</code>、<code>DWARF</code>、<code>ELF</code> 和 <code>GOBLIN</code>，以及生成的 <code>GEN_DIVINE</code> 与 <code>GEN_IDENTITY</code>。<small><sup>v51.06-Lua</sup></small>
+</p><p><code><a href="Entity_token.html#BIOME_SUPPORT" title="Entity token">[BIOME_SUPPORT]</a></code> 定义文明将试图定居的<a href="Biome_token.html" title="Biome token">生物群系</a>。<code>FREQUENCY</code> 值决定它们在那里建造的可能性，但也提出一个重要要点：你为事物设定的大多数值是相对彼此的。如果你输入：
+</p>
+<pre> [BIOME_SUPPORT:ANY_FOREST:1]
+ [BIOME_SUPPORT:SAVANNA:2]
+</pre>
+<p>这会有几乎完全相同的效果，如：
+</p>
+<pre> [BIOME_SUPPORT:ANY_FOREST:5]
+ [BIOME_SUPPORT:SAVANNA:10]
+</pre>
+<p>文件各处的大多数值都是如此，除非在材料中那样根本讲不通的场合。更多信息见 <a href="Entity_token.html" title="Entity token">entity token</a>。
+</p><p>除了提到的那些，还有一些基本 token 是 <code><a href="Entity_token.html#SITE_CONTROLLABLE" title="Entity token">[SITE_CONTROLLABLE]</a></code>，它让你在要塞模式中控制该文明，以及 <code><a href="Entity_token.html#ALL_MAIN_POPS_CONTROLLABLE" title="Entity token">[ALL_MAIN_POPS_CONTROLLABLE]</a></code>，它让你在冒险模式中扮演该文明本土人（非外来者）。其他应注意的 token 有 <code><a href="Entity_token.html#START_BIOME" title="Entity token">[START_BIOME]</a></code> 和有关地点的那些，但一般来说，你可以通读上面提到的列表，把想加的或想删的加上或删掉。
+</p><p>另见生物层面的 <code><a href="Creature_Token.html#OUTSIDER_CONTROLLABLE" title="Creature token">[OUTSIDER_CONTROLLABLE]</a></code> token，它让你在冒险模式中扮演外来者。
+</p><p>默认情况下，开始要塞模式游戏时，游戏会随机选择一个 <code><a href="Entity_token.html#SITE_CONTROLLABLE" title="Entity token">[SITE_CONTROLLABLE]</a></code> 文明（因此如果有多个物种，还会选物种）。出发界面的群体选择部分会列出所有可用文明及其主要生物。
+</p><p>你也能按它使用的名称来辨别文明本身——这是<a href="Language.html#language_SYM" title="Language">符号</a>（<a href="../pages/Symbols.html">symbols</a>）的领域，即围绕某个特定概念的一组单词集合。文明会为各种事物使用为它选中的符号中的单词。这种关联一开始可能有点令人困惑，先以 “<a href="../pages/Mountain.html">MOUNTAIN</a>” 实体为例：
+</p>
+<pre> [SELECT_SYMBOL:WAR:NAME_WAR]
+ [SUBSELECT_SYMBOL:WAR:VIOLENT]
+ [SELECT_SYMBOL:BATTLE:NAME_BATTLE]
+ [SUBSELECT_SYMBOL:BATTLE:VIOLENT]
+ [SELECT_SYMBOL:SIEGE:NAME_SIEGE]
+ [SUBSELECT_SYMBOL:SIEGE:VIOLENT]
+</pre>
+<p>这里我们可以看到，矮人通常先按 “NAME_WAR” 符号组的单词为战争命名，然后按 “<a href="Language_SYM.txt_Violent.html" title="Language SYM.txt/Violent">VIOLENT</a>” 符号组的单词命名。这可能例如导致一场战争被命名为 “The <a href="../pages/War.html">War</a> of Carnage”。其他冲突类型所用符号排列方式类似。把 <a href="Language_SYM.txt_Violent.html" title="Language SYM.txt/Violent">VIOLENT</a> 的实例替换成比如说 <a href="Language_SYM.txt_Peace.html" title="Language SYM.txt/Peace">PEACE</a>，最终得到一场名为 “The Clash of <a href="../pages/Calm.html">Calm</a>” 之类的战斗，是轻而易举的。
+</p>
+<pre> [SELECT_SYMBOL:ROAD:NAME_ROAD]
+ [SELECT_SYMBOL:TUNNEL:NAME_TUNNEL]
+ [SELECT_SYMBOL:BRIDGE:NAME_BRIDGE]
+ [SELECT_SYMBOL:WALL:NAME_WALL]
+</pre>
+<p>以上同样适用此处。矮人喜欢按……道路和隧道，为它们的道路和隧道命名。
+</p>
+<pre> [SELECT_SYMBOL:REMAINING:ARTIFICE]
+ [SELECT_SYMBOL:REMAINING:EARTH]
+ [CULL_SYMBOL:ALL:DOMESTIC]
+ [CULL_SYMBOL:ALL:SUBORDINATE]
+ [CULL_SYMBOL:ALL:EVIL]
+ [CULL_SYMBOL:ALL:FLOWERY]
+ [CULL_SYMBOL:ALL:NEGATIVE]
+ [CULL_SYMBOL:ALL:UGLY]
+ [CULL_SYMBOL:ALL:NEGATOR]
+</pre>
+<p>本节处理其余一切。尚未处理过的东西（因此是 <code>REMAINING</code>）——如地名、王国名、个人名字等等——将从 <a href="Language_SYM.txt_Artifice.html" title="Language SYM.txt/Artifice">ARTIFICE</a> 和 <a href="Language_SYM.txt_Peace.html" title="Language SYM.txt/Peace">PEACE</a> 符号组取出名称。之后，矮人实体被告知剔除所有不合适的符号——这适用于一切（因此是 <code>ALL</code>），所以如果游戏恰好为某场战斗选了一个与比如说 <a href="Language_SYM.txt_Evil.html" title="Language SYM.txt/Evil">EVIL</a> 关联的符号，它会废弃该名称重试。这种做法给 DF 的实体增添了很多风味，也能解释一个文明所感知性格的很多部分。
+</p><p>另一个基本要点：任何处理武器、盔甲、服装等的实体 token，声明的是该文明原生能建造的物品，不一定是它们能穿戴或使用的物品。例如，你可以创建一个不指定服装的物种，但随后在冒险模式抢一家服装店，穿上你想要的一切，或者给它们太大的武器，它们可以卖掉，但不能使用。
+</p><p>创建一个文明的简便方法是，把一个相似文明复制粘贴到实体文件底部，按你喜欢的修改。务必改文明的 <code>[ENTITY:]</code> 标识符！只要它不存在，它可以是任意的。
+</p><p>在一些默认条目的末尾，你会找到一列职位，既有直接影响你在要塞模式（例如贵族）也有主要影响世界生成与冒险模式的。适用于职位的 token 列表见<a href="Position_token.html" title="Position token">此处</a>；它们不需要太多解释，但解释见 <a href="Advanced_entity_position_mechanics.html" class="mw-redirect" title="Advanced Entity Position Mechanics">Advanced Entity Position Mechanics</a>（高级实体职位机制）。
+</p>
+<h4><span class="mw-headline" id="Trade">贸易</span></h4>
+<p>以下<a href="Entity_token.html" title="Entity token">实体 token</a>影响<a href="Trading.html" title="Trading">贸易</a><a href="Caravan.html" title="Caravan">商队</a>的出现：
+</p>
+<ul><li><code><a href="Entity_token.html#ACTIVE_SEASON" title="Entity token">[ACTIVE_SEASON]</a></code> —— 定义实体可造访你所在的季节。</li>
+<li><code><a href="Entity_token.html#PROGRESS_TRIGGER_POPULATION" title="Entity token">[PROGRESS_TRIGGER_*]</a></code> —— 定义控制实体何时对你的要塞产生兴趣的触发条件。</li>
+<li><code><a href="Entity_token.html#COMMON_DOMESTIC_PACK" title="Entity token">[COMMON_DOMESTIC_PACK]</a></code> —— 允许文明使用驮畜。如果一个实体没有驮畜（或拉车能力），它无法派出商队（在<a href="Embark.html" title="Embark">出发</a>界面显示为 <span style="color: #FFE111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">No <a href="../pages/Trade.html">Trade</a></span>），除非它驯化了任何合适的动物物种，或被生物、种姓或类别上的 <code><a href="Entity_token.html#ANIMAL" title="Entity token">[ANIMAL]</a></code> 定义 <code><a href="Entity_token.html#ALWAYS_WAGON_PULLER" title="Entity token">[ALWAYS_WAGON_PULLER]</a></code> 强迫使用不合适的生物。</li>
+<li><code><a href="Entity_token.html#COMMON_DOMESTIC_PULL" title="Entity token">[COMMON_DOMESTIC_PULL]</a></code> —— 允许文明使用家畜拉<a href="Wagon.html" title="Wagon">马车</a>，前提是其 <code><a href="Ethic.html#KILL_PLANT" title="Ethic">[ETHIC:KILL_PLANT]</a></code> 允许它们使用马车。</li>
+<li><code><a href="Entity_token.html#MERCHANT_BODYGUARDS" title="Entity token">[MERCHANT_BODYGUARDS]</a></code> —— 商队将由<a href="Soldier.html" title="Soldier">士兵</a>护卫。</li></ul>
+<h3><span class="mw-headline" id="Modding_creatures">模组开发生物</span></h3>
+<p>生物模组开发非常有趣——你几乎可以改变生物的任何方面，或从零创造你自己的。
+</p><p>模组开发生物与模组开发文明非常相似：只是编辑、添加或移除 token，它们位于生物 <code>[CREATURE:]</code> 标题下方的方括号内。生物条目包含游戏中每一种非随机生物的全部信息，从动物到矮人到哥布林，甚至商队马车。许多生物 token 都比较自明；这类 token 的列表见<a href="Creature_Token.html" title="Creature token">此处</a>。但在创建你自己的生物之前，你会想了解组织系统如何运作。
+</p>
+<h4><span class="mw-headline" id="Creature_materials_and_tissues">生物材料与组织</span></h4>
+<p>在最基本的意义上，一只生物是一系列身体部位。这些部位在它们自己的文件中定义，我们稍后再谈，因为一个让许多准模组作者困惑的生物运作方式特定方面，就是身体部位、组织与材料之间的关系。我们将展示一只 <a href="Bronze_colossus.html" title="Bronze colossus">bronze colossus</a>（青铜巨像）的<a href="Bronze_colossus_raw.html" title="Bronze colossus/raw">生物条目</a>的一部分（请耐心）：
+</p>
+<pre> ...
+ [BODY:HUMANOID:2EYES:2EARS:NOSE:HUMANOID_JOINTS:5FINGERS:5TOES]
+ [NO_THOUGHT_CENTER_FOR_MOVEMENT]
+ [TISSUE:BRONZE]
+     [TISSUE_NAME:bronze:bronze]
+     [TISSUE_MATERIAL:INORGANIC:BRONZE]
+     [MUSCULAR]
+     [FUNCTIONAL]
+     [STRUCTURAL]
+     [RELATIVE_THICKNESS:1]
+     [CONNECTS]
+     [TISSUE_SHAPE:LAYER]
+ [TISSUE_LAYER:BY_CATEGORY:ALL:BRONZE]
+ ...
+</pre>
+<p>在顶部，我们可以看到 <code><a href="Creature_Token.html#BODY" title="Creature token">[BODY]</a></code> token，后面是身体部位列表。正如你大概猜到的，这些部位构成巨像的物理形态。但巨像必须由某物构成——它必须有组织，而那些组织也必须由某物构成——在此例中是青铜。
+</p><p><code><a href="Creature_Token.html#BODY" title="Creature token">[BODY]</a></code> token 下方你会看到一个 <code><a href="Creature_Token.html#TISSUE" title="Creature token">[TISSUE]</a></code> token，后跟一个标识符，和我们见过的其他类似。<code><a href="Creature_Token.html#TISSUE" title="Creature token">[TISSUE]</a></code> 块决定组织如何运作、服务于哪些用途。由于巨像只由这一种组织构成，这种组织需要同时像骨骼、肌肉和一切其他东西的合体，因此有了 <code><a href="Tissue_definition_token.html#MUSCULAR" title="Tissue definition token">[MUSCULAR]</a></code>、<code><a href="Tissue_definition_token.html#FUNCTIONAL" title="Tissue definition token">[FUNCTIONAL]</a></code> 和 <code><a href="Tissue_definition_token.html#STRUCTURAL" title="Tissue definition token">[STRUCTURAL]</a></code> token。该组织还引用一种材料——<code>[INORGANIC:BRONZE]</code>——其性质在<a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">无机材料</a>文件 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/inorganic_metal.txt">inorganic_metal.txt</a></code> 中声明，该组织随后由这种材料制成。跟上了吗？
+</p><p>组织定义下方是 <code><a href="Creature_Token.html#TISSUE_LAYER" title="Creature token">[TISSUE_LAYER]</a></code> 行。<code><a href="Creature_Token.html#TISSUE_LAYER" title="Creature token">[TISSUE_LAYER]</a></code> 让你控制每种组织应用到哪里。其第一个参数定义是按身体部位类别（<code>BY_CATEGORY</code>）、按身体部位类型（<code>BY_TYPE</code>），还是查找某个特定部位（<code>BY_TOKEN</code>）。后面是部位参数本身，在此例中是 <code>ALL</code>（所以游戏在所有类别中查找部位，即每个身体部位）。后面是要应用的组织 “<a href="../pages/Bronze.html">BRONZE</a>”。因此 <code><a href="Creature_Token.html#TISSUE_LAYER" title="Creature token">[TISSUE_LAYER]</a></code> token 告诉游戏选取每个类别中的所有身体部位，用组织 “<a href="Bronze.html">BRONZE</a>” 制成它们。巨像现在由<a href="Bronze.html" title="Bronze">青铜</a>制成。
+</p><p>到此时，你大概在想“哇，如果这是对一只由那么多组织构成的生物，这得冗长到什么地步！”你的想法是对的。幸运的是，我们能用两种方法大幅加速。
+</p><p>首先，有材料和组织模板。比如说你打算制作很多青铜生物，不想把青铜组织到处复制粘贴。相反，你创建一个组织模板。顾名思义，它放在组织模板文件中。
+</p>
+<pre> [TISSUE_TEMPLATE:BRONZE_TEMPLATE]
+     [TISSUE_NAME:bronze:bronze]
+     [TISSUE_MATERIAL:INORGANIC:BRONZE]
+     [MUSCULAR]
+     [FUNCTIONAL]
+     [STRUCTURAL]
+     [RELATIVE_THICKNESS:1]
+     [CONNECTS]
+     [TISSUE_SHAPE:LAYER]
+</pre>
+<p>现在，不必把组织应用到你做的每一只青铜生物上，你可以只引用模板：
+</p>
+<pre> ...
+ [BODY:HUMANOID:2EYES:2EARS:NOSE:HUMANOID_JOINTS:5FINGERS:5TOES]
+ [NO_THOUGHT_CENTER_FOR_MOVEMENT]
+ [USE_TISSUE_TEMPLATE:BRONZE:BRONZE_TEMPLATE]
+ [TISSUE_LAYER:BY_CATEGORY:ALL:BRONZE]
+ ...
+</pre>
+<p>材料模板以相同方式工作，但引用的是材料而非组织。
+</p><p>不过，如果我们看的是像矮人这样的东西，即便有模板，编辑也可能非常慢：
+</p>
+<pre>     ...
+     [USE_MATERIAL_TEMPLATE:SKIN:SKIN_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:FAT:FAT_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:MUSCLE:MUSCLE_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:BONE:BONE_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:CARTILAGE:CARTILAGE_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:HAIR:HAIR_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:TOOTH:TOOTH_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:EYE:EYE_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:NERVE:NERVE_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:BRAIN:BRAIN_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:LUNG:LUNG_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:HEART:HEART_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:LIVER:LIVER_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:GUT:GUT_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:STOMACH:STOMACH_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:PANCREAS:PANCREAS_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:SPLEEN:SPLEEN_TEMPLATE]
+     [USE_MATERIAL_TEMPLATE:KIDNEY:KIDNEY_TEMPLATE]
+     [USE_TISSUE_TEMPLATE:SKIN:SKIN_TEMPLATE]
+     [USE_TISSUE_TEMPLATE:FAT:FAT_TEMPLATE]
+     [USE_TISSUE_TEMPLATE:MUSCLE:MUSCLE_TEMPLATE]
+     ...
+</pre>
+<p>这里<a href="Body_detail_plan_token.html" title="Body detail plan token">身体详细计划</a>（<a href="../pages/Body.html">body</a> detail plans）就派上用场了，它们有自己的文件，旨在帮助自动化生物创建中一些最常见的流程。<code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/b_detail_plan_default.txt">b_detail_plan_default.txt</a></code> 的第一个条目正好做到了我们上面一直试图做的事：它把所有常用材料塞进一个计划中，可用单个 token 引用。
+</p>
+<pre>     ...
+     [BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+     ...
+</pre>
+<p>容易多了。但 <code><a href="Creature_Token.html#TISSUE_LAYER" title="Creature token">[TISSUE_LAYER]</a></code> token 呢？我们得手动把它们全打出来吗？不用，详细计划也涵盖了这一点。可以在详细计划中放置可变参数。例如：
+</p>
+<pre> [BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS]
+     [BP_LAYERS:BY_CATEGORY:BODY:ARG3:50:ARG2:5:ARG1:1]
+     [BP_LAYERS:BY_CATEGORY:BODY_UPPER:ARG3:50:ARG2:5:ARG1:1]
+     [BP_LAYERS:BY_CATEGORY:BODY_LOWER:ARG3:50:ARG2:5:ARG1:1]
+     [BP_LAYERS:BY_CATEGORY:ARM:ARG4:25:ARG3:25:ARG2:5:ARG1:1]
+     [BP_LAYERS:BY_CATEGORY:ARM_UPPER:ARG4:25:ARG3:25:ARG2:5:ARG1:1]
+     ...
+     [BP_LAYERS:BY_CATEGORY:NOSE:ARG5:4:ARG1:1]
+     ...
+</pre>
+<p>首先，参数被放在计划里（<code>ARG1</code>、<code>ARG2</code> 等），后面跟着将被插入到参数位置的组织的厚度。所以当我们引用 “VERTEBRATE_TISSUE_LAYERS” 计划时，就能这样做：
+</p>
+<pre>     [BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN:FAT:MUSCLE:BONE:CARTILAGE]
+</pre>
+<p>详细计划中的 <code>ARG1</code> 被我们输入的第一个组织 “<a href="../pages/Skin.html">SKIN</a>” 替换。<code>ARG2</code> 被 “<a href="../pages/Fat.html">FAT</a>” 替换，<code>ARG3</code> 被 “MUSCLE” 替换，<code>ARG4</code> 被 “<a href="../pages/Bone.html">BONE</a>” 替换，<code>ARG5</code> 被 “<a href="../pages/Cartilage.html">CARTILAGE</a>” 替换。因此，我们生物被指定为 <code>[<a href="Body_token.html#CATEGORY" title="Body token">CATEGORY</a>:BODY]</code> 的身体部位由厚度 1 的 “SKIN”、厚度 5 的 “FAT” 和厚度 50 的 “MUSCLE” 构成。它的鼻子由 “SKIN”（厚度 1）和 “<a href="Cartilage.html">CARTILAGE</a>”（厚度 4）构成。
+</p><p>暂且不论身体计划中遗漏的东西，我们矮人的整个身体、材料、组织和组织层 token 已被浓缩为：
+</p>
+<pre>     ...
+     [BODY:HUMANOID:2EYES:2EARS:NOSE:2LUNGS:HEART:GUTS:ORGANS:HUMANOID_JOINTS:
+     THROAT:NECK:SPINE:BRAIN:SKULL:5FINGERS:5TOES:MOUTH:FACIAL_FEATURES:TEETH:RIBCAGE]
+     [BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+     [BODY_DETAIL_PLAN:STANDARD_TISSUES]
+     [BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN:FAT:MUSCLE:BONE:CARTILAGE]
+     ...
+</pre>
+<p>如果你在做很多生物共通的改动，这能省你很多时间和篇幅。一般来说，如果你做的生物是肉质或几丁质的，游戏里已有详细计划来帮你。只有在做真正出格的东西时，你才不得不诉诸单独声明组织（像我们的青铜巨像那样）。
+</p><p>模板（以及详细计划）的另一个优点是，它们在声明后还可被修改。比如说我们想让矮人永远着火（别问为什么）。我们把身体部分照常声明：
+</p>
+<pre>     ...
+     [BODY:HUMANOID:2EYES:2EARS:NOSE:2LUNGS:HEART:GUTS:ORGANS:HUMANOID_JOINTS:
+     THROAT:NECK:SPINE:BRAIN:SKULL:5FINGERS:5TOES:MOUTH:FACIAL_FEATURES:TEETH:RIBCAGE]
+     [BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+     [BODY_DETAIL_PLAN:STANDARD_TISSUES]
+     [BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN:FAT:MUSCLE:BONE:CARTILAGE]
+     ...
+</pre>
+<p>然后，在我们自己的模组中选取合适的材料：
+</p>
+<pre>[SELECT_CREATURE:DWARF]
+     [SELECT_MATERIAL:SKIN]
+         [MAT_FIXED_TEMP:10600]
+     ...
+</pre>
+<p>我们不希望他们烧死，所以需要阻止这种情况发生：
+</p>
+<pre>[SELECT_CREATURE:DWARF]
+     [SELECT_MATERIAL:SKIN]
+         [MAT_FIXED_TEMP:10600]
+     [SELECT_MATERIAL:ALL]
+         [HEATDAM_POINT:NONE]
+     ...
+</pre>
+<p>请注意，这利用了 DF 内置的温度标度——你可在<a href="Temperature.html" title="Temperature">本页</a>阅读更多。我们还在引用<a href="Material_definition_token.html" title="Material definition token">材料定义 token</a>，这些还没讲过——我们稍后会谈制作你自己的材料。
+</p>
+<h4><span class="mw-headline" id="Creature_castes">生物种姓</span></h4>
+<p>生物 raws 的另一个极具潜力的部分是<b>种姓系统。</b>种姓系统处理真正的生物学种姓和较小的变体，如性别。
+</p><p>要理解种姓系统的真正潜力，我们只需看蚁人的 raws，它位于 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/creature_subterranean.txt">creature_subterrenean.txt</a></code>：
+</p>
+<pre>     ...
+     [CASTE:WORKER]
+         [CASTE_NAME:worker ant woman:worker ant women:worker ant woman]
+         Female, but non-breeding.
+         [POP_RATIO:10000]
+     [CASTE:SOLDIER]
+         [CASTE_NAME:soldier ant woman:soldier ant women:soldier ant woman]
+         Female, but non-breeding.
+         [POP_RATIO:1000]
+     [CASTE:DRONE]
+         [MALE]
+         [CASTE_NAME:drone ant man:drone ant men:drone ant man]
+         [POP_RATIO:5]
+     [CASTE:QUEEN]
+         [FEMALE]
+         [CASTE_NAME:queen ant woman:queen ant women:queen ant woman]
+         [POP_RATIO:1]
+     [SELECT_CASTE:WORKER]
+      [SELECT_ADDITIONAL_CASTE:SOLDIER]
+      [SELECT_ADDITIONAL_CASTE:QUEEN]
+         [BODY:HUMANOID_4ARMS:2EYES:HEART:GUTS:BRAIN:MOUTH]
+         [BODYGLOSS:INSECT_UPPERBODY:INSECT_LOWERBODY]
+     [SELECT_CASTE:DRONE]
+         [BODY:HUMANOID_4ARMS:2EYES:HEART:GUTS:BRAIN:MOUTH:2WINGS]
+         [BODYGLOSS:INSECT_UPPERBODY:INSECT_LOWERBODY]
+         [FLIER]
+     [SELECT_CASTE:ALL]
+         [BODY_DETAIL_PLAN:CHITIN_MATERIALS]
+         [BODY_DETAIL_PLAN:CHITIN_TISSUES]
+         [BODY_DETAIL_PLAN:EXOSKELETON_TISSUE_LAYERS:CHITIN:FAT:MUSCLE]
+         [BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS]
+         [ATTACK:PUNCH:BODYPART:BY_TYPE:GRASP]
+             [ATTACK_SKILL:GRASP_STRIKE]
+             [ATTACK_VERB:punch:punches]
+     ...
+</pre>
+<p>很明显，创建和编辑种姓的过程与我们早先对组织和材料所做的修改相当：声明一个种姓，然后对基础生物做修改。已声明的种姓可以被选取并随后修改，再次就像组织和材料一样。
+</p><p>在本例中，每个种姓都被声明、给予自己的名称和一个 <code><a href="Creature_Token.html#POP_RATIO" title="Creature token">[POP_RATIO]</a></code>，它决定出生时得到该种姓的常见程度——每出生 11,006 名工蚁，平均会有 1000 名士兵、5 名雄蚁和一只蚁后。你大概还注意到 “DRONE” 和 “<a href="../pages/Queen.html">QUEEN</a>” 种姓分别带有 <code><a href="Creature_Token.html#MALE" title="Creature token">[MALE]</a></code> 和 <code><a href="Creature_Token.html#FEMALE" title="Creature token">[FEMALE]</a></code> token——这些 token 决定繁殖如何运作。一只生物如果既没有 <code><a href="Creature_Token.html#MALE" title="Creature token">[MALE]</a></code> 种姓也没有 <code><a href="Creature_Token.html#FEMALE" title="Creature token">[FEMALE]</a></code> 种姓，将无法繁殖（可惜还没有无性繁殖的生物）。由于工蚁和兵蚁缺少 <code><a href="Creature_Token.html#FEMALE" title="Creature token">[FEMALE]</a></code>，它们不能与雄蚁繁殖。
+</p><p>之后，是对身体部位的一些修改。在本例中，雄蚁有翅膀和 <code><a href="Creature_Token.html#FLIER" title="Creature token">[FLIER]</a></code> token，其他种姓没有。不同种姓的生物完全可能有完全不同的身体结构，甚至到彼此毫不相像的地步。如果你读了本指南处理实体的那一节，你可能记得曾顺带提到多生物文明，以及它们并不像你以为的那样运作。种姓系统就是你的变通办法。你可以创建一个种姓，在所有实际意义上就是人类，另一个同种生物的种姓则完全像一只巨型洞穴蜘蛛，让该生物加入一个文明，得到人蛛文明。此方法的唯一缺陷是种姓会杂交，产出任一种姓的后代。
+</p><p>这样，生物创建中最复杂的组成部分就搞定了。相比之下，其余部分你应觉得微不足道。
+</p>
+<h3><span class="mw-headline" id="Modding_items">模组开发物品</span></h3>
+<p>处理物品相当简单。默认情况下，每种物品类型都有自己单独的文件；这可能有助于更易浏览特定物品，但纯从技术观点看，把所有物品扔进一个文件也是可能的。不幸的是，<a href="Item_definition_token.html" title="Item definition token">物品定义 token</a> 似乎没有得到特别良好的文档记录（至少不如其他对象类型好），但你应能通过我们的解释和你的假设弄清大多数事情。
+</p><p>让我们看一下当然的丁字裤（thong）的条目：
+</p>
+<pre> [ITEM_PANTS:ITEM_PANTS_THONG]
+ [NAME:thong:thongs]
+ [LAYER:UNDER]
+ [COVERAGE:25]
+ [LAYER_SIZE:10]
+ [LAYER_PERMIT:30]
+ [MATERIAL_SIZE:1]
+ [SOFT]
+ [LEATHER]
+ [STRUCTURAL_ELASTICITY_WOVEN_THREAD]
+</pre>
+<p>如果你把它与文件中的其他条目作比较，其中大多数都相当明显。有物品的层级，决定它穿在哪里；一个覆盖值决定它对寒冷和其他东西的防护程度；一个大小 token 决定它位于其他东西下方时计多少；一个层级许可 token 决定它下方能穿多少；一个材料大小 token 决定制作它需要多少原材料。
+</p><p>现在，如果你想把它们改成金属丁字裤（哎哟！），你只需在某处给它加上 <code><a href="Armor_token.html#METAL" title="Armor token">[METAL]</a></code>。简单！这些 token 通过与材料性质挂钩起作用——有些材料被指定为适合制作硬质物品，有些适合软质，等等。
+</p><p>武器涉及稍多的细节：
+</p>
+<pre> [ITEM_WEAPON:ITEM_WEAPON_SWORD_2H]
+ [NAME:two-handed sword:two-handed swords]
+ [SIZE:900]
+ [SKILL:SWORD]
+ [TWO_HANDED:67500]
+ [MINIMUM_SIZE:62500]
+ [MATERIAL_SIZE:5]
+ [ATTACK:EDGE:100000:8000:slash:slashes:NO_SUB:1250]
+ 	[ATTACK_PREPARE_AND_RECOVER:3:3]
+ [ATTACK:EDGE:50:4000:stab:stabs:NO_SUB:1000]
+ 	[ATTACK_PREPARE_AND_RECOVER:3:3]
+ [ATTACK:BLUNT:100000:8000:slap:slaps:flat:1250]
+ 	[ATTACK_PREPARE_AND_RECOVER:3:3]
+ [ATTACK:BLUNT:100:1000:strike:strikes:pommel:1000]
+ 	[ATTACK_PREPARE_AND_RECOVER:3:3]
+</pre>
+<p><code><a href="Weapon_token.html#SIZE" title="Weapon token">[SIZE]</a></code> 决定武器的重量。这对武器效能有实质影响。<code><a href="Weapon_token.html#SKILL" title="Weapon token">[SKILL]</a></code> 决定使用武器时用哪项技能；技能列表见<a href="Skill_token.html" title="Skill token">本页</a>。<code><a href="Weapon_token.html#MINIMUM_SIZE" title="Weapon token">[MINIMUM_SIZE]</a></code> 决定生物必须多大才能挥动这件武器，而 <code><a href="Weapon_token.html#TWO_HANDED" title="Weapon token">[TWO_HANDED]</a></code> 决定生物必须多大才能单手持这件武器。
+</p><p>攻击需要多解释一点。第一个值决定武器攻击的接触面积；挥砍武器应高，钝击、穿刺和戳刺类武器应低。第二个值决定武器穿入多深——对 <code>BLUNT</code> 攻击这个值被忽略，因为它们本就不该穿入，但在 <code>EDGE</code> 攻击的情况下，挥砍攻击一般应较低，刺击攻击应较高。
+</p><p>后面是所用的名词和动词；它们应自明。最后是速度修正项，它对武器大小有乘数效应，用于决定它在战斗中的威力。但更准确地说，它描述动量沿武器长度的分布。所以只用肌力完成的 “STAB”（刺）修正项为 x1（1000）。“<a href="../pages/Slash.html">SLASH</a>”（挥砍）借用刀刃旋转动量的一点，但剑沿其长度比较均衡，修正项只是 x1.25（1250）。斧、锤和钉头锤的质量分布更不均衡，武器质量集中在远离握持处，所以修正项更高。
+</p><p><code><a href="Weapon_token.html#ATTACK_PREPARE_AND_RECOVER" title="Weapon token">[ATTACK_PREPARE_AND_RECOVER]</a></code> 决定执行这些动作所需的游戏帧数。在 vanilla 中，除<a href="Whip.html" title="Whip">鞭打</a>（lashing）外，所有攻击都使用 3:3。
+</p><p>其他更杂项的物品一般都很简单，不应需要进一步解释。
+</p><p>制作完一件物品后，你只需把它加到文明条目中，让文明能实际制作它，就完成了。
+</p>
+<h3><span class="mw-headline" id="Modding_language_files">模组开发语言文件</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主文章：<a href="Language_token.html" title="Language token">Language token</a></i></div></dd></dl>
+<p>比如说你添加了一个全新物种。当然，你可以抄一份已有翻译文件，把它们的语言偷来给你的物种，但那是偷懒的办法！如果你想创造一门全新语言，它非常简单。
+</p><p>首先，你需要一个全新的 “language_NAME.txt” 文件，如 “language_LIZARDMAN.txt”，文件顶部放 “language_LIZARDMAN”，后面跟 <code>[OBJECT:LANGUAGE]</code> 和 <code>[TRANSLATION:LIZARDMAN]</code>。之后，只是复制粘贴一份已有语言列表，编辑完成‘翻译’的单词。就这么简单！然后把翻译链接加到你的文明（在 entity_default.txt 中），它会在世界生成时加入游戏。
+</p><p>所有 raw 文件都使用 <a href="Character_table.html" title="Character table">Code Page 437</a> 编码，你应确保以该格式编辑这些文件。由于许多文本编辑器默认使用 UTF-8，一些带变音符号的字符可能无法正确显示。在这种状态下保存一份默认语言 raw 文件，会把这些字符覆盖为 Unicode 问号，从而损坏文件。要修复，把文件换成从 DF 分发版下载的干净副本。
+</p><p>（请注意，文件名实际上无关紧要；但通常按某种生物命名该文件，如果它是该文明独有的。）
+</p>
+<h3><span class="mw-headline" id="Modding_body_parts">模组开发身体部位</span></h3>
+<p>设想你有一个绝妙的主意：一只多触手、有翅膀的蜘蛛怪物。听起来不错！但要让它变成现实，你可能需要为它创建一套新的身体部位。这没问题！制作身体部位很容易，尽管一开始可能看起来复杂。
+</p><p>所有默认身体定义都位于 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/body_default.txt">body_default.txt</a></code>，然后在生物条目中与一只生物链接。我们在生物章节早前谈过身体部位如何构成生物。你可以在生物条目中随意搭配它们，只要它们在那里就没区别：每个身体部位都会在生物首次创建时自动链接到合适的连接。
+</p><p>身体部位按节工作：你可以给一个身体部位定义添加任意多的节，但通常为便于使用应保持较少。每个身体节条目的格式非常简单：
+</p>
+<pre> [BODY:BODYNAME]
+ [BP:TOKENID:name][TOKENSGOHERE][DEFAULT_RELSIZE:][CATEGORY:WHATEVER]
+</pre>
+<p>最重要的 token 是 <code><a href="Body_token.html#CONTYPE" title="Body token">[CONTYPE]</a></code> 和 <code><a href="Body_token.html#CON" title="Body token">[CON]</a></code>：<code><a href="Body_token.html#CONTYPE" title="Body token">[CONTYPE]</a></code> 意味着所讨论的身体部位连接在某种<i>类型</i>的身体部位上，而 <code><a href="Body_token.html#CON" title="Body token">[CON]</a></code> 意味着它连接在某个<i>特定</i>部位上。“TOKENID” 是另一个标识符，应保持唯一，因为每当有东西使用 <code><a href="Body_token.html#CON" title="Body token">[CON]</a></code> 或 <code>BY_TOKEN</code> 时都会引用它。<code><a href="Body_token.html#DEFAULT_RELSIZE" title="Body token">[DEFAULT_RELSIZE]</a></code> 当然定义该身体部位相对于其他部位的大小。<code><a href="Body_token.html#CATEGORY" title="Body token">[CATEGORY]</a></code> 为该部位定义一个类别，可以独一无二，也可以与其它部位共享。每当使用 <code>BY_CATEGORY</code> 时会引用它。
+</p><p>身体部位 token 列表见<a href="Body_token.html" title="Body token">此处</a>。
+</p><p>举一个简单例子，一个头：
+</p>
+<pre> [BODY:BASIC_HEAD]
+ [BP:HD:head:STP][CONTYPE:UPPERBODY][HEAD][CATEGORY:HEAD]
+ [DEFAULT_RELSIZE:300]
+</pre>
+<p>它直接连接到上半身。
+</p>
+<pre> [BODY:2EYES]
+     [BP:REYE:right eye:STP][CONTYPE:HEAD][SIGHT][EMBEDDED][SMALL][RIGHT][CATEGORY:EYE]
+         [DEFAULT_RELSIZE:5]
+     [BP:LEYE:left eye:STP][CONTYPE:HEAD][SIGHT][EMBEDDED][SMALL][LEFT][CATEGORY:EYE]
+         [DEFAULT_RELSIZE:5]
+</pre>
+<p>这些是一双眼睛，连接到头上。
+</p>
+<pre> [BODY:HUMANOID]
+     [BP:UB:upper body:upper bodies][UPPERBODY][CATEGORY:BODY_UPPER]
+         [DEFAULT_RELSIZE:1000]
+     [BP:LB:lower body:lower bodies][CON:UB][LOWERBODY][CATEGORY:BODY_LOWER]
+         [DEFAULT_RELSIZE:1000]
+     [BP:HD:head:STP][CON:UB][HEAD][CATEGORY:HEAD]
+         [DEFAULT_RELSIZE:300]
+     [BP:RUA:right upper arm:STP][CON:UB][LIMB][RIGHT][CATEGORY:ARM_UPPER]
+         [DEFAULT_RELSIZE:200]
+     [BP:LUA:left upper arm:STP][CON:UB][LIMB][LEFT][CATEGORY:ARM_UPPER]
+         [DEFAULT_RELSIZE:200]
+     [BP:RLA:right lower arm:STP][CON:RUA][LIMB][RIGHT][CATEGORY:ARM_LOWER]
+         [DEFAULT_RELSIZE:200]
+     [BP:LLA:left lower arm:STP][CON:LUA][LIMB][LEFT][CATEGORY:ARM_LOWER]
+         [DEFAULT_RELSIZE:200]
+     [BP:RH:right hand:STP][CON:RLA][GRASP][RIGHT][CATEGORY:HAND]
+         [DEFAULT_RELSIZE:80]
+     [BP:LH:left hand:STP][CON:LLA][GRASP][LEFT][CATEGORY:HAND]
+         [DEFAULT_RELSIZE:80]
+     [BP:RUL:right upper leg:STP][CON:LB][LIMB][RIGHT][CATEGORY:LEG_UPPER]
+         [DEFAULT_RELSIZE:500]
+     [BP:LUL:left upper leg:STP][CON:LB][LIMB][LEFT][CATEGORY:LEG_UPPER]
+         [DEFAULT_RELSIZE:500]
+     [BP:RLL:right lower leg:STP][CON:RUL][LIMB][RIGHT][CATEGORY:LEG_LOWER]
+         [DEFAULT_RELSIZE:400]
+     [BP:LLL:left lower leg:STP][CON:LUL][LIMB][LEFT][CATEGORY:LEG_LOWER]
+         [DEFAULT_RELSIZE:400]
+     [BP:RF:right foot:right feet][CON:RLL][STANCE][RIGHT][CATEGORY:FOOT]
+         [DEFAULT_RELSIZE:120]
+     [BP:LF:left foot:left feet][CON:LLL][STANCE][LEFT][CATEGORY:FOOT]
+         [DEFAULT_RELSIZE:120]
+</pre>
+<p>一具完整的人形身体。脚骨连着踝骨……
+</p><p><code><a href="Bodygloss.html" title="Bodygloss">[BODYGLOSS]</a></code> 条目有时会应用到生物条目中，本质上是生物中特定部位名称字符串的替换词。例如，你会在 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/body_default.txt">body_default.txt</a></code> 中找到 <a href="../pages/Bodygloss.html">bodygloss</a> 定义 <code>[BODYGLOSS:CLAW_HAND:hand:claw]</code>；然后你可以通过 <code>[BODYGLOSS:CLAW_HAND]</code> 在一只生物中使用它，它会把该生物中所有 “hand” 实例替换为 “claw”。但要小心——如果你比如说做了一个 bodygloss <code>[BODYGLOSS:EARSTALK:ear:stalk:ears:stalk]</code>，它不仅会把 “ear” 和 “ears” 改为 “stalk” 和 “stalks”，还会把 “h<b>ear</b>t” 改为 “h<b>stalk</b>t”！不过在所有实际意义上，该身体部位仍然像正确的部位那样起作用。
+</p>
+<h3><span class="mw-headline" id="Modding_plants">模组开发植物</span></h3>
+<p>植物再次与生物没有太大不同。凭借你迄今所学关于 token 和材料系统的知识，通读 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/plant_standard.txt">plant_standard.txt</a></code> 中包含的注释应能解释大多数事情。这是 <a href="Plant_token.html" title="Plant token">Plant token</a> 的列表。
+</p><p>下面是 <a href="Plump_helmet.html" title="Plump helmet">plump helmet</a>（肥头菌）的 raw 描述：
+</p>
+<pre> [PLANT:MUSHROOM_HELMET_PLUMP]
+  	[NAME:plump helmet][NAME_PLURAL:plump helmets][ADJ:plump helmet]
+  	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+  		[MATERIAL_VALUE:2]
+  	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+  		[EDIBLE_VERMIN]
+  		[EDIBLE_RAW]
+  		[EDIBLE_COOKED]
+  	[PICKED_TILE:6][PICKED_COLOR:5:0:0]
+  	[GROWDUR:300][VALUE:2]
+  	[USE_MATERIAL_TEMPLATE:DRINK:PLANT_ALCOHOL_TEMPLATE]
+  		[STATE_NAME_ADJ:ALL_SOLID:frozen dwarven wine]
+  		[STATE_NAME_ADJ:LIQUID:dwarven wine]
+  		[STATE_NAME_ADJ:GAS:boiling dwarven wine]
+ 		[STATE_COLOR:ALL:AMETHYST]
+  		[MATERIAL_VALUE:2]
+  		[DISPLAY_COLOR:5:0:0]
+  		[EDIBLE_RAW]
+  		[EDIBLE_COOKED]
+  		[PREFIX:NONE]
+  	[DRINK:LOCAL_PLANT_MAT:DRINK]
+  
+  	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
+  		[MATERIAL_VALUE:1]
+  		[EDIBLE_VERMIN]
+  		[EDIBLE_COOKED]
+  	[SEED:plump helmet spawn:plump helmet spawn:4:0:1:LOCAL_PLANT_MAT:SEED]
+  	[SPRING][SUMMER][AUTUMN][WINTER]
+  	[FREQUENCY:100]
+  	[CLUSTERSIZE:5]
+  	[PREFSTRING:rounded tops]
+  	[WET][DRY]
+  	[BIOME:SUBTERRANEAN_WATER]
+  	[UNDERGROUND_DEPTH:1:3]
+  	[SHRUB_TILE:58]
+  	[DEAD_SHRUB_TILE:58]
+  	[SHRUB_COLOR:5:0:0]
+  	[DEAD_SHRUB_COLOR:0:0:1]
+</pre>
+<p>让我们逐行看：
+首先，我们定义其文件名。在此例中是 “MUSHROOM_HELMET_PLUMP”。接下来我们定义其游戏内名称 “plump helmet” 以及若你用其材料制作物品时的形容词（例如 <span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">plump helmet <a href="Plant.html">plant</a> earrings</span>）。
+</p>
+<pre> 	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+  		[MATERIAL_VALUE:2]
+  	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+</pre>
+<p>这定义了植物的结构和材料。第一行引用了 “STRUCTURAL_PLANT_TEMPLATE”，所以如果你比如说给模板加上翅膀，plump helmet 植物就会长翅膀。这是为了植物本身，不是最终的 <a href="../pages/Plump_helmets.html">plump helmets</a>。
+</p><p>之后得到我们的可食 token。它们说明 <a href="Vermin.html" title="Vermin">vermin</a> 能吃这种植物，你的矮人可以生吃或煮熟吃。所以如果你想要一种 <a href="../pages/Vermin.html">vermin</a> 不碰的植物，你就移除 <code><a href="Material_definition_token.html#EDIBLE_VERMIN" title="Material definition token">[EDIBLE_VERMIN]</a></code> token。
+</p>
+<pre> 		[EDIBLE_VERMIN]
+  		[EDIBLE_RAW]
+  		[EDIBLE_COOKED]
+</pre>
+<p>接下来，<code>[<a href="Plant_token.html#PICKED_TILE" title="Plant token">PICKED_TILE</a>:6]</code> 是作物收获时显示的字符（6，即 ♠）。可用图块表见<a href="Character_table.html" title="Character table">字符表</a>。<code>[<a href="Plant_token.html#PICKED_COLOR" title="Plant token">PICKED_COLOR</a>:5:0:0]</code> 是作物收获时其图块用的<a href="Color.html" title="Color">颜色</a>。格式为 <code>&lt;foreground&gt;:&lt;background&gt;:&lt;brightness&gt;</code>，结果是一个紫色黑桃： <code style="color: #A73CD5; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold">♠</code>
+</p>
+<pre> 	[PICKED_TILE:6][PICKED_COLOR:5:0:0]
+</pre>
+<p><code>[<a href="Plant_token.html#GROWDUR" title="Plant token">GROWDUR</a>:300]</code> 是你的作物生长所需时间。一个<a href="Time.html" title="Time">季节</a>有 1008 个 growdur 单位。你可<a rel="nofollow" class="external text" href="https://jose96xd.github.io/DF_Tools/Modules/TimeConverter.html">在此</a>计算此值。<br />
+<code>[<a href="Plant_token.html#VALUE" title="Plant token">VALUE</a>:2]</code> 是收获植物的<a href="Item_value.html" title="Item value">物品价值</a>（默认 1）。
+</p>
+<pre> 	[GROWDUR:300][VALUE:2]
+</pre>
+<p>这定义了植物的酒精状态。<code>[<a href="Creature_Token.html#STATE_NAME_ADJ" title="Creature token">STATE_NAME_ADJ</a>:md]</code>（原文如此）是冻结名称，后面跟实际饮品名称，然后是其沸腾名称。饮品会在灼热或冻结<a href="Temperature.html" title="Temperature">气候</a>中分别蒸发和结冰。
+</p><p><code><a href="Material_definition_token.html#DISPLAY_COLOR" title="Material definition token">[DISPLAY_COLOR]</a></code> 是 ASCII 颜色，<code><a href="Material_definition_token.html#STATE_COLOR" title="Material definition token">[STATE_COLOR]</a></code> 是与某个图形<a href="Palette.html" title="Palette">调色板</a>关联的<a href="Color.html#Color_tokens" title="Color">命名颜色</a>。
+</p><p><code><a href="Material_definition_token.html#EDIBLE_RAW" title="Material definition token">[EDIBLE_RAW]</a></code> 和 <code><a href="Material_definition_token.html#EDIBLE_COOKED" title="Material definition token">[EDIBLE_COOKED]</a></code> 说明你可以生饮或煮熟饮用这种酒。
+</p>
+<pre> 	[USE_MATERIAL_TEMPLATE:DRINK:PLANT_ALCOHOL_TEMPLATE]
+  		[STATE_NAME_ADJ:ALL_SOLID:frozen dwarven wine]
+  		[STATE_NAME_ADJ:LIQUID:dwarven wine]
+  		[STATE_NAME_ADJ:GAS:boiling dwarven wine]
+ 		[STATE_COLOR:ALL:AMETHYST]
+  		[MATERIAL_VALUE:2]
+  		[DISPLAY_COLOR:5:0:0]
+  		[EDIBLE_RAW]
+  		[EDIBLE_COOKED]
+  		[PREFIX:NONE]
+  	[DRINK:LOCAL_PLANT_MAT:DRINK]
+</pre>
+<p>之后得到我们的种子模板：
+</p>
+<pre> 	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
+  		[MATERIAL_VALUE:1]
+  		[EDIBLE_VERMIN]
+  		[EDIBLE_COOKED]
+  	[SEED:plump helmet spawn:plump helmet spawn:4:0:1:LOCAL_PLANT_MAT:SEED]
+</pre>
+<p>这一切只说明种子可被 vermin 吃或煮熟吃。然后给出我们植物种子的名称、复数名称、前景色、背景色和亮度色，后跟其种子材料；该材料应带有 <code><a href="Plant_token.html#SEED_MAT" title="Plant token">[SEED_MAT]</a></code> 以便正确堆放。
+</p><p>最后是最后一大块：
+</p>
+<pre> 	[SPRING][SUMMER][AUTUMN][WINTER]
+  	[FREQUENCY:100]
+  	[CLUSTERSIZE:5]
+  	[PREFSTRING:rounded tops]
+  	[WET][DRY]
+  	[BIOME:SUBTERRANEAN_WATER]
+  	[UNDERGROUND_DEPTH:1:3]
+  	[SHRUB_TILE:58]
+  	[DEAD_SHRUB_TILE:58]
+  	[SHRUB_COLOR:5:0:0]
+  	[DEAD_SHRUB_COLOR:0:0:1]
+</pre>
+<p>首先我们定义植物可在哪些季节生长，然后定义此植物在某个区域生成的频率，后跟一个植物能产多少收获作物物品。<code><a href="Plant_token.html#PREFSTRING" title="Plant token">[PREFSTRING]</a></code> 是你的矮人对这种植物的<a href="Preference.html" class="mw-redirect" title="Preference">喜好</a>，在此例中是圆顶（rounded tops）。<code><a href="Plant_token.html#WET" title="Plant token">[WET]</a></code>/<code><a href="Plant_token.html#DRY" title="Plant token">[DRY]</a></code> 是植物能生长的条件。<a href="../pages/Wet.html">Wet</a> 意味着它能在水边生长，<a href="../pages/Dry.html">dry</a> 意味着它能远离水生长。不过这不意味着你能在干石头上种植它。它只是用于植物的自然生成。<br />
+<code><a href="Plant_token.html#BIOME" title="Plant token">[BIOME]</a></code> 是植物生长的<a href="Biome_token.html" title="Biome token">生物群系</a>。<code>[<a href="Plant_token.html#UNDERGROUND_DEPTH" title="Plant token">UNDERGROUND_DEPTH</a>:Minimum:Maximum]</code> 是如果其生物群系在地下，该植物能出现的最高和最低洞穴层级。矮人文明只会出口（通过出发界面或商队）在深度 1 可获得的东西。默认 <code>0:0</code>（仅地表）。<br />
+最后，<code><a href="Plant_token.html#SHRUB_TILE" title="Plant token">[SHRUB_TILE]</a></code> 是这种植物自然生成的<a href="Shrub.html" title="Shrub">灌木</a>所用的字符，<code><a href="Plant_token.html#DEAD_SHRUB" title="Plant token">[DEAD_SHRUB]</a></code> 是死灌木字符，<code><a href="Plant_token.html#SHRUB_COLOR" title="Plant token">[SHRUB_COLOR]</a></code> 是灌木的颜色，<code><a href="Plant_token.html#DEAD_SHRUB_COLOR" title="Plant token">[DEAD_SHRUB_COLOR]</a></code> 当然是死灌木的颜色。
+</p><p>Plump helmet 灌木看起来像 <code style="color: #A73CD5; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold">:</code>。
+</p><p>这可能看起来像很多 token，但它非常容易。只需复制一株已有植物，编辑成你的新植物。<br />
+其余 token 见 <a href="Plant_token.html" title="Plant token">plant token</a>（植物 token）。
+</p>
+<h4><span class="mw-headline" id="Trees">树木</span></h4>
+<p><a href="Tree.html" title="Tree">树木</a>是另一种可被模组开发的植物种类。作为植物，它们使用许多与可食作物相同的 token，但有几个树木专用 token。
+</p><p>下面是<a href="Apple.html" title="Apple">苹果树</a>的 raw 描述：
+</p>
+<pre> [PLANT:APPLE] malus sieversii
+  	[NAME:apple tree][NAME_PLURAL:apple trees][ADJ:apple tree]
+  	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+  	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+  	[USE_MATERIAL_TEMPLATE:WOOD:WOOD_TEMPLATE]
+  		[STATE_NAME:ALL_SOLID:apple wood]
+  		[STATE_ADJ:ALL_SOLID:apple wood]
+  		[PREFIX:NONE]
+  		[SOLID_DENSITY:745] *** http://www.csudh.edu/oliver/chemdata/woods.htm
+  		[STATE_COLOR:ALL_SOLID:CHOCOLATE] *** http://www.forestryforum.com/board/index.php/topic,61009.0.html
+  	[USE_MATERIAL_TEMPLATE:DRINK:PLANT_ALCOHOL_TEMPLATE]
+     		[STATE_NAME_ADJ:ALL_SOLID:frozen apple cider]
+  		[STATE_NAME_ADJ:LIQUID:apple cider]
+  		[STATE_NAME_ADJ:GAS:boiling apple cider]
+  		[MATERIAL_VALUE:2]
+  		[DISPLAY_COLOR:6:0:0]
+  		[EDIBLE_RAW]
+     		[EDIBLE_COOKED]
+  		[PREFIX:NONE]
+  	[DRINK:LOCAL_PLANT_MAT:DRINK]
+  	[USE_MATERIAL_TEMPLATE:LEAF:LEAF_TEMPLATE]
+  		[STATE_COLOR:ALL:GREEN]
+  		[DISPLAY_COLOR:2:0:0]
+  	[USE_MATERIAL_TEMPLATE:FLOWER:FLOWER_TEMPLATE]
+  		[STATE_COLOR:ALL:ROSE]
+  		[DISPLAY_COLOR:5:0:1]
+  	[USE_MATERIAL_TEMPLATE:FRUIT:FRUIT_TEMPLATE]
+  		[STATE_COLOR:ALL:RUST]
+  		[DISPLAY_COLOR:4:0:0]
+  		[EDIBLE_VERMIN]
+  		[EDIBLE_RAW]
+  		[EDIBLE_COOKED]
+  		[STOCKPILE_PLANT_GROWTH]
+  		[MATERIAL_REACTION_PRODUCT:DRINK_MAT:LOCAL_PLANT_MAT:DRINK]
+  		[MATERIAL_REACTION_PRODUCT:SEED_MAT:LOCAL_PLANT_MAT:SEED]
+  	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
+  		[MATERIAL_VALUE:1]
+  		[EDIBLE_VERMIN]
+  	[SEED:apple seed:apple seeds:0:0:1:LOCAL_PLANT_MAT:SEED]
+  	[TREE:LOCAL_PLANT_MAT:WOOD][TREE_TILE:5]
+  	[TRUNK_PERIOD:10]
+  	[HEAVY_BRANCH_DENSITY:25]
+  	[BRANCH_DENSITY:50]
+  	[MAX_TRUNK_HEIGHT:3]
+  	[HEAVY_BRANCH_RADIUS:1]
+  	[BRANCH_RADIUS:2]
+  	[TRUNK_BRANCHING:2]
+  	[MAX_TRUNK_DIAMETER:1]
+  	[TRUNK_WIDTH_PERIOD:200]
+  	[ROOT_DENSITY:5]
+  	[ROOT_RADIUS:3]
+  	[STANDARD_TILE_NAMES]
+  	[PREFSTRING:fruit]
+  	[DRY]
+  	[BIOME:ANY_TEMPERATE]
+  	[SAPLING]
+  	[GROWTH:LEAVES]
+  		[GROWTH_NAME:apple leaf:apple leaves]
+  		[GROWTH_ITEM:PLANT_GROWTH:NONE:LOCAL_PLANT_MAT:LEAF]
+  		[GROWTH_DENSITY:1000]
+  		[GROWTH_HOST_TILE:BRANCHES_AND_TWIGS]
+  		[GROWTH_HOST_TILE:SAPLING]
+  		[GROWTH_TIMING:0:300000]
+  		[GROWTH_PRINT:0:6:2:0:0:0:209999:1]
+  		[GROWTH_PRINT:0:6:6:0:1:210000:239999:1] autumn color
+  		[GROWTH_PRINT:0:6:4:0:1:240000:269999:1]
+  		[GROWTH_PRINT:0:6:4:0:0:270000:300000:1]
+    		[GROWTH_DROPS_OFF]
+  	[GROWTH:FLOWERS]
+  		[GROWTH_NAME:apple flower:STP]
+  		[GROWTH_ITEM:PLANT_GROWTH:NONE:LOCAL_PLANT_MAT:FLOWER]
+  		[GROWTH_DENSITY:1000]
+  		[GROWTH_HOST_TILE:BRANCHES_AND_TWIGS]
+  		[GROWTH_TIMING:60000:119999]
+  		[GROWTH_PRINT:5:5:5:0:1:60000:119999:2]
+  	[GROWTH:FRUIT]
+  		[GROWTH_NAME:apple:STP]
+  		[GROWTH_ITEM:PLANT_GROWTH:NONE:LOCAL_PLANT_MAT:FRUIT]
+  		[GROWTH_DENSITY:1000]
+  		[GROWTH_HOST_TILE:BRANCHES_AND_TWIGS]
+    		[GROWTH_TIMING:120000:200000]
+  		[GROWTH_DROPS_OFF_NO_CLOUD]
+  		[GROWTH_PRINT:'%':'%':4:0:0:120000:200000:3]
+  		[GROWTH_HAS_SEED]
+</pre>
+<p>前几行与我们在 plump helmets 中看到的用法相同，定义植物对象、给它命名，并设置基本材料。
+</p>
+<pre> [PLANT:APPLE] malus sieversii
+  	[NAME:apple tree][NAME_PLURAL:apple trees][ADJ:apple tree]
+  	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+  	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+</pre>
+<p>在 <code><a href="Plant_token.html#USE_MATERIAL_TEMPLATE" title="Plant token">[USE_MATERIAL_TEMPLATE]</a></code> 后直接添加 token <code><a href="Material_definition_token.html#DISPLAY_COLOR" title="Material definition token">[DISPLAY_COLOR]</a></code>（ASCII）/ <code><a href="Material_definition_token.html#STATE_COLOR" title="Material definition token">[STATE_COLOR]</a></code>（<a href="Graphics.html" title="Graphics">图形</a>），就能改变树的颜色。
+</p>
+<pre>        [USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+         	[DISPLAY_COLOR:1:0:0]
+  	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+</pre>
+<p>这样会得到一棵 <span style="color: #207DF1; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Dark.html">dark</a> blue</span>（深蓝色）的苹果树。游戏用此方法处理<a href="Birch.html" title="Birch">桦树</a>和各种<a href="Nether-cap.html" title="Nether-cap">地下</a><a href="Blood_thorn.html" title="Blood thorn">树</a>（含 <a href="Spore_tree.html" title="Spore tree">孢子树</a>）。
+</p><p>接下来是树使用的各种其他材料的定义：
+</p>
+<pre>        [USE_MATERIAL_TEMPLATE:WOOD:WOOD_TEMPLATE]
+  		[STATE_NAME:ALL_SOLID:apple wood]
+  		[STATE_ADJ:ALL_SOLID:apple wood]
+  		[PREFIX:NONE]
+  		[SOLID_DENSITY:745] *** http://www.csudh.edu/oliver/chemdata/woods.htm
+  		[STATE_COLOR:ALL_SOLID:CHOCOLATE] *** http://www.forestryforum.com/board/index.php/topic,61009.0.html
+  	[USE_MATERIAL_TEMPLATE:DRINK:PLANT_ALCOHOL_TEMPLATE]
+     		[STATE_NAME_ADJ:ALL_SOLID:frozen apple cider]
+  		[STATE_NAME_ADJ:LIQUID:apple cider]
+  		[STATE_NAME_ADJ:GAS:boiling apple cider]
+  		[MATERIAL_VALUE:2]
+  		[DISPLAY_COLOR:6:0:0]
+  		[EDIBLE_RAW]
+     		[EDIBLE_COOKED]
+  		[PREFIX:NONE]
+  	[DRINK:LOCAL_PLANT_MAT:DRINK]
+  	[USE_MATERIAL_TEMPLATE:LEAF:LEAF_TEMPLATE]
+  		[STATE_COLOR:ALL:GREEN]
+  		[DISPLAY_COLOR:2:0:0]
+  	[USE_MATERIAL_TEMPLATE:FLOWER:FLOWER_TEMPLATE]
+  		[STATE_COLOR:ALL:ROSE]
+  		[DISPLAY_COLOR:5:0:1]
+  	[USE_MATERIAL_TEMPLATE:FRUIT:FRUIT_TEMPLATE]
+  		[STATE_COLOR:ALL:RUST]
+  		[DISPLAY_COLOR:4:0:0]
+  		[EDIBLE_VERMIN]
+  		[EDIBLE_RAW]
+  		[EDIBLE_COOKED]
+  		[STOCKPILE_PLANT_GROWTH]
+  		[MATERIAL_REACTION_PRODUCT:DRINK_MAT:LOCAL_PLANT_MAT:DRINK]
+  		[MATERIAL_REACTION_PRODUCT:SEED_MAT:LOCAL_PLANT_MAT:SEED]
+  	[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
+  		[MATERIAL_VALUE:1]
+  		[EDIBLE_VERMIN]
+  	[SEED:apple seed:apple seeds:0:0:1:LOCAL_PLANT_MAT:SEED]
+</pre>
+<p><br />
+从这些，我们了解到树的各部分可用于什么，以及它们脱离树后会呈现什么样貌。通常能对材料做的任何改动都可在此进行，例如改价值或添加<a href="Syndrome.html" title="Syndrome">综合征</a>。
+</p>
+<pre>	[TREE:LOCAL_PLANT_MAT:WOOD][TREE_TILE:5]
+</pre>
+<p><code><a href="Plant_token.html#TREE" title="Plant token">[TREE]</a></code> 是把你的植物对象变成真正树木的东西。后面的参数描述收获的原木应由什么材料构成。如果是 <code>NONE</code>，砍倒的树不会给出原木。<code><a href="Plant_token.html#TREE_TILE" title="Plant token">[TREE_TILE]</a></code> 是树在世界地图上显示为的图块，在此例中是 <code style="color: #13FD65; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold">♣</code>。
+</p><p>请注意，所有 vanilla 树（给出原木的那些）都使用上面定义的 “<a href="Wood.html">WOOD</a>” 材料作为 <code><a href="Plant_token.html#TREE" title="Plant token">[TREE]</a></code> 的参数，而不是 “STRUCTURAL” 材料。因此，对收获木材性质的任何改动都应对 “WOOD” 材料进行。
+</p><p>后面的 token 决定树的尺寸和生长方式。
+</p>
+<pre>    [TRUNK_PERIOD:10]
+  	[HEAVY_BRANCH_DENSITY:25]
+  	[BRANCH_DENSITY:50]
+  	[MAX_TRUNK_HEIGHT:3]
+  	[HEAVY_BRANCH_RADIUS:1]
+  	[BRANCH_RADIUS:2]
+  	[TRUNK_BRANCHING:2]
+  	[MAX_TRUNK_DIAMETER:1]
+  	[TRUNK_WIDTH_PERIOD:200]
+  	[ROOT_DENSITY:5]
+  	[ROOT_RADIUS:3]
+</pre>
+<p><br />
+<code><a href="Plant_token.html#TRUNK_PERIOD" title="Plant token">[TRUNK_PERIOD]</a></code> 和 <code><a href="Plant_token.html#TRUNK_WIDTH_PERIOD" title="Plant token">[TRUNK_WIDTH_PERIOD]</a></code> 分别决定树干长高一格、长宽一格所需年数。<code>[<a href="Plant_token.html#MAX_TRUNK_HEIGHT" title="Plant token">MAX_TRUNK_HEIGHT</a>:3]</code> 和 <code>[<a href="Plant_token.html#MAX_TRUNK_DIAMETER" title="Plant token">MAX_TRUNK_DIAMETER</a>:1]</code> 决定上述值能达到的最大值。<code><a href="Plant_token.html#TRUNK_BRANCHING" title="Plant token">[TRUNK_BRANCHING]</a></code> 决定树有多“弯曲”，<code>[<a href="Plant_token.html#TRUNK_BRANCHING" title="Plant token">TRUNK_BRANCHING</a>:0]</code> 意味着树完全直立。
+</p><p><code>[<a href="Plant_token.html#HEAVY_BRANCH_DENSITY" title="Plant token">HEAVY_BRANCH_DENSITY</a>:25]</code>、<code>[<a href="Plant_token.html#HEAVY_BRANCH_RADIUS" title="Plant token">HEAVY_BRANCH_RADIUS</a>:1]</code>、<code>[<a href="Plant_token.html#BRANCH_DENSITY" title="Plant token">BRANCH_DENSITY</a>:50]</code>、<code>[<a href="Plant_token.html#BRANCH_RADIUS" title="Plant token">BRANCH_RADIUS</a>:2]</code>、<code>[<a href="Plant_token.html#ROOT_DENSITY" title="Plant token">ROOT_DENSITY</a>:5]</code> 和 <code>[<a href="Plant_token.html#ROOT_RADIUS" title="Plant token">ROOT_RADIUS</a>:3]</code> 分别决定粗大枝条、普通枝条和根的密度（有多少，整数范围 0-100）和距树干的半径（以格计）。
+</p><p><code><a href="Plant_token.html#STANDARD_TILE_NAMES" title="Plant token">[STANDARD_TILE_NAMES]</a></code> 使树为树干、枝条等使用标准名称。否则可使用自定义名称。（见<a href="Plant_token.html" title="Plant token">完整植物 token 列表</a>）
+</p><p><code><a href="Plant_token.html#SAPLING" title="Plant token">[SAPLING]</a></code> 确保这种树的幼苗被称为 “[树名] <a href="../pages/Sapling.html">sapling</a>”（树苗），而不是标准的 “young [树名]”（年轻的[树名]）。
+</p><p>最后，我们介绍 <code><a href="Plant_token.html#GROWTH" title="Plant token">[GROWTH]</a></code> token。<code><a href="Plant_token.html#GROWTH" title="Plant token">[GROWTH]</a></code> 定义在植物上生长的生长物，在此例中就是我们的苹果树。苹果树有三种生长物：叶、花和果。
+</p>
+<pre>  [GROWTH:FRUIT]
+  		[GROWTH_NAME:apple:STP]
+  		[GROWTH_ITEM:PLANT_GROWTH:NONE:LOCAL_PLANT_MAT:FRUIT]
+  		[GROWTH_DENSITY:1000]
+  		[GROWTH_HOST_TILE:BRANCHES_AND_TWIGS]
+   		[GROWTH_TIMING:120000:200000]
+  		[GROWTH_DROPS_OFF_NO_CLOUD]
+  		[GROWTH_PRINT:'%':'%':4:0:0:120000:200000:3]
+  		[GROWTH_HAS_SEED]
+</pre>
+<p><br />
+先是生长物的名称。然后，用 <code><a href="Plant_token.html#GROWTH_ITEM" title="Plant token">[GROWTH_ITEM]</a></code> 说明它是什么种类的生长物，在此例中是由本地 “<a href="../pages/Fruit.html">FRUIT</a>” 材料制成的 <code><a href="Item_token.html#PLANT_GROWTH" title="Item token">[PLANT_GROWTH]</a></code>。<code><a href="Plant_token.html#GROWTH_DENSITY" title="Plant token">[GROWTH_DENSITY]</a></code> 说明生长物生长多密，<code><a href="Plant_token.html#GROWTH_HOST_TILE" title="Plant token">[GROWTH_HOST_TILE]</a></code> 说明它在树上哪里生长。<code><a href="Plant_token.html#GROWTH_TIMING" title="Plant token">[GROWTH_TIMING]</a></code> 决定生长物何时出现，以<a href="Time.html" title="Time">年度 tick</a>计。生长物然后脱落，不留下云团（供你矮人拾起的物品）。<code><a href="Plant_token.html#GROWTH_PRINT" title="Plant token">[GROWTH_PRINT]</a></code> 使其看起来像 <code style="color: #FF113A; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold">%</code>，<code><a href="Plant_token.html#GROWTH_HAS_SEED" title="Plant token">[GROWTH_HAS_SEED]</a></code> 意味着吃掉这种生长物会留下种子。
+</p>
+<h3><span class="mw-headline" id="Workshops">工坊</span></h3>
+<p>工坊在 raw 设计上与游戏中的其他一切都颇为不同，它们是可建造结构，而非物品或获取物品的方法。不过它们相当简单。例如，这是<a href="Soap_maker's_workshop.html" title="Soap maker's workshop">肥皂制作工坊</a>的 raw：
+</p>
+<pre>[BUILDING_WORKSHOP:SOAP_MAKER]
+	[NAME:Soap Maker's Workshop]
+	[NAME_COLOR:7:0:1]
+	[DIM:3:3]
+	[WORK_LOCATION:2:2]
+	[BUILD_LABOR:SOAP_MAKER]
+	[BUILD_KEY:CUSTOM_SHIFT_P]
+	[BLOCK:1:0:0:0] workbenches no longer block
+	[BLOCK:2:0:0:0]
+	[BLOCK:3:0:0:0]
+	[TILE:0:1:' ':' ':150]
+	[TILE:0:2:' ':' ':'/']
+	[TILE:0:3:'-':' ':' ']
+	[COLOR:0:1:0:0:0:0:0:0:6:0:0]
+	[COLOR:0:2:0:0:0:0:0:0:6:0:0]
+	[COLOR:0:3:6:0:0:0:0:0:0:0:0]
+	[TILE:1:1:' ':' ':'=']
+	[TILE:1:2:'-':' ':8]
+	[TILE:1:3:' ':' ':150]
+	[COLOR:1:1:0:0:0:0:0:0:6:0:0]
+	[COLOR:1:2:6:0:0:0:0:0:6:0:0]
+	[COLOR:1:3:0:0:0:0:0:0:6:0:0]
+	[TILE:2:1:'-':' ':8]
+	[TILE:2:2:' ':' ':8]
+	[TILE:2:3:' ':150:' ']
+	[COLOR:2:1:6:0:0:0:0:0:6:0:0]
+	[COLOR:2:2:0:0:0:0:0:0:6:0:0]
+	[COLOR:2:3:0:0:0:6:0:0:0:0:0]
+	[TILE:3:1:150:' ':8]
+	[TILE:3:2:' ':' ':8]
+	[TILE:3:3:' ':240:' ']
+	[COLOR:3:1:6:0:0:0:0:0:6:7:0]
+	[COLOR:3:2:0:0:0:0:0:0:6:7:0]
+	[COLOR:3:3:0:0:0:7:0:1:0:0:0]
+	[BUILD_ITEM:1:BUCKET:NONE:NONE:NONE][EMPTY][CAN_USE_ARTIFACT]
+	[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]
+	[TOOLTIP:Use tallow (rendered fat) or oil here with lye to make soap.]
+</pre>
+<p>逐行分解：
+</p>
+<pre> 	[NAME:Soap Maker's Workshop]
+  	[NAME_COLOR:7:0:1]
+</pre>
+<p>这些定义工坊的名称（<span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Soap_maker&#x27;s_workshop.html">Soap Maker's Workshop</a></span>）和检查工坊时其名称的<a href="Color.html" title="Color">颜色</a>。
+</p>
+<pre> 	[DIM:3:3]
+  	[WORK_LOCATION:2:2]
+</pre>
+<p><code><a href="Building_token.html#DIM" title="Building token">[DIM]</a></code> 指工坊的大小，在此例中宽 3、高 3。<code><a href="Building_token.html#WORK_LOCATION" title="Building token">[WORK_LOCATION]</a></code> 告诉使用它的生物（通常是矮人）在哪里工作，从左上角编号——在此例中是 <code>2:2</code>，即中间。可以定义多个工作位置，甚至在尺寸之外。
+</p>
+<pre> 	[BUILD_LABOR:SOAP_MAKER]
+  	[BUILD_KEY:CUSTOM_SHIFT_S]
+</pre>
+<p>这些指建造它所需的工人（<a href="Soaper.html" title="Soaper">肥皂制造者</a> <a href="../pages/Soap_Maker.html">soap maker</a>）和在工坊菜单中建造它所用的键（大写 <kbd>S</kbd>）。（注：完整代码块中此处为 CUSTOM_SHIFT_P，原文如此。）
+</p>
+<pre>  	[BLOCK:1:0:0:0]
+  	...
+</pre>
+<p>这稍微复杂一些，也是我们着手制作工坊的“肉”部分——图块的属性。<code><a href="Building_token.html#BLOCK" title="Building token">[BLOCK]</a></code> 指哪些图块不可通行——1 表示堵住，0 表示不堵。第一个数字指行，后面 3 个数字指列，所以 1:0:0:0 意味着第一行所有图块不堵。目前所有 vanilla 工坊都是如此。
+</p>
+<pre> 	[TILE:0:1:' ':' ':150]
+  	...
+</pre>
+<p><code><a href="Building_token.html#TILE" title="Building token">[TILE]</a></code> token 告诉哪个图块放在哪里。不过请注意，这里有 5 个条目而不是 4 个。第一个数字，在此例中，指建造阶段，从 0 到 3 编号；3 或 1 是建成（取决于是否有阶段），0 是刚放置，2 总是中间阶段，而 1 通常是中间阶段。1 是否为中间阶段取决于是否有 2 和 3 阶段；如果 2 和 3 都存在，1 就是中间阶段。第二个数字及以后与 <code><a href="Building_token.html#BLOCK" title="Building token">[BLOCK]</a></code> 类似；不过不是填 1 和 0，你必须填图块。图块本身可加引号给出（如 ' '），也可给出数字，可在<a href="Tilesets.html" title="Tilesets">此处</a>查找。这里我们有 150，即 û。
+</p>
+<pre> 	[COLOR:0:1:0:0:0:0:0:0:6:0:0]
+  	...
+</pre>
+<p><code><a href="Building_token.html#COLOR" title="Building token">[COLOR]</a></code> 与 <code><a href="Building_token.html#TILE" title="Building token">[TILE]</a></code> 类似，但填的是颜色而非图块；不过，颜色由每块 3 个数字或 MAT 构成。MAT 指制作它的材料的颜色；那 3 个数字指 <code>&lt;foreground&gt;:&lt;background&gt;:&lt;foreground brightness&gt;</code>，可在<a href="Color.html" title="Color">此处</a>查找。例如，<code>4:2:1</code> 会给你深绿色背景上的亮红色（<span style="color: #FF7111; background: #A2DC34; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">☻</span>）。
+</p><p>第一行（<code>0:1</code>）我们的颜色是 [<code>0:0:0</code>，<code>0:0:0</code>，<code>6:0:0</code>]。结合图块和颜色，这是我们的结果：
+<code style="color: #000000; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold"> </code><code style="color: #000000; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold"> </code><code style="color: #000000; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold"> </code><code style="color: #000000; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold"> </code><code style="color: #D79B2D; border: none; border-radius: 0px; background: #000000; font-size:135%; font-weight: bold; font-family: 'Courier New', monospace; padding: 0.05em 0.15em; font-weight: bold">û</code>
+</p>
+<pre> 	[BUILD_ITEM:1:BUCKET:NONE:NONE:NONE][EMPTY][CAN_USE_ARTIFACT]
+  	[BUILD_ITEM:1:NONE:NONE:NONE:NONE][BUILDMAT][WORTHLESS_STONE_ONLY][CAN_USE_ARTIFACT]
+</pre>
+<p>这些指建造该建筑所需的物品。格式与<a href="Reaction.html" title="Reaction">反应试剂与产物</a>相同：
+<code>&lt;quantity&gt;:&lt;<a href="Item_token.html" title="Item token">item</a>&gt;:&lt;item subtype&gt;:&lt;<a href="Material_token.html" title="Material token">material</a>&gt;:&lt;material subtype&gt;</code>。
+</p><p>不过，你会在<a href="Reaction.html" title="Reaction">反应</a>的文章中了解更多。第二个 <code><a href="Building_token.html#BUILD_ITEM" title="Building token">[BUILD_ITEM]</a></code> 很特殊——它只用修正项来决定需求。
+</p><p><code><a href="Building_token.html#BUILDMAT" title="Building token">[BUILDMAT]</a></code> 指<a href="Wood.html" title="Wood">木</a>原木、木<a href="Block.html" title="Block">石块</a>、<a href="Stone.html" title="Stone">石料</a>巨石和石块；<code><a href="Building_token.html#WORTHLESS_STONE_ONLY" title="Building token">[WORTHLESS_STONE_ONLY]</a></code> 意味着它不能使用经济石料；<code><a href="Building_token.html#CAN_USE_ARTIFACT" title="Building token">[CAN_USE_ARTIFACT]</a></code> 意味着它……能使用神器。<code><a href="Building_token.html#EMPTY" title="Building token">[EMPTY]</a></code> 在水桶的情况下，意味着水桶必须是空的。
+</p>
+<pre> 	[TOOLTIP:Use tallow (rendered fat) or oil here with lye to make soap.]
+</pre>
+<p>这是鼠标在工坊列表中高亮该建筑时，提示框中显示的文本。
+</p><p>更多内容见<a href="Building_token.html" title="Building token">建筑 token</a>文章，包括组装工坊图块视觉效果的图形编辑器链接。
+</p>
+<h3><span class="mw-headline" id="Reactions">反应</span></h3>
+<p>反应是<a href="Workshop.html" title="Workshop">工坊</a>中使用的制作配方，也供<a href="Adventurer_mode.html" title="Adventurer mode">冒险者</a>使用。通过添加新反应，你可以让新物品可用，或让你以新方式获得物品或材料。反应也可赋予实体，这样它们在世界生成和游戏中都会利用它们；制作一个直接从<a href="Plant_fiber.html" title="Plant fiber">植物纤维</a>造出<a href="Steel.html" title="Steel">钢</a>的反应，可以让精灵能够制作钢，并在<a href="Siege.html" title="Siege">围攻</a>中身着钢来。
+</p><p>并非所有制作工作都是自定义反应。有些反应在 raws 中显式定义，例如<a href="Ceramic_industry.html" title="Ceramic industry">陶器</a>和<a href="Metal.html#Alloys_2" title="Metal">合金</a>制作的那些。
+</p><p>反应的深入指南见<a href="Reactions.html" class="mw-redirect" title="Reactions">此处</a>。
+</p>
+<h3><span class="mw-headline" id="Materials">材料</span></h3>
+<p>正如我们谈生物时所见，材料至关重要。材料可定义为三种形式：材料模板、生物与植物本地的有机材料，以及石料或金属等无机材料。
+</p><p>让我们看一下 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/inorganic_metal.txt">material_template_default.txt</a></code> 中的 “METAL_TEMPLATE”。很明显金属的大多数基本性质已在模板中定义——它在足够高温度下变红并熔化、它很重，而且（如下方最后一个 token 所注）它是金属。我们早已知晓模板对生物有多大用处，这同样适用于其他材料。
+</p><p>现在看 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/inorganic_metal.txt">inorganic_metal.txt</a></code>。你可以看到这里的金属引用了模板，然后像我们对生物做的那样，修改该模板的性质并加以扩展。
+</p><p>最后，看 <code><a rel="nofollow" class="external text" href="https://github.com/DF-Wiki/DFRawFunctions/blob/master/raws/v50/inorganic_stone_mineral.txt">inorganic_stone_mineral.txt</a></code>。这里我们可以看到，除了对模板的改动之外，还有 <code><a href="Inorganic_material_definition_token.html#ENVIRONMENT" title="Inorganic material definition token">[ENVIRONMENT]</a></code> token——它们告诉游戏在世界生成期间在哪里放置这些矿物。
+</p><p><a href="Material_definition_token.html" title="Material definition token">这里是材料 token 列表</a>。它还应能帮助你对我们早前做的那些生物修改进行你想做的任何改动。看到没有，它最终都连在一起。当前材料系统的美妙之处在于，实际上比如说 <a href="Leather.html" title="Leather">皮革</a>和<a href="Iron.html" title="Iron">铁</a>之间几乎没有区别——无论物品类型如何，它们本质上都是同一样东西，只是性质不同。
+</p>
+<h2><span class="mw-headline" id="Selecting_and_Cutting">选取与剪切</span></h2>
+<p><a href="#Modifying_the_vanilla_objects">如上所述</a>，已有 raws 可用 <code>SELECT</code> 改变，也可用 <code>CUT</code> 剪除，实现比在模组加载器中简单卸载 vanilla 内容更精细的控制。添加多个 token 时的行为取决于单个 token，例如是在过去的值上添加还是覆盖。在不剪掉并重建所讨论对象的情况下从对象上移除标签，通常不可能，例外是使用<a href="Creature_variation_token.html" title="Creature variation token">生物变异 token</a>移除和/或替换的生物对象标签。
+</p><p>选取与剪切对象的语法如下：
+</p>
+<pre>Substitute X for the desired object. A CUT does not need a SELECT prior, this is simply a list of available options.
+Functions that apply only to local sub-objects are indented. In order to edit these, the base object must be currently being defined or have been selected prior.
+
+[SELECT_CREATURE:X]
+[CUT_CREATURE:X]
+
+   [SELECT_CASTE:X]
+   [SELECT_ADDITIONAL_CASTE:X]
+
+   [SELECT_MATERIAL:X]
+   [PLUS_MATERIAL:X]
+   [REMOVE_MATERIAL:X]
+
+   [SELECT_TISSUE:X]
+   [REMOVE_TISSUE:X]
+
+   [SELECT_TISSUE_LAYER:X]
+   [PLUS_TISSUE_LAYER:X]
+
+[SELECT_ENTITY:X]
+[CUT_ENTITY:X]
+
+[SELECT_INTERACTION:X]
+[CUT_INTERACTION:X]
+
+[SELECT_ITEM:X]
+[CUT_ITEM:X]
+
+[SELECT_WORD:X]
+[CUT_WORD:X]
+
+[SELECT_TRANSLATION:X]
+[CUT_TRANSLATION:X]
+
+[SELECT_SYMBOL:X]
+[CUT_SYMBOL:X]
+
+[SELECT_INORGANIC:X] 
+[CUT_INORGANIC:X]
+
+[SELECT_PLANT:X]
+[CUT_PLANT:X]
+
+   [SELECT_MATERIAL:X]
+
+   [SELECT_GROWTH:X]
+
+[SELECT_REACTION:X]
+[CUT_REACTION:X]
+
+[SELECT_MUSIC:X]
+[CUT_MUSIC:X]
+
+[SELECT_SOUND:X]
+[CUT_SOUND:X]
+</pre>
+<p>请注意，<code><a href="Entity_token.html#SELECT_SYMBOL" title="Entity token">[SELECT_SYMBOL]</a></code> <a href="Entity_token.html" title="Entity token">实体 token</a> 与 <code>[SELECT_SYMBOL]</code> <a href="Language_token.html" title="Language token">语言 token</a> 是分开的。
+</p>
+<h2><span class="mw-headline" id="Examples">示例</span></h2>
+<dl><dd><i>主文章：<a href="https://dwarffortresswiki.org/index.php/Category:Modding_Examples" class="mw-redirect" title="Category:Modding Examples">Category:Modding_Examples</a></i></dd></dl>
+<p>下面的 Hydling（水怪）由 Mysteryguye 制作（并由 Putnam 加注释、更新、分成块），作为示例生物。
+</p>
+<pre>[CREATURE:HYDLING]
+  	[DESCRIPTION:A seven-headed small hairy thing, about the size of a dog. It is very loyal to its masters, and will promptly disembowel any enemy straying too close.]
+  	This is the description that shows up in-game when viewing the creature.
+
+  	[NAME:hydling:hydlings:hydlish] If there were a civ made of hydlings, it would appear as "hydlings" in the neighbors screen.
+
+  	[CASTE_NAME:hydling:hydlings:hydlish]
+
+  	[CREATURE_TILE:'='][COLOR:2:0:1] Will appear as a light green "=".
+
+  	[PETVALUE:40][NATURAL] Creature is known to be naturally occurring by the game. Will cost 40 embark points to buy.
+
+  	[LARGE_ROAMING] Will spawn outdoors, wandering around.
+
+  	[COMMON_DOMESTIC][TRAINABLE][PET] Can be bought on embark as a pet, war animal, or hunting animal.
+
+  	[BONECARN] Can eat meat and bones only--no vegetables.
+
+  	[PREFSTRING:loyalty] Dwarves will like it for its loyalty.
+
+  	[LARGE_PREDATOR] Will attack rather than flee.
+
+  	[BODY:BASIC_2PARTBODY:7HEADNECKS:BASIC_FRONTLEGS:BASIC_REARLEGS:TAIL:2EYES:NOSE:2LUNGS:HEART:GUTS:ORGANS:THROAT:SPINE:BRAIN:SKULL:3TOES_FQ_REG:3TOES_RQ_REG:MOUTH:TONGUE:GENERIC_TEETH_WITH_FANGS:RIBCAGE]
+
+  	Has a lower body, upper body, 4 legs, a tail, fourteen eyes, fourteen ears, seven noses, two lungs, a heart, guts, a pancreas etc., and 7 heads with all that goes with those.
+
+  	[BODYGLOSS:PAW] Feet will be called "paws"
+
+  	[BODY_DETAIL_PLAN:STANDARD_MATERIALS] Declares the standard materials that most creatures' tissues are made of.
+
+  	[BODY_DETAIL_PLAN:STANDARD_TISSUES] This declares the tissues that the creature's tissue layers are made of.
+
+  	[BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN:FAT:MUSCLE:BONE:CARTILAGE] And this describes the tissue layers that the creature is made of.
+
+  	[BODY_DETAIL_PLAN:BODY_HAIR_TISSUE_LAYERS:HAIR] Creature will be covered with a layer of fur.
+
+  	[USE_MATERIAL_TEMPLATE:NAIL:NAIL_TEMPLATE] And it'll have nails.
+
+  	[USE_TISSUE_TEMPLATE:NAIL:NAIL_TEMPLATE]
+
+  	[TISSUE_LAYER:BY_CATEGORY:TOE:NAIL:FRONT] On the toe, specifically.
+
+  	[SELECT_TISSUE_LAYER:HEART:BY_CATEGORY:HEART]
+  	 [PLUS_TISSUE_LAYER:SKIN:BY_CATEGORY:THROAT]
+  		[TL_MAJOR_ARTERIES] Heart and throat--called above--will cause heavy bleeding if ruptured.
+
+  	[BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS] Places eyes, ears and what-have-you into their correct placement, so that you don't have people punching out eyes from behind.
+
+  	[BODY_DETAIL_PLAN:HUMANOID_RIBCAGE_POSITIONS] Sets the ribcage as being around lungs and heart.
+
+  	[USE_MATERIAL_TEMPLATE:SINEW:SINEW_TEMPLATE] Defines sinew so that...
+  	[TENDONS:LOCAL_CREATURE_MAT:SINEW:200] Tendons...
+  	[LIGAMENTS:LOCAL_CREATURE_MAT:SINEW:200] ...And ligaments can be defined.
+
+  	[HAS_NERVES] Creature has nerves, and as such can be disabled by severing them.
+
+  	[USE_MATERIAL_TEMPLATE:BLOOD:BLOOD_TEMPLATE] Defines the material BLOOD using the template BLOOD_TEMPLATE.
+  	[BLOOD:LOCAL_CREATURE_MAT:BLOOD:LIQUID] Defines the creature's BLOOD as being made of the above-defined BLOOD material in a LIQUID state.
+
+  	[CREATURE_CLASS:GENERAL_POISON] Creature can be affected by syndromes that affect GENERAL_POISON.
+
+  	[GETS_WOUND_INFECTIONS] Pretty much self-explanatory. Creature can get infected from wounds.
+  	[GETS_INFECTIONS_FROM_ROT] And from necrosis.
+
+  	[USE_MATERIAL_TEMPLATE:PUS:PUS_TEMPLATE] Defines PUS using PUS_TEMPLATE.
+  	[PUS:LOCAL_CREATURE_MAT:PUS:LIQUID] Defines PUS as being made of PUS.
+
+  	[BODY_SIZE:0:0:1000] Creature will be 1000 cubic centimeters at birth...
+  	[BODY_SIZE:1:0:12500] 12500 cubic centimeters at 1 year old...
+  	[BODY_SIZE:2:0:30000] and 30000 cubic centimeters at 2.
+
+  	[BODY_APPEARANCE_MODIFIER:LENGTH:90:95:98:100:102:105:110] Creature can be anywhere from 90% to 110% as long as others.
+  	[BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110] As above, but with height.
+  	[BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110] As above, but with broadness. This puts the minimum size of the creature (when fully grown) at 21870 and the maximum size at 39930.
+
+  	[MAXAGE:20:30] Creature will die of old age between the ages of 20 and 30, no later than 30, no sooner than 20.
+
+  	[CAN_DO_INTERACTION:MATERIAL_EMISSION] Creature can use the MATERIAL_EMISSION interaction.
+  		[CDI:ADV_NAME:Hurl fireball] In adventurer mode, the MATERIAL_EMISSION interaction will appear as "Hurl fireball".
+  		[CDI:USAGE_HINT:ATTACK] Creature will use MATERIAL_EMISSION when it's attacking, on creatures that it's attacking.
+  		[CDI:BP_REQUIRED:BY_CATEGORY:HEAD] Creature must have at least one HEAD to use MATERIAL_EMISSION.
+  		[CDI:FLOW:FIREBALL] The MATERIAL_EMISSION will shoot a fireball.
+  		[CDI:TARGET:C:LINE_OF_SIGHT] The target for the emission--a location--must be within the line of sight of the Hydling.
+  		[CDI:TARGET_RANGE:C:15] And must be, at most, 15 tiles away.
+  		[CDI:MAX_TARGET_NUMBER:C:1] The hydling can only shoot at one target at a time...
+  		[CDI:WAIT_PERIOD:30] and only every 30 ticks (3 tenths of a second at 100 FPS)
+
+  	[ATTACK:BITE:CHILD_BODYPART_GROUP:BY_CATEGORY:HEAD:BY_CATEGORY:TOOTH] Defines a BITE attack that uses teeth.
+  		[ATTACK_SKILL:BITE] Attack uses the BITE skill.
+  		[ATTACK_VERB:nom:noms] "The Hydling noms the Elf in the left first toe, tearing the muscle!"
+  		[ATTACK_CONTACT_PERC:100] Will use all of the tooth. Note that this can be more than 100.
+  		[ATTACK_PENETRATION_PERC:100] Will sink the tooth all the way in. This can also be more than 100.
+  		[ATTACK_FLAG_EDGE] Attack is an EDGE attack.
+  		[ATTACK_PRIORITY:MAIN] Attack is of priority MAIN. Other option is SECOND.
+  		[ATTACK_FLAG_CANLATCH] Attack can latch on.
+                [ATTACK_PREPARE_AND_RECOVER:3:3] Takes 3 ticks to wind up attack and 3 to recover from it.
+                [ATTACK_FLAG_INDEPENDENT_MULTIATTACK] Can use each head independently.
+
+  	[ATTACK:SCRATCH:CHILD_TISSUE_LAYER_GROUP:BY_TYPE:STANCE:BY_CATEGORY:ALL:NAIL] As above, but for nail instead of teeth.
+  		[ATTACK_SKILL:STANCE_STRIKE] Uses the kicking skill.
+  		[ATTACK_VERB:slice:slices] "You slice the Elf in the left foot and the severed part sails off in an arc!"
+  		[ATTACK_CONTACT_PERC:100] Uses the whole nail.
+  		[ATTACK_PENETRATION_PERC:100] The whole nail goes in.
+  		[ATTACK_FLAG_EDGE] Attack is an edge attack.
+                [ATTACK_PREPARE_AND_RECOVER:3:3]
+  		[ATTACK_PRIORITY:SECOND]
+
+  	[CHILD:1] Hydling will become an adult at 1 year old.
+
+  	[GENERAL_CHILD_NAME:hydie:hydies] Children will appear as "hydies".
+
+  	[DIURNAL] Is active during the daytime.
+
+  	[HOMEOTHERM:10070] Has a body temperature of 102 Fahrenheit.
+
+  	[APPLY_CREATURE_VARIATION:STANDARD_QUADRUPED_GAITS:900:730:561:351:1900:2900] Can run at 25 kph
+  	[APPLY_CREATURE_VARIATION:STANDARD_SWIMMING_GAITS:3512:2634:1756:878:4900:6900] Can swim at 10 kph
+  	[APPLY_CREATURE_VARIATION:STANDARD_CRAWLING_GAITS:6561:6115:5683:1755:7456:8567] Can crawl at 5 kph
+  	[SWIMS_INNATE]Swims innately.
+
+  	[CASTE:FEMALE] Defines a caste called FEMALE.
+  		[FEMALE] FEMALE caste is female.
+
+  	[CASTE:MALE] As above, but with male.
+  		[MALE] See above.
+</pre>
+<h2><span class="mw-headline" id="See_also">另见</span></h2>
+<table class="listlinkbox noprint" style="float: right; background: #fff; margin: .3em .3em .3em 1em; padding: 3px; text-align: center;"><tbody><tr><th style="border: none; background: transparent;">
+<div style="position: relative; width: 84px; height: 94px; overflow: hidden;">
+<div style="position: absolute; top: 16px; left: 0px; width:84px; overflow: hidden; z-index: 3;"><a href="https://dwarffortresswiki.org/index.php/Category:Modding" title="Category:Modding">查看<br />相关<br />类别</a></div>
+<div style="position: absolute; top: 0px; left: 0px; z-index: 2;"><span class="img-ph">🖼 Catback.png</span></div>
+</div>
+</th></tr></tbody></table>
+<ul><li><a href="Raw_file.html" title="Raw file">Raw 文件</a></li>
+<li><a href="Token.html" title="Token">Token</a></li>
+<li><a href="Modding_pitfalls.html" title="Modding pitfalls">模组开发陷阱</a></li>
+<li><a href="Cheating.html" title="Cheating">作弊</a></li>
+<li>Bay 12 指南：<a rel="nofollow" class="external free" href="https://bay12games.com/dwarves/modding_guide.html">https://bay12games.com/dwarves/modding_guide.html</a></li></ul>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+
+
+
+

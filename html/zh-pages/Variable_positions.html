@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variable positions - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Variable_positions" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Variable_positions.html">英文原页</a></nav>
+<h1>Variable positions<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 316387（2026-06-27T20:42:42Z）· <a href="https://dwarffortresswiki.org/index.php/Variable_positions" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Variable_positions" title="DF2014:Variable positions"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<table class="vertical-navbox nowraplinks" cellspacing="5" cellpadding="0" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><th style="padding:0.2em 0.4em 0.2em;font-size:145%;"><a href="Modding.html" title="Modding">模组（Modding）</a><hr /></th></tr>
+<tr><th style="padding:0.1em;"><big><a href="Token.html" title="Token">标记（Tokens）</a></big></th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Audio.html" title="Audio">Audio</a> · <a href="Biome_token.html" title="Biome token">Biome</a> · <a href="Graphics_token.html" title="Graphics token">Graphics</a> · <a href="Graphics.html#Tile_Page" title="Graphics">Tile page</a> · <a href="Interaction_token.html" title="Interaction token">Interaction</a> · <a href="Mod_info_token.html" title="Mod info token">Mod info</a> · <a href="Plant_token.html" title="Plant token">Plant</a> · <a href="Speech_file.html" title="Speech file">Speech</a> · <a href="Sphere.html#Sphere_tokens" title="Sphere">Sphere</a> · <a href="Syndrome.html#The_anatomy_of_a_syndrome" title="Syndrome">Syndrome</a> · <a href="World_token.html" title="World token">World</a></td></tr>
+<tr><th style="padding:0.1em;">身体标记（Body tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Body_token.html" title="Body token">Body</a> · <a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan</a> · <a href="Bodygloss.html" title="Bodygloss">Bodygloss</a> · <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue</a></td></tr>
+<tr><th style="padding:0.1em;">生物标记（Creature tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Creature_Token.html" title="Creature token">Creature</a> · <a href="Creature_mannerism_token.html" title="Creature mannerism token">Creature mannerism</a> · <a href="Personality_facet.html" title="Personality facet">Personality facet</a> · <a href="Creature_variation_token.html" title="Creature variation token">Creature variation</a> · <a href="Procedural_graphics_layer.html" title="Procedural graphics layer">Procedural graphics layer</a></td></tr>
+<tr><th style="padding:0.1em;">描述标记（Descriptor tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Descriptor_color_token.html" title="Descriptor color token">Descriptor color</a> · <a href="Color.html" title="Color">Color</a> · <a href="Descriptor_pattern_token.html" title="Descriptor pattern token">Descriptor pattern</a> · <a href="Descriptor_shape_token.html" title="Descriptor shape token">Descriptor shape</a></td></tr>
+<tr><th style="padding:0.1em;">实体标记（Entity tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Entity_token.html" title="Entity token">Entity</a> · <a href="Ethic.html" title="Ethic">Ethic</a> · <a href="Language_token.html" title="Language token">Language</a> · <a href="Personality_value.html" title="Personality value">Value</a> · <a class="mw-selflink selflink">Position</a> (<a href="Variable_positions.html" title="Variable positions">Variable positions</a>)</td></tr>
+<tr><th style="padding:0.1em;">职业标记（Job tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Building_token.html" title="Building token">Building</a> · <a href="Labor_token.html" title="Labor token">Labor</a> · <a href="Reaction.html" title="Reaction">Reaction</a> · <a href="Skill_token.html" title="Skill token">Skill</a> · <a href="Unit_type_token.html" title="Unit type token">Unit type</a></td></tr>
+<tr><th style="padding:0.1em;">物品标记（Item tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Item_token.html" title="Item token">Item type</a> · <a href="Item_definition_token.html" title="Item definition token">Item definition</a> · <a href="Ammo_token.html" title="Ammo token">Ammo</a> · <a href="Armor_token.html" title="Armor token">Armor</a> · <a href="Instrument_token.html" title="Instrument token">Instrument</a> · <a href="Tool_token.html" title="Tool token">Tool</a> · <a href="Trap_component_token.html" title="Trap component token">Trap component</a> · <a href="Weapon_token.html" title="Weapon token">Weapon</a></td></tr>
+<tr><th style="padding:0.1em;">材料标记（Material tokens）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Material_token.html" title="Material token">Material type</a> · <a href="Material_definition_token.html" title="Material definition token">Material definition</a> · <a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">Inorganic material definition</a></td></tr>
+<tr><th style="padding:0.1em;"><hr /><big>Lua</big></th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px; text-align: center;"><a href="Lua_scripting.html" title="Lua scripting">Scripting</a> · <a href="Lua_script_examples.html" title="Lua script examples">Examples</a> · <a href="Lua_functions.html" title="Lua functions">Functions</a></td></tr></tbody></table>
+<h2><span class="mw-headline" id="Tokens">标记</span></h2>
+<p>变量位置（variable positions）是 lesser nobility titles（低等贵族头衔），可由实体领导人（entity leaders）在初始世界生成之后创建。</p>
+<p>原版中，人类（human）与哥布林（goblin）文明如此，商人公司（merchants' companies）、公会（guilds）、佣兵团体（mercenary groups）、宗教团体（religious groups）与罪犯（criminals）亦如此。</p>
+<p>管理位置创建的标记是 <code>[SITE_VARIABLE_POSITIONS]</code> 与 <code>[VARIABLE_POSITIONS]</code>。</p>
+<p><code>SITE_VARIABLE_POSITIONS</code> 允许创建领主（lords）、炉边人（hearthpersons）与首领（bosses），而 <code>VARIABLE_POSITIONS</code> 允许创建 Law-makers（立法者）。</p>
+<h2><span class="mw-headline" id="General_Info">一般信息</span></h2>
+<p>最初，任何实体都没有标记为变量的位置。位置仅在以下情况下为给定实体存在：在世界生成期间创建、世界活动期间（?）、或通过内存修改或脚本（如 Lua）创建。即在原版中，所有人类文明在世界生成开始时都没有位置——无论站点层面还是文明层面——因为所有原版人类文明的位置都被标记为变量（variable positions: all）。当一个变量（文明层面）位置被创建时，该位置仅为那个文明（实体）创建，而非同类型其他实体。即为一个人类文明创建立法者不会为其他人类文明创建立法者。同样可推定，每个实体的站点层面位置按站点创建，意味着为一个站点创建站点统治者不会同时为该文明的任何其他站点创建站点统治者位置。</p>
+<p>变量位置的存在并不意味着该位置也会由历史人物填充，但世界生成期间创建位置通常会紧跟着填充该位置。即迫使创建立法者位置的人类历史人物，通常会成为第一位立法者。</p>
+<p>变量位置（在初始被历史人物填充后）的继承规则，可推定与非变量位置相同。</p>
+<p>（免责声明：以下仅适用于世界生成与正常世界活动期间。脚本与内存修改可绕过正常限制，但结果目前未知。）</p>
+<p>对于文明层面实体，若立法者位置是变量位置，立法者位置似乎没有进一步要求就可创建（即无其他位置已创建的要求）。即此位置可由该文明的任何历史人物通过强迫（或民众支持等）创建。但对所有其他变量（文明层面）位置，立法者位置必须已存在，通常因为立法者历史人物会创建其他变量位置（出于各种原因）。</p>
+<p>站点层面位置可能类似。即若站点统治者是变量位置，该位置需要先被创建，然后该站点的其他站点层面变量位置才能被创建。而站点统治者之后可为该站点创建其他变量位置。尚不清楚站点层面统治位置能否在文明层面统治（立法者）位置被创建（或存在）之前创建。这也意味着，至少在文明层面立法者位置被创建（并被填充）之后，应有可能通过内存修改或脚本创建（并填充）站点层面变量位置（为玩家站点），使人类玩家站点得到最大可能的人类站点层面位置（按位置继承/重新任命的正常规则），而无需在创建世界前编辑原始文件（如 human civ 页面所概述），把人类文明的变量位置改为“静态” ones。</p>
+<p>可推定公会（商人公会等）、佣兵团体、宗教团体（与罪犯）也一样：需要一位历史人物创建“领导者”位置，然后该实体的其他变量位置才能被创建。</p>
+<p>迄今未发现对 allowed_class 或 allowed_creature 的限制，rejected_creature 与 rejected_class 条目也总是空的。squad_size 为 0，除非某个变量位置（见下节）明确说明（即 CUSTOM_BANDIT_LEADER、CUSTOM_LAW_MAKER 与 CUSTOM_LAW_MAKER_2 的 squad size 为 20）。此外，未在各自章节提及的“own”下 entity_position 条目其余值均为标准值（即空）。所有位置的 best_appointment_precedence 均为 30001。所有位置的 execution skill 也总是设为 "-1"，即使 CUSTOM_OFFICIAL_9 唯一职责是处决。</p>
+<p>变量位置通常仅在该位置将至少承担一个已创建（现有）位置所没有的责任时才会被创建（除非它替代另一位置），无论该变量位置被创建是否还有其他先决条件。</p>
+<h2><span class="mw-headline" id="Sources">来源</span></h2>
+<p>见这些帖子的剧透章节（spoiler-sections）。</p>
+<p>https://www.bay12forums.com/smf/index.php?topic=178697.msg8295235#msg8295235</p>
+<p>https://www.bay12forums.com/smf/index.php?topic=175434.msg8084095#msg8084095</p>
+<p>https://www.bay12forums.com/smf/index.php?topic=175434.msg8083631#msg8083631 (first answer)</p>
+<h2><span class="mw-headline" id="Civilizations">文明</span></h2>
+<p>若文明的所有位置都是变量的，则 CUSTOM_LAW_MAKER 位置需要先被创建（在世界生成中），然后其他位置（可能的位置）才能被创建。在立法者位置创建（与填充）之后，其他变量位置（CUSTOM_OFFICIALS_i 与 CUSTOM_MARKET_OFFICIALS_i，其中 i 为非零自然数）可按任意顺序创建。这些其他位置随后总是由该文明的立法者任命。立法者位置本身按继承（by heir）继承。</p>
+<p>与例如矮人文明的位置不同——站点贵族位置（如 baron、duke）会加入文明的 own 位置列表（vector）——人类/哥布林文明的 CUSTOM_LAW_MAKER（与 CUSTOM_LAW_MAKER_2）位置（站点政府）不会加入 own 位置列表（至少对所有位置都为变量的文明如此）。“own”位置列表（文明实体）只专门含由文明创建的变量位置，不含作为站点统治者的位置（即使该变量站点位置由文明的立法者任命）。而且“site”位置列表为空（或至少目前未找到条目）。</p>
+<h2><span class="mw-headline" id="Site_Governments">站点政府</span></h2>
+<p>若站点统治者是变量位置，该位置需要先被创建，然后该站点的其他站点层面变量位置才能被创建。而站点统治者之后可为该站点创建其他变量位置。尚不清楚站点层面统治位置能否在文明层面统治（立法者）位置被创建（或存在）之前创建。这也意味着，至少在文明层面立法者位置被创建（并被填充）之后，应有可能通过内存修改或脚本创建（并填充）站点层面变量位置（为玩家站点），使人类玩家站点得到最大可能的人类站点层面位置（按位置继承/重新任命的正常规则），而无需在创建世界前编辑原始文件（如 human civ 页面所概述），把人类文明的变量位置改为“静态” ones。</p>
+<p>可推定公会（商人公会等）、佣兵团体、宗教团体（与罪犯）也一样：需要一位历史人物创建“领导者”位置，然后该实体的其他变量位置才能被创建。</p>
+<p>迄今未发现对 allowed_class 或 allowed_creature 的限制，rejected_creature 与 rejected_class 条目也总是空的。squad_size 为 0，除非某个变量位置（见下节）明确说明（即 CUSTOM_BANDIT_LEADER、CUSTOM_LAW_MAKER 与 CUSTOM_LAW_MAKER_2 的 squad size 为 20）。此外，未在各自章节提及的“own”下 entity_position 条目其余值均为标准值（即空）。所有位置的 best_appointment_precedence 均为 30001。所有位置的 execution skill 也总是设为 "-1"，即使 CUSTOM_OFFICIAL_9 唯一职责是处决。</p>
+<p>变量位置通常仅在该位置将至少承担一个已创建（现有）位置所没有的责任时才会被创建（除非它替代另一位置），无论该变量位置被创建是否还有其他先决条件。</p>
+<p>若站点存在统治者，该站点的其他变量位置可被创建。罕见情形下，即使要求未满足（位置条目中 has_met_pop_req 与 has_met_market_req 至少一为 false），变量官员（或市场官员）位置仍可被创建。人类文明还可创建自定义官员，若所统治站点是城堡（castle），但此时不会创建自定义市场官员（因站点不能有市场）。</p>
+<p>下表概述站点政府的非统治者变量位置：</p>
+<p>（源表含 40+ 行，列为位置名/名称前缀/名称后缀/责任/可选责任/人类/哥布林/标志/脚注；全部转写保留原文：CUSTOM_OFFICIAL_1 责任 espionage/make introductions，CUSTOM_OFFICIAL_2 law enforcement，CUSTOM_OFFICIAL_3 等，CUSTOM_MILITARY_GOALS/MILITARY_STRATEGY，CUSTOM_MARKET_OFFICIAL_1/2 等；脚注 1–9 原文；best_appointment_precedence=30001；所有 officials 共享标志 duty_bound, has_responsibilities, do_not_cull, color, menial_work_exemption, has_received_positions；任命由当前站点统治者执行，CUSTOM_MILITARY_STRATEGY 例外由 CUSTOM_MILITARY_GOALS 任命；active 通常 true、is_replaced false；市场官员需要已建市场，CUSTOM_MARKET_OFFICIAL_1 还需已建 sewer，sewer 仅城镇有。）</p>
+<p>所有 CUSTOM_MARKET_OFFICIAL 在世界生成期间创建时似乎都有已建市场（因此不为 Hamlet 或 Dark Pit 的站点政府创建，因二者不能有市场，而 Town 或 Dark Fortress 可有）。此外 CUSTOM_MARKET_OFFICIAL_1 需要已建 sewer（似乎仅在 market 与 keep 都建好后才建）。还要注意 sewer 仅城镇有（不同于 market，后者也可在 Dark Fortresses、Fortresses、Hillocks、Caves、Forest Retreats 等找到/建造）。</p>
+<p>在上表之外，"best_appointment_precedence" 为 30001。所有 officials 无论属人类或哥布林站点政府，都设以下标志（true）：duty_bound, has_responsibilities, do_not_cull, color, menial_work_exemption, has_received_positions。</p>
+<p>所有位置由当前站点统治者任命（即 CUSTOM_LAW_MAKER、CUSTOM_BANDIT_LEADER、FORCED_ADMINISTRATOR），例外是 CUSTOM_MILITARY_STRATEGY，若 CUSTOM_MILITARY_GOALS 先被创建且站点政府当前统治者是 forced administrator，则由 CUSTOM_MILITARY_GOALS 任命。</p>
+<p>此外位置条目通常 active 设 true、is_replaced 为 false，否则位置不再活跃（可能已被替换）。</p>
+<h2><span class="mw-headline" id="Bandits">强盗</span></h2>
+<p>强盗使用实体类型 4 与 7，即游牧团体（type 4）与流浪者（type 7）。还要注意，一些 CUSTOM_BANDIT_LEADER 位置被站点政府使用（通常哥布林站点政府），无论是否与父文明有实体链接（站点政府不是 type 0 实体的子实体）。CUSTOM_BANDIT_LEADER 与 CUSTOM_OUTCAST_FACTOR 位置的创建从未作为历史事件提及，但 CUSTOM_OUTCAST_LT 的创建有提及（且总是“as a matter of course”（理所当然地）创建）。</p>
+<p>下表概述强盗可能使用的变量位置（强盗首领的进一步信息在表后）：</p>
+<p>（源表含 CUSTOM_BANDIT_LEADER 与 CUSTOM_OUTCAST_LT/CUSTOM_OUTCAST_FACTOR 等条目，列为位置名、名称前缀/后缀、责任、人类/哥布林可用、标志、脚注；脚注 1–3 原文：附加标志 is_law_maker, flashes, brag_on_kill, chat_worthy, kill_quest, account_exempt, quest_giver；CUSTOM_BANDIT_LEADER 另一变体 precedence 增 10，148 名首领中 11 个；CUSTOM_OUTCAST_LT 目前仅最多一个；共同标志 duty_bound, has_responsibilities, do_not_cull, is_leader, has_met_pop_req, menial_work_exemption, has_received_positions, has_met_market_req；CUSTOM_BANDIT_LEADER squad size 恒 20，成员称 “bandits”；名称前缀 Boss/Captain/Chief/Chieftain/Commander/Leader/Master/Overlord/Ringleader/Warlord；责任 law making, law enforcement, receive diplomats, make introduction, make peace agreements, make topic agreements, military strategy and military goals。）</p>
+<p>共同标志如上。</p>
+<h2><span class="mw-headline" id="Religious_Entities">宗教实体</span></h2>
+<p>一些被视为文明“子”实体的宗教实体也有变量位置——其他宗教实体完全无位置。若宗教实体统治站点（总是修道院 monastery？），其唯一变量位置似乎是 CUSTOM_LAW_MAKER，位置名似乎总是 “abbot”。否则可为该宗教实体创建 PRIEST、HIGH_PRIEST、HIGHEST_PRIEST 变量位置：有位置的实体总是先有 PRIEST，之后可创建 HIGH_PRIEST，最后在 HIGH_PRIEST 创建后可创建 HIGHEST_PRIEST。这些位置的名称随机生成（名称生成更多细节目前超出范围，如 PRIEST 可能叫 “sacred squid”“holy burial”“sacred rumor”“holy lemon”“sacred paper”等）。宗教实体关联站点无需寺庙即可创建 priest/high priest/highest priest 位置。</p>
+<p>注意没有历史事件提及 PRIEST、HIGH_PRIEST 或 HIGHEST_PRIEST 位置的创建。</p>
+<p>宗教实体位置总览如下表：</p>
+<p>（源表含 PRIEST/HIGH_PRIEST/HIGHEST_PRIEST 条目，列为名称、名称前缀/后缀、责任、标志、脚注；脚注 1–5 原文；共同标志 duty_bound, has_responsibilities, chat_worthy, do_not_cull, is_leader, is_diplomat, has_met_pop_req, rules_from_location, menial_work_exemption, punishment_exemption, has_received_positions, has_met_market_req；附加标志 is_law_maker, flashes, brag_on_kill, kill_quest, exported_in_legends, account_exempt, quest_giver, special_burial；PRIEST 是该实体唯一位置且总是统治修道院；名称前缀写在完全随机词前；任命/继承由标志 elected 与 succession_by_heir 决定；PRIEST/HIGH_PRIEST/HIGHEST_PRIEST 有 variable color 条目但 color-flag 为 false，故颜色条目是否有效不明。）</p>
+<p>附加说明：PRIEST、HIGH_PRIEST 与 HIGHEST_PRIEST 有 variable color 条目，但 color-flag（位置条目）为 false，故目前颜色条目是否有影响不明。</p>
+<h2><span class="mw-headline" id="Mercenary_Groups">佣兵团体</span></h2>
+<p>所有佣兵实体至少有一个位置（CUSTOM_MERCENARY_LEADER），该位置随团体创建而创建（实体创建在 history/legends 中以填充领导者位置标记）。唯一其他可能位置是 CUSTOM_MERCENARY_TREASURER，其创建作为历史事件提及（且总是“as a matter of course”创建）。</p>
+<p>两位置基本信息见下表（及表后说明）：</p>
+<p>（源表含 CUSTOM_MERCENARY_LEADER 与 CUSTOM_MERCENARY_TREASURER 条目，列为位置名、名称前缀/后缀、责任、标志、脚注；脚注 1 原文；imp. flags flashes, brag_on_kill, chat_worthy, punishment_exemption, kill_quest, quest_giver；共同标志 duty_bound, has_responsibilities, has_met_pop_req, menial_work_exemption, has_received_positions, has_met_market_req；is_leader；Mercenary leader 名称通常 “warlord”“leader”“general”“overlord”，但可有极不寻常名称；Mercenary leader 与 Treasurer 共享 is_leader 与上列共同标志；Mercenary leader 可有 illustrious 名称如 lord twinkle、lord duty、lord savant、maze commander、secret commander，名称似由在 lord 后加随机词或在 commander 前加随机词生成；Mercenary groups 可把荣誉 bestowed 于成员或领导者，仅领导者受荣誉时，可能用当前最高 bestowed honor 名称替代领导者名。）</p>
+<p>Notes: 1): imp. flags 为 flashes, brag_on_kill, chat_worthy, punishment_exemption, kill_quest, quest giver。</p>
+<p>两位置也都有 is_leader 标志及共同标志：duty_bound, has_responsibilities, has_met_pop_req, menial_work_exemption, has_received_positions, has_met_market_req。</p>
+<h2><span class="mw-headline" id="Guilds">公会</span></h2>
+<p>所有公会总是有本节提及的四个变量位置。注意“merchant guilds”是商人公司（merchant companies），是完全独立实体。</p>
+<p>下表概述四个公会位置：</p>
+<p>（源表含四条公会位置，列为位置名、名称前缀/后缀、责任、标志、脚注；脚注 1 原文；附加标志 is_law_maker, flashes, brag_on_kill, chat_worthy, do_not_cull, kill_quest, account_exempt, rules_from_location, punishment_exemption, quest_giver；共同标志 duty_bound, has_responsibilities, do_not_cull, is_leader, has_met_pop_req, menial_work_exemption, has_received_positions, has_met_market_positions；责任 law making, law enforcement, receive diplomats, make introductions, make peace agreements, make topic agreements, military strategy, military goals；meet workers, manage production；clerk, bookkeeper, recordkeeper。）</p>
+<p>所有位置共同标志如上。</p>
+<h2><span class="mw-headline" id="Merchant_Companies">商人公司</span></h2>
+<p>每个商人公司都有领导者（CUSTOM_COMPANY_LEADER）。此外商人公司可有 CUSTOM_COMPANY_FACTOR，可指派无限多历史人物（即公司可有多 governor，但当前 governor 数总是与非总部站点的 counting houses/branches 数相同）。还要注意没有历史事件提及商人公司位置的创建，但 CUSTOM_COMPANY_FACTOR 位置仅随公司第一分支创建而创建（分支创建——购买 counting house 或新建 counting house——与 custom company factor 位置填充总是在对应历史事件中完全同时）。</p>
+<p>两位置总览见下表：</p>
+<p>（源表含 CUSTOM_COMPANY_LEADER 与 CUSTOM_COMPANY_FACTOR 条目，列为位置名、名称前缀/后缀、责任、标志、脚注；脚注说明；责任 law making, law enforcement, receive diplomats, make introductions, make peace agreements, make topic agreements, military goals, military strategy；agent, factor, administrator or governor；共同标志 duty_bound, has_responsibilities, flashes, brag_on_kill, chat_worthy, do_not_cull, kill_quest, is_leader, account_exempt, has_met_pop_req, rules_from_location, menial_work_exemption, punishment_exemption, has_received_positions, quest_giver, has_met_market_req。）</p>
+<p>两位置共同标志如上。</p>
+<p>还要注意，与其他许多变量位置（不同实体）不同，CUSTOM_COMPANY_LEADER 既可经选举任命（或继承），也可继承，但每个商人公司只有 elected leader 或 leader（with inheritance）之一。</p>
+<p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

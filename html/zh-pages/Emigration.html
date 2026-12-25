@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emigration - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Emigration" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Emigration.html">英文原页</a></nav>
+<h1>Emigration<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Emigration" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（3 节）</summary><ul><li style="margin-left:0px"><a href="#Emigration_to_holdings">1 迁往领地</a></li><li style="margin-left:0px"><a href="#DFHack">2 DFHack</a></li><li style="margin-left:0px"><a href="#Bugs">3 错误</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Emigration">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。🖼 <span class="fname"><a href="../pages/File.html">File</a>:Announce_monster_icon.png</span>——此功能有未修复错误，见 <a href="../pages/Bugs.html">Bugs</a> 节。</p>
+<p><i>本文讲从你的要塞迁出者；相反见 <a href="Immigration.html">immigration</a>（迁入）。</i></p>
+<p>迁出（Emigration）或放逐（<a href="../pages/Exile.html">exile</a>）出你的要塞，目前在你命令某矮人离开（<a href="../pages/Order.html">order</a> one of your <a href="../pages/Dwarves.html">dwarves</a> to leave）时发生。若你的要塞有任何 holdings（领地），你可把他们送往那里——否则，他们将前往你文明最近的站点。贵族（<a href="../pages/Nobles.html">Nobles</a>，选举或其它）永远不能被驱逐，大概因为他们本就掌管迁出命令。若你想除掉贵族，考虑派他们去执行占领某站点的任务（<a href="../pages/Mission.html">mission</a>）。</p>
+<p>矮人对驱逐命令接受度很低；预计迁出者的整个家庭都会对你的决定 upset（不满）。不满到，其直系家庭（及宠物 <a href="../pages/Pets.html">pets</a>）将愿意跟随他们离开。要驱逐一名矮人，点击他，选择并点“<a href="../pages/Expel.html">Expel</a>”（驱逐）（原文续接被截断处以原页操作顺序为准）。</p>
+<h2 id="Emigration_to_holdings">1 迁往领地（Emigration to holdings）</h2>
+<p>若你有多个领地，可选定一个特定领地，该矮人的家庭将在那里以历史人物（historical figures）身份定居。被送往领地的矮人永不会在后续移民潮（<a href="../pages/Migrant.html">migrant</a> waves）中返回，但若你恰好从同一领地请求工人的话，他们可能回来。注意，他们不保证会留在那里，因世界活动（<a href="../pages/World_activities.html">world activities</a>）常波澜起伏，他们可能选择再次迁徙，或被杀。</p>
+<p>被驱逐出你这要塞的矮人将在母文明最近站点定居，且不能被召回，也不能在当前要塞的移民潮中返回。</p>
+<h2 id="DFHack">2 <a href="../pages/DFHack.html">DFHack</a></h2>
+<p>🖼 <span class="fname">File:Mod_icon.png</span>——本页包含 <b><a href="../pages/Mods.html">mods</a></b>。内容不是正式发布版 DF 的一部分。更改游戏文件有时会造成意外结果，应始终小心谨慎地进行。</p>
+<p>此 DFHack 脚本实现一套迁出机制，允许不快的矮人迁出要塞，迁出者可选择随商队（<a href="Caravan.html">caravan</a>）、外交官（<a href="../pages/Diplomat.html">diplomat</a>）一起离开，甚至独自离开。如同 immigration 机制一样，此过程完全不受玩家控制。</p>
+<p>每月检查一次，留驻愿望（desire to stay，直接取决于其 <a href="Stress.html">stress</a> <a href="../pages/Level.html">level</a> 压力等级）掷骰失败的矮人，若有外交官或商队在场将离开要塞。独自离开的掷骰要求更难。与标准迁出相反，如此离开的矮人不带家人离开，其亲属也无压力惩罚（除标准“being away from family”即远离家人外）。</p>
+<h2 id="Bugs">3 错误（Bugs）</h2>
+<ul><li>任何子女（包括在世界中的）都会阻止父母被放逐。<a href="Bug.html">Bug</a>：10848</li>
+<li>受忠诚级联影响的被驱逐矮人不会离开要塞。Bug：10994</li>
+<li>被驱逐公民带着搬运物品离开，触发“<a href="../pages/Thief.html">thief</a> has stolen”（小偷已偷窃）公告。Bug：11038</li></ul>
+<p>🖼 <span class="fname">File:Announce_emigrant_icon.png</span></p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning up macros - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Cleaning_up_macros" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Cleaning_up_macros.html">英文原页</a></nav>
+<h1>Cleaning up macros<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 325796（2026-12-11T22:42:29Z）· <a href="https://dwarffortresswiki.org/index.php/Cleaning_up_macros" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Cleaning_up_macros" title="DF2014:Cleaning up macros"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p>本页致力于帮助清理 macros（宏）。这很有用，因为录制的宏包含相当多的其他界面交互，会真正拖慢宏的执行。
+</p><p>因为 DF 会缓存宏，你必须至少更改宏的名称（例如递增计数器）；否则将使用最早加载的版本。
+</p><p>如果你制作的宏在单个菜单中做重复工作，可轻松使用 grep 与菜单宏文件。Grep 是 GNU 工具，处理输入（文本）文件，只返回匹配过滤选项的行。它是很强大的工具，更多……（原文续接以原页为准）。
+</p><p>因为使用 grep 过滤掉不想要的行也会过滤掉宏的名称，你必须手动 prepend（前置）它。这可通过 echo macro_name > macro_name.mak 完成。
+</p><p>Grep 可从文件或命令行选项读取模式。文件应每行一个模式（见下例）。例如，只返回滚动命令的文件可像这样：
+</p><pre>q
+Q
+w
+W
+e
+E
+r
+R
+t
+T
+y
+Y
+u
+U
+i
+I
+o
+O
+p
+P
+[
+]</pre>
+<p>要使用此方法，创建含适当模式的文件（例如 build_menu.txt），然后：
+</p><pre>echo my2 &gt; my2.mak
+grep -f build_menu.txt my.mak >> my2.mak
+
+<p>（my.mak 是原始宏，my1.mak 是 "cleaned"（清理后）宏。）</p>
+<p>或者，每个模式都可经 -e 在命令行指定：</p>
+<pre>echo my2 &gt; my2.mak
+grep -e 'q' -e 'Q' -e 'w' -e 'W' ... my.mak >> my2.mak
+
+<p>在这两种情况下，第一行把 "my2"（宏名）写入文件。此操作会覆盖已有文件内容（若文件存在），所以确保该文件不存在或不重要。第二行实际执行过滤。</p>
+<p>如果你希望建造任何东西，且不打算离开建造菜单，且宏不选择建筑类型，可使用以下文件过滤宏。（实质上，你手动选择第一位置与建筑类型……）</p>
+<pre>^
+v
+&lt;
+&gt;
++
+-
+Enter
+
+<p>如果你希望建造任何东西，且不打算离开建造菜单，且宏不选择建筑类型，可使用以上文件过滤宏。（实质上，你手动选择第一位置与建筑类型，宏 thereafter 只做放置。）</p>
+<p>如果你希望建造任何东西，且不打算离开建造菜单，且宏不选择建筑类型，可使用以下文件过滤宏。……</p>
+<p>如果你希望建造任何东西，且不打算离开建造菜单，且宏不选择建筑类型，可使用以下文件过滤宏。……</p>
+
+<p>如果你希望调整某些建筑的大小，可用此过滤器加速。它会保留所有调整大小命令，因此对其他建筑调整大小（如卧室宏仍可用于雕像花园）仍有效。</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

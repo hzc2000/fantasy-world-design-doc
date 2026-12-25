@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced entity position mechanics - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Advanced_entity_position_mechanics" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Advanced_entity_position_mechanics.html">英文原页</a></nav>
+<h1>Advanced entity position mechanics<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 324367（2026-11-01T17:36:36Z）· <a href="https://dwarffortresswiki.org/index.php/Advanced_entity_position_mechanics" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。<b><a href="Modding.html">Modding</a>（模组）导航·<a href="../pages/Tokens.html">Tokens</a>（标记）</b>：<a href="../pages/Audio.html">Audio</a> · <a href="Biome.html">Biome</a> · <a href="../pages/Graphics.html">Graphics</a> · <a href="../pages/Tile.html">Tile</a> page · <a href="../pages/Interaction.html">Interaction</a> · <a href="../pages/Mod.html">Mod</a> info · <a href="Plant.html">Plant</a> · <a href="../pages/Speech.html">Speech</a> · <a href="../pages/Sphere.html">Sphere</a> · <a href="Syndrome.html">Syndrome</a> · <a href="../pages/World.html">World</a>。<b><a href="../pages/Body_Tokens.html">Body tokens</a>（身体标记）</b>：<a href="../pages/Body.html">Body</a> · Body detail plan · <a href="../pages/Bodygloss.html">Bodygloss</a> · Tissue。<b><a href="../pages/Creature_Tokens.html">Creature tokens</a>（生物标记）</b>：<a href="Creature.html">Creature</a> · Creature <a href="../pages/Mannerism.html">mannerism</a> · <a href="Personality_facet.html">Personality facet</a> · Creature variation · <a href="../pages/Procedural_graphics_layer.html">Procedural graphics layer</a>。<b>Descriptor tokens（描述标记）</b>：<a href="../pages/Descriptor_color.html">Descriptor color</a> · <a href="Color.html">Color</a> · Descriptor pattern · Descriptor <a href="../pages/Shape.html">shape</a>。<b><a href="../pages/Entity_tokens.html">Entity tokens</a>（实体标记）</b>：<a href="../pages/Entity.html">Entity</a> · <a href="Ethic.html">Ethic</a> · <a href="../pages/Language.html">Language</a> · <a href="../pages/Value.html">Value</a> · Position（<a href="../pages/Variable_positions.html">Variable positions</a>）。<b><a href="../pages/Job.html">Job</a> tokens（工种标记）</b>：<a href="../pages/Building.html">Building</a> · <a href="Labor.html">Labor</a> · <a href="Reaction.html">Reaction</a> · <a href="Skill.html">Skill</a> · Unit type。<b><a href="../pages/Item_tokens.html">Item tokens</a>（物品标记）</b>：<a href="../pages/Item.html">Item</a> type · Item definition · <a href="../pages/Ammo.html">Ammo</a> · <a href="Armor.html">Armor</a> · <a href="../pages/Instrument.html">Instrument</a> · <a href="../pages/Tool.html">Tool</a> · <a href="../pages/Trap_component.html">Trap component</a> · <a href="Weapon.html">Weapon</a>。<b><a href="../pages/Material_tokens.html">Material tokens</a>（材料标记）</b>：<a href="Material.html">Material</a> type · Material definition · Inorganic material definition。<b><a href="../pages/Lua.html">Lua</a></b>：Scripting · Examples · Functions。</p>
+<h1><span class="mw-headline" id="Introduction">引言</span></h1>
+<p><a href="https://dwarffortresswiki.org/index.php/Advanced_entity_position_mechanics#Discussion" class="external text">论坛讨论帖（Discussion thread on the forum）</a></p>
+<p>本页记录《<a href="../pages/Dwarf_Fortress_Wiki.html">Dwarf Fortress》中本 Wiki</a> 其他地方未完全描述的实体职位（entity positions）的观察与测试行为，聚焦职位标记（<a href="../pages/Position_tokens.html">position tokens</a>）之间的高级互动，包括 appointment（任命）、<a href="../pages/Succession.html">succession</a>（继承）、election（选举）与 responsibility handling（职责处理），跨文明层（civilization-level）与站点层（site-level）实体两者。</p>
+<p>此处所述机制基于在 <a href="World_generation.html">world generation</a>（世界生成）与要塞模式中的实证测试，必要时辅以 <a href="../pages/RAW.html">raw</a> 分析。在若干情形中，游戏行为由 evaluation <a href="../pages/Order.html">order</a>（评估顺序）与多个标签间的互动决定，而非单个标记孤立作用。</p>
+<p>本页意在供设计或调试自定义实体职位结构的 modders（模组作者）与高级玩家使用。它不重述基础职位机制，而是突出边缘情形（<a href="../pages/Edge.html">edge</a> cases）、不显然的互动，以及看似不一致或未记录的行为。</p>
+<p>除非另有说明，所描述行为适用于游戏当前版本，可能不同于旧版。</p>
+<h2><span class="mw-headline" id="What_is_an_entity.3F_What_is_a_position.3F">什么是实体？什么是职位？</span></h2>
+<p><b>实体（An entity）</b>是一个组织结构，能与<em>其他实体</em>建立关系，游戏中通常称为 <a href="../pages/Civilization.html">civilization</a>（文明）或“<a href="../pages/Site.html">site</a> government（站点政府）”，但例如 <a href="../pages/Merchant.html">merchant</a> companies（商贸公司）、<a href="../pages/Mercenary.html">mercenary</a> <a href="../pages/Orders.html">orders</a>（佣兵团）、guilds（行会）、religious organizations（宗教组织）、<a href="../pages/Bandits.html">bandits</a>（强盗）与 <a href="../pages/Necromancer.html">necromancer</a> <a href="../pages/Towers.html">towers</a>（死灵术士塔）也是实体（且死灵塔使用与“站点政府”相同的实体类型）。实体可以有职位——多数情形中，它们是游戏硬编码并生成的，但对文明与站点而言，raw 文件可以自定义。</p>
+<p><b>职位（A position）</b>是单位与实体之间的一种特殊关系。持有职位的单位对该实体的影响力大于其他公民。职位大多以 <a href="../pages/Nobles.html">nobles</a>（贵族）为人所知，但本文使用技术术语。</p>
+<h1><span class="mw-headline" id="Position_levels_.28Site.2FCiv.29_and_their_interaction">职位层级（站点/文明）与何者互动</span></h1>
+<p>有两种可自定义的职位基本类型：<a href="../pages/Civ.html">civ</a>（ilization）<a href="../pages/Level.html">level</a>（文明层）与 <a href="Site.html">site</a> level（站点层）。带 [SITE] 标签的职位在站点层，没有 [SITE] 标签的职位是‘civ level（文明层）’。这两种贵族可视为松散关联的系统。它们之间有几处互动。</p>
+<p>Civ-level 职位负责整个文明，管理国家贸易、法律与战争。例如，原版的 <a href="../pages/Monarch.html">monarch</a>（君主）、<a href="../pages/Diplomat.html">diplomat</a>（外交官）与 <a href="../pages/General.html">general</a>（将军）。（注意 general 实际上什么都不做，只在世界生成中为将军额外 creation of additional <a href="../pages/Pets.html">pets</a>（创造额外宠物），并可能把文明的 <a href="../pages/Animal_Training.html">animal training</a> <a href="../pages/Knowledge.html">knowledge</a>（动物训练知识）提升到“general familiarity（一般熟悉）”。）</p>
+<p>[LAND_HOLDER] 贵族也是 civ-level 职位。这些单位是国家政府成员，但已获得对某块土地或站点的 authority（权力）。一旦如此，他们移居到那里，但其职位仍被视为 civ-level 职位。</p>
+<p>Site-level 职位持有者是站点政府（隶属于文明）成员，管理该地点的本地事务。例如 <a href="../pages/Mayor.html">mayor</a>（市长）、<a href="../pages/Sheriff.html">sheriff</a>（治安官）与 <a href="Broker.html">broker</a>（经纪人）。</p>
+<h2><span class="mw-headline" id="Table_of_interaction_between_different_position_levels">不同职位层级间互动表</span></h2>
+<p>此表汇总不同职位层级间可能的互动。表头行是定义标记的职位。左列是所指的职位类型。</p>
+<p>示例：所指职位类型 LAND_HOLDER、<a href="Civilization.html">civilization</a>（文明）、（<a href="../pages/Baron.html">baron</a> 男爵 is）APPOINTED_BY:<a href="Monarch.html">MONARCH</a>（由君主任命）</p>
+<p>颜色编码：<span style="color:green">原版中存在（Exists in vanilla）</span>、<span style="color:blue">模组可实现（Possible with <a href="../pages/Mods.html">mods</a>）</span>、<span style="color:red">不可能（Not possible）</span>、<span style="color:orange">在某种程度上可能（possible to some extent）</span>、<span style="color:gray">尚未完全调查（not yet fully investigated）</span>。</p>
+<table class="prettytable anchortable">
+<tbody><tr bgcolor="#ddd"><th>所指职位类型（referred position-type）</th><th>Civilization（文明）</th><th>SITE（站点）</th><th>LAND_HOLDER（领主）</th><th>CONQUERED_SITE（被征服站点）</th></tr>
+<tr><td>Civilization</td>
+<td><span style="color:green">APPOINTED_BY</span><br><span style="color:green">COMMANDER</span><br><span style="color:blue">REPLACED_BY</span><br><span style="color:green">SUCCESSION</span></td>
+<td><span style="color:blue">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:red">REPLACED_BY</span><br><span style="color:orange">SUCCESSION <b>(1)</b></span></td>
+<td><span style="color:green">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:red">REPLACED_BY</span><br><span style="color:blue">SUCCESSION</span></td>
+<td><span style="color:gray">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:gray">SUCCESSION</span></td></tr>
+<tr><td>SITE</td>
+<td><span style="color:red">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:red">REPLACED_BY</span><br><span style="color:orange">SUCCESSION <b>(2)</b></span></td>
+<td><span style="color:green">APPOINTED_BY</span><br><span style="color:green">COMMANDER</span><br><span style="color:green">REPLACED_BY</span><br><span style="color:blue">SUCCESSION</span></td>
+<td><span style="color:red">APPOINTED_BY <b>(3)</b></span><br><span style="color:gray">COMMANDER</span><br><span style="color:red">REPLACED_BY</span><br><span style="color:orange">SUCCESSION <b>(4)</b></span></td>
+<td><span style="color:red">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:red">SUCCESSION</span></td></tr>
+<tr><td>LAND_HOLDER</td>
+<td><span style="color:blue">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:red">REPLACED_BY <b>(6)</b></span><br><span style="color:blue">SUCCESSION</span></td>
+<td><span style="color:green">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:red">REPLACED_BY</span><br><span style="color:orange">SUCCESSION <b>(5)</b></span></td>
+<td><span style="color:orange">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:green">REPLACED_BY <b>(7)</b></span><br><span style="color:orange">SUCCESSION <b>(8)</b></span></td>
+<td><span style="color:gray">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:gray">SUCCESSION</span></td></tr>
+<tr><td><span style="color:gray">CONQUERED_SITE</span></td>
+<td><span style="color:red">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:orange">SUCCESSION</span></td>
+<td><span style="color:red">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:red">SUCCESSION</span></td>
+<td><span style="color:gray">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:gray">SUCCESSION</span></td>
+<td><span style="color:red">APPOINTED_BY</span><br><span style="color:gray">COMMANDER</span><br><span style="color:gray">REPLACED_BY</span><br><span style="color:gray">SUCCESSION</span></td></tr></tbody></table>
+<p><b>注（Remarks）：</b><br>(1) 仅在世界生成中、且该 civ-position 单位在该站点时有效。<br>(2) 仅在世界生成中，持有 site-position 的单位随后将移居到 <a href="../pages/Capital.html">capital</a>（首都）。<br>(3) 完全被忽略（Is completely ignored）。<br>(4) 仅在世界生成中。<br>(5) 仅在世界生成中。<br>(6) Won't appear at all（完全不会出现）。<br>(7) 这是 landholder <a href="../pages/Chain.html">chain</a>（领主链）正常运作所必需的，否则不起作用。<br>(8) 这只在 landholder <a href="Chain.html">chain</a> 之外有效，即领主仅被视为 civ-level 贵族时。可能也在世界生成中有效。</p>
+<h2><span class="mw-headline" id="Other_interactions">其他互动</span></h2>
+<p>不幸的是，与其他实体职位互动似乎不可能，如 APPOINTED_BY: HIGH_PRIEST。用 [VARIABLE_POSITIONS] 时，职位自动以 CUSTOM_LAW_MAKER_2 之类的代码创建，但与这些职位的互动似乎也不起作用。更多信息见 Variable positions（可变职位）。</p>
+<h1><span class="mw-headline" id="General">一般</span></h1>
+<h2><span class="mw-headline" id="Civ-level_nobles_living_at_your_site">住在你站点的 Civ-level 贵族</span></h2>
+<p>你文明的贵族可来住在你的要塞。原版中如 <a href="Baron.html">Baron</a>（男爵）、<a href="../pages/Count.html">Count</a>（伯爵）与 <a href="../pages/Duke.html">Duke</a>（公爵）等 landholders、Monarch（君主），但有时还有无土地的 LAND_HOLDERS。</p>
+<p>当 civ-level 贵族成为你地点公民时，其职位在你的 <a href="../pages/Nobles_Screen.html">nobles screen</a>（贵族界面）中显示在 site-level 职位之间。它们似乎按 site-level 贵族行事。它们可能有 <a href="../pages/Demands.html">demands</a>（要求）、<a href="../pages/Mandates.html">mandates</a>（命令）、<a href="../pages/Squads.html">squads</a>（小队）等。它们能在站点层任命贵族。</p>
+<p>即使它们有某些站点相关的 [RESPONSIBILITY]ies（职责），它们也不会做与之配套的任务。</p>
+<h2><span class="mw-headline" id="Fortress_mode.2C_worldgen_and_their_differences">要塞模式、世界生成与两者差异</span></h2>
+<p>职位在要塞模式（正常玩法模式）与世界生成（<a href="../pages/World-gen.html">world-gen</a>）中的运作有几处差异。</p>
+<p>在要塞模式中，玩家对贵族任命有某种控制，为 <a href="../pages/Elections.html">elections</a>（选举）、自动填入职位与 succession <a href="../pages/Rules.html">rules</a>（继承规则）所限。在要塞模式之前，即所谓 <a href="../pages/Worldgen.html">worldgen</a>（世界生成），游戏总是只要可能就 attempt to assign nobles（尝试指派贵族）。它受与要塞模式相同规则约束，但有些例外。在 <a href="../pages/World_activities.html">World activities</a>（世界活动）——即你在玩要塞模式时世界上发生的事——似乎套用与要塞模式相同规则。</p>
+<p>玩家-要塞模式与世界生成之间的一个差异，由 visibility（可见性，见下文）造成。玩家看不到、从而无法指派的职位，在世界生成中可用，因而被自动指派。</p>
+<p>在要塞模式中，同时是 [<a href="../pages/Elected.html">ELECTED</a>] 和 [APPOINTED_BY] 的职位，玩家无法任命，也不会被选举，因而无法填入。但在世界生成站点中，这些职位会被自动填入。</p>
+<p>带 [AS_NEEDED] 的职位几乎从不在世界生成中被创建并填入（取决于其 [RESPONSIBILITY]ies），但在玩家模式中总可用。</p>
+<p>在要塞模式中，一个职位可由同一单位填入。一个单位可因 <a href="Elections.html">elections</a>（选举）等在要塞模式中获得多个职位。世界生成模式不会发生：一个单位只能有一个职位。另见关于 <a href="Embark.html">embark</a>（出发）与 <a href="../pages/Losing.html">Losing</a> a position（失去职位）的注。</p>
+<p>在世界生成中，civ-level 与 [SITE-]level 之间的 [SUCCESSION] 可能发生。要塞模式中不会发生，即使在 World activities 的离站点处也不会。</p>
+<p>在要塞模式中，premature SUCCESSION（提前继承）可能发生。世界生成模式不会发生。</p>
+<h2><span class="mw-headline" id="Units_holding_multiple_positions_in_multiple_entities">在多个实体持有多个职位的单位</span></h2>
+<p>一个单位可在其文明或其站点实体中持有多个职位，然而在世界生成中，一个单位不会在一个站点实体或一个文明中持有多个职位（注意世界生成中一个单位可在同一实体持有多个 variable positions（可变职位），若该实体如是 outcast <a href="../pages/Group.html">group</a>（被放逐群体））。然而在世界生成中，一个单位可以持有多个职位，只要这些职位属于不同文明/站点实体（如一个站点实体的 <a href="../pages/Militia_commander.html">militia commander</a> 日后还可成为其母文明的 monarch，同时仍是 militia commander），如果一个单位持有两个不同站点实体的职位（该单位通常已离开其中一群，却不 relinquishing（放弃）该职位）。只有在玩家管理的站点，单位才能同时持多个（站点实体）职位。目前未知，世界生成中一个单位能否在两个不同文明都有 civ-level 职位（但可能可以，因为一个单位可隶属于多个文明，且单位得到另一职位时通常不放弃原职位，只要两职位实体不相同）。</p>
+<p>在世界生成中，如果要填的职位太多，它们 simply stay empty（就空着），直到更多单位可用。如某站点单位可能继承一个 civ-level 职位，同时仍是本地政府成员。发生时，他们移居首都。如果单位得到新职位，无论继承或其他，它丢弃原职位（属该文明或站点实体）——单位不会丢弃任何与新职位实体无关的职位（如 CUSTOM_OUTCAST_FACTOR 将不会 relinquish 那个职位，如果单位成为文明统治者；militia commander 单位若成为对应文明的 monarch 也将不必然放弃职位）。如果单位在要塞模式中 assumues（承担）一个 civ-position，它离开当前职位。</p>
+<p>如果一个单位多次持有相同 site-position，没有额外效果。</p>
+<p>如果一个单位持有同一实体的多个不同职位，它有那些职位全部职责与属性， stacked up（叠加起来）。大概这些 combined positions（合并职位）的要求，由栈中最高排名的职位决定。</p>
+<p>持有一个带 succession <a href="Token.html">token</a> 的职位的单位，可被指派另一带（不同）succession token 的职位。</p>
+<p>持有 <a href="../pages/Squad.html">squad</a> position 的单位不能持有另一 squad position——第二个职位指派时，它从第一个被 drop（摘掉）。</p>
+<p>持有带 succession token 职位的单位不能被指派 squad position——该单位 simply not available（不可用）。反过来则行。</p>
+<h1><span class="mw-headline" id="Specific_Tags_and_functions">特定标签与功能</span></h1>
+<h2><span class="mw-headline" id="PRECEDENCE">[PRECEDENCE]</span></h2>
+<p>第一个定义、precedence 为 1 的职位算作 civ 的 ruler（统治者）。另见：PRECEDENCE。</p>
+<p>如果 precedence 被省略或负值，游戏设 0 为 precedence，似乎毫无作用。当单位有多个职位时，precedence 排名最高职位的名称显示在单位姓名后面。</p>
+<p>如果你完全省略 precedence，或设 [PRECEDENCE:NONE]，职位名称不会显示在单位姓名之后。你的 *<a href="../pages/Urist.html">Urist</a> <a href="../pages/Mason.html">Mason</a>*（匠人乌瑞斯特）仍就只是 *<a href="Mason.html">Mason</a>*。这对 unimportant（不重要）或 purely functional（纯功能性）职位有用。该职位也将不出现在你站点在世界地图的文明总览中。职位名称在消息中显示，但在 nobles screen 上仍隐藏。要在那里可见，用 [LAND_NAME]。</p>
+<h2><span class="mw-headline" id="RESPONSIBILITYies">[RESPONSIBILITY] 职责</span></h2>
+<p>Civ 与 [SITE] 职位都可以有职责。然而，并非所有职责对两种类型都活跃：有些只对 civ 职位起作用，其他只对站点职位起作用。当 civ 贵族来到站点定居时，他们不履行 intended for SITE nobles（为站点贵族 intended）的职责。结果，这些职责既不触发其关联任务，也不解锁相关游戏机制。例如，住在要塞的 civ-level <a href="Manager.html">manager</a>（经理）在那里不会履行管理职责，即使有指派的办公室，也解锁不了管理界面。</p>
+<p>这一行为适用于以下 [SITE]-level 职责：<br>[RESPONSIBILITY:ACCOUNTING]（会计）、[RESPONSIBILITY:BUILD_MORALE]（提士气）、[RESPONSIBILITY:HEALTH_MANAGEMENT]（健康管理）、[RESPONSIBILITY:LAW_ENFORCEMENT]（执法）、[RESPONSIBILITY:MANAGE_PRODUCTION]（管理生产）、[RESPONSIBILITY:MEET_WORKERS]（会见工人）、[RESPONSIBILITY:<a href="../pages/Trade.html">TRADE</a>]（贸易）（功能不同）。其他职责可能也受影响，但尚未充分测试。</p>
+<h3><span class="mw-headline" id="World-gen_effects_of_the_.5Bdebar_RESPONSIBILITY.5D_.28responsibility.29_of_available_positions">可用职位的 [RESPONSIBILITY] 的世界生成效应</span></h3>
+<p>有可能通过控制 nobles（贵族），使文明与单个站点在达到某种规模时 substantial change（大幅改变）其行为。</p>
+<p>如果一个站点只能在达到 particular <a href="../pages/Size.html">size</a>（特定规模）后任命带 [MILITARY_GOALS] 的职位，那该站点在需要规模达到前不会派军队执行任务。</p>
+<p>Civ-level 的 [LAW_MAKING]（立法）职位是文明拥有任何凝聚力所必需的。没有它，站点将不断卷入领土争端，内战司空见惯。</p>
+<p>[MILITARY_STRATEGY]（军事战略）职位会外出 <a href="../pages/Tame.html">tame</a> wild <a href="../pages/Animals.html">animals</a>（驯服野兽）。这使你的文明获得那些动物作为驯化的动物，并把它们带进围攻。</p>
+<p>职位持有者的 <a href="../pages/Personality.html">Personality</a>（性格）决定他们如何领导文明。</p>
+<h3><span class="mw-headline" id="DELIVERS_MESSAGES">[DELIVERS_MESSAGES]（传递消息）</span></h3>
+<p>唯一在世界生成中基于职责而创建的 [AS_NEEDED]-position，是站点层职责 [DELIVERS_MESSAGES] 的职位。</p>
+<h3><span class="mw-headline" id="Outpost_Liaisons_and_Diplomats">前哨联络官与外交官（<a href="../pages/Outpost.html">Outpost</a> Liaisons and Diplomats）</span></h3>
+<p>带职责 [ESTABLISH_COLONY_TRADE_AGREEMENTS]（建立殖民贸易协定）的 civ 职位（Outpost Liaisons 前哨联络官）会与带 [RECEIVE_DIPLOMATS]（接待外交官）职责、且 precedence 最高排名（即 precedence 值最低）的站点贵族会面。通常这是 <a href="../pages/Expedition_leader.html">Expedition leader</a>（远征领袖）。</p>
+<p>一旦 [LAND_HOLDER] 被指派到站点，带 [MAKE_TOPIC_AGREEMENTS]（达成议题协定）职责的 civ 职位（Diplomats 外交官）会与在站点、带 [RECEIVE_DIPLOMATS] 职责的 civ-level 贵族会面。如果有多个合格贵族，随机选一个。如果没有合格贵族，外交官愤然离开。如果 landholder 不再在站点，外交官根本不会到来。</p>
+<p>看来 Outpost Liaisons 与 Diplomats 按 availability（可用性）为外交任务而选。当多个候选存在时，<a href="../pages/Raws.html">raws</a> 中最后定义的职位最常被选中。</p>
+<h3><span class="mw-headline" id="TRADE">[TRADE]（贸易）</span></h3>
+<p>带 [TRADE] 的 civ-level 贵族会随商队到来，像 <a href="../pages/Outpost_Liaison.html">Outpost Liaison</a> 一样。它们的行为在原版游戏中不再活跃，但机制仍在。详情见 <a href="../pages/Guild_representative.html">Guild representative</a>（行会代表）。该 civ-noble 只会与带 [TRADE] 的 SITE 贵族会面，通常是 Broker（经纪人）。</p>
+<p>如果存在两个同事带 [TRADE] 和 [ESTABLISH_COLONY_TRADE_AGREEMENTS] 的 civ-nobles，它们同时到来。即使两个标记都指派给单个职位，如果该职位有多于一个实例，两个都会到来。不过那种情形中， somehow（莫名地），站点提升与 landholder 的任命不被提出。</p>
+<p>如果它们想会面的 SITE-noble 同时有 [TRADE] 与 [RECEIVE_DIPLOMATS]，只进行一次会面，另一次取消。不过当有两个 SITE-nobles 可用，各自带 [TRADE] 或 [RECEIVE_DIPLOMATS] 时，两次会面都进行，两个 civ-nobles 都会试图协商贸易协定。协定被接受或拒绝时会发生什么尚不清楚。</p>
+<p>在贸易仓库（<a href="../pages/Trade_Depot.html">trade depot</a>）中，最后定义的带 [TRADE] 职责的职位显示为 broker（经纪人）。但请求 <a href="../pages/Trader.html">trader</a>（商人）时，第一个定义的带 [TRADE] 职位实际上会去那里做贸易。</p>
+<h2><span class="mw-headline" id="NUMBER">[NUMBER]（数量）</span></h2>
+<p>一个职位可用数量定义。如此定义多少个有多少位可用。如果这些职位在世界生成与出发（embarking）时变得可用，它们会全部被完全填入。</p>
+<p>如果统治职位（PRECEDENCE 为 1）的 NUMBER 高于 1，随机一个持有这些职位的单位会在出发界面显示为 ruler（统治者）。</p>
+<p>[NUMBER] 为 0 与 1 效果相同。</p>
+<h3><span class="mw-headline" id="Automatic_spreading_of_assumed.2C_non-singular_positions">承担的、非单一职位的自动扩散</span></h3>
+<p>如果有 NUMBER 高于‘1’、且被承担（assumed，不 APPOINTED_BY 也不 ELECTED）但不 DUTY_BOUND（无职责约束）的 civ 职位，这些会按 <a href="../pages/Population.html">population</a>（人口）自动扩散到整个文明。如果该职位有 20 个可用槽位，它们会扩散到合并人口如 1000 的文明中，其中你的要塞有 100（10%），你的要塞公民中有 2 人将承担该职位。</p>
+<p>这可能也对 elected 与 appointed 职位有效，但可能取决于当前持有者的死亡，需更多测试。Assumption（承担）反正一天内就工作。</p>
+<h3><span class="mw-headline" id="AS_NEEDED">[AS_NEEDED]（按需）</span></h3>
+<p>这些职位可由游戏在世界生成中自动创建。然而，这只对以下有效：<br>• [LAND_HOLDER] 们<br>• 小队指挥官（squad commanders）（需要更多测试）<br>• 站点信使（Messengers at sites）</p>
+<p>对所有其他类型的职位，它们不在世界生成中被创建；即使定义带 RESPONSIBILITY's（职责）。例如，即使在战争中，若 MILITARY_GOALS 职位有 AS_NEEDED 作数量，游戏也不会创建它。不过在要塞模式/玩家模式，这些职位可由玩家任意创建。</p>
+<p>AS_NEEDED 职位需要先创建，之后 <a href="../pages/Symbols.html">symbols</a>（符号，<a href="../pages/Objects.html">objects</a> 物件）才能为职位持有者携带或穿戴所分配，但它们在要塞模式中创建后不能再 ELECTED（选举）——只有 APPOINTED_BY 才行。</p>
+<h2><span class="mw-headline" id="REPLACED_BY.2C_.5BREQUIRES_POPULATION.5D.2C_.5BREQUIRES_MARKET.5D">[REPLACED_BY]、[REQUIRES_POPULATION]、[REQUIRES_MARKET]</span></h2>
+<p>[REPLACED_BY:position] 标记意思是，一旦取代职位满足其激活要求，被取代的职位将消失。这在 [REQUIRES_POPULATION] 或 [REQUIRES_MARKET] 中定义。这些标记彼此密切关联，似乎只有结合时才有有意义的功能。带 [REQUIRES_POPULATION] 的贵族要求人口达到特定规模。带 [REQUIRES_MARKET] 的贵族只在 <a href="../pages/Market.html">market</a> sites（市场站点，如要塞或城镇）激活。[REQUIRES_POPULATION] 与 [REQUIRES_MARKET] 可结合，两者要求都满足时该职位激活。</p>
+<p>[REQUIRES_MARKET] 可用于区分 hamlets（村庄）与 <a href="../pages/Hillocks.html">hillocks</a>（丘陵聚落）等 larger sites（较大站点）间的职位。市场总是站点建立后第二年建成。所以要被取代的职位，会立刻消失。</p>
+<p>[REQUIRES_POPULATION] 标记对 civ-level 与 site-level 都有效，但那些系统在此机制中严格分离。Site-level 职位不能被 civ-level 职位取代，反之亦然。这有道理，因为它们依赖各自的人口计数。Civ-level 上使用 REQUIRES_POPULATION 时，计入文明总人口。</p>
+<p>另见：Evaluation of positions（职位评估）。</p>
+<h3><span class="mw-headline" id="Effect_of_replacement_.28and_on_.5BLAND_HOLDER.5Ds.29">替换的效果（及对 [LAND_HOLDER] 们的影响）</span></h3>
+<p>替换是即时且完全的——当前持有单位失去职位，甚至在 SUCCESSION_BY_POSITION 规则应用之前。带数量 1 的职位会取代带更高数量槽位职位的所有槽位。</p>
+<p>即使下一职位可用但不可见，替换仍会发生。如果一个职位被替换，它就完全消失了——不能再被任命、继承、选举或承担。</p>
+<p>该单位立刻失去其职位。</p>
+<p>在 <a href="../pages/Legends.html">legends</a>（传奇模式）中，替换表述为：“(unit <a href="../pages/Name.html">name</a>) ceased to be (position name)”（（单位名）不再是（职位名））。AS_NEEDED 职位的替换永久清空该职位的槽位。要塞模式中，它可能看似能在贵族界面创建新槽位并任命新单位，但一关闭窗口就会被 revert（回滚）。</p>
+<p>Landholder chain 以不同方式使用 [REPLACED_BY]。它不完全清除该职位，而是将其用于 succession（继承）到下一层职位。[REPLACE_BY]（原文如此）是让该系统正常运作所必需的。这也意味着 landholders 继承（replace + as_needed）的方式不能以任何其他方式运作。</p>
+<p>LAND_HOLDERS 与其他 site- 或 civ- 职位之间的替换以任何方式都不起作用。只有 LAND_HOLDER 各层之间原版替换序列能运作。如果 landholders 省略该标记，landholder chain 就断了，所以替换是 landholder 系统运作所必需的。</p>
+<p>[REQUIRES_POPULATION] 对 [LAND_HOLDER] 也不起作用，当你把 [NUMBER] 设为 1 时。达到所需人口时该职位不被创建。</p>
+<h3><span class="mw-headline" id="What_doesn.27t_work">不行的情形</span></h3>
+<p>注意：如果一个职位无法被任命，如因‘mutual appointment（互相任命）’，按 replacement <a href="../pages/Mechanics.html">mechanics</a>（替换机制）它仍存在，并会按定义取代其他职位。如果某位次职位（a）会被只能由 [LAND_HOLDER] baron（男爵）任命的男爵助手取代，那么那些职位（<a href="../pages/%s.html">s</a>）从游戏开始时就会被取代，即使男爵或其助手从未在场。</p>
+<p>被某个 somehow non-fillable（莫名不可填充）职位取代的职位仍会被取代。这适用于互相任命的职位、未指派 landholders 的替换、AS_NEEDED 职位的替换、或未任命职位的替换。</p>
+<p>如果被取代的职位是 [LAND_HOLDER]，替换不起作用，即使是 civ-positions。此时 LAND_HOLDER 职位不被取代。用 AS_NEEDED 还是固定数量无关紧要，replacer（取代者）是什么类型职位也无关紧要。所以这只对通过 REQUIRES_POPULATION 变得可用的职位正确起作用。</p>
+<h2><span class="mw-headline" id="CONQUERED_SITE">[CONQUERED_SITE]（被征服站点）</span></h2>
+<p>此标签决定用哪个职位指派一位 Forced <a href="../pages/Administrator.html">administrator</a>（强制管理员）。</p>
+<p>在传奇模式中，这会以一项事件可见，描述该站点的 reconquest（再征服）：形成一个新群体，强制管理员被安装为其统治者。</p>
+<p>所有带此标签定义的职位在此过程中被指派，意味着多个职位可一次任命。</p>
+<p>带 [CONQUERED_SITE] 标记职位持有者不能任命任何其他 [SITE] 职位，除非该文明有 site variable positions（站点可变职位），此时强制管理员可任命此类站点可变职位（尽管该站点的可变职位需先被创建，而这种创建只在世界生成中发生，不在正常世界活动中）。</p>
+<p>结合 [CONQUERED_SITE] 与 [SITE] 会使该职位既作强制管理员，又作要塞模式中可用的普通站点职位。然而这没有提供有意义的额外机制，其实劣于单独使用 [SITE]：<br>• [APPOINTED_BY] 行完全被忽略，职位自动被承担（assumed）。<br>• [SUCCESSION] 同样被忽略。<br>• [CONQUERED_SITE]-position 不能任命其他 [CONQUERED_SITE]、[SITE] 或组合职位。</p>
+<p>有人备注 reclaiming a <a href="../pages/Fortress.html">fortress</a>（收复要塞）因缺乏常规贵族而不可玩。不幸的是，它似乎无法靠 modding 修复。</p>
+<h1><span class="mw-headline" id="Availability_and_visibility">可用性与可见性</span></h1>
+<h2><span class="mw-headline" id="Availability_of_.28new.29_positions">（新）职位的可用性</span></h2>
+<p>警告：不要把“availability（可用性）”误认为“visibility（可见性）”！</p>
+<p>在你站点实体可能存在的所有职位中，只有部分可用。<br>• 带 [REQUIRES_POPULATION] 的职位要求人口达到特定规模。<br>• 带 [REQUIRES_MARKET] 的职位只在“large（大）”站点出现（对不同站点类型规则可能不同）。此标签在要塞模式中无效果。<br>• 被带 AS_NEEDED 数量的职位任命的职位。只有在 appointer position-slot（任命者职位槽）被创建后，可任命职位才变得可用。这对 civ-level 也有效。如果一个职位被 Land-holder 任命，它只在那一级 landholder 被创建时才变得可用。<br>• 只有被取代的职位被剔除，不再可用。</p>
+<p>需特定人口的职位会变得可用，即使它没有 [APPOINTED_BY] 或 [ELECTED]。那种情况见‘automatic assignment（自动指派）’与‘assumption（承担）’。</p>
+<p>在要塞模式中，某些情况下‘succession（继承）’会在职位变得可用后立即评估。见 Succession（继承）。</p>
+<h2><span class="mw-headline" id="Visibility_of_positions">职位的可见性</span></h2>
+<p>一个职位可能可用，但对玩家在 nobles screen（贵族界面）上仍不可见。职位与其各自持有者对玩家可见的情形：<br>• 所有已填入的 site-positions（即使考虑当前条件不能再填入）<br>• 可被已填入的 site-position 任命的 site positions<br>• 可被已填入的 civ position 任命的 site positions，当该 civ 职位持有者成为要塞公民时<br>• 同时也是要塞公民的单位的 civ 职位</p>
+<p>如果一个职位变得可用，如达到特定人口数，或像 expedition <a href="../pages/Leader.html">leader</a> 那样一开始就可用，只要它无法被任命，它对玩家仍是 INVISIBLE（不可见）。</p>
+<p>如果当前非可任命职位持有者死去或继承另一个职位，某个职位在要塞模式中自动填入、甚至该职位根本不可见，这可能令人觉得奇怪。无论玩家可见性如何，只要满足必需条件，这些职位会被自动填入。expedition leader 就可能如此。</p>
+<p>不可见却可用的职位情形举例：当某职位仅由 expedition leader 任命，而 expedition leader 职位空缺时，它不能再被玩家任命且不可见。之后它被自动承担，证明该职位仍可用。</p>
+<p>同时是 [APPOINTED_BY] 与 [ELECTED] 的职位可见，但玩家无法与之互动。</p>
+<h1><span class="mw-headline" id="Evaluation_of_Positions">职位评估</span></h1>
+<p>游戏并不持续检查职位是否应变得可用、应被选举、或应被 [REPLACE_BY]。这是熟知行为——例如 mayor（市长），在达到所需人口（[REQUIRES_POPULATION]）时不会自动出现。相反，职位必须以某种方式被评估。在其他若干情形中也如此。</p>
+<p>需要 <a href="../pages/Trigger.html">trigger</a>（触发）的情形：<br>• 新创建职位的选举<br>• 当前持有者死后的选举<br>• 新创建职位的自动承担（可能需一天）<br>• 新公民（如移民）考虑可用职位<br>• 新创建职位的提前继承</p>
+<p>不等触发的情形：<br>• 前持有者死后的继承<br>• 已有空缺职位的自动承担</p>
+<p>使游戏重新评估贵族职位的触发器：<br>• 当前持有者死后 [SITE]-position 的继承<br>• Election Day（选举日）<br>• 变得空缺的 [SITE]-position 的自动承担<br>• 手动（重新）指派任意站点职位<br>• LAND_HOLDER 路径上的 settlement <a href="../pages/Elevation.html">elevation</a>（聚落晋升）（如获得 Baron 或 Count）</p>
+<h1><span class="mw-headline" id="Gaining_a_position">获得职位</span></h1>
+<p>单位获得职位有几种途径：<br>• Appointment（任命）：单位被另一单位或玩家任命。<br>• Election（选举）：单位被实体成员选举、且在成员之中选举。<br>• Assumption（承担）：职位既不选举也不任命：一个随机单位就简单地‘takes’（接管）该职位。<br>• Succession（继承）：单位是该职位（A）的合法继承者，要么因其当前职位（B），要么因他们是该职位（A）持有者的 heir（继承人）。</p>
+<p>可用职位在创建新站点/文明时，会自动指派给随机 civ 成员。</p>
+<h2><span class="mw-headline" id="Who_can_take_a_position">谁能担任职位</span></h2>
+<p>如定义，单位需要是正确的 <a href="../pages/Caste.html">caste</a>（种姓）和/或 class（类别）——以 creature types（生物类型）似乎不起作用。</p>
+<p>单位需要是站点或其母文明政府的成年成员；即也是 CAN_LEARN 或 INTELLIGENT（SLOW_LEARNER 不能担任职位），否则能思考。</p>
+<h2><span class="mw-headline" id="Appointment">任命</span></h2>
+<p>带 [APPOINTED_BY:position] 标记的职位，要求该职位存在、可用并被任命。任何 APPOINTED_BY 职位，只要 appointer（任命者）职位已填入，就可任命。</p>
+<p>站点职位要被任命，要求 appointer 在该地点 present（在场）。</p>
+<p>如果任命单位暂时不在场，或该职位未填入，依赖它的职位就无法任命。militia <a href="../pages/Captains.html">captains</a>（民兵队长）即此情形，当 militia commander（民兵指挥官）在执行任务时。</p>
+<p>站点职位不能以任何方式任命 civ 职位或 LAND_HOLDER。</p>
+<p>Civ-level 职位能任命其他 civ-level 职位，site-level 职位能任命其他 site-level 职位。</p>
+<p>与他处所述相反，civ-level 贵族也能任命 site-level 贵族。它们需要身处该站点才能如此。Landholders 能任命 site-level 与 civ-level 贵族。因此这些系统并非如先前假设的那样分离。</p>
+<p>Mutual appointment（互相任命）不能发生。如果这些是该职位唯一前提，那么职位永不会出现或被填入。这些 unfillable positions（不可填充职位）可被善用，如取代一个不再需要的职位而不必新造一个。</p>
+<p>Self appointment（自任命）通常不起作用。如果你有一个只由自己任命的职位，它从不被任命，也不能被承担。不过如果该职位数量高于 1、且被多个单位填入（如被另一现已空缺职位填入），那些单位可从其 shared position（共享职位）彼此重新指派或任命。</p>
+<p>如果 APPOINTED_BY 标记指向不存在职位代码，效果如同 appointment token 根本不存在。</p>
+<h3><span class="mw-headline" id="Automatic_appointment_in_world-gen_and_on_the_civ_level">世界生成与 civ 层上的自动任命</span></h3>
+<p>要塞模式外，游戏总是只要可能就尝试任命贵族，只要这些职位 available（可用），即使它们对玩家 invisible（不可见）。</p>
+<p>传奇模式中会显示此消息：“(unit name) has been appointed to the position of (position name)”</p>
+<p>世界生成中，所有职位变得可用并被自动任命，考虑 population- 与 appointment-requirements（人口与任命要求）。</p>
+<p>被 REPLACED_BY 的职位被剔除，不会被填入。</p>
+<p>如果你的要塞公民持有可任命另一 civ-level 职位的 civ-level 职位，任命会自动发生、无需玩家干预。可能另一位要塞公民被该单位任命，从而在你的要塞中产生 civ-level 职位持有者，但强制此效果所需条件未知。</p>
+<h3><span class="mw-headline" id="Manual_appointments_by_players_in_fortress_mode">要塞模式下玩家的手动任命</span></h3>
+<p>在要塞模式中，需要任命的职位在 embark（出发）时保持空缺，由玩家任命。玩家可依上文条件，给任何可用职位任命一个单位。玩家扮演自动任命系统角色，但对 elections、successions 与 replacement 没有直接控制。世界生成站点与玩家控制站点之间有些差异。</p>
+<p>被以要塞公民身份在场的单位任命的职位，可被任命、重新任命或留空。这也包括住在你是要塞公民的 civ-level 贵族；仅来访的如 diplomat（外交官）不行。</p>
+<p>appointer 职位要么全空缺、要么全被 [REPLACED_BY] 的职位，不能再被任命。如果该职位已填入，它不能被重新任命或留空；当前持有者 simply <a href="../pages/Remains.html">remains</a> in <a href="../pages/Office.html">office</a>（就留任）。</p>
+<p>被以你站点 land_holder（领主）身份在场的单位 APPOINTED_BY 的职位，可被任命、重新指派或留空。</p>
+<p>带 SUCCESSION BY_HEIR 或 BY_POSITION 的职位最初可被任命，也可被重新任命或留空，但 nobles screen 一旦关闭，就不能再被取代或留空了。此后由 succession-rules 决定当前持有者失去职位时谁得到该职位。即使 SUCCESSION:BY_POSITION-职位空缺或已被取代，这也有效。</p>
+<p>既非 ELECTED 也不 APPOINTED_BY 的职位，总是可由玩家（重新）任命。Expedition leader 即此情形。不过若留空，它无法被任命，但不久后会被承担。</p>
+<p>同时 ELECTED 和 APPOINTED_BY 的职位，玩家不能任命。与世界生成站点相反，其槽位可见，但不显示 +-sign。这要么由 AS_NEEDED，要么由固定数量决定。即使它 somehow gets filled（以某种方式填入），(re)assignment（重新指派）永不可能。</p>
+<p>玩家可给一个职位任命多名单位，数量依 NUMBER token 所定。若 AS_NEEDED，玩家可任意创建多个槽位，这与世界生成站点相反。</p>
+<p>Civ-position 永不能被任命，即使任命的 civ 贵族是你是要塞公民。Civ-position 也永不能重新指派或留空，若该职位定义为被 site-position 任命。</p>
+<h2><span class="mw-headline" id="Election">选举</span></h2>
+<p>更多见 Elections（选举）。显示消息为：“(creature name) has been elected to the position of (position name)”</p>
+<p>世界生成中，ELECTED 与非任命之间没有功能差异，除非 elected nobles 往往有 high <a href="../pages/Social_skills.html">social skills</a>（高社交技能）和/或与职位相关的技能，而 non-elected 的是随机指派。见：Elections（选举）。</p>
+<p>Succession（继承）优先于 election（选举）。</p>
+<p>同时 ELECTED 与 APPOINTED_BY 的职位永不被选举。即使被任命者的职位 somehow gets filled（以某种方式填入），也不会有 (re)-elections（重选）。所以似乎不可能让一个 elected 职位在某其他职位填入时变得可用。</p>
+<p>你站点的 ELECTED civ-（或 LAND_HOLDER）职位在要塞模式中永不会被（重）选。所以真正的（重）选举只对 SITE-positions 起作用。</p>
+<h3><span class="mw-headline" id="Election_Day">选举日（Election Day）</span></h3>
+<p>Election Day 在 <a href="../pages/Summer.html">Summer</a>（夏季）的 17 日举行。这天做全面重新评估，包括所有当前 elected 职位，它们要受 re-election（重选）。与 Elections（选举）所载信息相反，季节初始不发生任何事。</p>
+<p>同时 [APPOINTED_BY] 与 [ELECTED] 的职位，若通过 [SUCCESSION] 指派，在 Election Day 不会被重选。</p>
+<h3><span class="mw-headline" id="Election_Eligiblity">选举资格（Election Eligiblity）（原文拼写）</span></h3>
+<p>任何公民都可参选。资格不能用 [ACCEPTED_CREATURE]、[REJECTED_CREATURE]、[ACCEPTED_CLASS]、[REJECTED_CLASS] 或 [<a href="../pages/Gender.html">GENDER</a>] 限制。当前有 [SUCCESSION]-position 的单位，甚至可能被选举担任带 [SQUAD]-token 的职位，这是其他情况下不可能指派、甚至继承的。</p>
+<p>如果 electable position 的 [NUMBER] 高于一，同一公民可能填入多个该职位。与不同 electable 职位也是如此。似乎没有办法强制 evenly spreading（均匀扩散），只能通过不同职责给不同职位。这让公民基于其技能更 eligible（合格），希望造成更公平的分布。</p>
+<h3><span class="mw-headline" id="Skills">技能</span></h3>
+<p>选举中，会考虑与被选职位 token 相关的技能。</p>
+<table class="wikitable"><tbody>
+<tr><th>职位标记（<a href="../pages/Position_token.html">Position Token</a>）</th><th>相关技能（Relevant <a href="../pages/Skills.html">skills</a>）</th></tr>
+<tr><td>Responsibility [DELIVER_MESSAGES]</td><td><a href="../pages/Ambusher.html">Ambusher</a>、<a href="../pages/Observer.html">Observer</a> 与 Social skills（社交技能）</td></tr>
+<tr><td>Responsibility [ACCOUNTING]</td><td><a href="../pages/Record_keeper.html">Record keeper</a>（记录员）</td></tr>
+<tr><td>Responsibility [ESPIONAGE]</td><td><a href="../pages/Schemer.html">Schemer</a>（谋略家）</td></tr>
+<tr><td>Responsibility [HEALTH_MANAGEMENT]</td><td><a href="../pages/Diagnostician.html">Diagnostician</a>（诊断师）</td></tr>
+<tr><td>Responsibility [MAKE_INTRODUCTIONS]</td><td>Social skills</td></tr>
+<tr><td>Responsibility [MAKE_PEACE_AGREEMENTS]</td><td>Social skills</td></tr>
+<tr><td>Responsibility [MAKE_TOPIC_AGREEMENTS]</td><td>Social skills</td></tr>
+<tr><td>Responsibility [MANAGE_PRODUCTION]</td><td><a href="../pages/Organizer.html">Organizer</a>（组织者）</td></tr>
+<tr><td>Responsibility [MEET_WORKERS]</td><td>Social skills</td></tr>
+<tr><td>Responsibility [RECEIVE_DIPLOMATS]</td><td>Social skills</td></tr>
+<tr><td>Responsibility [<a href="../pages/Religion.html">RELIGION</a>]</td><td>Social skills</td></tr>
+<tr><td>Responsibility [TAME_EXOTICS]</td><td><a href="Animal_trainer.html">Animal trainer</a>（动物训练师）</td></tr>
+<tr><td>Responsibility [TRADE]</td><td>Social skills 与 <a href="../pages/Appraiser.html">Appraiser</a>（估价师）</td></tr>
+<tr><td>[SQUAD]-token</td><td><a href="../pages/Tactician.html">Tactician</a>（战术家）与 Leader（领袖）</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Assumption">承担（Assumption）</span></h2>
+<p>既不 APPOINTED_BY 也不 ELECTED 的职位，或由在你站点或文明中不可用的职位任命的职位，将被随机矮人 assumable（可承担）。若它有需要特定技能的职责，出发时会把这些考虑在内，但游戏中该职位被承担时不考虑。</p>
+<p>通常一到三名单位会 consideration（考虑）承担某个职位。多数时候有多个空缺职位时，只会有一名单位承担全部。不过带 REJECTED_CREATURE、REJECTED_CLASS、ALLOWED_CREATURE 或 ALLOWED_CLASS 的职位，会被全是 different units（不同单位）填入，即使提到的 creature 或 class 不相关也一样。似乎这迫使游戏遍历的 loop over（循环遍历）所有可用单位。</p>
+<p><a href="../pages/Legends_mode.html">Legends mode</a>（传奇模式）中显示消息为：“(unit name) has assumed the position of (position name)”。这也可能在要塞模式发生，此时会向玩家显示此消息。</p>
+<p>可承担职位空缺时，一天内会被承担。你让 expedition-leader 职位留空即此情形。实体也如此。</p>
+<p>变得空缺的可承担职位，若该职位有有效的 [SUCCESSION] successor（继承者），则不会被承担。此时 successor 继承该职位。</p>
+<p>甚至 somehow invisible（以某种方式不可见，因玩家不能直接 APPOINTED_BY）的职位也能被承担。</p>
+<p>出发时，可承担职位自动指派给随机 units。若出发时有多个此类职位，它们全指派给同一单位。若有足够职位可用，多个单位可能获得职位，但通常不超三个不同的。</p>
+<p>要塞模式中矮人若承担一个已有另一职位的职位，它会让当前职位空着。当那个职位也可被承担时，这会一直继续，直到所有职位都有矮人被指派、再无其他职位。</p>
+<p>已有带 [SUCCESSION] token 职位的单位，不会考虑带 [SQUAD] token 的可承担职位。Modder 可用此防止当前职位被不想要的丢失。</p>
+<p>appointer 因 REPLACED_BY 被取代的职位，不会变得可承担。此外，appointer 是未填入（或永不填入）的 AS_NEEDED 职位的职位，也不会被承担。</p>
+<h2><span class="mw-headline" id="Succession">继承（Succession）</span></h2>
+<p>如果职位持有者死去，或通过 succession 晋升到新职位，该职位会依 [SUCCESSION] 标签授予另一单位。如果它们有 heir（继承人）或 succeeding position（继承职位）存在，该单位被指派。若无，依通常规则任命新的。显示消息为：“(creature name) being the rightful heir, has inherited the position of (position name)”</p>
+<p>继承的生物也会失去其先前职位。用 BY_POSITION 定义继承时，单位自然失去被引用的职位。不过它也失去它可能持有的任何其他职位。如果一个单位可同时继承多个职位，最后定义的 succession 覆盖了更早的，清除先前获得的职位。</p>
+<p>Succession 在 site-level 与 civ-level 都有效，世界生成与要塞模式中皆然。Civ-level 上按职位继承在要塞模式中也可见且起作用。若两个 civ-level 贵族都是要塞公民，继承会视觉地应用。原版示例：<a href="../pages/Druid.html">druid</a>（德鲁伊）由 <a href="../pages/Acolyte.html">acolyte</a>（侍僧）继任。这意味着 druid 一死，<a href="Acolyte.html">acolyte</a> 接管。</p>
+<p>当一个按职位继承的职位变得可用时，立即检查是否有 position-successor（职位继承者）可用，并用该单位填入该职位。即使这是 [ELECTED] 职位，succession 也优先。选举最终发生时，succession 不起作用。</p>
+<p>可不同职位定义多层 [SUCCESSION:BY_POSITION]，形成一条职位线，其中之一死亡使它们下面各者 all those "below" them to advance（全部晋升）。</p>
+<p>一个职位可有多个带 position-succession 的标记。似乎随机选用哪个。不总总是：第一个或最后一个定义的标记、第一或最后任命的单位、最老或最年轻、precedence 较高或较低的、带相关技能的单位。</p>
+<p>当一个职位定义了 Succession-type，其单位不能有另一 Squad-type 职位。如果 succession-position 本身有 squad，则可被指派另一带 squad 的职位，但那时会 <a href="../pages/Loose.html">loose</a>（失去）先前的 succesion position（拼写原文如此）。见下文“Squad”详述。</p>
+<p>Assumed positions（已承担职位）在当前持有者死去时也可被按职位继承。</p>
+<p>如果 successor 是 AS_NEEDED 职位，所用单位在被 succession 移走时，会留下一个 vacant position-slot（空缺职位槽）。这个空槽仍是真槽位，只有在你给该职位系列 (un)appoint 一名单位时才会被清理。常规职位验证后不会被清理。</p>
+<p>住在你站点的单位的 civ-level 职位，可能被目前不住在你站点的单位继承。不幸的是，这会把该职位移到站点外的单位。此情形也可能发生在站点的 landholder身上，如被另一 civ-level 职位继任时。目前这构成未解决挑战。</p>
+<h3><span class="mw-headline" id="Eligibility_for_succession">继承资格</span></h3>
+<p>Succession 受 [ACCEPTED_CREATURE]、[REJECTED_CREATURE]、[ACCEPTED_CLASS]、[REJECTED_CLASS] 与 [GENDER] 标记限制。</p>
+<h3><span class="mw-headline" id="Site_and_civ_combined_succession">站点与 civ 混合继承</span></h3>
+<p>Succession 可通过结合 site positions 与 civ-level positions 或 land_holders 而工作，但只在世界生成模式中。要塞模式中，它只在结合同层贵族时有效，Landholders 视为 civ-level。所以在要塞模式中，某站点的职位不能继任 landholder 的职位，也不能继任另一种 civ-level 职位，反之亦然。</p>
+<p>即使职位是 AS_NEEDED 或有固定数量、或是 LAND_HOLDERs，都不会起作用。</p>
+<h3><span class="mw-headline" id="Succession_BY_HEIR">继承 [BY_HEIR]（按继承人）</span></h3>
+<p>当继承需要 heir 时，所有 <a href="Children.html">children</a>（子女）然后其他亲属会被验证。若其 <a href="../pages/Status.html">status</a> 不允许，他们不能担任该职位，如已成为另一文明成员那样。见“Who can take a position（谁能担任职位）”。如果该地点没有有效的 heir，该职位可能归到住在另一站点的单位。这可能导致某块土地的 Landholder 头衔被住在别处的人继承。那可能是个问题，因为那样你就失去你的 landholders 了。</p>
+<h3><span class="mw-headline" id="Premature_Succession">提前继承（Premature Succession）</span></h3>
+<p>有些情形中 [SUCCESSION:BY_POSITION] 被过早应用：在某职位首次被创建、且变得可任命或可承担的 moment（时刻），而不是当前持有者离开之后。此时 succession 机制立即指派持有者，无任何玩家互动。</p>
+<p>当一个职位第一次变得可用时，游戏检查是否存在有效的 successor-by-position（按职位继承者）。如有，该单位瞬间被指派。它可能影响本应由玩家任命或选举的职位，使 succession 在玩家任何干预机会前就触发。</p>
+<p>此行为只在要塞模式中发生，但可同时应用于 [SITE]-positions 与 civ-positions。后者 biraz harde 对付一点（harder to control，较难控制）。示例：The Archduke（大公）。</p>
+<p>此提前继承只在职位第一次变得可用时发生（即创建时并变得可任命/可承担时）。即使职位保持空缺、稍后继承条件改善，提前继承不会再触发。从此以后，只有 normal succession rules（正常继承规则）适用。</p>
+<p>使用 premature succession，带 [ELECTED]、[APPOINTED_BY]、或两者的职位可直接填入。</p>
+<p>值得注意的是，结合 [ELECTED] 与 [APPOINTED_BY] 的职位通常无法通过常规机制填入。Premature succession 完全绕过选举与任命，使这一组合只能通过此机制达成。</p>
+<p>不进行初始选举，该职位的后续选举也永不会发生。Succession 总优先于 election，无论提前继承还是正常继承情形。</p>
+<p>此行为只适用于要塞模式，不在世界生成中。世界生成使用更简化、更高效的机制，此互动不会在那里出现。Premature succession 可影响 site-level 与 civilization-level 职位。</p>
+<h4><span class="mw-headline" id="Multiple_succession_chains">多条继承链（Multiple succession <a href="../pages/Chains.html">chains</a>）</span></h4>
+<p>可定义多条继承链，它们按 raws 中出现顺序解析。</p>
+<p>如果一个职位既有：<br>• 直接继承链（A → C），与<br>• 多步链（A → B → C），<br>且中间职位空缺，解析按 raw 顺序推进。常见结果为：<br>• 直接继承（A → C）先被应用，把 A 指派给 C。<br>• 剩余链之后推进（A → B）。<br>• 如果 C 仍有空槽，最后一步（B → C）可能发生。<br>如果职位 B 已填入，行为 entirely depends on raw definition order（完全取决于 raw 定义顺序）：<br>或什么都不发生，或 B 先移到 C，A随后移到 B。</p>
+<h4><span class="mw-headline" id="Working_triggers">起作用的触发器（Working triggers）</span></h4>
+<p>Premature succession 在 succeedable position（可被继承职位）在下列条件下被创建时触发：<br>• succeedable position 因为其 [REQUIRES_POPULATION] 阈值达到被创建。这即使该职位不 [APPOINTED_BY] 也适用。Premature succession 优先于自动承担（如 mayor 在一天内自任）。<br>• 该职位必须 assumable（可承担），或被已有职位任命。当那个 appointer-position 也刚刚被创建时，即使得 appointer-position 为空，succeedable position 的提前继承也可发生。<br>• succeedable position 可被另一同层（site 或 civ）、刚因其 [REQUIRES_POPULATION] 达到而创建的职位 [APPOINTED_BY]。<br>• succeedable position 可被另一刚被创建并填入的 [SITE] [AS_NEEDED] 职位任命。<br>• succeedable（site 或 civ）职位被 [LAND_HOLDER] 职位 [APPOINTED_BY]，而该职位刚因站点晋升被创建。这通常在 diplomat 离开地图时解析，此时 landholder 职位变得活跃。<br>• 如果所有其他要求都满足，带 [REQUIRES_POPULATION:7] 的职位可在 embark 后 unpausing（取消暂停）后立即提前继承。</p>
+<h4><span class="mw-headline" id="Non-working_.28triggers.29">不起作用的（触发器）（Non-working (triggers)）</span></h4>
+<p>Premature succession 在下列情形不发生：<br>• [AS_NEEDED] succeedable position slot 被玩家手动创建时，其 succeeding position 已被填入。[AS_NEEDED] 职位创建后总是必须被任命。<br>• succeeding position 在 succeedable position 变得可用之后才被填入。创建时刻是决定性触发；之后填入源职位太迟了。<br>• succeedable position 可被另一刚被任命的、固定槽位数量的另一 site 或 civ 职位任命。此时 succeedable position just available for appointment itself（对任命本身只是可用），nothing more（仅此而已）。<br>• 世界生成期间发生的任何情形。<br>• succeeding position 被 succeedable position [REPLACED_BY]（取代）。此时 replacement 先从源职位移除该单位，使 succession 机制没有持有者可用。<br>• 该职位被刚成为要塞公民的 civ-level 职位 [APPOINTED_BY]。须注意那些 civ-level 职位一直都活跃，succeedable position 在此之前甚至就能被任命了。Monarch 的到来不触发 premature succession。<br>• [SQUAD]-position 不能继承另一 [SQUAD]-position。这也意味着提前继承在此情形不起作用。</p>
+<h1><span class="mw-headline" id="Losing_a_position">失去职位</span></h1>
+<p>一个单位失去职位时：<br>• 它死去<br>• 它继任另一职位，即使与先前职位毫无关系<br>• 它被指派到另一 SQUAD-holding 职位<br>• 它被判犯有罪行<br>• 另一单位为该职位 ELECTED（被选举）<br>• 它被冒险者 convince（劝说）放弃职位，或在政变中被 overthrown（推翻）<br>• 其职位被 replaced（取代）<br>• 另一单位被玩家任命，或该职位被留空<br>• 它承担了另一职位（同一实体），因为这总会让先前职位空着</p>
+<p>注：单位离 group（entity 实体）而去时，不会失去职位。同样，如果对应 entity 被视为已死，单位也不会失去职位。</p>
+<h1><span class="mw-headline" id="Embarkment">出发（Embarkment）</span></h1>
+<p>有两类职位在 embark（出发）时被自动填入。<br>• 没有 [APPOINTED_BY] 或 [ELECTED] 的职位（可承担的）。所有这些职位，即使 NUMBER 高于 1，全被一到三名矮人填入。Contrary to assumption（与假设相反），这不考虑任何限制。REJECTED_CLASS、ALLOWED_CLASS、REJECTED_CREATURE、ALLOWED_CREATURE 与 GENDER 会被应用，但在没有假设中你可能预期的正常扩散下应用。它也不看 [SUCCESSION] 与 [SQUAD] 限制。<br>• 被选举的职位，按正常选举规则填入。<br>• 有定义任命者的职位，embark 时初始从不被填入。<br>• 没有 [REQUIRES_POPULATION]、或 [REQUIRES_POPULATION] ≤7 的所有职位，embark 时可用。</p>
+<h1><span class="mw-headline" id="Land_Holders">领主（Land Holders）</span></h1>
+<p>Landholder（领主）是一个特殊的 civ-level 贵族，当某块土地被晋升到由 [LAND_HOLDER] 标签并由游戏设置中的 landholder triggers 所决定的 certain level（某等级）时，得到那块土地持有。原版中，它们是 baron（男爵）、count（伯爵）与 duke（公爵）。</p>
+<p>得到 landholder 职位的单位，不会 migrate（迁居）到那块 specific named land（特定具名土地）。世界生成中，他们就留在原地，大概在 capital（首都）。要塞模式中，你能为该角色 suggest（提名）一名公民。所以目前那是可行的。</p>
+<p>Succession 然后才是真问题。若用 BY_HEIR，当该 landholder 在你站点有 children（子女）时就解决了。但不是那样时，头衔就随机归给任何人。BY_POSITION 继承有效，但只在 civ-chain 中，且无法保证 civ-holder 当时在你站点。甚至用‘automatic spread（自动扩散）’职位，也随机归给其中之一。</p>
+<h2><span class="mw-headline" id="Functioning_of_the_regular_landholder_chain">常规领主链如何运作</span></h2>
+<p>Landholder 与 regular civ-level <a href="../pages/Noble.html">noble</a>（普通文明层贵族）的 distinct difference（显著区别）是，landholder 可获得“of (sitename)”（属于（站点名））的 landholder 职位。之后他们被视为particular site（特定站点）的 ruler（统治者）。</p>
+<p>land_holder 标记职位要如此运作，有几项要求：<br>• NUMBER:AS_NEEDED<br>• 定义第一个 landholder-number 为 1。<br>• 该职位没有 SITE 标签（所以是 civ 的）<br>• REPLACED_BY 下一级 landholder</p>
+<p>如果一个 landholder 定义有 distinguishing properties（区分性属性），它会像 regular <a href="Noble.html">noble</a>（普通贵族）那样运作。那么 higher-up landholder（更高层领主）若缺少必需标记或连接，就不会被用于 elevation（晋升）。</p>
+<p>如果当 <a href="../pages/Caravan.html">caravan</a>（商队）离开时要塞满足新 LAND_HOLDER tier（层级）的 trigger，下次 outpost <a href="../pages/Liaison.html">liaison</a> 或 equivalent（同等者）到来时，他们会 <a href="../pages/Offer.html">offer</a> to make you an official colony（提议让你成正式殖民地），从而允许你选择该 LAND_HOLDER 等级的所有职位。每次出现时，outpost liaison 只会把你的要塞在 LAND_HOLDER 路径上 promote one tier up（晋升一层）。</p>
+<p>Landholder 的 LAND_NAME 对系统运作不必需。如果省略，消息会以 more generic text（更笼统文本）显示。</p>
+<h2><span class="mw-headline" id="Appointment_3">任命</span></h2>
+<p>此机制不同于 regular methods of position management（职位管理的常规方法）。它忽略所有 regular appointment- 和 election rules（常规任命与选举规则），所以它 more or less functions <a href="../pages/Like.html">like</a> automatic assignment（或多或少像自动指派那样运作）。Landholder 在原版中由 monarch 任命。改这一点似乎不起作用。如果他们由 site-position、尚不存在的 civ-position 任命、或根本不任命：系统照常运作。</p>
+<p>Landholder 可任命 civ-positions 与 site positions。当该 landholder 在 civ-level 变得可用时（世界生成）、或其到达该站点时（site-level 职位），它们才被任命，如预期般工作。</p>
+<p>如果你的 landholder 排名是 realm 中该排名的第一个，且是某 civ-position 的 <a href="../pages/Sole.html">sole</a> appointer（唯一任命者），那么它一得到头衔就会 immediately appoint（立即任命）那些空的 civ-slots（文明槽位）。此情形可能在你的站点发生，但频率与确定性 hard to determine（难以确定）。</p>
+<h2><span class="mw-headline" id="Succession_2">继承</span></h2>
+<p>Succession rules 在某种程度上适用：<br>• 世界生成中，它按 succession rules 工作，site-positions 可在此使用。这意味着 site position 或 civ-position 可继承 landholder 职位，反之亦然。<br>• 要塞模式中，landholder 被任命后，可继承 civ-level 职位，反之亦然。这意味着你的 baron 可成为 <a href="../pages/King.html">king</a>（国王）。<br>• Succession rules 不适用于 [LAND_HOLDER] chain 内部；count 不会继承 baron 的土地。这是因为 succession 与 AS_NEEDED token 配合不好。</p>
+<p>Premature succession 在要塞模式中对 landholders 有效。如果一个单位得到 landholder 的职位，而那个 landholder 是某个尚空职位的 appointer，该职位定义为从第三个职位继承，那么 succession 立即应用。Landholder 本身甚至可成为新创建职位的 successor（继承者）。</p>
+<p>Landholder 的职位在要塞模式中不能被 site-position 继承，反之亦然。</p>
+<h3><span class="mw-headline" id="Impossibilities_for_succession_by_a_site-position">被 site-position 继承的不可能性</span></h3>
+<p>如果 landholder 能被 [SITE]-position 继承，将 very beneficial（非常有益）。到目前为止，以下测试都未导向正面结果：<br>• 使 landholder 与 site-position 都非 [DUTY_BOUND]<br>• 使 site-position 被 landholder 和/或 monarch [APPOINTED_BY]<br>• 给 landholder 与 site-position [REJECTED_CREATURE]<br>• 当继承可能发生时让 monarch 住在你的站点<br>• 让 site-position 被 landholder [REPLACED_BY]<br>• 如果省略原版 [SUCCESSION:BY_HEIR] 标签，realm 里某 seemingly random unit（表面随机的单位）被指派该职位。</p>
+<h2><span class="mw-headline" id="Nomination">提名（Nomination）</span></h2>
+<p>玩家能 nominate（提名）一个单位成为 LAND_HOLDER，但这只对 [LAND_HOLDER] level 1 的单位有效。玩家可选择所有单位，仅受当前单位职位 PRECEDENCE 的限制。</p>
+<p>precedence 低于或等于 landholder 职位 precedence 的单位，不能被选中。这意味着另一站点 baron（或 count），或 monarch，不能被选中，因为其 precedence 更低或相等。</p>
+<p>GENDER token 在这里不起作用：性别错误的单位（抱歉）也能被选。</p>
+<h2><span class="mw-headline" id="Levels">等级（Levels）</span></h2>
+<p>在 mods 中，可定义多达 10 层 LAND_HOLDER。</p>
+<p>如果 landholder 被错误的 landholder number 取代（1 被 3 取代），数字 3 仍会被 correctly attached（正确附着）到该 settlement（聚落）。</p>
+<p>如果当前 landholder 已有最高可用的 landholder number，下次 elevation 不会发生——diplomat 不会把你的要塞晋升到更高职位，即使那职位可能被更低的 landholder REPLACED_BY。</p>
+<p>可行的链：<br>1 -&gt; 2a -&gt; 2b -&gt; 3；1 -&gt; 3 -&gt; 2 -&gt; 4<br>不可行链：<br>2 -&gt; 3（需要从 1 开始）；1 -&gt; 4 -&gt; 2 -&gt; 3（作为最高级在 4 后停止）；1a -&gt; 2，1b -&gt; 2（只有 1a 与 2 起作用，1b 不被用）</p>
+<h2><span class="mw-headline" id="Moving_landholders">移动领主</span></h2>
+<p>可能发生 land-holder 不再住在其为 landholder 的站点，尤其当前 landholder 死去、头衔留给住在别处的 heir 时。</p>
+<p>为防止此发生，你可使他们的 succession 源自 heir，并确保他们的 kids 住在你站点。或者你可使他们职位被另一 civ 职位继任，并让该 civ 职位以某种方式在你站点可用。但如果这些职位有多个存在，无法保证你是要塞公民会继承此头衔。</p>
+<p>世界生成中，lack the DUTY_BOUND-token（缺少职责约束标记）的 landholder 也会按 legends mode 移居到他喜欢的站点。</p>
+<h2><span class="mw-headline" id="Replacement_by_a_generic_civ-position">被通用 civ 职位取代</span></h2>
+<p>如果 landholder 被 AS_NEEDED 的非 landholder civ-position 取代，那可行：当前 landholder 在聚落晋升时失去头衔，并获得那 civ 头衔。然而，该 civ 头衔 lacking the landholder-property（缺少领主属性）of being attached to the land（附着于土地）。它不会在职位名旁显示聚落名。所以不会有 “minister of Shovelmounts（Shovelmounts 的大臣）”之类。</p>
+<p>如果 landholder 被 general AS_NEEDED civ-position 取代，那本身又被 generic AS_NEEDED civ-position 取代，那么首先执行 elevation，该单位也获得新职位。然而他 immediately loses it（立刻失去它），因为被另一职位 REPLACED_BY 的 AS_NEEDED 职位可被初始填入，但单位不会持那头衔。</p>
+<h2><span class="mw-headline" id="Landholder_with_fixed_number">固定数量的领主</span></h2>
+<p>带固定数量的 landholder 职位会在 <a href="../pages/Civilisation.html">civilisation</a> is born（文明诞生）时被直接创建并填好，所以该职位槽此时不供 regular landholder-mechanic（常规领主机制）使用，也将不会被使用。那个 landholder 因此不会附着到某聚落。</p>
+<p>Landholder 职位是否与常规 landholder 链用 REPLACE_BY token 连接无关紧要。</p>
+<h2><span class="mw-headline" id="Responsibilities">职责（Responsibilities）</span></h2>
+<p>当被授予特定 [RESPONSIBILITY] 时，landholder 可像 regular civ-level noble（普通文明层贵族）那样运作。如果职位有 [TRADE] 或 [OUTPOST_NEGOTIATING] 职责，那么 landholder both as a diplomat and as an actual <a href="../pages/Land_holder.html">land holder</a>（既是外交官又是实际领主）。带 [MILITARY_STRATEGY] 职责的 landholder，据 legends mode，在世界生成中会四处驯服生物旅行。</p>
+<p>Besides that（除此之外），职责与其他任何在站点居住职位持有者（civ 或其他）一样运作。</p>
+<h1><span class="mw-headline" id="Military">军事</span></h1>
+<h2><span class="mw-headline" id="Squad_management">小队管理</span></h2>
+<p>原版游戏中，在 militia commander 被任命之前，Squad 界面不可用。此前，窗口显示：You must appoint somebody <a href="../pages/First.html">first</a> to create a squad.（必须先任命某人才能建队。）</p>
+<p>有趣的是内部如何决定这一点。在 entity raw 定义中，只检查最后两个带 [SQUAD] token 的职位，来决定界面是否可访问。结果，若你的层级定义 Commander A 到 E，任命 Commander D 或 E 解锁建队，而任命 A–C 什么都不做。</p>
+<p>换言之，小队可用性不是绑在有 militia commander 上，而是绑在 raw 列表中碰巧靠后的具体职位上——a notably hacky implementation（相当 hacky 的实现）。</p>
+<p>这些“最后两个”总是最后两个 available positions（可用职位）。所以若它们被 [REPLACED_BY]、或因 [REQUIRES_POPULATION] 变得可用，游戏会适应那些。</p>
+<h2><span class="mw-headline" id="Squad_assignment">小队指派</span></h2>
+<p>要塞模式中，小队只能用 SITE-nobles 组建。带 [SQUAD]-token 的文明贵族不供玩家军事使用。这包括 LAND_HOLDER。</p>
+<p>Squads（小队）即使 leader position（领队职位）无持有者也能被指派。</p>
+<p>特定单位只能有一个与小队关联的职位。若它获得另一‘squad <a href="../pages/Holding.html">holding</a> position（持有小队职位）’，它从第一个被 unassigned（摘下）。此法不适用于 0-squad，所以只考虑 1+ squads（1 个以上小队）。此技巧可能用于把所有职位 equally among all citizens（平均分配给所有公民）。不过它对 election 与 assumption 不起作用。</p>
+<p>如果 civ-level 职位关联小队，而它被指派一个 site-level squad-holding 职位，它失去当前 civ 职位。</p>
+<p>若把职位（或多个）做成 elected 或 not-elected 且 not-appointed，小队可能搞得 really messed up（很混乱），这可导致游戏把多个小队指派给同一单位。自动指派与选举不考虑 squads，但 nobles screen 会。这可使职位被清除，游戏发现它们多于一职位时，随即又被 elected 或 assumed。</p>
+<p><b>不能有 squad-position 的职位：</b><br>• 带 [SUCCESSION] token 的 site- 或 civ- 职位不能被指派 squad-holding-position。反过来则行。例如带 [SUCCESSION]-token 的 site-position 被指派给已有 [SQUAD] 职位的单位。但当那 squad 职位被指派给另一单位时，不能再指派回来。<br>• 带 [SUCCESSION] 的职位也不能被指派为小队成员（squad member）。<br>• 带已组建小队的 squad-holding 职位不能被任命到另一 squad holding 职位。<br>• 如果一个职位至少有一名 squad member，它不能留空。须先 disband（解散）小队，之后才能清除该职位。</p>
+<h2><span class="mw-headline" id="0-squads">0-小队（0-squads）</span></h2>
+<p>0-Squad 在职位中定义为 [SQUAD:0:member:members]。它目前似乎不做任何有用的事。<br>• 不能用于激活军事界面<br>• 不限制 [SUCCESSION] 职位的指派<br>• 指派此职位不会清除先前持有的任何 squad 职位<br>• Leader 与 Tactician 技能不被标记为 relevant skills（相关技能），选举中不予考虑<br>• 不能被组建成小队</p>
+<h1><span class="mw-headline" id="Further_testing">进一步测试</span></h1>
+<p>以下问题可能需要额外测试。欢迎添加或回答：<br>• Everything regarding COMMANDING and army-structure（关于 COMMANDING 与军队结构的一切）<br>• [1]、[2]、[3]<br>• Stuff <a href="../pages/About.html">about</a> the monarch, its arrival and its entourage.（关于君主、其到来与随从的事。）</p>
+<h1><span class="mw-headline" id="Oddities_.28Bugs.29">怪事（错误）（Oddities (Bugs)）</h1>
+<p>本页几乎一切都可被称作怪事（oddity）。因其 unexpected usability（意想不到的可用性），有些还可能被称为“undocumented features（未记录的特性）”。其他则 merely odd and not particularly useful（仅仅奇怪、不特别有用），但我 hesitated to call them “<a href="../pages/Bugs.html">bugs</a>”（犹豫称之为“错误”）。</p>
+<p>如果达到某 threshold（阈值）使 elected 职位 electable（可被选举），而启动此评估的触发事件是 assumption，那么结果的 assumption 会 partially as an election（部分像选举那样运作）。消息中称之为 election，而 [REJECTED_CREATURE]-token 不被应用，如 assumptions 那样。</p>
+<h1><span class="mw-headline" id="Examples">示例</span></h1>
+<h3><span class="mw-headline" id="The_Founder">The Founder（创始人）</span></h3>
+<p>The founder 是一个单独矮人，在 embark 时被指派。他们将是 ever to have this position（永世担任此职位）的唯一一人，且不可被取代。当他们以某种方式失去职位时，该职位不会被另一矮人 assumable（承担）。</p>
+<table class="wikitable"><tbody><tr><th>The Founder（创始人）</th></tr>
+<tr><td><pre>[POSITION:THE_FOUNDER]
+[NAME:the founder:founders]
+[NUMBER:1]
+[SITE]
+[ALLOWED_CREATURE:DWARF:ALL] - will only be filled at embark, but not assumable later.
+[REJECTED_CREATURE:DWARF:ALL] - will only be filled at embark, but not assumable later.
+[SUCCESSION:BY_POSITION:THE_FOUNDER] - not unassignable, also cannot be assigned to a [SQUAD] position.
+[PRECEDENCE:200]
+Non APPOINTED_BY
+Non ELECTED
+Optional: Add responsibilities to make the game select a unit with certain skills.</pre></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Marriage_bar">婚姻栏杆（<a href="../pages/Marriage.html">Marriage</a> <a href="../pages/Bar.html">bar</a>）</span></h3>
+<p><a href="../pages/Dwarven.html">Dwarven</a> matrons（矮人主妇）受极高 honor（尊敬）。结婚后，女矮人不再被期望做 menial <a href="../pages/Labour.html">labour</a>（低贱劳作）。所有 dwarven males（矮人男性）default 持有此职位，grant their spouses exemption from menial work（授予其配偶免于低贱工作的豁免）。</p>
+<p>该职位在第一批 <a href="../pages/Migrants.html">migrants</a>（移民）到来时变得可用；otherwise（否则），在 embark 时，它会被 females（女性）承担。其 succession <a href="../pages/Rule.html">rule</a>（继承规则）non-functional（不起作用），但这阻止玩家 unassigning（取消指派）该职位。squad size of 1（小队规模 1）与 succession rules 一起，防止单位 more than once（多次）承担该职位。</p>
+<p>precedence 设为 NONE 时，职位名称隐藏，而 LAND_NAME 在 nobles screen 上仍可见。所有已婚女性得到后缀“, Mrs.”，并被标记为 Nobles（贵族）。</p>
+<p>其实用性可商榷，但它 clear <a href="../pages/Demonstration.html">demonstration</a>（清楚演示）了若干机制。</p>
+<table class="wikitable"><tbody><tr><th>Mrs. Urist</th></tr>
+<tr><td><pre>[POSITION:MRS_URIST]
+[NUMBER:300]
+[SITE]
+[ALLOWED_CREATURE:DWARF:MALE]
+Not APPOINTED_BY
+Not ELECTED
+[LAND_NAME:Dwarven male]
+[NAME:dwarven male:dwarven male]
+[PRECEDENCE:NONE]
+[SPOUSE_FEMALE:, Mrs.:spouses]
+[MENIAL_WORK_EXEMPTION_SPOUSE]
+[REQUIRES_POPULATION:8]
+[SUCCESSION:BY_POSITION:MONARCH]
+[SQUAD:1:member:members]</pre></td></tr></tbody></table>
+<h3><span class="mw-headline" id="The_Archduke">The Archduke（大公）</span></h3>
+<p>The archduke（大公）是文明领袖，但 exists only from landholder 4-level（仅在 landholder 第 4 层起存在）。Until then（在此之前），其职位保持空缺。当聚落被提升到 tier 4（第 4 层，grand duke 大公爵）时，grand duke 可任命文明统治者，即 archduke。因‘Premature Succession’（提前继承），他们 themself inherit that position immediately（立即继承该职位），但 only when in <a href="../pages/Fortress_mode.html">fortress mode</a>（仅要塞模式）。Its heir then becomes grand duke（其继承人 then 成为 grand duke）。</p>
+<table class="wikitable"><tbody><tr><th>The Archduke</th></tr>
+<tr><td><pre>no POSITION:MONARCH or other PRECEDENCE:1
+[POSITION:THE_ARCHDUKE]
+[NAME:archduke:archdukes]
+[NAME_MALE:archduke:archdukes]
+[NAME_FEMALE:archduchess:archduchesses]
+[LAND_NAME:a archduchy]
+[NUMBER:1]
+[PRECEDENCE:1]
+[SUCCESSION:BY_POSITION:GRAND_DUKE]
+[APPOINTED_BY:GRAND_DUKE]
+(add additional monarch-stuff, like spouse name, demands etc.)
+[POSITION:GRAND_DUKE]
+[NAME:grand duke:grand dukes]
+[NAME_MALE:grand duke:grand dukes]
+[NAME_FEMALE:grand duchess:grand duchesses]
+[NUMBER:AS_NEEDED]
+[LAND_HOLDER:4]
+// Optional ...
+[PRECEDENCE:19]
+[LAND_NAME:a archduchy]
+[RESPONSIBILITY:LAW_MAKING]
+[RESPONSIBILITY:RECEIVE_DIPLOMATS]
+[SUCCESSION:BY_HEIR]
+[APPOINTED_BY:THE_ARCHDUKE]
+(add additional landholder-stuff)
+!!add to [POSITION:DUKE]
+[REPLACED_BY:GRAND_DUKE]</pre></td></tr></tbody></table>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

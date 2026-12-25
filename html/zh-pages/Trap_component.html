@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trap component - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Trap_component" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Trap_component.html">英文原页</a></nav>
+<h1>Trap component<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 324171（2026-10-31T15:12:22Z）· <a href="https://dwarffortresswiki.org/index.php/Trap_component" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Trap_component" title="DF2014:Trap component"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:<a href="Trap.html">Trap</a> comp preview.png</span></figure>
+<p>要塞模式（<a href="../pages/Fortress_mode.html">fortress mode</a>）中，任何<a href="Weapon.html" title="Weapon">武器</a>（weapon）都可放入<a href="Mechanic.html" title="Mechanic">技师</a>（<a href="../pages/Mechanic.html">Mechanic</a>）建造的<a href="Trap.html#Weapon_trap" title="Trap">武器陷阱</a>（<a href="../pages/Weapon_trap.html">weapon trap</a>）中。然而，有五种<b>陷阱构件</b>（<a href="../pages/Trap_components.html">trap components</a>）（又称<b>陷阱武器</b>（<a href="../pages/Trap_weapons.html">trap weapons</a>））是<i>专门</i>用于武器陷阱的。按它们出现在各种菜单中的顺序：
+</p><dl><dd><ul><li><b><a href="Trap_component.html#Enormous_corkscrew" title="Trap component">enormous corkscrew</a></b>（巨型螺旋钻）</li>
+<li><b><a href="Trap_component.html#Giant_axe_blade" title="Trap component">giant axe blade</a></b>（巨型斧刃）</li>
+<li><b><a href="Trap_component.html#Large_2C_serrated_disc" title="Trap component">large, serrated disc</a></b>（大型锯齿圆盘）</li>
+<li><b><a href="Trap_component.html#Menacing_spike" title="Trap component">menacing spike</a></b>（威胁尖刺）</li>
+<li><b><a href="Trap_component.html#Spiked_ball" title="Trap component">spiked ball</a></b>（尖刺球）</li></ul></dd></dl>
+<p>其中两种——<a href="../pages/Giant.html">giant</a> <a href="../pages/Corkscrew.html">corkscrew</a> 与 <a href="../pages/Menacing_Spike.html">menacing spike</a>——除武器陷阱外还有其他用途，如其小节所述。
+</p><p>与任何武器一样，单个武器陷阱最多可装 10 个构件，构成对任意体型野兽真正的“印第安纳·琼斯”式威胁，且可能把弱小生物 einfach 做成细末（或糊状，取决于武器）。然而，陷阱构件缺乏手持武器的增强耐久，仅命中约 4 名入侵者就可能断裂（而铜镐能挥数千击仍继续）。例外是 upright spikes（竖立尖刺），它们磨损比其他构件少，甚至因材料而为零。
+</p><p>全部陷阱武器构件都可由<a href="Weaponsmith.html" title="Weaponsmith">武器匠</a>（<a href="../pages/Weaponsmith.html">weaponsmith</a>）以<a href="Metal.html" title="Metal">金属</a>（<a href="../pages/Metals.html">metals</a>）制成，或由<a href="Glassmaker.html" title="Glassmaker">玻璃匠</a>（glassmaker）以<a href="Glass.html" title="Glass">玻璃</a>（glass）制成，伤害相当。三种还可由<a href="Carpenter.html" title="Carpenter">木匠</a>（carpenter）以<a href="Wood.html" title="Wood">木材</a>（wood）制成（如<a href="Trap_component.html#Data__26_comparison" title="Trap component">下文</a>注明），这在你尚未稳定<a href="Smelting.html" title="Smelting">冶炼</a>（<a href="../pages/Smelting.html">smelting</a>）作业前，或金属短缺时， useful 于先布设重型武器陷阱。每个陷阱构件取所用材料一单位（如每个威胁铁尖刺取一根<a href="Iron.html" title="Iron">铁</a>（iron）<a href="Bar.html" title="Bar">锭</a>（bar））。注意，虽然无法用木制巨型斧刃或锯齿圆盘，但有时可在出发（<a href="Embark.html">embark</a>）界面买到木制 ones，这大概是个 <a href="Bug.html">bug</a>。
+</p><p>陷阱武器在<a href="Forge.html" class="mw-redirect" title="Forge">锻炉</a>（<a href="../pages/Forge.html">forge</a>）菜单中是独立子节（<a href="Mechanisms.html" class="mw-redirect" title="Mechanisms">机构</a>（<a href="../pages/Mechanisms.html">mechanisms</a>）也可在此找到），但在<a href="Glass_furnace.html" title="Glass furnace">玻璃窑</a>（glass <a href="../pages/Furnace.html">furnace</a>）中位于各种玻璃类型的菜单内，在<a href="Carpenter's_Workshop.html" title="Carpenter&#39;s workshop">木匠工坊</a>（<a href="../pages/Carpenter&#x27;s_Workshop.html">carpenter's workshop</a>）中则在主菜单内。
+</p><p>与任何武器相比，陷阱武器为<a href="Melt.html" class="mw-redirect" title="Melt">熔炼</a>（<a href="../pages/Melting.html">melting</a>）提供最高回报，120%–150%，而常规武器为 90%–120%，这可被<a href="Exploit.html" title="Exploit">利用</a>（exploited）来产金属与训练<a href="Weaponsmith.html" title="Weaponsmith">武器匠</a>（weaponsmiths）。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Trap_weapons">1 陷阱武器（Trap weapons）</a><ul><li><a href="#Giant_axe_blade">1.1 巨型斧刃</a></li><li><a href="#Large.2C_serrated_disc">1.2 大型锯齿圆盘</a><ul><li><a href="#Axe_Blade_vs._Serrated_Disc">1.2.1 斧刃 vs. 锯齿圆盘</a></li></ul></li><li><a href="#Spiked_ball">1.3 尖刺球</a></li><li><a href="#Enormous_corkscrew">1.4 巨型螺旋钻</a></li><li><a href="#Menacing_spike">1.5 威胁尖刺</a></li></ul></li><li><a href="#Data_.26_comparison">2 数据与比较（Data &amp; comparison）</a></li><li><a href="#Forging_and_melting">3 锻造与熔炼（Forging and melting）</a></li><li><a href="#See_also">4 另见（See also）</a></li></ul></details>
+<h2><span class="mw-headline" id="Trap_weapons">陷阱武器（Trap <a href="../pages/Weapons.html">weapons</a>）</span></h2>
+<p>没有一种“最好”的陷阱武器适用于所有目的。<a href="Weapon.html#_22Best_22_weapon_choices" title="Weapon">Dwarf Fortress 伤害</a>（<a href="Dwarf_Fortress.html">Dwarf Fortress</a> <a href="../pages/Damage.html">damage</a>）不是简单的“最大数字最好”系统；大量变量共同作用，使某些武器对无甲/弱甲目标 vs. 重甲目标、或对“活体”目标 vs. 亡灵/构造体/恶魔等表现不同。例如，穿透攻击（<a href="Bolt.html" title="Bolt">弩箭</a>（<a href="../pages/Bolts.html">bolts</a>）、<a href="Spear.html" title="Spear">矛</a>（<a href="../pages/Spears.html">spears</a>）、<a href="Spike.html" class="mw-redirect" title="Spike">尖刺</a>（spikes）、<a href="Corkscrew.html" class="mw-redirect" title="Corkscrew">螺旋钻</a>（corkscrews）等）可摧毁要害器官实现真正“秒杀”，但它们对无要害器官的生物（亡灵或<a href="Iron_man.html" title="Iron man">无机</a>（inorganic））<i>远</i>不那么有效——需权衡与平衡，取决于要塞可能迎来何种不速之客。
+</p><p>全部五种陷阱武器都存放在“Weapons/trap comps”<a href="Stockpile.html" title="Stockpile">堆栈</a>（stockpile）中。
+</p>
+<h3><span class="mw-headline" id="Giant_axe_blade">巨型斧刃（<a href="../pages/Giant_Axe_Blade.html">Giant axe blade</a>）</span></h3>
+<p><b>巨型斧刃</b>（giant <a href="Axe.html">axe</a> blade）造成大规模劈砍伤害，但每次攻击只击打一次。若变量表现如手持武器（而这<i>一般</i>被接受为安全假设），体型决定质量（连同材料密度），质量决定冲击（<a href="../pages/Blunt.html">BLUNT</a>）伤害。像巨型斧这样的刃口武器，当无法穿透护甲、或目标相对其穿透深度较大时，以这种伤害类型攻击。因此，若目标对斧刃的预期穿透过于强韧，攻击仍会以某种效果撞开目标。
+</p>
+<h3><span id="Large,_serrated_disc"></span><span class="mw-headline" id="Large.2C_serrated_disc">大型锯齿圆盘（<a href="../pages/Large_Serrated_Disc.html">Large, serrated disc</a>）</span></h3>
+<p>把<b>大型锯齿圆盘</b>（large, <a href="../pages/Serrated_disc.html">serrated disc</a>）想象成巨型圆锯片。游戏机制中它是劈砍武器，与巨型斧刃非常相似，尽管攻击规模更小。然而，陷阱触发时它攻击三次，拥有非常高的伤害潜力。
+</p><p>它们还有切下目标肢体的倾向，常切下多条肢体。虽然有趣，也给入侵者造成不错的战斗 handicap（ handicap），但这会为你的公民产生大量<a href="Hauling.html" title="Hauling">搬运</a>（hauling）任务——他们得前往迎宾大厅移动每个原战斗者多块被切下的<a href="Macaque.html" class="mw-redirect" title="Macaque">猕猴</a>（<a href="../pages/Macaque.html">macaque</a>）或<a href="Kobold.html" title="Kobold">狗头人</a>（kobold）<a href="Butcher's_Shop.html" title="Butcher&#39;s shop">肢解店</a>（<a href="../pages/Butcher&#x27;s_Shop.html">butcher's shop</a>）或<a href="Stockpile.html" title="Stockpile">拒绝物堆</a>（<a href="../pages/Refuse.html">refuse</a> pile）的残骸。战争是地狱。
+</p>
+<h4><span class="mw-headline" id="Axe_Blade_vs._Serrated_Disc">斧刃 vs. 锯齿圆盘（Axe Blade vs. Serrated Disc）</span></h4>
+<p>这非常主观；武器材料*与品质、目标护甲品质/材料*、目标体型都起作用。因尺寸更大，巨型斧刃单击强于大型锯齿圆盘每次攻击。然而，锯齿圆盘的多次攻击在对无甲/弱甲目标时会压过巨型斧刃优势。但若目标偏向“坦克”类，大型斧刃更善于穿透该护甲至少造成些伤害。若只有劣质材料可用，巨型斧<b>可能</b>更善于伤害重甲目标与任何非常大的目标，但在多数情形下圆盘三次攻击仍压过此优势。
+</p>
+<dl><dd><i>（* 见 <a href="Weapon.html#Superior_metal_rule" title="Weapon">“Superior Metal Rule”</a>（“优势金属规则”））</i></dd></dl>
+<h3><span class="mw-headline" id="Spiked_ball">尖刺球（<a href="../pages/Spiked_ball.html">Spiked ball</a>）</span></h3>
+<p><b>尖刺球</b>（spiked ball）根本不造成钝击*攻击，但以尖刺造成三次穿透*攻击。像威胁尖刺一样，它只有小接触面积，但与威胁尖刺相比穿透深度很低。
+</p><p>低穿透深度穿透攻击仍能以冲击伤害打断骨头，就像钝击攻击一样。此外，若武器无法切开目标护甲材料，其攻击转为钝击类型。因小接触面积集中力量，尖刺球对上等护甲目标应比锯齿圆盘或巨型斧更有效。
+</p><p>尖刺球也可由<a href="Wood.html" title="Wood">木材</a>（wood）制成。
+</p>
+<dl><dd><i>（* 更多信息见 <a href="Attack_types.html" title="Attack types">Attack types</a>（攻击类型））</i></dd></dl>
+<h3><span class="mw-headline" id="Enormous_corkscrew">巨型螺旋钻（<a href="../pages/Enormous_Corkscrew.html">Enormous corkscrew</a>）</span></h3>
+<p><b>巨型螺旋钻</b>（Enormous corkscrews）可用作<a href="Trap.html" title="Trap">陷阱</a>（<a href="../pages/Traps.html">traps</a>）中的武器，但也是<a href="Screw_pump.html" title="Screw pump">螺旋泵</a>（screw pumps）的强制组件。因此，且因螺旋泵不受<a href="Quality.html" class="mw-redirect" title="Quality">品质</a>（<a href="../pages/Quality.html">quality</a>）影响，你未用螺旋泵上最好的螺旋钻可作尚可的陷阱武器。
+</p><p>巨型螺旋钻以小接触面积进行深度穿透攻击，很像威胁尖刺。目前未知这两种陷阱构件整体哪个更强。
+</p><p>巨型螺旋钻也可在<a href="Carpenter's_Workshop.html" title="Carpenter&#39;s workshop">木匠工坊</a>（carpenter's <a href="../pages/Workshop.html">workshop</a>）以<a href="Wood.html" title="Wood">木材</a>（wood）制成。
+</p>
+<h3><span class="mw-headline" id="Menacing_spike">威胁尖刺（Menacing <a href="../pages/Spike.html">spike</a>）</span></h3>
+<p><b>威胁尖刺</b>（menacing spike）有三种不同用途作为“陷阱武器”。它可装入传统<a href="Trap.html#Weapon_trap" title="Trap">武器陷阱</a>（weapon traps），如上诸者。它还可竖立于坑底，增加落伤。最后，它可并入自动<a href="Trap.html#Upright_spear_2Fspike" title="Trap">竖立尖刺陷阱</a>（upright spike traps）——更复杂的工程，目标踩过时自动多次 thrust 尖刺向上。其小接触尺寸与高穿透深度使它对有可刺内脏的敌人是可靠选择。
+</p><p>威胁尖刺也可由<a href="Wood.html" title="Wood">木材</a>（wood）制成。
+</p>
+<h2><span id="Data_&amp;_comparison"></span><span class="mw-headline" id="Data_.26_comparison">数据与比较（Data &amp; comparison）</span></h2>
+<table class="wikitable">
+<tbody><tr><th><a href="../pages/Name.html">Name</a>（名称）</th><th>Graphic（图）</th><th><a href="../pages/Size.html">Size</a>（体型）</th><th>Number of hits（命中次数）</th><th>Contact Area（接触面积）</th><th>Penetration <a href="Depth.html">Depth</a>（穿透深度）</th><th>Wood?（可木制？）</th><th>Base <a href="Value.html">Value</a>（基础价值）</th></tr>
+<tr><td>Giant axe blade</td><td><span class="img-ph">🖼 Giant axe blade sprite.png</span></td><td>1600</td><td>1</td><td>100000</td><td>10000</td><td>No</td><td>10</td></tr>
+<tr><td>Enormous corkscrew †</td><td><span class="img-ph">🖼 Corkscrew sprite.png</span></td><td>1600</td><td>1</td><td>100</td><td>10000</td><td>Yes</td><td>10</td></tr>
+<tr><td>Spiked ball</td><td><span class="img-ph">🖼 Spiked ball sprite.png</span></td><td>1000</td><td>3</td><td>10</td><td>200</td><td>Yes</td><td>10</td></tr>
+<tr><td>Large, serrated disc</td><td><span class="img-ph">🖼 Serrated disc sprite.png</span></td><td>1000</td><td>3</td><td>100000</td><td>10000</td><td>No</td><td>10</td></tr>
+<tr><td>Menacing spike ‡</td><td><span class="img-ph">🖼 Menacing spike sprite.png</span></td><td>1600</td><td>1</td><td>10</td><td>6000</td><td>Yes</td><td>10</td></tr></tbody></table>
+<p>† 此陷阱构件还可用于<a href="Screw_pump.html" title="Screw pump">螺旋泵</a>（screw pumps）。<br />
+‡ 此陷阱构件还可用于<a href="Trap.html#Upright_spear_2Fspike" title="Trap">竖立尖刺陷阱</a>（upright spike traps）。
+</p>
+<dl><dd><i>（大部分数据编自 <a href="../pages/RAW.html">raw</a>/<a href="../pages/Objects.html">objects</a>/item_trapcomp.txt）</i></dd></dl>
+<h2><span class="mw-headline" id="Forging_and_melting">锻造与熔炼（Forging and melting）</span></h2>
+<p>金属<b>巨型斧刃、巨型螺旋钻</b>与<b>威胁尖刺</b>锻造（forge）成本为<b>一</b>根<a href="Metal.html" title="Metal">金属</a>（metal）<a href="Bar.html" title="Bar">锭</a>（bar），或<b>五</b>根<a href="Adamantine.html" title="Adamantine">精金</a>（adamantine）片（wafers）。
+</p>
+<ul><li>金属版本<a href="Melt.html" class="mw-redirect" title="Melt">熔炼</a>（<a href="../pages/Melt.html">melt</a>）时返还 <b>1.5</b> 根金属锭，<b>效率 150%</b>。</li>
+<li>精金版本熔炼时产 <b>1.5</b> 片，<b>效率 30%</b>。</li></ul>
+<p><br />
+金属<b>尖刺球</b>与<b>锯齿圆盘</b>锻造成本为<b>一</b>根金属锭，或<b>四</b>根精金片。
+</p>
+<ul><li>金属版本熔炼时返还 <b>1.2</b> 根金属锭，<b>效率 120%</b>。</li>
+<li>精金版本熔炼时产 <b>1.2</b> 片，<b>效率 30%</b></li></ul>
+<h2><span class="mw-headline" id="See_also">另见（See also）</span></h2>
+<ul><li><a href="Weapon.html" title="Weapon">Weapon</a>（武器）</li>
+<li><a href="Trap.html" title="Trap">Trap</a>（陷阱）</li></ul>
+<h2><a href="Trap_component_raw.html" title="Trap component/raw">Raws</a></h2>
+<pre>item_trapcomp
+
+[OBJECT:ITEM]
+
+[ITEM_TRAPCOMP:ITEM_TRAPCOMP_GIANTAXEBLADE]
+[NAME:axe blade:axe blades]
+[ADJECTIVE:giant]
+[SIZE:1600]
+[HITS:1]
+[MATERIAL_SIZE:5]
+[METAL]
+[ATTACK:EDGE:100000:10000:slash:slashes:NO_SUB:1000]
+	[ATTACK_PREPARE_AND_RECOVER:4:4]
+
+[ITEM_TRAPCOMP:ITEM_TRAPCOMP_ENORMOUSCORKSCREW]
+[NAME:corkscrew:corkscrews]
+[ADJECTIVE:enormous]
+[SIZE:1600]
+[HITS:1]
+[MATERIAL_SIZE:5]
+[IS_SCREW]
+[WOOD]
+[METAL]
+[ATTACK:EDGE:100:10000:drill:drills:NO_SUB:1000]
+	[ATTACK_PREPARE_AND_RECOVER:4:4]
+
+[ITEM_TRAPCOMP:ITEM_TRAPCOMP_SPIKEDBALL]
+[NAME:ball:balls]
+[ADJECTIVE:spiked]
+[SIZE:1000]
+[HITS:3]
+[MATERIAL_SIZE:4]
+[WOOD]
+[METAL]
+[ATTACK:EDGE:10:200:strike:strikes:NO_SUB:1000]
+	[ATTACK_PREPARE_AND_RECOVER:4:4]
+
+[ITEM_TRAPCOMP:ITEM_TRAPCOMP_LARGESERRATEDDISC]
+[NAME:disc:discs]
+[ADJECTIVE:large, serrated]
+[SIZE:1000]
+[HITS:3]
+[MATERIAL_SIZE:4]
+[METAL]
+[ATTACK:EDGE:100000:10000:saw:saws:NO_SUB:1000]
+	[ATTACK_PREPARE_AND_RECOVER:4:4]
+
+[ITEM_TRAPCOMP:ITEM_TRAPCOMP_MENACINGSPIKE]
+[NAME:spike:spikes]
+[ADJECTIVE:menacing]
+[SIZE:1600]
+[HITS:1]
+[MATERIAL_SIZE:5]
+[IS_SPIKE]
+[WOOD]
+[METAL]
+[ATTACK:EDGE:10:6000:stab:stabs:NO_SUB:1000]
+	[ATTACK_PREPARE_AND_RECOVER:4:4]</pre>
+<table class="collapsible collapsed infobox"><tbody><tr><th style="text-align:center;">武器（Weapons）</th></tr>
+<tr><td><b>远程与弹药（Ranged and <a href="../pages/Ammunition.html">ammunition</a>）</b>：<a href="../pages/Blowgun.html">Blowgun</a> and <a href="../pages/Blowdart.html">blowdart</a> · <a href="../pages/Bow.html">Bow</a> and <a href="Arrow.html">arrow</a> · <a href="Crossbow.html">Crossbow</a> and <a href="../pages/Bolt.html">bolt</a></td></tr>
+<tr><td><b>钝器（Blunt）</b>：<a href="../pages/Flail.html">Flail</a> · <a href="../pages/Mace.html">Mace</a> · <a href="../pages/Maul.html">Maul</a> · <a href="../pages/Training.html">Training</a> weapons · <a href="../pages/War_hammer.html">War hammer</a> · <a href="../pages/Whip.html">Whip</a></td></tr>
+<tr><td><b>刃口（劈砍）（Edged (<a href="../pages/Slashing.html">slashing</a>)）</b>：<a href="Battle_axe.html">Battle axe</a> · <a href="../pages/Great_axe.html">Great axe</a> · <a href="../pages/Halberd.html">Halberd</a> · <a href="../pages/Long_sword.html">Long sword</a> · <a href="Scimitar.html">Scimitar</a> · <a href="Scourge.html">Scourge</a> · <a href="../pages/Short_sword.html">Short sword</a> · <a href="../pages/Two-handed_sword.html">Two-handed sword</a></td></tr>
+<tr><td><b>刃口（刺）（Edged (<a href="../pages/Piercing.html">piercing</a>)）</b>：<a href="Dagger.html">Dagger</a> · <a href="../pages/Morningstar.html">Morningstar</a> · <a href="../pages/Pike.html">Pike</a> · <a href="../pages/Spear.html">Spear</a></td></tr>
+<tr><td><b>挖掘（<a href="../pages/Digging.html">Digging</a>）</b>：<a href="../pages/Pick.html">Pick</a> · <a href="../pages/Great_pick.html">Great pick</a></td></tr>
+<tr><td>另见：Attack types · <a href="../pages/Tool.html">Tool</a> · <a href="Material_science.html">Material science</a></td></tr></tbody></table>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

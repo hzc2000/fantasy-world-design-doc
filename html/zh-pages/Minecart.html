@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecart - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Minecart" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Minecart.html">英文原页</a></nav>
+<h1>Minecart<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 319384（2026-09-02T01:13:05Z）· <a href="https://dwarffortresswiki.org/index.php/Minecart" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（30 节）</summary><ul><li style="margin-left:16px"><a href="#Basic_Minecart_Usage">矿车基本用法</a></li><li style="margin-left:32px"><a href="#Capacity_and_weights">容量与重量</a></li><li style="margin-left:32px"><a href="#Creating_tracks">创建轨道</a></li><li style="margin-left:48px"><a href="#Simple_tracks">简单轨道</a></li><li style="margin-left:48px"><a href="#Ramps">坡道</a></li><li style="margin-left:32px"><a href="#Hauling_route">运输路线</a></li><li style="margin-left:48px"><a href="#Route">路线</a></li><li style="margin-left:48px"><a href="#Stops">停靠站</a></li><li style="margin-left:48px"><a href="#Stockpile_links">堆放区链接</a></li><li style="margin-left:48px"><a href="#Departure_condition">发车条件</a></li><li style="margin-left:32px"><a href="#Track_Stops">轨道停靠站</a></li><li style="margin-left:32px"><a href="#Step-by-step_tutorial">逐步教程</a></li><li style="margin-left:32px"><a href="#Troubleshooting">故障排除</a></li><li style="margin-left:32px"><a href="#Danger">危险</a></li><li style="margin-left:16px"><a href="#Advanced_usage_and_automation">高级用法与自动化</a></li><li style="margin-left:32px"><a href="#More_on_Track_stop">轨道停靠站进阶</a></li><li style="margin-left:32px"><a href="#Automated_propulsion">自动推进</a></li><li style="margin-left:48px"><a href="#Roller">滚轮</a></li><li style="margin-left:48px"><a href="#Impulse_ramps">冲量坡道</a></li><li style="margin-left:32px"><a href="#Controlling_traffic">控制交通</a></li><li style="margin-left:48px"><a href="#Switching">换轨</a></li><li style="margin-left:48px"><a href="#Controlling_Speed">控制速度</a></li><li style="margin-left:32px"><a href="#Loading_liquids">装载液体</a></li><li style="margin-left:16px"><a href="#Quirks">怪癖</a></li><li style="margin-left:16px"><a href="#Physics">物理</a></li><li style="margin-left:32px"><a href="#Numbers_behind_the_scenes">背后的数字</a></li><li style="margin-left:32px"><a href="#Sub-tile_Positions_and_Velocity">亚格位置与速度</a></li><li style="margin-left:32px"><a href="#Track_Direction_Irrelevance">轨道方向无关性</a></li><li style="margin-left:32px"><a href="#Valid_and_Invalid_Ramps">有效与无效坡道</a></li><li style="margin-left:32px"><a href="#Falling">坠落</a></li><li style="margin-left:32px"><a href="#Cart_Jumps">矿车跳跃</a></li><li style="margin-left:32px"><a href="#Skipping">打水漂</a></li><li style="margin-left:32px"><a href="#Corner_Ramp_Derail">转角坡道脱轨</a></li><li style="margin-left:32px"><a href="#Checkpoint_Effect">检查点效应</a></li><li style="margin-left:32px"><a href="#Stacking">堆叠</a></li><li style="margin-left:32px"><a href="#Perfectly_Elastic_Collisions">完全弹性碰撞</a></li><li style="margin-left:16px"><a href="#Non-standard_uses">非标准用途</a></li><li style="margin-left:16px"><a href="#Simple_Example_Layouts">简单示例布局</a></li><li style="margin-left:16px"><a href="#Adventure_mode">冒险模式</a></li><li style="margin-left:16px"><a href="#Forging_and_Melting">锻造与熔炼</a></li><li style="margin-left:16px"><a href="#See_also">另见</a></li><li style="margin-left:16px"><a href="#Bugs">漏洞</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Minecart">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p><span class="img-ph">🖼 Announce research <a href="../pages/Icon.html">icon</a>.png</span> 本篇文章或章节可能因近期变化需要更新。</p>
+<p><span class="img-ph">🖼 Minecart sprite preview.png</span> A minecart（矿车）是一种 intended for <a href="Hauling.html">hauling</a>（用于搬运）的 <a href="../pages/Tool.html">tool</a>（工具）。它可用 <a href="Wood.html">wood</a>（木材）在 <a href="../pages/Carpenter&#x27;s_Workshop.html">carpenter's workshop</a>（木匠工坊）制成，或用 2 <a href="Bars.html">bars</a>（锭）<a href="Metal.html">metal</a>（金属）在 <a href="../pages/Metalsmith&#x27;s_forge.html">metalsmith's forge</a>（金属锻炉）锻造（使用 <a href="../pages/Blacksmithing.html">blacksmithing</a> <a href="Labor.html">labor</a>（铁匠劳务））。<a href="../pages/Minecarts.html">Minecarts</a> 存储的物品是 wheelbarrows（手推车）的五倍多，比靠 <a href="../pages/Dwarves.html">dwarves</a> 手搬要快得多，但缺点是需要 dedicated <a href="../pages/Track.html">track</a> network（专用轨道网络）、复杂的 <a href="../pages/Route.html">route</a> planning（路线规划）阶段，还有矮人们不小心撞进装满 <a href="../pages/Lead.html">lead</a> <a href="Ore.html">ore</a>（铅矿石）的矿车路上的可能。<a href="../pages/Tracks.html">Tracks</a> 可刻进 <a href="../pages/Stone.html">stone</a>（石料），或 constructed（建造）；后者允许 above-ground <a href="../pages/Routes.html">routes</a>（地上路线），但由于额外材料需求，设置更难。与 wheelbarrows 一样，minecarts 被视为 <a href="../pages/Items.html">items</a>（物品）并存放在 <a href="../pages/Furniture_stockpile.html">furniture stockpile</a>（家具堆放区）。尽管容量五倍大，它们只比 wheelbarrows 大 33%（minecarts 体积 40,000 cm<sup>3</sup>），同材料制成时基础价值相同（价值可能因 <a href="Item_quality.html">item quality</a>（物品品质）而异）。<a href="../pages/Thieves.html">Thieves</a> 甚至 mischievous <a href="../pages/Animals.html">animals</a>（淘气的动物）能偷走 minecarts，哪怕它们正在轨道上移动。[1] 然而，移动足够快或被 riding（乘坐）的 minecarts 不能被偷。Minecarts 的发明使较小更快的 <a href="../pages/Logic.html">logic</a> systems（逻辑系统）得以建成，彻底变革了 <a href="../pages/Dwarfputing.html">Dwarfputing</a> <a href="../pages/‼SCIENCE‼.html">Science</a>（矮人计算科学）。</p>
+<h2 id="Basic_Minecart_Usage">矿车基本用法</h2>
+<p><span class="img-ph">🖼 Leitnagel Hund.png</span></p>
+<p>Minecarts 可用来迅速运输 dwarves、fluids（流体）和／或大量 items，但在一辆功能性 minecart 存在之前，要满足若干前提。首先，你需要一辆真正的 minecart，在 carpenter's <a href="../pages/Workshop.html">workshop</a>（木匠工坊）或 metalsmith's <a href="../pages/Forge.html">forge</a>（金属锻炉）建造。为了让 minecart 能移动，你还需要刻（carve）（用 <span class="img-ph">🖼 Ui v.png</span> v <span class="img-ph">🖼 Ui vt.png</span> t）或建造（<a href="../pages/Construct.html">construct</a>）（用 <span class="img-ph">🖼 Ui b.png</span> b <span class="img-ph">🖼 Ui bn.png</span> n <span class="img-ph">🖼 Ui bnk.png</span> k）一条 track，这可以简单到只是一条直线。最后，你需要在轨道上建造 stops（停靠站）（用 <span class="img-ph">🖼 Ui b.png</span> b <span class="img-ph">🖼 Ui bn.png</span> n <span class="img-ph">🖼 Ui bnK.png</span> K），即 minecart 起止的地方。</p>
+<p>创建 stops 并把 <a href="../pages/Cart.html">cart</a> 分配给轨道后，你必须创建连接数座 stops 的 logic routes（逻辑路线），并通过选择矿车的 stops 来为每个 stop 指定 starting conditions（出发条件），注意要标出 minecart 物理上会停下的 tiles。这用 <span class="img-ph">🖼 Ui h.png</span> h hauling key（运输键）完成。最基本的条件是 <a href="Cart.html">cart</a> 如何开始移动、以及应朝哪个方向开始移动。Carts 可被 pushed（推：矮人站在 stop 旁给车单一推力），也可被 guided（引导：矮人持续推车前进，沿轨道引导它）。推车与引导车所需的 hauling labor 称为 "<a href="../pages/Push_haul_vehicles.html">Push/Haul Vehicles</a>"（推／搬运车辆），默认开启。</p>
+<p>要控制运输哪些物品，你可添加条件指定：(1) 哪些种类的物品要装卸，(2) <a href="../pages/Stockpile.html">stockpile</a> links（堆放区链接）定义物品要从哪个堆放区装入、卸到哪个堆放区。</p>
+<h3 id="Capacity_and_weights">容量与重量</h3>
+<p>Minecarts 的容量为 500,000 cm<sup>3</sup>——手推车的五倍。</p>
+<p>一辆车容量示例*</p>
+<p>（* 物品体积更完整清单见 <a href="../pages/Size.html">Size</a>#Items，并用公式 {500,000 ÷ (<a href="../pages/Item.html">item</a> size)}（丢弃所有小数）来确定一辆 minecart 对该物品的容量。例如：一扇门标体积 "30,000"。500,000 ÷ 30,000 = 16.666，所以一辆矿车可装 16 扇门，外加一件或多件小于等于一扇门 .667（2/3）体积的小物，或 20,000。）</p>
+<table class="wt"><tr><th>物品（Item）</th><th>数量（# of items）</th></tr><tr><td><a href="Stone.html">stone</a>（石头）</td><td>5</td></tr><tr><td><a href="../pages/Log.html">log</a>（原木）</td><td>10</td></tr><tr><td><a href="../pages/Block.html">block</a> / <a href="Bar.html">bar</a>（砌块／锭）</td><td>83</td></tr><tr><td>minecarts（矿车）</td><td>12</td></tr><tr><td><a href="../pages/Prepared_meals.html">prepared meals</a>（预制餐食）</td><td>500</td></tr><tr><td>spiked balls（钉头球）</td><td>500</td></tr><tr><td><a href="Sand.html">Sand</a> <a href="../pages/Bags.html">bags</a>（沙袋）</td><td>500</td></tr><tr><td><a href="../pages/Mace.html">mace</a>（锤）</td><td>625</td></tr><tr><td><a href="../pages/Spears.html">spears</a>（矛）</td><td>1250</td></tr><tr><td><a href="../pages/Cloth.html">cloth</a>（布料）</td><td>2500</td></tr></table>
+<p>载满的 minecart 总重量不影响 pushing（推）或从 <a href="../pages/Roller.html">roller</a>（滚轮）launching（发射）时得到的 initial velocity（初速度）。<a href="../pages/Bug.html">Bug</a>：6296 然而，minecart 的 load（载量）会影响 <a href="../pages/Pressure_Plate.html">pressure plate</a> 是否触发，取决于 <a href="../pages/Pressure.html">pressure</a> <a href="../pages/Plate.html">plate</a> 的设置与该车的总重量。</p>
+<p>不同车辆的重量</p>
+<p>一辆 minecart 的重量是其材料 <a href="../pages/Density.html">density</a>（密度）在 Urists（乌里斯）中的 1/25。因为 <a href="../pages/Pressure_plates.html">pressure plates</a> 可设为每 50 Urists 触发一次，重量恰好低于 50 倍数的 minecarts 是按 full/empty（满／空）切换的理想选择。满／空切换最佳的 minecart 材料如下：</p>
+<table class="wt"><tr><th>种类（Type of cart）</th><th>空车（Empty cart）</th><th>满载（Fully loaded，物品）</th></tr><tr><td>oaken minecart（橡木矿车）</td><td>28Γ</td><td>378Γ（10 <a href="../pages/Oak.html">oak</a> <a href="../pages/Logs.html">logs</a> 橡木原木）</td></tr><tr><td><a href="Iron.html">iron</a> minecart（铁矿车）</td><td>314Γ</td><td>1698Γ（83 <a href="../pages/Marble.html">marble</a> <a href="../pages/Blocks.html">blocks</a> 大理石砌块）</td></tr><tr><td><a href="../pages/Copper.html">copper</a> minecart（铜矿车）</td><td>357Γ</td><td>1682Γ（10 <a href="../pages/Obsidian.html">obsidian</a> <a href="../pages/Boulders.html">boulders</a> 黑曜石巨石）</td></tr><tr><td><a href="../pages/Platinum.html">platinum</a> minecart（铂矿车）</td><td>856Γ</td><td>10482Γ（83 <a href="Gold.html">gold</a> bars 金锭）</td></tr></table>
+<table class="wt"><tr><th>材料（<a href="Material.html">Material</a>）</th><th>矿车重量（Minecart <a href="../pages/Weight.html">weight</a>）</th><th>触发所需内容重量（<a href="../pages/Content.html">Content</a> weight required to <a href="../pages/Trigger.html">trigger</a>）</th><th>触发所需香蕉烤肉数（<a href="Banana.html">Banana</a> roasts required to trigger，作参考）</th></tr><tr><td><a href="../pages/Glumprong.html">Glumprong</a>（忧齿钢）</td><td>48</td><td>2</td><td>4</td></tr><tr><td><a href="../pages/Electrum.html">Electrum</a>（琥珀金）</td><td>596</td><td>4</td><td>7</td></tr><tr><td><a href="../pages/Nickel_silver.html">Nickel silver</a>（镍银）</td><td>346</td><td>4</td><td>7</td></tr><tr><td><a href="../pages/Brass.html">Brass</a>（黄铜）</td><td>342</td><td>8</td><td>14</td></tr><tr><td><a href="../pages/Bismuth.html">Bismuth</a> (<a href="../pages/Moods.html">moods</a> only)（铋（仅心血来潮））</td><td>391</td><td>9</td><td>15</td></tr><tr><td><a href="../pages/Fine_pewter.html">Fine pewter</a>（精锡镴）</td><td>291</td><td>9</td><td>15</td></tr><tr><td><a href="../pages/Lay_Pewter.html">Lay pewter</a>（次级锡镴）</td><td>291</td><td>9</td><td>15</td></tr><tr><td><a href="../pages/Tin.html">Tin</a>（锡）</td><td>291</td><td>9</td><td>15</td></tr><tr><td><a href="../pages/Trifle_Pewter.html">Trifle pewter</a>（微锡镴）</td><td>291</td><td>9</td><td>15</td></tr></table>
+<h3 id="Creating_tracks">创建轨道</h3>
+<p><span class="img-ph">🖼 Minecart ride anim.gif</span></p>
+<p>Minecart tracks（矿车轨道）由 contiguous（连续的）track（轨道）、tracked <a href="../pages/Ramp.html">ramp</a>（带轨道坡道）或 <a href="Bridge.html">bridge</a>（桥）格组成。Track tiles 与 tracked ramp tiles 带有方向或方向系列。这些方向决定了位于给定格子上的 minecart 可从该格向哪些方向移动。例如，Track NE（东北）格允许其上的 minecart 从当前位置向北或向东移动。因此，若你想让 minecart 沿一条直线轨道向东行驶，再沿同一轨道返回向西，你需要使用 EW tracks，这样车可先向东行驶，再沿同一轨道返回向西。排除车通过 drop（落差）或其它 ramp "<a href="../pages/Jump.html">jump</a>"（跳跃）轨道的设计，tracks 必须首尾有效，才能用于大多数环形或直轨应用。你的东西向轨道中一格单一东向轨道，会使任何经过该格的路线在尝试错误方向通过该格时失败。Minecart tracks 可用两种方式建造：carved（雕刻）或 constructed（建造）。一条给定 minecart track 不必只用雕刻或只用建造元素，两方法可互换使用，取决于给定轨道段的需要。两种建造方式略有不同，见下文。</p>
+<h4 id="Simple_tracks">简单轨道</h4>
+<p>雕刻（Carved）：一条 natural stone（天然石料）单宽条可被 designated 为 carved（用 <span class="img-ph">🖼 Ui v.png</span> v <span class="img-ph">🖼 Ui vt.png</span> t），生成一条直的双向轨道。Corners（转角）、crossings（交叉）、T-junctions（T 形结）的创建，就简单到再指定一条与已有或新指定轨道重叠的轨道条。Carved tracks 的移除办法是 <a href="../pages/Smooth.html">smooth</a>（磨平）它们所在的岩石，得到 smooth <a href="../pages/Floor.html">floor</a>（光滑地板，可在需要时重新雕刻），或在其上方 build（建造）一层 <a href="Floor.html">floor</a> 再随后 <a href="../pages/Remove.html">remove</a> 该 floor。Dwarves 可通过把 track carving 指定两次并 cancel（取消）不需要的雕刻（用 <span class="img-ph">🖼 Ui x.png</span> x），一遍就雕出 corner tracks。Tracks 可在任何 natural floor <a href="../pages/Tile.html">tile</a>（天然地板格）上雕刻，rough（粗糙）、smooth（光滑）甚至 <a href="../pages/Engravings.html">engravings</a>（雕刻）之上皆可，这为移除低质量或不需要的地板雕刻提供了简便方法。一旦轨道被 carved，就很重要——重要到……（原文：it's impor... 截断于提取；下文为完整要点）——轨道雕刻完成须等待 <a href="../pages/Stonecutter.html">stonecutter</a> 完成。</p>
+<p>建造（Constructed）：Tracks 也可作为 regular <a href="../pages/Constructions.html">constructions</a>（常规建筑）建造（经 <span class="img-ph">🖼 Ui b.png</span> b <span class="img-ph">🖼 Ui bn.png</span> n <span class="img-ph">🖼 Ui bnk.png</span> k）。此法耗资源，因为每格轨道需要一块 stone、bar（锭）或 block（砌块）。Corners、crossings、T-junctions 和 <a href="../pages/Ramps.html">ramps</a> 也必须单独指定。然而这通常是唯一能在 <a href="../pages/Above_ground.html">above ground</a>（地上）或 on <a href="../pages/Soil.html">soil</a>（土上）建造轨道的方法（除非创造出 <a href="Obsidian.html">obsidian</a> 黑曜石）。Constructed tracks 按任何常规建筑一样 <a href="../pages/Designate.html">designate</a> 移除；注意，移除建在 natural ramps 之上的 track ramps 也会移除原始 ramp，留下一层 flat floor。</p>
+<h4 id="Ramps">坡道</h4>
+<p>雕刻（Carved）：雕刻 natural ramps（天然坡道）稍微令人困惑：要在 ramp（天然坡道才行，constructed ramps 不适用）上雕双向轨道，你必须从 ramp 开始指定轨道，并沿你想要轨道去的方向多指定一格。对于你想向上走的那侧 ramp 格，那格旁边必须 either（或者）是 natural 或 constructed <a href="../pages/Wall.html">wall</a>（墙），否则游戏会以为你想在同一层雕刻——这可能导致轨道被雕刻到门或其它物体下方。若你不小心这样做了，可通过 smooth 该 ramp 并在其旁构造一格 <a href="Wall.html">wall</a> 来纠正，然后重新正确雕刻 ramp；然而，那堵墙必须永久留 there（在那里）——移除它会断开轨道。</p>
+<p>建造（Constructed）：必须先作为 constructed Ramp 建造 track 与 ramp，再用 construct track 菜单（<span class="img-ph">🖼 Ui b.png</span> b <span class="img-ph">🖼 Ui bn.png</span> n <span class="img-ph">🖼 Ui bnk.png</span> k）建造 Track。建造 track ramps 时，所指方向应与相连轨道相同。例如，从西向东上行的轨道，从西边开始需要：Track (EW)、Track/Ramp (EW)，以及 ramp 后方一堵 Wall，位于其上方轨道段 below（下方）。放置错误的 ramps 会导致 minecarts 无视 ramp 并撞进 supporting wall（支撑墙）。它们不过不会像缺少支撑墙时那样显示为 unusable（不可用）。</p>
+<p>坡道示例：</p>
+<pre>z+0     z+1
+░░░░
+═▲o   ░▼═
+░░░░
+o:wall</pre>
+<pre>z+0     z+1
+░░░░░
+░░░░░
+══╗░░
+══▲░░░▼░░
+░░░░░
+░░░░░</pre>
+<p>一个简单的 ramp 就会像这样：</p>
+<pre>▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+═▲▲▲▲▲▲▲▲▲▲══╚╚╚╚╚╚╚╚╚╚═
+▒:Wall
+═:Normal track
+▲/╚:N/E Track/Ramp</pre>
+<p>在 ramps 上雕 corner tracks 相当 unintuitive（反直觉）且复杂。由于雕刻轨道总是需要两格直线连接作为输入，你必须给出两次 separate <a href="../pages/Designations.html">designations</a>（单独指定）完成一项工作：一条从 ramp tile 到 "below"（下方）方向的轨道，另一条到 "<a href="../pages/Upward_ramp.html">upward"（上方）方向的墙。若你想在 ramp</a> 上从 east 改向 north：</p>
+<p>你需要在 <a href="../pages/Z.html">z</a>+0 上同时向 west 与 north 连接 ramp，发出两次 "carve track" 命令，一条选 ramp 与西边的 track tile，另一条连接 ramp tile 与北边的 wall。一名 stonecutter 随后会在 ramp 上雕出 NW track corner，让 carts 能正确地上下通过转角。这种 track corners 对 guided carts 完全可用，但通过 pushed 或 ridden cart 沿几处这类转角下行是有问题的——转角上的 ramps 行为很 counter-intuitive，向下会 loss of <a href="../pages/Speed.html">speed</a>（损失速度），向上会出现 diagonal <a href="../pages/Movement.html">movement</a>（斜向运动）。</p>
+<p>进出 ramps（或在指向不同方向的 ramps 之间）移动，会导致非常规的速度调整，甚至沿 tiles 以与进出速度值无关的固定速度移动，因为进出 ramps 的处理方式不同且不可 "skip"（跳过）。这对紧凑的 track/ramp 组合（如一个简单的 2x2 ramp spiral（2x2 坡道螺旋））影响最大，并常与 bouncing（弹跳）结合使它们不按预期工作。[2]</p>
+<h3 id="Hauling_route">运输路线</h3>
+<p>A hauling route（运输路线）是一列 directions（方向），描述 minecart 如何移动、在何种条件下移动。正确设置 routes 对一个可用的轨道系统至关重要。Routes、stops、departure conditions（发车条件）与 <a href="Stockpile.html">stockpile</a> links 都在 <span class="img-ph">🖼 Ui h.png</span> h hauling <a href="Menu.html">menu</a>（运输菜单）中管理。若 minecarts <a href="../pages/Refuse.html">refuse</a> to be hauled（拒绝被搬运），double check active <a href="../pages/Burrows.html">burrows</a>（仔细检查启用的巢穴），若涉及 <a href="Magma.html">magma</a> 或 <a href="Fire.html">fire</a>（火），检查 <a href="../pages/Temperature.html">temperature</a> setting（温度设置）。改变该设置可能导致 tiles 不从过去的热暴露中冷却。</p>
+<h4 id="Route">路线</h4>
+<p>A route（一路线）定义 minecart 沿轨道的 <a href="../pages/Path.html">path</a>（路径），以及它在何种条件下移动或停止移动。一条 route 由若干 stops 组成。Stops 正如其名，是轨道上你希望 minecart 停下的一个位置。Minecart <a href="../pages/Track_stop.html">track 可能只用一个 stop</a> 就够建成环形轨道，该 stop 兼作 cart 的起点与终点；也可包含许多 stops，也许为了装载 <a href="../pages/Supplies.html">supplies</a>（补给）或等待一座 bridge 被手动落下，然后再抵达目的地或返回起点。重要的是，你只需在你真正希望 cart 停下等待某项动作发生的地点放置 stops。它们并非需要来帮助 cart 沿轨道导航——只告诉它在轨道何处停下而已。</p>
+<p>新 routes 用 <span class="img-ph">🖼 Ui h.png</span> h hauling key 创建。<span class="img-ph">🖼 Quill.png</span> 已有的可被 remove（移除，无确认），也可 <a href="../pages/Nickname.html">nickname</a>（起昵称）。运行前，route 必须被 assigned（分配）一辆 vehicle（<span class="img-ph">🖼 Button assign vehicle.png</span>）（在 route 或 stop 选中时都可做）。把一辆载满的 minecart 分配给一条 route，若内容很重可能导致 slow hauling <a href="../pages/Job.html">job</a>（缓慢的搬运工作）。</p>
+<h4 id="Stops">停靠站</h4>
+<p>Stops 是构成一条 hauling route 的单个 waypoints（路径点）。给定 stop 由一格的位置，以及描述 cart 在该格停下后应何时、何地、如何被移动的条件组成。Stops 可在 <span class="img-ph">🖼 Ui h.png</span> h hauling menu 内创建，把光标放在一格上，在高亮已指定的 route（或其中一个 stop）时按 <span class="img-ph">🖼 Button add stop.png</span>。Minecart 会从创建的第一个 stop 开始其 route，依次经过每个后续 stop，依指定条件被 guided、pushed 或 ridden 从一站到下一站。在许多基本 minecart 应用中，cart 最终会回到它开始的同一个 stop，尽管不总是如此。重要的是，hauling stop <a href="../pages/Order.html">order</a>（运输停靠顺序）是强制执行的，哪怕没有轨道。若你的轨道以某种方式 bypass 了它（绕过），包括 minecart 在被 pushed/ridden 后不停在该 stop 上，矮人会把车拖回陆路到 route 列表中被跳过的 stop。</p>
+<p>一旦一个 stop 被放置，它会被赋予一组默认条件，用于它在该处停下时如何移动 minecart。每个新 stop 获得相同默认条件，无论它被放在哪条轨道上（例如 guide the cart to the north 向北引导车）。因此新 stops 可能因 invalid directions（无效方向）被黄色感叹号（！）标记。重要的是，当你放置更多 stops 时，显示会 shows paths（显示各 stop 之间的路径）。然而，这不一定是 minecart 运行时实际采取的 route。例如，若一条 route 定义为在一条多弯轨道的两端各设一站，会在两站间直接画一条线，显示它们被访问的顺序。这些 route lines 可能 crisscross（纵横交叉）满轨道，但只要轨道首尾有效，cart 会沿轨道从一站到下一站跟随，哪怕跨越 twists、turns 与 <a href="../pages/Z-level.html">z-level</a> changes。Route stops（构成一条 route 的 steps）不应与下文的物理 Track Stops（轨道停靠站）混淆。</p>
+<p>注意，在 sloped track（斜坡轨道）上设 stop 可能导致 minecart 滚走，使其无法被 properly loaded（正确装载）。</p>
+<h4 id="Stockpile_links">堆放区链接</h4>
+<p>把光标放在 stockpile 上并用 <a href="../pages/%s.html">s</a>，你可在定义 hauling stop 时创建 stockpile links。Links 也可通过选中它们、把光标放在另一个 stockpile 上、按 p 重新定义。Cart 会 preferentially（优先）装入其各 linked <a href="../pages/StockPiles.html">stockpiles</a> 中存在的物品，而非其它物品。注意，在 linked to minecarts 的 stockpiles 中使用 <a href="../pages/Bins.html">bins</a> 要谨慎。Bins 在与 stop 条件中的 "Desired Items" 清单一起使用时会出问题。例如，若一辆 minecart 被设为只接受 <a href="Granite.html">granite</a> blocks（花岗岩砌块），并在装满花岗岩砌块时向北发车，若那些花岗岩砌块有任何在 bins 里，它不会发车，哪怕 bins 也被包含在 desired items 清单中。截至 v0.40.24，此问题有两个解法。其一，bins 可在 linked to stops 的 stockpiles 中被 disallowed（禁止）。或者，bins 可与 minecarts 配合使用，前提是 minecart 的出发条件只用 "any items"（任意物品）而非 "desired items"（期望物品）。此选项可在 stop 的 advanced conditions menu（高级条件菜单）中切换，用 C key 进入。Cart 的内容仍可通过指定 linked stockpile 中允许哪些物品来控制。</p>
+<h4 id="Departure_condition">发车条件</h4>
+<p>Departure conditions（发车条件）涉及设定 minecart 在 route 上的发车条件。每项条件包括：</p>
+<ul><li>一个 departure mode（发车模式）（Guide 引导、Ride 乘坐或 <a href="../pages/Push.html">Push</a> 推）。</li><li>一个 initial departure direction（初始发车方向）（NSEW 北东南西）。注意，这只定义 initial direction of movement（初始移动方向）。哪怕轨道包含许多转弯，只要初始移动方向有效，cart 之后会沿 minecart track 跟随。</li><li>一个 timer（计时器），在此之前发车条件不能满足。</li><li>Cart 中物品数量的条件。</li></ul>
+<p>Departure conditions 用 n key 创建。新条件会读作："guide north immediately when empty of desired items"（“期望物品为空时立即向北引导”）。此条件可用 c 在基本预设间切换。"Advanced"（高级）模式（C）允许更精确控制发车条件：以 25% 步进在 0 到 100 间微调百分比（f 与 F）、切换它是满足条件的 maximum（最大值）还是 minimum（最小值）物品量（m）、以及 cart 接受全部物品还是只接受特定集合（l）。两个界面共有 departure mode（p，Push、Ride 或 Guide）、direction（方向）与 timer（t 与 T）选项。</p>
+<p>要让 cart 只运特定集合物品，该 stop 可被设为只运 "desired"（期望）物品：选中该 stop 条件时按 Enter 打开选择界面，按需切换即可；或者它可简单地 linked to a stockpile（链接到堆放区），并设为在装满其 linked stockpiles 中的物品时（无论种类）发车。</p>
+<h3 id="Track_Stops">轨道停靠站</h3>
+<p>A Track Stop（轨道停靠站），不要与 route stop 混淆，是一种可选的单格建筑，有两个用途。第一，它可被用来 cancel（抵消）cart 的 momentum（动量），使其在经过 Track Stop 时减速或停下。若 cart 被推下一系列 ramps 到达目的地，这可能很必要。第二，Track Stop 可使 cart 在经过它时自动 <a href="../pages/Dump.html">dump</a>（倾倒）其内容物。Track Stops 经 <span class="img-ph">🖼 Ui b.png</span> b <span class="img-ph">🖼 Ui bn.png</span> n <span class="img-ph">🖼 Ui bnK.png</span> K 建造，必须建在已有 track 之上。若一座 Track Stop 被设为自动倾倒 cart 内容物，cart 会在经过 Track Stop 时向指示的方向倾倒其内容物。取决于为 Track Stop 选定的 friction <a href="../pages/Settings.html">settings</a>（摩擦设置），cart 可能倾倒后停下，也可能继续其 route 前往另一个目的地。</p>
+<p>Track Stops 非强制；事实上它们主要用于 automated rail systems（自动轨道系统）。然而，哪怕在基本轨道系统中，设一座 Track Stop 来倾倒物品也可能有用：这可节省 dwarves 本来要花在从车中移除物品的时间，那时间更好地花在把车开回需要它的地方。倾倒即使在 guided cart 上也会发生。切勿把 Track Stops 设在 loading <a href="Site.html">site</a>（装载点）倾倒其内容物，否则 dwarves 将永远无法装满 cart。它们会在装入的瞬间倾倒任何内容物。</p>
+<p>Track Stops 用 <a href="../pages/Mechanic.html">Mechanic</a> labor（机械学劳务）建造。</p>
+<p>见 More on Track Stops（轨道停靠站进阶）。</p>
+<h3 id="Step-by-step_tutorial">逐步教程</h3>
+<p>让我们建一条简单的 minecart route。这条 route 会把 <a href="../pages/Stone_blocks.html">stone blocks</a>（石砌块）从 input stockpile（输入堆放区）移到 output stockpile（输出堆放区）。先创建这些 stockpiles：</p>
+<p><span class="img-ph">🖼 Stockpiles designated.png</span></p>
+<p>Input stockpile 在左边；output stockpile 在右边。我们要从左向右移动 blocks。在两个 stockpiles 中 disable bins（禁用箱子），并把 input stockpile 设为只从 links 接收。然后让该 stockpile 从 <a href="../pages/Mason&#x27;s_Workshop.html">mason's workshop</a>（石匠工坊）take（取货），那里正在生产 blocks。</p>
+<p>接下来，carve 轨道：</p>
+<p><span class="img-ph">🖼 Track carving <a href="../pages/Designation.html">designation</a>.png</span></p>
+<p>注意，指定区域两端的形状独特；这是自动的，无需你控制。现在，等你的 stonecutters 来把轨道雕进石头。（等待期间你的 haulers 大概也会把 input stockpile 装满。）</p>
+<p>此外，在等待的同时，我们在 forge（锻炉）里建一辆 iron minecart（铁矿车）。</p>
+<p><span class="img-ph">🖼 Track carved.png</span></p>
+<p>当轨道被雕好后，它会像上图那样（轨道是 solid 而非 flashing（闪烁））。现在，在 output stockpile 旁命令建造一座 track stop（在 "Constructions" 下）：</p>
+<p><span class="img-ph">🖼 Track stop designation.png</span></p>
+<p>你必须在放置 track stop 前选择 <a href="../pages/Dumping.html">dumping</a> direction（倾倒方向）。我们希望 blocks 被倾倒进 track stop 东边的 output stockpile。然后等一名 mechanic 来建造 track stop。</p>
+<p><span class="img-ph">🖼 Select dumping direction.png</span></p>
+<p><span class="img-ph">🖼 Track stop constructed.png</span></p>
+<p>现在我们定义真正的 route。这在 Hauling 菜单中完成。按 'Add New Route'（新增路线）开始定义一条 route。选择 'Add a stop'（添加停靠站），然后点击 input stockpile 旁的轨道：</p>
+<p><span class="img-ph">🖼 Route definition, in progress.png</span></p>
+<p>再次选择 'Add a stop'，然后点击 output stockpile 旁的 stop 来定义第二个 stop：</p>
+<p><span class="img-ph">🖼 Route definition, in progress.png</span></p>
+<p><span class="img-ph">🖼 Stop 2 designation.png</span></p>
+<p>此时，route 已定位，但它们还没被 defined（定义）。</p>
+<p><span class="img-ph">🖼 Route definition, two stops.png</span></p>
+<p>点击 route 的 Minecart icon（不是 stop 的），给 route 分配一辆 minecart。</p>
+<p>选择第一个 stop 的 minecart icon，来选择要搬运到 minecart 的物品。默认不会有物品被搬运到 minecart。由于我们已把 input stockpile 设为只从 workshop 取 blocks，你可设为接受 blocks，或设为接受 all items（全部物品）。</p>
+<p>点击第一个 stop 的 stockpile icon，选择 "take from"（从此处取货）图标（中间按钮），选择 input stockpile。</p>
+<p><span class="img-ph">🖼 Set the stockpile.png</span></p>
+<p>选择第一个 stop 的 Conditions 按钮（&lt;&gt;=≠），看看默认值。第一个 stop 的默认值大多没问题，不过你应改变所有条件的 direction 按钮，使 minecart 就绪时朝正确方向走。</p>
+<p><span class="img-ph">🖼 Set the direction.png</span></p>
+<p>选择第二个 stop 的 Conditions。这些需要改成使 minecart 立即返回起点。删掉最后两个条件，把方向改成指向 stop 指回，然后最后点击 &gt;= 按钮使它变成 &lt;=。这会使 cart 无论装多满都会被返回（这很好，因为它总是空的！）</p>
+<p><span class="img-ph">🖼 Fix the conditions for the second stop.png</span></p>
+<p>一旦 minecart 就位，dwarves 应从 input stockpile 把 blocks 装满它，input stockpile 又会从 <a href="Mason.html">mason</a> 勤劳工作的 workshop 装满 blocks。当 minecart 装满时，blocks 会被倾倒进右边 1x1 的 stockpile。Automatic quantum dumping！（自动量子倾倒！）</p>
+<p><span class="img-ph">🖼 Minecart-example-12-v50.03.png</span></p>
+<p><span class="img-ph">🖼 Minecart-example-13-v50.03.png</span></p>
+<p>若 route 有任何问题，你会在 route 界面的 minecart 上看到一个红色的 !。注意，在 minecart 就位之前它初始就会出现。若你的 route 设置正确，你的 dwarves 会把物品搬到车上，route 界面上的 percentage 会变化。</p>
+<h3 id="Troubleshooting">故障排除</h3>
+<p>由于系统复杂，除最细心、最有经验的 minecart 用户外，大家都会遇到问题。大多数 route 问题都可在 Hauling 菜单中诊断与修复。</p>
+<p><b>症状：</b> 一个或多个 stops 右边出现 ! Set dir/connect track 消息</p>
+<p>可能原因</p>
+<ul><li>游戏找不到一条无需 carrying（搬运）就能引导 cart 的路径。游戏假设 cart 会被 guided 来检查 <a href="../pages/Haul.html">haul</a> route 的有效性。当路径穿过 impassable tiles（不可通行格）、需要矮人 carry the cart，或不完全可 guided 时，会显示此警告。若你的 cart 路径依赖 deliberate falling into <a href="../pages/Pits.html">pits</a>（故意掉进坑）或无视 floor types（地板类型）等高级技巧，哪怕路径完全按你的意图设计，仍会触发黄色警告。若 route 按预期工作，你可安全忽略此警告。</li><li>一个或多个条件的发车方向无效。用 Enter 编辑该 stop，按 d 直到它指向有效方向。</li><li>Track stop 建在无轨道格上。Track stops 必须建在已有 tracks 的格子上才可用。</li><li>轨道不连续。若 route 指示线似乎在第一个和最后一个 stop 之间直连，就是此原因。确保 destinations 双向都被轨道连接，且轨道中没有 sneaky gaps（隐蔽缺口）。Ramps 以其 finicky use（挑剔的用法）著称。建议逐个检查每个 ramp，确认没有无意的 one-way ramps（单向坡道）残留。</li><li>要在 (natural) ramp 上雕双向轨道，你必须指定 ramp 以及你希望轨道去的方向上多一格。</li><li>Ramps 必须在轨道对侧 ("behind" the ramp（坡道后方）) 有 solid wall（坚固墙），否则它们既无法工作也不会被标记为 "unusable"（不可用）。该墙可为 natural 或 constructed。</li><li>Desired/kept item configurations（期望／保留物品配置）不一致。</li></ul>
+<p><b>症状：</b> 状态 0% V 总出现在一个 stop 右边</p>
+<p>可能原因</p>
+<ul><li>Stop 未设为从 stockpile 取货。用 Enter 编辑该 Stop，确保你看到类似 "Take from Stockpile #1"（“从 1 号堆放区取货”）的消息。</li><li>Take 条件与 stockpile 内容不重叠。</li><li>Track stop 被设为 dump。设为倾倒的 track stop 不能被装满。你必须把该 stop 设为 time-based departure（基于时间的发车），或解体该 track stop 并在不倾倒的情况下重建。（或者，用 <a href="../pages/DFHack.html">DFHack</a> 你可在 q 菜单中把 "Dump on arrival"（到达时倾倒）改成 "No"（否），无需重建该 stop。）</li><li>Minecart 本身被指定倾倒（如使用 mass-dump 时）。</li></ul>
+<p><b>症状：</b> Dwarves 正确地把 minecart 装满，但之后不会移动它。</p>
+<p>可能原因</p>
+<ul><li>Minecart 含有当前 stop 未列为 desired 的物品。用 k 与 z 键检查 minecart 内容，确保车中所有物品都是 desired items。</li><li>Minecart 含有 bins 中的 desired items。Minecarts 似乎难以意识到它们确实装满 desired items，若其中一些物品在 bins 里，哪怕 bins 也在该 stop 的 desired items 中。此问题无法通过把相应 bins 加入该 stop 的 desired items 解决。要么 disallow bins（禁止箱子）在你打算从之装载 minecarts 的 stockpiles 中，要么在 advanced conditions 菜单（C key）中把发车条件设为只依赖 total load 的 percentage（总载量百分比），而非 desired items 的 percentage。</li></ul>
+<p><b>症状：</b> Dwarves 反复试图装载 minecart，但从未有物品被装入。</p>
+<p>可能原因</p>
+<ul><li>Track Stop 被设为倾倒却用作装载点。每次矮人把一件物品放进停在这种 track stop 上的 cart，那件物品会被立即倾倒，造成 unlimited, useless cart loading <a href="../pages/Jobs.html">jobs</a>（无限的无用装车工作）。Autodumping Track Stops 绝不应在装载点使用。</li></ul>
+<p><b>症状：</b> 一名矮人拿起 minecart 并 carry 它到目的地。</p>
+<p>见 Quirks（怪癖）。</p>
+<h3 id="Danger">危险</h3>
+<p>Minecarts 并非没有危险 <a href="../pages/Fun.html">fun</a>（乐趣／麻烦）。虽然指定轨道会自动把 <a href="../pages/Traffic.html">traffic</a> designation（交通指定）设为 low（低），矮人们仍可能走上它们，生物们则完全无视 traffic designations。若一名不幸的矮人或生物未能 dodge（躲开）一辆 minecart，它们会被伤到。Minecarts 与生物碰撞会在 <a href="../pages/Combat_log.html">combat log</a>（战斗日志）中显示，仿佛那辆高速车是一名攻击生物。这类危险大多可避免：把 minecart hauling commands（运输命令）设为 guide 而非 push 或 ride（引导矿车的矮人会无视交通限制），以及 pasturing <a href="../pages/Domestic_animals.html">domestic animals</a>（放牧家畜）并阻止其它生物进入轨道。注意，移除轨道不会把该格的 traffic <a href="../pages/Priority.html">priority</a>（交通优先级）恢复正常，所以你可能希望事后手动清理 traffic designation。另注意，用作轨道的 <a href="../pages/Bridges.html">bridges</a> 的 traffic priority 不会自动改变（因为它们只是普通桥），若不小心，dwarves 可能经你 <a href="../pages/Fort.html">fort</a> 墙上危险的 minecart entrances 正常 pathfind（寻路）穿过。</p>
+<p>唯一 fool dwarf-proof（防傻矮人）的方法是使轨道 inaccessible（不可抵达）。有几种方法可建一种对 minecarts 有效、但不允许生物通行的轨道；最简单的大概是在轨道上建一座 <a href="../pages/Statue.html">statue</a>（雕像）。其它选项包括添加 single-tile holes（单格洞口）（以合理速度移动的 minecarts 会跳过缺口）、vertical drops（垂直落差）、minecart-triggered <a href="../pages/Doors.html">doors</a>（矿车触发门）、small pools of <a href="../pages/Liquid.html">liquid</a>（小液体池）（4/7 <a href="../pages/Water.html">water</a> 或 2/7 magma）、以及俯视轨道的 hostile <a href="../pages/Creatures.html">creatures</a>（敌对生物）。为安全起见，轨道两端都应隔离，使危险的中间段完全不可抵达（尽管可通过一扇 locked <a href="../pages/Door.html">door</a>（锁门）提供维护通路）。</p>
+<p>危险并不总是涉及活着的受害者：粗心大意的 route designation 也可能导致 minecarts careening off tracks（冲出轨道）或彼此碰撞。若发生这种情况，items 可能四散；这可能造成比 minecart 本想消除的更多的 hauling jobs。更糟的是，散落的物品尤其是 <a href="../pages/Weapons.html">weapons</a>（武器），可能伤到路过的 dwarves 或其它生物；用 <a href="../pages/Toady_One.html">Toady One</a> the Great（伟大的 Toady One）的话说："Accidental grapeshotting of the <a href="../pages/Dining_Room.html">dining room</a> should be possible now."（“餐厅意外散射现在应该可能了。”）</p>
+<p>当然，使用 minecarts 的危险意味着它们也可被富有想象力的玩家用作 weapons（武器）。</p>
+<h2 id="Advanced_usage_and_automation">高级用法与自动化</h2>
+<p>Minecart-specific effects（矿车特有效果）通过 track stops、<a href="../pages/Rollers.html">rollers</a> 与设为 "track" condition（轨道条件）的 pressure plates 实现。由于三者都被视为 <a href="../pages/Buildings.html">buildings</a>（建筑物），它们不能建在同一方格（尽管 track stop + pressure plate 的组合很方便），也不能建在 simple ramp（简单坡道）上，并且是单独移除的。</p>
+<h3 id="More_on_Track_stop">轨道停靠站进阶</h3>
+<p>Track stops 是可通过可调 features（如 friction braking（摩擦制动）与 automatic dumping of contents（自动倾倒内容物））进一步自动化 minecart systems 的建筑。它们可用 logs、bars 与 blocks 经 b n K 建造；friction amount（摩擦量）、dumping toggle（倾倒开关）与 dumping direction（倾倒方向）必须在建造前设定，且之后既不可更改也不可查看；然而，track stops 可被链接到 pressure plates 或 levers，以切换 friction 与 dumping 的 On 或 Off（trigger state 被 inverted：switch On = track stop Off）。在 <a href="../pages/Thoughts.html">thoughts</a> screen（想法界面）中，dwarves 会把 track stops 当作 <a href="../pages/Traps.html">traps</a> 来欣赏。</p>
+<p>若一个 stockpile 被放在 track stop 被设定倾倒到的格子上，它可充当 <a href="../pages/Quantum_Stockpile.html">quantum stockpile</a>（量子堆放区），任何从 minecart 倾倒并且符合该 stockpile 存储设置的物品都会留在那里累积。通常 track stops 建在已有轨道之上以作用于移动的 minecarts，但它们也可不用轨道来创建 automatic <a href="../pages/Quantum_stockpiles.html">quantum stockpiles</a>（自动量子堆放区）（另见 step-by-step tutorial）。把某些物品 ALL 收集进一个 quantum stockpile 并不总是合意，例如当你要把一种材料分发到多个独立产业时。你可把你的 quantum stockpile 链接到 various other stockpiles（各种其他堆放区），确保你的矮人们会按需保持它们供应。由于 quantum stockpiles 永不像普通 stockpiles 那样填满，加一个 switch（开关）关掉它们可能是个好主意。</p>
+<p>从轨道停靠站倾倒出的物品（或以任何其它方式倾倒）落入 <a href="../pages/Open_space.html">open space</a>（开放空间）后，会穿过 z-levels 直至落在 solid surface（坚固表面）上。落在 designated stockpile（指定堆放区）上的物品会自动被视为该 <a href="../pages/Stack.html">stack</a> 的一部分，哪怕该 stockpile 设为 disallow 那些物品（不过它们会被自动移到更合适的 stockpile，若有的话）。落在 minecart 顶上的物品不会落进 "<a href="../pages/Inside.html">inside</a>"（内部）。使用须谨慎；dwarves 的头骨很脆弱。<a href="Bug.html">Bug</a>：5945</p>
+<h3 id="Automated_propulsion">自动推进</h3>
+<h4 id="Roller">滚轮</h4>
+<p>主条目：Roller（滚轮）</p>
+<p>A roller（滚轮）是一种 powered <a href="Machine_component.html">machine component</a>（动力机器部件），用于 automated propulsion（自动推进）minecarts。它们用 b M r 建在已有 tracks 之上，需要一名 mechanic（机械师）、(length/4)+1 个 <a href="../pages/Mechanisms.html">mechanisms</a> 和一根 <a href="../pages/Rope.html">rope</a>（绳）。Rollers 也可直接放在 ramps 上，帮助把 carts 拉到更高的 Z levels。Rollers 非常有用，可维持 cart 沿长路线 momentum（动量）、无需矮人动力爬 Z levels，并达到引导矮人达不到的速度。这些装置是 variable-length（长度可变，1-10）、variable-direction（方向可变）与 variable-speed（速度可变，见下文），这些特性都可在建造时设定；一台 roller 每长一格耗 two units of <a href="../pages/Power.html">power</a>（两单位动力）。</p>
+<table class="wt"><tr><th>图标（Icon）</th><th>特性（Feature）</th><th>速度（Speed）</th></tr><tr><td><span class="img-ph">🖼 Cart push icon.png</span></td><td>Push（推）</td><td>20000</td></tr><tr><td><span class="img-ph">🖼 Roller lowest icon.png</span></td><td>Roller lowest（最低速滚轮）</td><td>10000</td></tr><tr><td><span class="img-ph">🖼 Roller low icon.png</span></td><td>Roller low（低速滚轮）</td><td>20000</td></tr><tr><td><span class="img-ph">🖼 Roller medium icon.png</span></td><td>Roller medium（中速滚轮）</td><td>30000</td></tr><tr><td><span class="img-ph">🖼 Roller high icon.png</span></td><td>Roller high（高速滚轮）</td><td>40000</td></tr><tr><td><span class="img-ph">🖼 Roller highest icon.png</span></td><td>Roller highest（最高速滚轮）</td><td>50000</td></tr></table>
+<p>Single-tile rollers（单格滚轮）在四个 <a href="../pages/Cardinal.html">cardinal</a> directions（主方向）都传递动力，而其余 rollers 通常只在垂直于其活动方向的方向上传递动力。Longer rollers 若以正确顺序建造，也可沿其活动方向传动力，尽管这难以做到且容易被破坏。Rollers 不能从上方供动力。</p>
+<p>Rollers 有 great acceleration（强大加速度）与 capped speed（ capped 封顶速度）。比滚轮更快的 carts 不受影响。若一辆 cart 朝滚轮工作方向横穿一台 active roller，且移动慢于滚轮的指定速度，该 cart 会被设为滚轮的速度。逆滚轮运动方向的 cart 会被送回来的方向（同样以滚轮速度），除非它移动极快：100000 的 speed increment（加速增量）可使一辆全速 "highest"（50000）的滚轮车反转回全速 "highest"，但 ramps 可加速一辆 cart 超过此值。[3] 横向穿过 roller（垂直于其当前运动方向）的 cart，会在垂直方向获得滚轮量的速度，而不直接改变其前进运动。若没有相邻 wall 限制其运动，这通常会把一辆 cart 在 diagonal path（斜向路径）上送出轨道，完全无法遵循任何轨道，直到它撞上 wall 或以其它方式停下。然而，若 roller 被放在 track turn 之上，并从该转弯轨道的方向推，转弯会在 roller 之后影响 carts，使它们被 forced into the turn（强制转入弯道）而非在斜方向脱轨。[3]</p>
+<pre>tracks:full:
+║      ║
+═╗─────═╢═
+║      ║
+╢:roller pushing from W to E</pre>
+<pre>║      ║
+═╗────═╟═
+║      ║
+╟:Roler pushing from E to W</pre>
+<p>若 roller 供动力，各方向的 carts（除非太快）都从 S 出口，因为 roller 施加的速度迫使 carts 朝 E 并转入弯道。若未供动力，来自 W 与 N 的 carts 从 S 出口，来自 E 与 S 的 carts 从 W 出口。超过 derail speed（脱轨速度）的 carts 当然会无视转弯。</p>
+<p>Carts from the E or W：从 W 出口。Carts from N：斜向脱轨，从 SW 出口。Carts from S：斜向脱轨，从 NW 出口。</p>
+<p>Rollers 影响轨道上的 carts——若放在没有 tracks 的 floor 或 ramp 上，会被无视。Depowered rollers（断电滚轮）也会被无视，friction 由其下方 tiles 决定。</p>
+<p>由于其单向性质，rollers 不适合大多数双向 minecart tracks（除非你把 gears 设为在切换 A-&gt;B 滚轮关闭的同时切换 A&lt;-B 滚轮开启）。然而，被设为 guided 的 minecart 完全不受 rollers 影响[4]——这使一条单向轨道可双向使用。此外，未供动力的 rollers 不影响 minecarts。</p>
+<p>在 glaciers 与其它 extremely cold <a href="../pages/Biomes.html">biomes</a>（极寒生物群系）施工须谨慎，因为 rollers（及为它们供动力的 <a href="../pages/Machinery.html">machinery</a>）建在 natural <a href="Ice.html">ice</a> <a href="../pages/Floors.html">floors</a>（天然冰地板）上时不会运作。</p>
+<h4 id="Impulse_ramps">冲量坡道</h4>
+<p>Carts 可在不依赖 rollers 且不改变 z-level 的情况下获得 momentum（动量），办法是利用一种名为 "impulse ramps"（冲量坡道）的现象中的 design oversight（设计疏忽）。Ramps 实际上从不赋予 downward velocity（向下速度），哪怕让 carts 下降；不存在基本的 "rolling downhill"（滚下山）加速效果。然而，一条 track ramp 若至少有一面 wall/<a href="../pages/Fortification.html">fortification</a>（墙／工事）和恰好一个其它 connection（连接），无论 cart 从何处进入该格，总是会朝另一个 connection 加速一辆 cart。若一条 track ramp 面对三个方向如 ╩，则其中两个方向必须朝向 <a href="../pages/Walls.html">walls</a>，cart 才能被朝剩余方向加速。这意味着 carts 可被加速，哪怕 cart 实际上根本不改变 z-level。</p>
+<p>直线冲量加速示例：</p>
+<pre>▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+═▲▲▲▲▲▲▲▲▲▲══╚╚╚╚╚╚╚╚╚╚═
+▒:Wall
+═:Normal track
+▲/╚:N/E Track/Ramp</pre>
+<p>若一辆 cart 从左侧进入，它会在每条 track/ramp 上加速，从右侧以非常非常快的速度出口——每步多于一格。若它从右侧进入，且速度足够慢，它会被 ramp 反弹回去。</p>
+<p>另一个怪现象是，来自 ramps 的 carts 在某些情况下会 "teleport"（传送）穿过下一格的大部分。这称为 "checkpoint effect"（检查点效应），详见下文 <a href="../pages/Physics.html">Physics</a>（物理）节。这会抵消下一格的 deceleration（减速度），若它是朝不同方向 "angled"（倾斜）的 ramp。</p>
+<p>你只需建一个 alternating impulse ramps 与 regular upward ramps 的向上螺旋即可。它不耗动力，建造快速便宜，只需要 <a href="../pages/Channeling.html">channeling</a> 与 track carving，cart 上升很快，但不会快到把其内容物 launch（弹射）出去。</p>
+<p>冲量电梯示例：</p>
+<pre>z+0z+1z+2z+3
+░░░░░░░░░░░░░░░░░░░░
+░╔░░░░▼╚╗░░░▼▼░░░░░░
+░╝░░░░▼░░░░░░╔░░░░▼░
+░▼▼░░░░░░░░░░╝░░╚╗▼░
+░░░░░░░░░░░░░░░░░░░░
+
+z+0z+1z+2z+3z+4z+5z+6z+7z+8z+9
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░▼░░░░╗░░╔▼░░▼░░░░░░░╔╝░░▼▼░░░░░░░╗░░╔▼░
+░╔╝░░▼▼░░░░░░╚░░░▼╝░░░▼░░╚░░░▼╝░░░▼░░░░░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+
+░:Wall
+╔,╚,╗,╝:Track/Ramp
+▼:Down Ramp (empty space)</pre>
+<pre>z+0z+1z+2z+3
+░░░░░░░░░░░░░░░░░░░░░░░░
+░░░░░░░╔╔═░░░░▼▼╗░░░░░░░
+░║░░░░░▼░░░░░░░░╗░░░░░▼░
+░╚░░░░░▼░░░░░░░░║░░░░░▼░
+░╚▼▼░░░░░░░░░░░░░░░░═╝╝░
+░░░░░░░░░░░░░░░░░░░░░░░░
+░:Wall
+║,═,╔,╚,╗,╝:Track/Ramp
+▼:Down Ramp (empty space)</pre>
+<pre>z+0z+1z+2z+3
+░░░░░░░░░░░░░░░░░░░░
+░░░░░░══░░░▼▼║░░░░▼░
+░║░░░░▼░░░░░░║░░░░▼░
+░║▼▼░░▼░░░░░░░░░░══░
+░░░░░░░░░░░░░░░░░░░░
+░:Wall
+║,═:Track/Ramp
+▼:Down Ramp (empty space)</pre>
+<p>注意，这些 impulse elevators（冲量电梯）由于 checkpoint effect 与 upward curved ramp effect，不会真的让 carts 沿 ramp 直行上升。它们会失去速度、从 ramp 上 bounce off（弹开），然后在停下所在楼层 both tiles（两格）上以 9-turn delay（9 回合延迟）后被重新加速回螺旋。这是因为 checkpoint effect 允许 carts 在 single turn（一回合）内上行 ramps，但也阻止 impulse ramps 添加 acceleration，除非 cart 被减慢到在 ramp 上停留超过一回合。初始加速度会把 cart 带上 variable number of floors（可变数量楼层）才发生此效应，但此反弹在 cart 第一次停下后每 5 个 z-levels 就会发生。当 cart 向上行驶时，由于 checkpoint effect，它会以每回合一格的速度通过每一格，无论其实际速度如何。在只有一辆 cart 的轨道上，这忽略不计，但当多辆 carts 在同一轨道上时（如你在 magma cart lift（一台矿车岩浆电梯）上放多辆车时），这可能导致碰撞使 carts 脱轨，或造成其它意外或不期望的行为。</p>
+<p>下面的 impulse ramp（虽然更大）应能通过用一条 straight ramp 向上、前面加一条 impulse ramp 利用 checkpoint effect 并抵消上行 ramp 的代价来缓解这些问题。Corners 仍会使 carts 减速，所以 cart 会趋向 72k 的 velocity，这在 derail speed 之上。顶部可能需要 derail speed breaks（脱轨速度制动，见下文 Controlling Speed）。</p>
+<p>另外，若你想让 cart 以 below-derail speed（脱轨速度以下）跟随，下面的轨道效果很好：</p>
+<p>在这一电梯中，cart 会在转角撞墙，但随后在 ramp 上 realigns（重新对齐）、加速、checkpoint 穿过下一 ramp，并 slammed into the next wall（撞上下一面墙）。它更慢（每层 10 ticks），但速度可靠，会以略高于 push 速度的水平离开冲量电梯。</p>
+<p>与 impulse ramps 相反的一种效果也存在：缺乏恰当的 "up" 与 "down" connections 的 ramps 会被当作 flat track（平坦轨道），哪怕它们实际上上或下 z-levels。这使建造完全由 ramps 构成、只向上连接的 "anti-impulse" slopes（反冲量斜坡）成为可能，minecart 可沿其上行 40 层以上，只需一推。</p>
+<h3 id="Controlling_traffic">控制交通</h3>
+<h4 id="Switching">换轨</h4>
+<p>由于 tracks 是 constructions 或 tile features，doors 与其它 <a href="Furniture.html">furniture</a> 可建在它们之上。一扇 <a href="Door.html">door</a> 或 <a href="../pages/Floodgate.html">floodgate</a> 可被 <a href="Lever.html">lever</a> 开或关，从而有效控制 automated minecarts 的流动。然而这可能是 dangerous fun（危险的乐趣）。</p>
+<pre>-&gt;A════┤≡════B
+┤:roller pushing to East
+≡:door</pre>
+<p>Roller 把 cart 向东推，但直到 "departure condition"（发车条件）满足前，door 保持关闭并阻挡路径。</p>
+<p>Bridges 也可充当 tracks，但仅当它们 lowered（放下）或未 retracted（未收回）时。此特性可使 levers 能开关轨道。然而须小心，确保这类 bridges 绝不在 cart 在其上时被操作，否则 cart 会被 flung off the track（甩离轨道）。值得注意的是，建造 large bridges（大桥）往往比建造长段 constructed track 更快、更便宜。</p>
+<pre>BB
+║-&gt;║
+║║
+════╚═══════├════
+ACAC
+├:roller pushing to West.</pre>
+<p>一台 powered track switch（动力轨道开关）可通过如下图所示建造一座 "inverted" corner（“反转”转角）来建成。</p>
+<pre>B╥
+║
+║
+╞════╝════╡
+ADC</pre>
+<p>若在 roller 激活时 cart 从 stop 'A' 向东被推，它会抵达 'B'。若 roller 未运行，它会抵达 'C'。该 switch 的工作原理是 roller 先反转进入 cart 的运动，随后 cart 跟随 track corner。</p>
+<pre>B╥
+║
+║
+A╞════bbb════╡C</pre>
+<p>此 switch 非常可靠，对 on/off 信号 instantly（立即）反应，任意速度的 carts 都可被此设计切换，尽管极快的 carts 需要几格长（最多三格）的 rollers。动力需求可能不便或不切实际。非动力方案可使用 controlled derailment（受控脱轨），或一座 connecting bridge（连接桥）。</p>
+<pre>in══╗-&gt;derailing
+║
+out</pre>
+<p>此处 A 与 C 之间的轨道不连续。唯一连续的轨道是 A-&gt;B，带一个 corner（不是 T section）。Fast moving carts 会倾向于在 D 处脱轨并重新加入通往 C 的轨道。在 D 处放一扇 door 可防止脱轨，使 cart 继续前往 B。该 door 由其它地方的 mechanisms 操作（通常是一根 lever，但用 pressure plates 也可玩出 fun）。</p>
+<pre>in══╗O
+║
+out
+O:wall/column.</pre>
+<p>由于它依赖脱轨，此 switch 需要一辆非常快的 cart，比仅靠 rollers 能达到的更快。要获得足够速度，cart 必须被进一步加速，通常通过下降数层或经 impulse ramps。高速使 cart 更危险、更难控制。</p>
+<p>若 carts 太慢而无法在转角脱轨，可用一座 retractable bridge（可收回桥）作为 A 与 C 之间的连接。</p>
+<p>Bridge 必须 overlap（覆盖）该转角。Bridges 像 track crossing 一样行事，允许 carts 直线通过。收回时，转角重新出现，carts 会继续前往 B。Bridges 对信号的反应需 100 steps，在经 bridge 换轨时需要相当长的 "<a href="Lead.html">lead</a> times"（提前量）。</p>
+<p>如上所述，须特别小心确保 bridge 在 cart 经过其上时不变状态。Retracting bridges 会扔出 cart，使其 <a href="../pages/Dead.html">dead</a> stop（骤停）。Raising bridges 甚至可 crush（压碎）该 cart。</p>
+<h4 id="Controlling_Speed">控制速度</h4>
+<p>Minecarts 可达到极高的速度，尤其是下降多个 Z-levels 时。一辆 minecart 在 track corner 处速度超过 0.5 t/st（tiles per <a href="../pages/Step.html">step</a>，每步格数）就会脱轨，除非行进方向的路线被阻挡：</p>
+<pre>░░░░░░░░░░░░░░
+in═╔═╗░░╔S╗░░╔S╗░
+out═╬═╝░out═╗═╝░out═╗═╝░
+░╚S╝░░╚═╝═in░╚S╝░
+░░░░░░░░░║░░░
+in
+░:wall
+S:Track Stop (High Friction or lower)</pre>
+<p>&gt; 0.5 t/st 会脱轨：</p>
+<pre>in══╗O
+║
+out
+O:wall/column.</pre>
+<p>&gt; 0.5 t/st 不会脱轨：</p>
+<pre>in══╗-&gt;derailing
+║
+out</pre>
+<p>此行为可用来建一台 "speed limiter"（限速器），确保 minecart 出口时速度低于 derail speed，如下三例所示：</p>
+<pre>in═╔╔╔╔╔╔╔in═┤┤┤┤┤┤┤
+╚╚╚╚╚╚╚═out╚╚╚╚╚╚╚═out
+┤:roller pushing to East</pre>
+<p>若 minecart 低于脱轨速度行驶，它不受影响；若快到足以在转弯处脱轨，它会 jump（跳过）那个 open turn（敞开的弯）走另一条路径，在穿过 Track Stop 时减速，只有当它能转弯时才被放回主路。（诚然，你也可仅用任意 track corners 做同样的事，但可能要花很多转弯和时间。）</p>
+<p>由于所有脱轨、弹跳与 ramps 可赋予一小到足以在许多格外开始 visible drift（可见漂移）的 sideways component of speed（横向速度分量，例如在一座 bridge 中段），track turns 还有一个用途：<a href="../pages/Force.html">force</a> the carts to move strictly along the grid directions（迫使 carts 严格沿网格方向移动）。低于脱轨速度通过转弯的 carts 会把一个 velocity component（速度分量）转换为另一个，从而消除 drift。</p>
+<p>一个用 corner rollers 使 carts 减速的动力设置也可使用：</p>
+<p>每台 roller 使 cart 速度减少 50000。当速度最终反转时，cart 以可预期的 0.5 t/st 向南送出，再被导向西。此设计适合极快的 minecarts；上面布局能在 single step（一一步）内把一辆超过 6 t/st 的 cart 带到脱轨速度以下！只要 cart 落在其中一张 roller tile 上，所有先前 tiles 都会施加其减速。（一辆快到跳过整台 roller 的 cart 完全不会被减速。）线性设计也意味着你可一次送一 bunch of carts（成批车）进去而不会碰撞。</p>
+<h3 id="Loading_liquids">装载液体</h3>
+<p><a href="Water.html">Water</a> 与 magma 也可通过把它们浸没到至少 6/7 深度来装入 minecarts，此时 cart 必须静止或速度至多 10000。把 fluids 装上 minecarts 可能困难，因为 fluids 提供的额外 friction 可使一辆 cart 在 submerged tile（浸没格）中停下。奇怪的是，用 magma 装满一辆 minecart 不会伤到 riding 它的一名 <a href="Dwarf.html">dwarf</a>。一辆 minecart 装入的流体足以使单格深度增加 2。该数量记为 "833 units"（“833 单位”）（而非 "<a href="../pages/Depth.html">depth</a> 2"（深度 2）），重 459Γ（water 水）或 999Γ（magma 岩浆）。一辆装满 magma 的 iron 或 <a href="../pages/Steel.html">steel</a> cart 重 1313Γ，装满 magma 的 <a href="Adamantine.html">adamantine</a> cart 重 1007Γ。由于你需要一辆 minecart 在液面之上，可能的布置包括 pressure-activated sluices（压力触发水闸）、rollers（magma 时用 <a href="../pages/Magma-safe.html">magma-safe</a> <a href="../pages/Chains.html">chains</a> 防岩浆链条）、从上方 pouring（倾倒）以在同一层短暂 "submerge"（浸没）它并把多余排走（挖深一点并留一台 vaporizer（汽化器），不过若你已有 rollers 的动力，不如用一台 <a href="../pages/Pump.html">pump</a>（泵））以及利用 ramps 的 <a href="../pages/Exploits.html">exploits</a>（不一定是 impulse ramps，"same height" passing dip（同层通过凹陷）即可）。<a href="../pages/Liquids.html">Liquids</a> 可由一座 constructed track stop 倾倒。</p>
+<h2 id="Quirks">怪癖</h2>
+<p>这条小怪癖涉及矮人管理的 minecarts。若一条先前 open 的轨道变得 blocked（例如翻动一根连接到你建在轨道上的一座 <a href="Floodgate.html">floodgate</a> 的开关把它升起），且发车条件满足，矮人不会 refuse to ride/guide（拒绝骑乘／引导）minecart，也不会 ride/guide 它直到抵达障碍物，而是会把 minecart 从轨道上 <a href="../pages/Pick.html">pick</a> up（拿起），徒步 haul 它到 scheduled destination（预定的目的地）。若距离足够长、车重足够大（因装满 <a href="../pages/Stones.html">stones</a> 等重物），该矮人可能因疲劳／饥饿／口渴在抵达目的地前 drop the cart（丢下车）。这会 cancel 那项 vehicle setting job（车辆安置工作），并使另一名矮人过来试图把 cart haul 到最近合适的 stockpile，那里另一名矮人会拿起 cart 并试图把它 haul 回其 initial stop（初始站）。若该 stockpile 离 initial stop 足够远，这名试图把 minecart 放回轨道的第二个矮人也可能因疲劳／饥饿／口渴丢下 minecart，形成一个循环，直到一名耐力足够强的矮人把 minecart 放到其所属位置。</p>
+<p>事实上，矮人们似乎很乐意试图从一个 stop 搬一辆 minecart 到另一个 stop，哪怕只是等轨道再次 open 才是更 sane 的选择。</p>
+<p>若指定方向不正确（或无效），dwarves 也会把一辆 minecart carry 到下一站。这常发生在你用默认发车设置并忘了设定每项条件的方向时。</p>
+<p>Dwarves 可在 riding <a href="../pages/Mine.html">mine</a> carts 时 admire buildings（欣赏建筑物）。Dwarves 在 ride 中不会 <a href="../pages/Fall.html">fall</a> asleep（睡着）（至少不会因困倦而睡）。若 riding 在一条 continuous powered track loop（连续动力轨道环路）上，该矮人会死于脱水／饿死，因为他们无法跳下获取 sustenance（食物）。[5] 乘在 submerged minecarts 中的 dwarves 会获得 <a href="../pages/Swimming.html">swimming</a>（游泳）经验。[6]</p>
+<p>Tracks 会阻挡 <a href="../pages/Wagons.html">wagons</a>（马车）进入 <a href="../pages/Trade_Depots.html">trade depots</a>，除非它们在 ramp 上。Bridges 也可用作轨道，因为它们 functioning as tracks（充当轨道）但不阻挡 wagons。</p>
+<h2 id="Physics">物理</h2>
+<p>Minecart physics（矿车物理）很大程度取决于 route stop conditions 中设定的 departure mode（发车模式）。</p>
+<p>设为 "Push"（推）或 "Ride"（骑乘）时，minecarts 按 regular laws of momentum（动量常规定律）移动，下坡 gaining speed（加速），平面上因摩擦 slowly <a href="Losing.html">losing</a>（缓慢减速），上坡更快的 losing。In these modes（此两种模式下），minecarts 会沿直线移动，直到被 friction 或 obstacle 停下，或遇见 turn。一辆 minecart 会 straight past "blocked" ends of T-junctions（径直通过 T 形结的“被阻挡”端）或 track ends（轨道末端）滚过，它们没有力量限制 cart 的移动。Cart 的行为基本独立于其内容物的重量（包括 fluids 与 dwarves）：重载 carts 在加速时获得更多 momentum，但这只在 collisions 中起作用：一辆重车与轻车一样快地加速，同样容易停下。无论哪种情形，dwarves 都不能 push 或 ride 一辆 unpowered cart（无动力车）上 ramp。Cart 会 stall 并向来路 roll back（回滚）。最好情况是浪费时间；最坏情况会给你的推车矮人一个 fun surprise（乐趣惊吓）。为解决此问题，玩家可使用 Rollers（见下文），或把 cart 设为 Guided（被引导）。</p>
+<p>"Push" 与 "Ride" 的区别在于矮人是否随车同行。</p>
+<ul><li>Push（推）：矮人给 cart 一个 initial push（初始推力），不足以上 ramp，但足够沿平轨道走一段路。矮人留在第一个 stop，准备新工作。</li><li>Ride（骑乘）：矮人给 cart 同样 initial push，然后 hop aboard（跳上车）骑到下一站。</li><li>Guide（引导）：矮人 steady 地把 cart 步行带到目的地，似乎 ignoring all laws of physics（无视所有物理定律）。</li></ul>
+<p>被矮人 guided 时，minecarts 会：</p>
+<ul><li>Ignore the weight of any and all items inside（无视内部一切物品的重量）。</li><li>Ignore active working rollers（无视正在工作的滚轮）。</li><li>Will not collide with other guided carts even when a full frontal collision would be expected（哪怕预期会正面碰撞，也不会与其它 guided carts 相撞）。</li><li>Will ascend ramps with ease <a href="../pages/Like.html">like</a> a <a href="../pages/Crundle.html">crundle</a> scaling a <a href="../pages/Cliff.html">cliff</a>（会像 crundle 爬峭壁一样轻松上坡）。</li></ul>
+<p>由于这些怪癖，被 guided 的 minecarts 将始终以引导它的矮人的速度移动。因此建议为推车引导任务挑选最 <a href="../pages/Agile.html">agile</a>（敏捷）的矮人。这也意味着对简单非动力轨道系统，"Guide" 是推荐的运输方法，尽管它把一名矮人从其它潜在更重要的任务中 <a href="../pages/Divert.html">divert</a>（转移）走。</p>
+<p>一些行为示例：</p>
+<pre>A&lt;-&gt;BA&lt;-&gt;CA&lt;-&gt;B
+BBB
+║║║
+A══╝A══╩══CA══╬╗
+You can only go A-&gt;B╚╝
+Works when the cart Works
+is in Guide mode.</pre>
+<p>在上面第二个示例中，从 B "推" 出的一辆 cart 会越过 junction，滚入未知的南方。</p>
+<h3 id="Numbers_behind_the_scenes">背后的数字</h3>
+<p>据 expwnent 的早期研究[7]：</p>
+<p>Minecart 有 3 个 velocity variables（速度变量）。Velocity 可理解为每 100000 ticks 的 tiles 数，所以速度十万意味着一辆 cart 每 <a href="../pages/Tick.html">tick</a> 走一格。通过下大量 ramps，可达到最大速度 270,000，这对大多数实际应用构成了上限。通过精心策划的高速 carts 碰撞，可短暂达到（远）更高的速度。[8]（见 Perfectly Elastic Collisions。）</p>
+<p>Every tick（每一 tick），cart 按其 velocity 量调整 sub-tile position units（亚格位置单位），并依当前 tile 调整 velocity（速度被该格的 "friction"（摩擦）降低，或在 ramp "down"（向下）行驶时加速）。在 flat（非 ramp）tiles 上，当 sub-tile position 距该格中心 50000 时，cart 会移入下一格，以无分数整数值表示——例如 tile 15 的中心恰好是整数值 15，其 borders（边界）在坐标 14.5 与 15.5。</p>
+<p>由于大多数减速与加速都按 step 施加（转角显著例外），一辆速度是另一辆两倍的 cart，在直线上停下前可 travel <a href="About.html">about</a> four times the distance（约走四倍距离），但沿多弯轨道只走两倍距离。</p>
+<p>一次 push 会在一 tick 内把 cart teleport 到下一格中间，速度 19990（10 点速度因 track friction 损失），而 roller 会直接给 cart 滚轮的设定速度（减去 friction），cart 从其静止位置开始累积距离。当一辆 cart 离开 ramp 时，它会在一 tick 后出现在下一普通格子的最末端。</p>
+<p>各格摩擦（Friction of tiles）：</p>
+<table class="wt"><tr><th>格子（Tile）</th><th>摩擦（Friction）</th><th>备注（Comment）</th></tr><tr><td>Tracks（轨道）</td><td>10</td><td></td></tr><tr><td><a href="../pages/Ground.html">Ground</a>/Floor（地面／地板）</td><td>200</td><td></td></tr><tr><td>Unusable ramp（不可用坡道）</td><td>10</td><td></td></tr><tr><td>Upwards ramp（向上坡道）</td><td>4910 (10+4900)</td><td></td></tr><tr><td>Downwards ramp（向下坡道）</td><td>-4890 (10-4900)</td><td></td></tr><tr><td>Roller（滚轮）</td><td>±100000 (but capped by the set speed)（±100000（但封顶于设定速度））</td><td></td></tr><tr><td>Corner track（转角轨道）</td><td>10</td><td>Speed reduced by 1000 upon leaving the corner tile（离开转角格时速度减少 1000）</td></tr><tr><td>Track stop (highest)（轨道停靠站（最高））</td><td>50000</td><td></td></tr><tr><td>Track stop (high)（轨道停靠站（高））</td><td>10000</td><td></td></tr><tr><td>Track stop (medium)（轨道停靠站（中））</td><td>500</td><td></td></tr><tr><td>Track stop (low)（轨道停靠站（低））</td><td>50</td><td></td></tr><tr><td>Track stop (lowest)（轨道停靠站（最低））</td><td>10</td><td></td></tr><tr><td>Water 1-6（水 1-6）</td><td>Additional (WaterLevel - 1) * 100（额外（水位 - 1）* 100）</td><td>See Skipping（见打水漂）</td></tr><tr><td>Magma 1-6（岩浆 1-6）</td><td>Additional (WaterLevel - 1) * 500（额外（水位 - 1）* 500）</td><td></td></tr><tr><td>Empty space（空地）</td><td>0</td><td></td></tr></table>
+<p>深度 7/7 的 Water 提供每步约 10000 的 friction。Maximum-depth magma（最大深度岩浆）至少造成同样多摩擦，可能更多。此更高摩擦可能不适用于移动极慢的 carts。</p>
+<p>冲量来源（Impulse sources）：</p>
+<p>再次注意，这些数值几乎所有都是 per tick（每 tick）施加，而非 per tile（每格）。例外是 curves（弯道），其在格末每次方向改变减速 1k，以及 rollers 每 tick 设定速度。这使 rollers 在 underwater（水下）等高减速情形下特别有用，但要求此类高减速情形下几乎每格都有一台 roller。</p>
+<p>一辆朝 ramp 上行的 cart 可经历多 tick 的减速（且其速度越慢，在该格停留 tick 越多，导致减速越大），因此，一辆以 50k 速度离开 "Highest Speed"（最高速）roller 的 cart 无法爬 10 座连续直坡道，因为它们不是 "每座 5k 减速"。实际上，第一座不在 roller 上的 ramp 会使速度为 -15k，且依 "remainder" x position（余数 x 位置）等其它因素略有不同，第二座可能完全抵消前进动量，并把它向回滚下，在那里它会反复 bounce off the roller（弹离滚轮）。用 rollers 可靠地把 carts 送上 ramps，需要每隔一座无 roller 坡道放一台 roller。幸运的是，rollers 可建在 ramps 本身之上，这使 rollers 只需每隔一层建造即可。（利用 checkpoint effect 可绕过此要求。）</p>
+<p>有两个重要速度值会影响 carts 的行为：</p>
+<p>"Derailing"（脱轨）可发生在 cart 以超过 50000 的速度移动时——carts 会无视 track corners，除非被 walls 或阻挡直路的其它 obstacles 强制遵循它们。</p>
+<p>"<a href="../pages/Shotgun.html">Shotgun</a>"（霰弹）效应发生在碰撞使一辆 cart 的移动速度改变超过 55000 时：受此改变的载重 carts 会 eject their contents（弹出其内容物），它们随后以 ballistic trajectory（弹道轨迹）继续移动，方向与碰撞前 cart 的速度相同（再加一个小的随机矢量）。此效应完全取决于 speed change 的量——一辆 speeding cart 撞上 wall 与一辆静止 cart 被高速 cart 撞上而加速，同样可能受此效应影响。甚至两辆相对慢速（极端情况下低至低于 20000 速度）的 carts 正面碰撞时也可能发生。</p>
+<h3 id="Sub-tile_Positions_and_Velocity">亚格位置与速度</h3>
+<p>Carts 存储六个独有数值。三个 sub-tile position <a href="../pages/Values.html">values</a>（亚格位置值）与三个 velocity values（速度值）。（X、Y 与 Z。）</p>
+<p>注意，Z position 与 velocity 只在 cart 处于飞行状态时重要。（见 Falling 与 Cart Jumps。）</p>
+<p>每个 non-ramp tile 在功能上由两维中各 100,000 个 individual minimal-length positions（单个最小长度位置）组成。当一辆 cart 有 velocity 时，它每 tick 从当前位置加或减该量，然后向 cart 施加 friction force（摩擦力）。</p>
+<p>本质上，每个 sub-tile position unit 是一个游戏的 decimal <a href="../pages/Value.html">value</a> of a tile（格的小数値），0.00001 tiles，而该游戏大多偏好整数值。</p>
+<p>精确的 cart coordinates（如由 DFHack 脚本显示的）必须 arithmetically rounded（算术舍入，向最近整数向上或向下）才能找到当前 tile：一辆 cart 在一格中心时，其 sub-tile 在所有方向都是零，当 subtile <a href="Value.html">value</a> 比整数高或低超过 50,000 时，它会跨入下一格。</p>
+<p>当 carts 越过一格边界时，它们物理上在地图上移动一格，并在下一格 sub-tile position 的远端开始。（即，向西行驶时，一辆 cart 在某 tick 开始时距 border 15,000 X，X velocity 为 -20,000，它会向 -X 方向越过下一格相邻 border -5000 X。它还会在该 tick 因与 track 的摩擦损失 10 velocity（若在轨道上），或在普通地面上损失 100 velocity，若 airborne（在空中）则无损失。）</p>
+<p>Ramp tiles 更长，在其 "slants downward"（向下倾斜）的方向约长 141,420[9]（为近似 45 度斜率，是 sqrt(2) 倍长），centre-to-border 距离 70,710。因此，一辆无 velocity 的 cart 从 <a href="../pages/Hatch.html">hatch</a> 掉下会落在该格中心，两向距该格 borders 70,710，并开始沿 ramp 的 "downward" 方向滚动，每 tick 拾得 ramp 的 acceleration（沿 ramp "downward" 方向每 tick 4890），然后每 tick 移动该 sub-tile 量。（这使一辆 cart 需 5 ticks 加速才能离开其 ramp——总计 6 ticks——离开时速度约 23k，略高于一次 push。）当它进入另一座朝同方向 down 的 ramp 时，cart 会从 -70710 或 +70710 位置开始，要走的距离是两倍。这意味着，若一辆 cart 从侧面进入 ramp，它获得的动量是从 ramp 中点开始时 simply starting 时的两倍。</p>
+<pre>z0z-1
+▒║▒▒▒▒
+═▼═▒╬▒
+▒▒▒║▒
+▒:Wall
+═,║:Track
+╬:Track and Ramp</pre>
+<p>注意，从一个方向的 ramp 穿到另一个方向或平坦地形，会造成不直观的行为，把 cart "teleporting"（传送）到另一格末端，称为 "checkpoint effect"（检查点效应）。</p>
+<p>注意，然而，所有 sub-tile positions 都从 tile-to-tile 携带过来。X 与 Y 之间 velocity 与 position 的这种单独追踪，会导致对角运动问题：</p>
+<p>若一辆 cart 从西到东通过此设置，南边的有效 ramp 会在 cart 穿过该 ramp tile 时给它施加 "Southward"（向南）acceleration（-Y velocity）。假设它只在该格停留两 ticks，它将获得持久的 -5k Y velocity，仍会施加向南运动。若 cart 继续沿直轨道再走十步，它将累积足够向南的运动，试图向南移动一格，哪怕所有轨道都朝东-西。</p>
+<p>在 ramp 上只停一格不会赋予持久向南运动，因为当 cart 再离开 ramp 时，那个 acceleration 会被 checkpoint effect 中和，但 cart 会被 displaced（错位）约向南 5k sub-tiles，这可能使它在遇见另一座向南或向北加速的 ramp 时，获得比未错位 cart 更多或更少的速度。</p>
+<p>Non-curving tracks 不会 correct 此运动。</p>
+<p>它们不会在没有轨道调整的情况下 "tip back over"（自己摆正）。任何大于 990 的横向运动值 on tracks 都会导致 derailment。（更低的值会在足够导致脱轨前被 friction 中和，但目前没有办法施加如此小的 velocity 量。）</p>
+<p>若此时南边的格子是一面 wall，它会被视为与一面墙的 collision，停止所有运动。若该格 open，cart 会直接离开轨道，沿旁边的地形行驶。在几乎任何情形下，这都是不期望的行为。</p>
+<p>妥善处理此问题的唯一办法，是以相等量的反方向 acceleration 抵消它，或走一个 curve（转弯）。</p>
+<p>注意，再次说明，sub-track position 在两个方向都保存，所以当一辆 cart 接近 curve 时，它在转弯时已多走或少走了一段距离过弯。</p>
+<p>Curves 在一格末尾施加。若一辆 cart 向东移动，接近一个 North-West track corner，速度 30k，为演示干净起见假定无 friction，那么当它在该格西边（X coordinate）border 进入该格时，却处于中央 North-South（Y）朝向（sub-tile -50k X 与 0 Y，源于算术舍入），它下一 tick 会向东（+X）移动 30k，处于 -20k X sub-tile position 与 0 Y sub-tile position。再一 tick，它处于 +10k X sub-tile position 与 0k Y sub-tile position。再两个 ticks 会带它到 +70k X 处，但那已越过 tile border，所以它停在 50k，转弯（因此损失 1k velocity，但把其余从 X-velocity 转为 Y-velocity），再行驶 20k。它现在处于 0k X sub-tile position 与 -20k Y sub-tile position（即它已关于 X co-ordinate 从末端重置到格中间）。下一 tick，它以 29k velocity 向北行驶，于是移至 0k X sub-tile position 与 +9k Y sub-tile position。然后再两个 turns，它向北离开。</p>
+<p>对角运动（X 与 Y 同时有 velocities）情况下，cart 实际试图进入哪一格至关重要。只有当进入该格的路径被 corner branches（转角分支）阻挡时，cart 才走转弯并重写其 velocity，否则它不变其运动地离开转角格。若 cart 被转角重定向，所有 sideways velocity 都会丢失，因为 forwards velocity 会覆盖 sideways velocity。在上段示例中，若 cart 以 -50k X sub-tile position、30k X velocity 与 40k Y sub-tile position 和 -1k Y velocity 进入，它会在第四个 turn 走那个 "curve"（或不如说 velocity 的重定向），此时它以 37k Y sub-tile position 开始，然后在该 tick 末移至 -53k Y sub-tile position。随后它在下一 turn 移至 -26k Y sub-tile position，并需 3 turns 才能出该格。</p>
+<p>但最重要的是，它会 centered（居中）在 X sub-tile position，且所有 sideways velocity 被安全移除。</p>
+<p>获得横向速度有两种常见方法：面向垂直于 cart 行进路径的 Rollers（正如上文所述，这几乎总是坏主意，因为更容易把 cart 朝其行进方向的反方向推入一个 curve，从而在新方向上重定向所有 velocity），以及 corner ramps，且需要一条 curved track 在几格内补偿横向速度。</p>
+<h3 id="Track_Direction_Irrelevance">轨道方向无关性</h3>
+<p>独立行驶（即未被 guided）的 carts 只关心格子上是否有 tracks，不关心 tracks 实际朝哪个方向移动。Tracks 只 respects curves（双出口）与 ramps。</p>
+<p>这意味着，例如，下面这些轨道在（非引导）cart 从西向东行驶时，效果功能上相同：</p>
+<pre>A════════════BA╬║╚╔╣╩╦╠╥╨╞╡B</pre>
+<p>这是因为就 cart 而言，只有 valid ramps 与双出口 curves（其行进路径上无出口）才重要。</p>
+<p>因此，若一辆 minecart 遇见轨道末端或一个在其运动方向上没有 "exit"（出口）的 T junction，它会直接离开轨道，沿直线继续其行程，直到遇见 obstacle、减速停下、或遇见另一条轨道，哪怕它加入新轨道的那格会立即把它送绕一个转角。</p>
+<p>实际上，在为 pushes 或 rides 设计的轨道中，"║"、"╦"、"╬" 与 "╥" 只在外观上不同，会被一辆 unguided cart 无视，它会无视轨道继续当前方向。对任何 guided tracks 以外的用途，只有 curves 与 ramps 重要。</p>
+<p>然而，像 T-junctions 这样的轨道，会被 guided carts 的 dwarves respected（遵循），他们若找不到通往目的地的有效轨道，会 lift and carry carts（抬起并搬运车），并可在四向 junction 处选择任意 <a href="../pages/Orthogonal.html">orthogonal</a> direction（正交方向），much the same way as they normally pathfind（与他们通常寻路方式很像）。这在功能上意味着，T 与四向 junctions 只引导正在 haul 一辆 cart 的 dwarves，而不是 carts 本身。</p>
+<p>Carts 只在走到一格 halfway（中点）时检查 curves。到达那里时，它们看其路径是否有 exit。（即，若向东行驶，它检查是否有东出口。）若有，它无视所有其它轨道方向，继续行驶。若没有，它检查轨道是否只有两个 exits，且其中一个方向是否是它 "came from"（来路）的方向。（即，若从东方移动向西，它检查是否有到西的有效出口，若没有，是否有东出口与北或南出口中的任一个。）若没有，它仍无视该轨道，继续行驶，仿佛仍在轨道上。</p>
+<p>若有一条 cart 会尊重的 curve，它会检查 derailment。若速度高于 50k，carts 脱轨。此临界速度的 carts 会检查其前进路径是否有 blockages。若其路径有 obstacle（可能是 wall，甚至 furniture 或 buildings 如一扇门），它们不会脱轨，仍会尊重该 curve。脱轨的 carts 除非撞上 completely untracked tile（完全无轨道格）或 invalid ramp，否则不会 "jump"（跳跃），只是完全无视轨道布局。对 invalid ramps，这意味着不尊重该 ramp，很可能导致与 wall 碰撞、所有 velocity 清零，以及一辆需要 manually retrieval（手动取回）的 cart。</p>
+<p>若 cart 以不会脱轨的速度行驶，或被一面支撑墙 forced to turn（强制转向），它会从 cart 的 "forwards" velocity 减去 1000，并把所有 forward velocity 重定向到 curve 的方向。此 velocity 方向的变化会覆盖任何 "diagonal" velocity，这可防止对角速度脱轨，但任何 perpendicular velocity 都不会被保留，而是被丢弃。</p>
+<h3 id="Valid_and_Invalid_Ramps">有效与无效坡道</h3>
+<p>Ramps 在功能上被定义为对 cart 而言，是一格对其 "downward <a href="../pages/Slope.html">slope</a>"（向下斜面）施加 acceleration force，并且允许连接到高或低一个 z-level 的 tracks。此向下斜面要求一辆 cart 至少有一条 track branch 触及一面 wall tile，且恰好一个 carved exit 通往该 ramp 的 "bottom"（底部）格。Ramps 沿此 "downward" 方向加速 carts（可能导致 diagonal movement 对角运动），而 "uphill" ramp 的减速实际上只是 acceleration 反向施加于 cart 的运动方向。</p>
+<p>这正是玩家可在 ramps 行为中找到 <a href="Exploit.html">exploit</a> 的地方——若一座 ramp 有两个 "downhill" exits（如 ramp 上一个 "T junction"，其中只有一个出口朝向一面 wall），那么该 ramp 不提供 acceleration 或 deceleration，允许 carts 无任何 momentum 损失地上 ramp，除标准 "flat track" deceleration 外，因为就 cart 而言，该轨道是平的。（一个 T junction 也不是 curve，所以无论 cart 朝哪个方向行驶，该轨道都被视为 flat and straight（平坦且笔直）。）</p>
+<pre>▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+═▲═▲═▲═▲═▲══╚═╚═╚═╚═╚═
+▒:Wall
+═:Normal track
+▲/╚:N/E Track/Ramp</pre>
+<p>类似效果也能在没有 "downhill" exits 的 ramp 上实现。这可能发生在例如一条东西轨道上有一格 <a href="Channel.html">channel</a>（沟渠）里面有一座 ramp 时。Cart 会穿过那个 "dip"（凹陷）而 velocity 无变化。若你 abuse Track Direction Irrelevance（滥用轨道方向无关性），只设通往 ramp 上方的 exits、不设向下 exits，也可如此。例如，若一辆 cart 从西向东上坡，只在每格 ramp 上雕东出口，会使 cart 上 ramp，然后把其所在格识别为 "flat" 格，从而无视任何上行减速。</p>
+<p>注意，此效应只在 below-derail speeds（脱轨速度以下）可靠发生，因为否则 cart 会把 ramp 当作 ramp jump（坡道跳跃）的邀请。（这几乎总导致与一面 wall 碰撞，停止前进。）</p>
+<h3 id="Falling">坠落</h3>
+<p>坠落时，一辆 minecart 在碰撞时似乎不造成任何 <a href="../pages/Damage.html">damage</a>，这可能是为了允许 cart 在 Z-levels 间 "stacking"（堆叠）。[10] 一名 riding 在被 drop 多个 z-levels 的 minecart 中的 dwarf，会承受正常 fall damage（坠落伤害）。Minecarts 可穿过 up/down <a href="../pages/Stairs.html">stairs</a>（上下楼梯）坠落。</p>
+<p>Airborne（在空中）时，carts 在任何 horizontal direction（水平方向）都不受 friction 影响，会一直前进直到撞上 obstacle。落到 tracks 上的 carts 会立即 regardless of track directionality（无论轨道方向如何）重新上轨。</p>
+<p>坠落的 carts 以专门针对 airborne carts 的 z-only velocity 加速，方式类似于 ramp 给一辆 cart 加速。（实际上，由于一格名义上高是宽／长的 1.5 倍，freefall 中的重力加速度看似比 ramp acceleration 略慢，因为它必须把 cart（或任何其它物体）移动更远距离。）Ramp acceleration 虽逻辑上应部分 z-directional，却只记录为 x- 或 y-directional，且落地时无 z-directional velocity 的 translation（转换）。Landing carts（落地的车）在落地时 vertical velocity 清零，哪怕落在 ramps 上，尽管坠落时有 horizontal momentum 的 carts 会保留它。</p>
+<p>这意味着落到 track ramp 上的一辆 cart 会被加速，仿佛从 ramp 中点开始——即被加速到同样速度，无论它被 dropped 了多少 Z-levels，vertical velocity 都被 negated（抵消）。[11] 因此，乘客的 fall damage 也被抵消。</p>
+<p>然而，落到 floor 上的 carts 可对 floor 下方一格的生物造成 damage。这可用于一种称为 "thumper"（捶打机）的 exploit：让 carts 反复落到要塞入口上方的 floor 上，对 cart 下方的人造成显著伤害（如同碰撞）。</p>
+<h3 id="Cart_Jumps">矿车跳跃</h3>
+<pre>z0z0hidingrampsz+1Az+1B(hiddenramp)
+▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+═▲▲▲▲▲══▲▒▲══╚╚╚╚╚═══▒══▼▼▼▼▼▼═▼▼▼▼▼▼▼╚▼
+▒:Wall
+═:track
+▲:Ramp</pre>
+<p>那些从其当前行进方向看的 "up" ramps 横越而出、上方无 ceiling（天花板）、行进速度高于 derail speed、且前方无 valid ramp track 的 carts，可把一部分 horizontal velocity 转化为 vertical velocity，使 cart 被 projected into the air（抛入空中），直到 vertical velocity 被抵消并被 gravitational acceleration 克服。由于向下加速度按 per-tick 施加，这创造了一个合理的 facsimile（近似品） of the parabolic motion（抛物线运动），即一物体滚上 ramp 并以显著速度被 launch（发射）的抛物线运动。</p>
+<p>在此图中，若其上方无 ceiling，z+1 A 的轨道会在 carts 横越 ramp 时把它们 launch airborne（弹射到空中）。z+1 B（<a href="../pages/Hill.html">hill</a>（山坡）上有 ramp 的那格）不会 launch 该 cart。若有任何 valid ramp，cart 也不会被 launch，哪怕它不朝恰当方向行驶、如 North/South（cart 会无视它，反正它不是 curve，尽管它可能产生导致 diagonal movement 的 acceleration）。</p>
+<p>Carts 也会在撞上一格 untracked tile 时开始 "<a href="../pages/Jumping.html">jumping</a>"，飞越并无视任何轨道，直到准备落地为止。落到 tracked tiles 上的 carts 会 re-rail（重新上轨），聪明的制作者利用此特性单向或另一方向 jump over curved track sections（跳过弯曲轨道段）。（Untracked tiles 上方的 retractable bridges 可能视 bridge 状态而引起 jump 或不引起 jump。）Minecart 速度必须 carefully regulated（仔细调节），以保证 jump length 的可靠性。</p>
+<p>在约 70k velocity 撞上 untracked tiles 会产生一个 vertical component（竖直分量）to acceleration，使 jumps 约 6（horizontal）tiles，但 cart 实际并不离开其 z-level，不过确实如坠落那样给 cart 施加 z-direction velocity。</p>
+<p>At the start of a jump（跳跃开始时），在 cart 停止与地形互动并开始计为 <a href="../pages/Projectile.html">projectile</a>（抛射物）之前，有一个 takeoff period（起飞阶段）（即 cart 会飞过 open space，但仍会撞上 <a href="../pages/Fortifications.html">fortifications</a>、激活 checkpoint effects 等）。Takeoff 前的 "runway" length（滑跑道长度）受 cart 速度影响。飞过 runway 后，cart 开始按 projectile 行事。然而，若 runway 最后一格不是 open space——例如它是 track 或 floor——cart 不会多走 1 extra tile 才按 projectile 行事。换言之，若 runway 最后一格不是 open space，runway 会延长 1 格。</p>
+<p>以足够高速度接近 downward slope 的 carts 也会 jump（或者说，无视 ramp 并向前飞），但若在实际 downhill（下坡）之前经 impulse ramp 利用了 Checkpoint Effect，就不会如此，因为 impulse ramp 会 "trick"（欺骗）cart 以为它已开始 downhill 了。</p>
+<h3 id="Skipping">打水漂</h3>
+<p>若一辆 minecart 移动足够快，它可 skip over（跳过）5 级或更高深度的 water 或 <a href="../pages/Magma_mist.html">magma，试图在它们上水平移动时溅起 mist</a>（雾）或 magma <a href="../pages/Mist.html">mist</a>（岩浆雾）。此水平运动独立于 minecart 及其内容物的重量。</p>
+<p>Skipping 会给 cart 造成显著 friction，甚至一辆以 ramps 的 max speed 行驶的 cart 也只能走约 50 tiles 就需要 re-acceleration（重新加速）。（减速到不再触发 skipping 效应的 carts 当然会 sink（下沉）。）</p>
+<h3 id="Corner_Ramp_Derail">转角坡道脱轨</h3>
+<p>Upward ramps 上的 corners 可引起 diagonal movement，甚至在 cart 旁有一面 wall 时强制脱轨，当它触及一面 wall 时会强制停下，导致 dwarves 必须手动 reset the cart（重置该车）。</p>
+<p>这是因为一辆 cart 在转过 track bend（轨道弯道）进入例如一格 flat tile 后，会受 checkpoint effect 影响，它会对 cart 最后的 ramp acceleration 量施加 5k 的反向 acceleration。由于 cart 刚通过一个 corner，这个补偿速度调整现在会去到该 corner 的 "<a href="../pages/Outside.html">outside</a>"（外侧），并产生足以在十一步后把 cart 带离轨道的 lateral velocity（横向速度）。（Down corner ramps 没有此问题，因为向下方向与过弯后的运动方向 in line 对齐，且 checkpoint effect 只作用于唯一剩余的 movement vector（运动矢量）。）</p>
+<p>此问题有两种修法。一是 simply not put corners on up ramps（就是别在上行坡道上放转角）。二是 cart 通过 ramp 后 "cancel"（抵消）横向速度，或通过让 cart 穿过另一个 corner，或在出口格放一座 high-friction track stop（高摩擦轨道停靠站）。后者情形下，cart 会在期望方向损失 10000 speed，但同样的 speed loss 会施加于不期望的横向速度上，使其 nullified（被抵消）。</p>
+<h3 id="Checkpoint_Effect">检查点效应</h3>
+<pre>▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+▒╔═╗▒▒╔═╗▒
+▒╚▲╝▒▒╚╗╝▒
+▒▒▒▒▒▒▒▒▒▒▒▒▒</pre>
+<pre>▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+▒╔══╗▒▒╔══╗▒
+▒╚▲▲╝▒▒╚╗╗╝▒
+▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</pre>
+<p>Checkpoint effect（检查点效应）由 Larix 详细解释，是 ramps 的一个 odd and highly exploitable feature（怪异且高度可利用的特性）：minecarts 会 "teleport"（传送）穿过下一格轨道，无视几乎所有 minecart physics（矿车物理）（除非它们在所有 walls 或其它 obstacles 前停下，且只尊重无 backing wall（背墙）的 curves 与 below derail speed 的 invalid ramps），并只用 single tick（一 tick）穿过该格，到达下一格最末端。</p>
+<p>当一辆 cart 离开一条 downward ramp 前往任何其它方向的 tile 时，会发生此效应。（这包括朝不同方向加速的 ramps，甚至在一条 standard down ramps 链中的曲线上从加速 East 变为加速 North 的 ramp。）这使得，例如，两座紧邻的 valid straight ramps，一辆 cart 被 dropped 到其中一座上且无 momentum，会照常在 "down" ramp 上获得 acceleration，然后 <a href="../pages/Flying.html">flying</a> up through（飞穿）它驶入的 "up" ramp，momentum 毫无损失，仿佛它来自一座 impulse ramp。若两座 ramps 之间至少隔一格，然后 drop 一辆 cart 进去，该 cart 会在两座 ramps 之间 "<a href="../pages/Rock.html">rock</a>"（摇摆）往返。</p>
+<p>这似乎是因为 ramps 的长度略长于普通格——141,420，而非 100,000 距离。当这在 ramp 后 "snaps back"（弹回）时，它似乎会把 cart 突然投影到轨道前方更远处，哪怕在相对低速行驶时，也使它 jump a tile ahead（跳前一格）。</p>
+<p>此 bug 是未将此 bug 纳入考虑的人群中各种意外行为的根源。它导致 derailments（脱轨）或 seemingly valid impulse elevators（看似有效的冲量电梯）无法爬升。总的来说，它使一个系统行为 extremely counter-intuitively（极其反直觉），且只要 cart 遇见一座 valid ramp 就运作。与此同时，当其效应被纳入考虑时，它高度可利用：它使两座相对坡道紧邻放置时产生不用动力的 "<a href="../pages/Perpetual_motion.html">perpetual motion</a> devices"（永动机装置），因为相对坡道的 "uphill" 效应被无视，阻止了减速。</p>
+<p>关于此 exploit 还有一点值得注意：速度不低于约 71,000 的 carts（足够在一 tick 内走半格 ramp tile），可每 tick 穿过每一格而 velocity 不变，只要 tiles 在 impulse ramp 或实际 down ramp 与任何其它 tile type 之间交替。Cart checkpoint 穿过非 down-ramp 格，并在一 tick 内穿过（impulse）down ramp 格，在它们真正获得 momentum 之前。</p>
+<p>若该 cart 以低于 72,000 速度从西边进入，其中一些 ramps 会引起向东加速。</p>
+<p>这意味着一座不与其它 impulse ramps contiguous（相邻）的 impulse ramp 顶速约 75k：</p>
+<p>此设置使一辆 cart 顺时针行驶，速度在 75k velocity 附近波动。若该 cart velocity 超过 72k，它无法在 ramp 上加速，因为它因 checkpointing 到中点而在一 turn 内离开 ramp。之后，弯道消耗 1k velocity，每 tick 又消耗 10 velocity。</p>
+<p>然而，两座同向 "downwards slope"（向下斜面）的 contiguous impulse ramps 在第二格不受 checkpoint effect 影响，给出功能上三倍的加速空间。这意味着它会以标准速率（每 tick 4.9k）增加 velocity，最高速度 216k。</p>
+<p>此示例使一辆 cart 的移动速度是前一辆 cart 的三倍。</p>
+<p>三座连续 ramps 产生可达到的最高速度。</p>
+<p>实际而言，这意味着只有 consecutive ramps（连续坡道）应被用于高加速，但 singleton ramps（单座坡道）可用来使速度 somewhat regulated（适度受控）。</p>
+<h3 id="Stacking">堆叠</h3>
+<p>若一辆 minecart 落到另一辆 minecart 之上，它们可能形成一个 stack，上面的 cart 位于下面那辆的 z-level 之上。后续 carts 不会形成 stack，而是 quantum stockpile（量子堆放）在同一空间。此行为对以 minecarts 作 weapons 的 <a href="../pages/Megaprojects.html">megaprojects</a>（巨型工程）与 <a href="../pages/Trap_design.html">trap design</a>（陷阱设计）有用。仍应适度：carts 落入一个已被其它 carts 占据的 "stacking" 格需要更长时间，并会花那段时间 "hanging"（悬挂）在 stack 上方空中。这可能导致后续 carts 撞上它们，造成各种 malfunctions（故障）。额外时间是 stack 中每已有每辆车两 game steps，对十辆车的 stacks 伤害不大，但使 100+ 辆车的 stacks rather impractical（相当不切实际）。</p>
+<p>这些上层的 minecarts 一般需要被另一辆 minecart 撞击才能移出，或移除其支撑。后者最安全的做法是用另一辆 minecart 把它射走，手动移除一辆支撑 stack 的 cart 通常会导致 stack 中下一辆 cart 落到 <a href="../pages/Hauler.html">hauler</a>（搬运工）身上。</p>
+<h3 id="Perfectly_Elastic_Collisions">完全弹性碰撞</h3>
+<p>Minecart collisions 是 perfectly elastic（完全弹性的），意味着不仅 minecarts 不受损伤，而且两辆正在滚动的 carts 若正面碰撞速度近似、且一辆 cart 的质量不超过另一辆的两倍，会产生一种 billiard-ball-like effect（台球式效果）：较轻的 cart 从较重的 cart 上弹开，比例速度增幅取决于较重 cart 后方的相对动量。</p>
+<p>对已从 ramps 达到 270,000 maximum speed 的 carts 使用此技巧，可产生 "supersonic"（超音速）carts，以每 tick 数百万的速度行驶（每 tick 走十几格），但它们会突然承受每 tick 10,000 单位的 "terminal velocity"（终端速度）friction。在此有 SCIENCE（科学）帖可_thread_讨论。</p>
+<p>虽然假设上与一座 ramp 结合使用时可把一辆 minecart launch into orbit（发射入轨道），但被发射的车中不能包含任何 cargo（货物），因为碰撞会强制 eject cargo（弹出货物）。你那 "unwilling volunteer"（不情愿的志愿者）<a href="Goblin.html">goblin</a> space pioneers（哥布林太空先驱）将Simply 变成极高速 cart 车轮下的糊状物。</p>
+<h2 id="Non-standard_uses">非标准用途</h2>
+<p>Minecarts 包括一些有趣特性，促成了搬运以外的用途。它们可用于创建 fully-automated quantum stockpiles（全自动量子堆放区）、garbage disposals（垃圾处理）、water reactors（水反应堆）与 portable drains（便携排水口）。把 perishable <a href="../pages/Goods.html">goods</a>（易腐货物）（<a href="../pages/Meat.html">meat</a>（肉）、meals（餐食）等）存在 minecart 内似乎可防腐烂与 <a href="../pages/Vermin.html">vermin</a>（害虫）。Minecarts 可用作 weapons（武器），或用作（希望非致命的）triggers 来重启 stalled <a href="../pages/Health_Care.html">health care</a>（停滞的医疗）。它们也可用来计时／控制 game events（游戏事件），或使用 basic <a href="../pages/Repeater.html">repeater</a>（基础重复器），或更高级的 <a href="Minecart_logic.html">minecart logic</a>（矿车逻辑）。Minecarts 会触发 pressure plates，这意味着 <a href="Trap.html">trap</a> 可设计为当 <a href="../pages/Thief.html">thief</a>（盗贼）试图偷一辆 minecart 时触发。Pressure plate 可用作 automatic and more precise custom "launch when full enough"（“装够就发”）系统——只要你的 minecarts 重量保持不变。你不能在同一格建一座 hatch 或 roller，所以用另一辆 cart bump（碰撞）来 launch。[12] 乘在 minecarts 中的 dwarves 可攻击射程内的敌人（这可追溯到 dev log（开发日志））。这适用于 shooting（射击），他们 actually can hit targets while riding by（确实可在乘车经过时命中目标）。[13] Minecart 是否保护骑乘者、以及它如何与 <a href="../pages/Dodging.html">dodging</a>（闪避）互动，目前未知。Minecart riders 还可练 swimming（游泳）并 detect ambushers（侦测伏击者）。</p>
+<h2 id="Simple_Example_Layouts">简单示例布局</h2>
+<h3 id="2-way_Minecart_Route">双向矿车路线</h3>
+<p><span class="img-ph">🖼 Simple 2-way Minecart Route.png</span></p>
+<p>这是如何建立双向路线的一个示例。</p>
+<ul><li>Stop 1 不倾倒、无摩擦（本例中为北边来的 Feeder Stockpile（喂料堆放区））</li><li>Stop 2 有摩擦并倾倒（本例中向南倾倒）</li><li>Stop 3 不倾倒、无摩擦（本例中为北边来的 Feeder Stockpile）</li><li>Stop 4 有摩擦并倾倒（本例中向南倾倒）</li></ul>
+<p>现在你创建一条 Route，把你想要的物品从 Stop 1 运到 Stop 2。立即把空车 guide 到 Stop 3（因为该 stop 无摩擦，一次 pushed cart 会 overshoot（冲过头）该 stop）。把期望物品从 Stop 3 运到 Stop 4。立即把空 Cart guide 回 Stop 1。</p>
+<h3 id="Automated_Minecart_Funicular_(Elevator_that_also_goes_sideways)">自动矿车缆车（同时横移的电梯）</h3>
+<p><span class="img-ph">🖼 MinecartFunicular.gif</span> <span class="img-ph">🖼 MinecartFunicularTop.gif</span> <span class="img-ph">🖼 MinecartFunicularHatch.gif</span></p>
+<p>这是如何以一组公共轨道从多个 Z levels 设置石料输送、同时自动把 cart 返回其应去之处的一个示例。本例中，南边轨道向上通往卸货点，北边轨道向下用于 cart 返回。图中设计包括：</p>
+<ul><li>靠一面 wall 相隔一格的两座 ramps</li><li>ramps 之上的 tracks，形成一条 inclined track（倾斜轨道）</li><li>wall 对侧、ramps 旁挖的一条 3X1 channel（3x1 沟渠）向下</li><li>2 台 <a href="../pages/Gear_assemblies.html">gear assemblies</a>，一台在两座 ramps 之间，一台在中间 channel 之上</li><li>上行轨道上朝 wall 的 Rollers（本例中为南坡道）</li><li>下行 ramp（本例中为北坡道）旁 channel 上方的一座 hatch</li><li>与上行 channel 斜相邻的一面 wall</li><li>从 hatch 通往那面单墙的 tracks</li><li>轨道弯曲段旁的一面 wall</li><li>一座 pressure plate，设为在 minecart 下方轨道上触发 minecarts 时触发。把该 pressure plate 链接到 hatch</li><li>设置一条 minecart route，在 minecart 所在处只有一个 stop。把条件设为用你希望的任意条件与内容，朝 channel 的方向推 minecart</li><li>每个后续层级需朝下坡方向平移一格</li></ul>
+<p>卸货层只需让 cart 通过一座设为朝你想要方向倾倒的 track stop，然后把它送回下行轨道。它还需为 rollers 提供动力，每层需要 12 power（动力）。</p>
+<p>工作原理</p>
+<ul><li>坐在 pressure plate 上的 minecart 使 hatch 保持打开，好让其它 carts 通过</li><li>当 cart 离开 pressure plate 时，hatch 关闭。这使 cart 穿过 hatch 回到其装载位置</li></ul>
+<h2 id="Adventure_mode">冒险模式</h2>
+<p><span class="img-ph">🖼 Minecart <a href="../pages/Adventure_mode.html">adventure mode</a> menu.png</span></p>
+<p>除了用于搬运，minecarts 也可在 adventure mode（冒险模式）中被 riding（乘坐）。（改编自论坛帖[14]）</p>
+<p>若 minecart 在你的 inventory（物品栏）中，把它 drop（丢下）。若它已在地上， proceed to step 2（进行第 2 步）。</p>
+<p>当你距 minecart 1 格（或站在与 minecart 同一格）时，按 u。</p>
+<p>你会看到下列选项：</p>
+<p>若你 Push（推）minecart，它会朝你选的方向移动几格。Physics 在此起作用，所以它会依通常因素 gain/lose speed（加速／减速）。</p>
+<p>若你 Ride（骑乘）minecart，你会 hop into（跳进）minecart，哪怕你距一格外，它会带着你朝所选方向移动。它会依通常因素 gain/lose speed。Minecart 运动时，你应按 . 来 skip your turn（跳过你的回合）；若你试图在 minecart 仍运动时移动，物理定律会起作用，你会 take damage（受伤）。然而，目前可安全地从运动中的 minecart jump out（跳出）。Bug：10104 或者，你可在 minecart 仍运动时 push 它（尽管不清楚一个人如何弯曲物理定律，在 minecart 内部推一辆运动中的 minecart）。若你朝你已行驶的方向推它，你会 greatly increase（大幅提高）minecart 的 velocity。你也可朝不同方向推它，这会使它 gradually change direction（逐渐改变方向）——所需的 pushes 次数取决于 minecart 的 velocity。Minecart 一旦停下，你可安全地走出它，或再给它一推。注意，若你在 riding 它之后立即 push 一辆 minecart（仍与 minecart 在同一格），它会表现得仿佛你选择了 ride 它。</p>
+<p>当 minecart 在 track 上时，会出现选项，按 tracks 引导的方向 Guide 它。这会把车朝被引导的方向移动 1 格。Guiding 这辆车是把一辆 minecart 从一座 maximum friction track stop（最大摩擦轨道停靠站）移走的唯一方法（除非把它收入 inventory）。</p>
+<p>冒险模式中的 Minecarts 不受缺乏 tracks 的限制。然而，它们会被 natural ramps hindered（阻碍）。试图上坡会导致 cart slamming into the wall（撞进墙）。好消息是 you'll make it over the ramp（你会上到 ramp 之上）。坏消息是你 likely won't stick the landing（多半落地会摔）。</p>
+<p>注意，虽然 carts 若够重够快是 powerful weapons（强大武器），它们也有其局限，一次碰撞可 sharply reduce（大幅削减）一辆 cart 的速度，取决于你撞到什么，可能足以 eject the <a href="../pages/Rider.html">rider</a>（弹出骑乘者）。试图碾过一名 <a href="../pages/Human.html">human</a>（人类）会把他们送飞，试图 ram a <a href="Dragon.html">dragon</a>（撞一条龙）不会有好结果。</p>
+<p>若你想不创建 <a href="../pages/Adventurer.html">adventurer</a> 就测试这个，<a href="Object_testing_arena.html">object testing arena</a> 允许你生成 minecarts（k - c - n）</p>
+<h2 id="Forging_and_Melting">锻造与熔炼</h2>
+<p>Metal minecarts 锻造需 two <a href="../pages/Metal_bars.html">metal bars</a>（两根金属锭），或 six adamantine wafers（六片精金薄晶）。</p>
+<p>当一辆 non-adamantine metal minecart 被 <a href="../pages/Melted.html">melted</a> down（熔炼）时，它会返回 1.8 metal bars，效率 90%。</p>
+<p>当一辆 adamantine minecart 被 melted down 时，它会产出 1.8 wafers，效率 30%。</p>
+<h2 id="See_also">另见</h2>
+<ul><li>The "How Does Minecart" <a href="../pages/Thread.html">Thread</a> by Girlinhat et al.（《矿车如何运作》帖，Girlinhat 等）</li><li>SCIENCE: Quantifying minecart physics by Snaake et al.（《科学：量化矿车物理》，Snaake 等）</li><li>How to build a Multi-cart Ore to Magma Minecart Project without needing power by WanderingKid（《无需动力建造多车矿石转岩浆矿车工程》，WanderingKid）（图片从 wayback <a href="../pages/Machine.html">machine</a> 恢复并在此发布：https://imgur.com/gallery/LpRsDwO）</li><li>My very own Minecart Education Thread. Ten Lessons, now complete. by Larix（我自己的矿车教育帖。十课，现已完结。Larix）</li><li>Real-life railcarts/conveyor hybrid which uses similar <a href="../pages/Mechanics.html">mechanics</a>（现实生活中的轨道车／传送带混合体，使用类似机制）</li></ul>
+<h2 id="Bugs">漏洞</h2>
+<ul><li>若一名 dwarf 有 <a href="../pages/Baby.html">baby</a>（婴儿），她在 boarding（登上）一辆设为被骑乘的 minecart 时会 drop her baby（丢下她的婴儿）。</li><li>Dwarves 对交通安全毫无概念，会走进繁忙的 minecart lines 去取回物体，往往后果致命。这在 clever applications（聪明的用法）中尤其 problemat，因为矮人们依赖 dwarves very frequently（非常频繁）地骑乘 carts，而他们有个坏习惯，在 minecart ride 后把 worn <a href="../pages/Clothes.html">clothes</a>（穿旧的衣服）dump 在轨道上。在这类 ride 的末端加一座 automatically-operated <a href="../pages/Hatch_Cover.html">hatch cover</a>（自动舱口盖）可帮助防止 unfortunate accidents（不幸事故）。</li><li>Dwarves 不能经一扇 unlocked door（未锁的门）guide 一辆 minecart，除非另一名矮人打开该门。Bug：6056</li><li>若一生物与一辆 minecart 相向移动，它们在同一 tick 交换格子时可能 pass without collision（无碰撞通过）。</li><li>Minecart ride 后，一名矮人有时会把 minecart haul 到 <a href="Storage.html">storage</a> stockpile（储存堆放区），留下另一名矮人把车辆 haul 回 route。</li><li>Minecarts falling onto a floor（落到地板上）会伤到 floor 下方一格的生物。Bug：6068</li><li>若一辆高速行驶的 minecart 撞上一面 wall，它及其内容物可能穿过 wall，甚至 embedded in it（嵌在墙里）。Bug：5996</li><li>一辆 minecart 的 initial velocity 不受 weight 影响，无论是被推还是从 rollers 发射。Bug：6296</li><li>移除一座有 vehicle waiting（等待车辆）的 stop 可能使游戏 crash（崩溃）。Bug：5980</li><li>从运动中的 minecart 跳出不会导致 <a href="../pages/Injury.html">injury</a>（受伤）。Bug：10104</li><li>跳进一辆 stationary minecart（静止矿车）可能导致 significant <a href="Injury.html">injury</a>（重大伤害）。Bug：10229</li></ul>
+<p><b>原始文件（<a href="../pages/Raws.html">Raws</a>，未译）</b></p>
+<pre>Raws [ITEM_TOOL:ITEM_TOOL_MINECART] [NAME:minecart:minecarts] [VALUE:50] [METAL_MAT] [WOOD_MAT] [TOOL_USE:TRACK_CART] [FURNITURE] [TILE:254] [INVERTED_TILE] [SIZE:40000] [MATERIAL_SIZE:6] [CONTAINER_CAPACITY:500000]</pre>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

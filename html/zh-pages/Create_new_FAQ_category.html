@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create new FAQ category - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Create_new_FAQ_category" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Create_new_FAQ_category.html">英文原页</a></nav>
+<h1>Create new FAQ category<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 245907（2019-07-21T17:28:28Z）· <a href="https://dwarffortresswiki.org/index.php/Create_new_FAQ_category" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Create_new_FAQ_category" title="DF2014:Create new FAQ category"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p>模板（template）是 wiki 工具，作用有点像全局“copy-paste”（复制粘贴）功能。若你创建一个模板页，可通过简单使用 <code>{{ }}</code> 代码在 wiki 任何其它地方使用它。
+</p><p>例如，若我创建了页面 http://dwarf.lendemaindeveille.com/index.php/Template:Magma_FAQ，我可通过输入 <code>{{Magma FAQ}}</code> 把它插入任何页面。
+</p><p>我充分利用此法把同一类别的 FAQ 问题彼此关联。出于显而易见的原因，每个模板中的代码都类似，下面我提供“blank slate”（空白）版本，你可复制并相应改动。
+</p><p>注：据我所知，创建新模板的唯一方法是把它打进地址栏（加一点 Template: 以与普通页面区分）。它当然会显示“No pages match”（无页面匹配），你可从那里编辑它。
+</p>
+<h2><span class="mw-headline" id="Notation">记号</span></h2>
+<p>我认为有一致命名系统很重要。我创建的所有模板页都是 Category_FAQ 形式（而非“FAQ_Category”）。
+</p><p>例如，http://dwarf.lendemaindeveille.com/index.php/Magma_FAQ 别忘了下划线！（它会变成“空格”）
+</p>
+<h2><span class="mw-headline" id="Template_Code">模板代码</span></h2>
+<p>这是我在模板中用的表格，及我加入的隐形注释，用以帮助任何想往模板加新问题的人。把整节复制进你的模板页，替换此处 bold（粗体）显示的一切（注意有些在右边）。
+</p><p>顺便说，对破坏了本页宽度我很抱歉，但必须这样，否则复制粘贴时此代码会（严重）坏掉。此代码是为 Wood FAQ（木头 FAQ）的，但你可轻松改名以反映你的新类别。
+</p>
+<pre>&lt;!---To add a new question, COPY the following two lines. ALL OF THEM. Yes I *DO* mean the |- stuff TOO. And PASTE them BETWEEN the ###### comments lower on this page.
+|- | [[Your question exactly as you want it to be read by others]] LEAVE THE QUESTION MARK OUT, as this wiki engine doesn't cope well with creating %3F pages. ---&gt;
+&lt;center&gt;
+{| class="collapsible collapsed infobox" style="background-color: #f9f9f9; border: 1px solid #aaa; font-size: 90%; margin: 1em 0em 0em; padding: 2px; text-align: center; width: 60%;"
+! colspan="2" style="border: 1px solid #aaa; font-weight:bold; background-color: #ccf; padding-left: 1em; padding-right: 1em;" | '''Wood FAQ'''
+|-
+| [[Do I really need wood|Do I really need wood?]]
+|-
+| [[Wood|Where can I get wood?]]
+|-
+| [[Tower-cap|How do I build an underground tree farm?]]
+&lt;!--- ########### Insert new questions below this line ########### ---&gt;
+&lt;!--- ########### Insert any new questions above this line ########### ---&gt;
+|-
+|height="10"|
+|-
+| {{Edit|Template:Wood_FAQ|Add a question to the Wood FAQ}}
+|-
+| [[Frequently Asked Questions|Back to the Main FAQ]]
+|}
+&lt;includeonly&gt;[[Category:FAQ - Wood]]]&lt;/includeonly&gt;
+&lt;noinclude&gt;[[Category:Templates]]&lt;/noinclude&gt;
+I want to stress that it is important that you get that category's address correct - that line is a web address that will take users to your template's editing options. It includes Javascript - or whatever it is (I'm no IT expert) - and so it's important you don't screw it up.</pre>
+<p>完成模板代码应样如例。
+</p><p>别忘了把模板放进答案页！否则整个练习便 pointless（无意义）！
+</p><p>例如，若我在 Magma（岩浆）一节回答问题，我会在答案底部加
+</p><p><code>{{Magma FAQ}}</code>
+</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

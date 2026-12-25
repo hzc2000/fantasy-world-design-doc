@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descriptor pattern token - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Descriptor_pattern_token" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Descriptor_pattern_token.html">英文原页</a></nav>
+<h1>Descriptor pattern token<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 298901（2024-04-02T16:12:35Z）· <a href="https://dwarffortresswiki.org/index.php/Descriptor_pattern_token" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="vertical-navbox nowraplinks infobox" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><th><a href="Modding.html" title="Modding">Modding</a><hr /></th>
+</tr><tr>
+<th><big><a href="Token.html" title="Token">Tokens</a></big></th>
+</tr><tr>
+<td><a href="Audio.html">Audio</a> · <a href="Biome.html">Biome</a> · <a href="Graphics.html">Graphics</a> · <a href="../pages/Tile.html">Tile</a> page · <a href="../pages/Interaction.html">Interaction</a> · <a href="../pages/Mod.html">Mod</a> info · <a href="Plant.html">Plant</a> · <a href="../pages/Speech.html">Speech</a> · <a href="../pages/Sphere.html">Sphere</a> · <a href="Syndrome.html">Syndrome</a> · <a href="../pages/Thread.html">Thread</a> · Unit type · <a href="../pages/World.html">World</a></td>
+</tr><tr>
+<th><a href="../pages/Body_Tokens.html">Body tokens</a></th>
+</tr><tr>
+<td><a href="../pages/Body.html">Body</a> · Body detail plan · <a href="../pages/Bodygloss.html">Bodygloss</a> · Tissue</td>
+</tr><tr>
+<th><a href="../pages/Creature_Tokens.html">Creature tokens</a></th>
+</tr><tr>
+<td><a href="Creature.html">Creature</a> · Creature <a href="../pages/Mannerism.html">mannerism</a> · <a href="Personality_facet.html">Personality facet</a> · Creature variation · <a href="../pages/Procedural_graphics_layer.html">Procedural graphics layer</a></td>
+</tr><tr>
+<th>Descriptor <a href="../pages/Tokens.html">tokens</a></th>
+</tr><tr>
+<td><a href="../pages/Descriptor_color.html">Descriptor color</a> · <a href="Color.html">Color</a> · Descriptor pattern · Descriptor <a href="../pages/Shape.html">shape</a></td>
+</tr><tr>
+<th><a href="../pages/Entity_tokens.html">Entity tokens</a></th>
+</tr><tr>
+<td><a href="../pages/Entity.html">Entity</a> · <a href="Ethic.html">Ethic</a> · <a href="Language.html">Language</a> · <a href="Value.html">Value</a> · Position (<a href="../pages/Variable_positions.html">Variable positions</a>)</td>
+</tr><tr>
+<th><a href="../pages/Job.html">Job</a> tokens</th>
+</tr><tr>
+<td><a href="Building.html">Building</a> · <a href="Labor.html">Labor</a> · <a href="Reaction.html">Reaction</a> · <a href="Skill.html">Skill</a> · Unit type</td>
+</tr><tr>
+<th><a href="../pages/Item_tokens.html">Item tokens</a></th>
+</tr><tr>
+<td><a href="../pages/Item.html">Item</a> type · Item definition · <a href="../pages/Ammo.html">Ammo</a> · <a href="Armor.html">Armor</a> · <a href="Instrument.html">Instrument</a> · <a href="../pages/Tool.html">Tool</a> · <a href="Trap_component.html">Trap component</a> · <a href="Weapon.html">Weapon</a></td>
+</tr><tr>
+<th><a href="../pages/Material_tokens.html">Material tokens</a></th>
+</tr><tr>
+<td><a href="Material.html">Material</a> type · Material definition · Inorganic material definition</td>
+</tr><tr>
+<th><hr /><big><a href="../pages/Lua.html">Lua</a></big></th>
+</tr><tr>
+<td>Scripting · Examples · Functions</td>
+</tr></tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Descriptor_pattern_token" title="DF2014:Descriptor pattern token"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p>定义描述符图案（descriptor patterns）的 token，可替代<a href="Color.html#Color_tokens" title="Color">描述符颜色</a>（descriptor <a href="../pages/Colors.html">colors</a>）使用。例如，描述符图案 STRIPES_ORANGE_BLACK 正是虎纹的来源。
+</p>
+<div style="clear:both;"></div>
+<h2><span class="mw-headline" id="Tokens">Token 列表</span></h2>
+<table class="wikitable">
+<tbody><tr><th>Token</th><th>Arguments（参数）</th><th>Usage（用法）</th><th>Description（说明）</th></tr>
+<tr>
+<td><span id="PATTERN" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#PATTERN">PATTERN</a></span>
+</td>
+<td>SPOTS, STRIPES, MOTTLED, IRIS_EYE or PUPIL_EYE
+</td>
+<td><span style="color:red">必需（Required）</span>
+</td>
+<td>图案类型，决定描述文字。
+<ul><li>SPOTS（斑点）：若未给 CP_COLOR 会崩溃<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=11806">11806</a></sup></span>，否则任意数量皆可。</li>
+<li>STRIPES（条纹）：取任意数量的 CP_COLOR token。</li>
+<li>MOTTLED（斑驳）：取任意数量的 CP_COLOR token。</li>
+<li>IRIS_EYE（虹膜）：只显示给出的第三个 CP_COLOR；技术上取任意数量。若未给 CP_COLOR 会崩溃<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=11806">11806</a></sup></span>。若只给一两个 CP_COLOR，组织被描述为“transparent（透明的）”。</li>
+<li>PUPIL_EYE（瞳孔）：只显示给出的第二个 CP_COLOR；技术上取任意数量。若未给 CP_COLOR 会崩溃<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=11806">11806</a></sup></span>。若只给一个 CP_COLOR，组织被描述为“transparent（透明的）”。</li></ul>
+<p>未定义的图案类型会导致描述直接不显示。
+</p>
+</td></tr>
+<tr>
+<td><span id="CP_COLOR" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CP_COLOR">CP_COLOR</a></span>
+</td>
+<td><a href="Color.html#Color_tokens" title="Color">color token</a>（颜色 token）
+</td>
+<td><span style="color:red">必需（大多）（Required (mostly)）</span>
+</td>
+<td>图案所用的颜色。所需 CP_COLOR token 数量与用法见 <a href="Descriptor_pattern_token.html#PATTERN" title="Descriptor pattern token">PATTERN</a> 条目。<a href="Descriptor_color_token.html" title="Descriptor color token">Modded color tokens</a>（模组颜色 token）亦可使用。
+</td></tr></tbody></table>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lua functions - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Lua_functions" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Lua_functions.html">英文原页</a></nav>
+<h1>Lua functions<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 314519（2026-01-29T06:55:47Z）· <a href="https://dwarffortresswiki.org/index.php/Lua_functions" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Lua_functions" title="DF2014:Lua functions"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center;"><a href="Modding.html">Modding</a>（模组）</th></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Tokens.html">Tokens</a>（<a href="Token.html">Token</a>）</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Audio.html">Audio</a> · <a href="Biome.html">Biome</a> · <a href="../pages/Graphics.html">Graphics</a> · <a href="../pages/Tile.html">Tile</a> page · <a href="../pages/Interaction.html">Interaction</a> · <a href="../pages/Mod.html">Mod</a> info · <a href="Plant.html">Plant</a> · <a href="../pages/Speech.html">Speech</a> · <a href="../pages/Sphere.html">Sphere</a> · <a href="Syndrome.html">Syndrome</a> · <a href="../pages/World.html">World</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Body_Tokens.html">Body tokens</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Body.html">Body</a> · Body detail plan · <a href="../pages/Bodygloss.html">Bodygloss</a> · Tissue</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Creature_Tokens.html">Creature tokens</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="Creature.html">Creature</a> · Creature <a href="../pages/Mannerism.html">mannerism</a> · <a href="Personality_facet.html">Personality facet</a> · Creature variation · <a href="../pages/Procedural_graphics_layer.html">Procedural graphics layer</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Descriptor tokens</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Descriptor_color.html">Descriptor color</a> · <a href="Color.html">Color</a> · Descriptor pattern · Descriptor <a href="../pages/Shape.html">shape</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Entity_tokens.html">Entity tokens</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Entity.html">Entity</a> · <a href="Ethic.html">Ethic</a> · <a href="Language.html">Language</a> · <a href="../pages/Value.html">Value</a> · Position (<a href="../pages/Variable_positions.html">Variable positions</a>)</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Job.html">Job</a> tokens</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Building.html">Building</a> · <a href="Labor.html">Labor</a> · <a href="Reaction.html">Reaction</a> · <a href="Skill.html">Skill</a> · Unit type</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Item_tokens.html">Item tokens</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Item.html">Item</a> type · Item definition · <a href="../pages/Ammo.html">Ammo</a> · <a href="Armor.html">Armor</a> · <a href="Instrument.html">Instrument</a> · <a href="../pages/Tool.html">Tool</a> · <a href="../pages/Trap_component.html">Trap component</a> · <a href="Weapon.html">Weapon</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Material_tokens.html">Material tokens</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="Material.html">Material</a> type · Material definition · Inorganic material definition</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="../pages/Lua.html">Lua</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Scripting · Examples · Functions</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="text-align: center;">v · t · e</th></tr></tbody></table>
+<p><a href="Dwarf_Fortress.html">Dwarf Fortress</a> 在 Lua 5.4 标准函数之外还定义了若干函数。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#C.2B.2B_function_calls">1 C++ 函数调用</a></li><li><a href="#Globals">2 全局函数</a><ul><li><a href="#Generation">2.1 生成</a></li><li><a href="#Randomization">2.2 随机化</a></li><li><a href="#Tables">2.3 表</a></li><li><a href="#Debug">2.4 调试</a></li><li><a href="#Spheres">2.5 领域（Spheres）</a></li></ul></li><li><a href="#Generation_tables">3 生成表</a><ul><li><a href="#Custom">3.1 自定义</a></li><li><a href="#Creatures">3.2 生物</a><ul><li><a href="#Creature_patching">3.2.1 生物修补</a></li></ul></li><li><a href="#Entities">3.3 实体</a></li><li><a href="#Interactions">3.4 交互</a><ul><li><a href="#World">3.4.1 世界</a></li><li><a href="#Powers">3.4.2 力量</a></li><li><a href="#Interaction_helpers">3.4.3 交互辅助</a></li></ul></li><li><a href="#Items">3.5 物品</a><ul><li><a href="#Instruments">3.5.1 乐器</a></li><li><a href="#Divine_equipment">3.5.2 神圣装备</a></li></ul></li><li><a href="#Materials">3.6 材料</a></li></ul></li><li><a href="#Random_creatures">4 随机生物</a><ul><li><a href="#rcp_functions">4.1 rcp 函数</a></li><li><a href="#Shared_functions">4.2 共享函数</a></li><li><a href="#Options">4.3 选项（Options）</a></li><li><a href="#rcp_parameters">4.4 rcp 参数</a></li></ul></li></ul></details>
+<h2><span class="mw-headline" id="C.2B.2B_function_calls">C++ 函数调用</span></h2>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>说明</th></tr>
+<tr><td><code>int trandom(int n)</code></td><td>返回 0 到 n-1 之间的 32 位整数。用 DF 内部 RNG 系统，而非 math.random()。</td></tr>
+<tr><td><code>str capitalize_string_words(str s)</code></td><td>把字符串中每个单词首字母大写。</td></tr>
+<tr><td><code>str capitalize_string_first_word(str s)</code></td><td>把字符串中第一个单词首字母大写。</td></tr>
+<tr><td><code>str utterance()</code></td><td>返回一个狗头人（<a href="Kobold.html">kobold</a>）语言的单词。</td></tr>
+<tr><td><code>void lua_log(str s)</code></td><td>把字符串打印到 <a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a>/lualog.txt。<a href="../pages/Log.html">log</a>() 函数更健壮，应改用之。</td></tr>
+<tr><td><code>void raws.register_reactions(table lines)</code><br /><code>void raws.register_creatures(table lines)</code><br /><code>void raws.register_entities(table lines)</code><br /><code>void raws.register_items(table lines)</code><br /><code>void raws.register_inorganics(table lines)</code><br /><code>void raws.register_interactions(table lines)</code><br /><code>void raws.register_languages(table lines)</code><br /><code>void raws.register_plants(table lines)</code></td><td>取一张 token 表，按该类型 <a href="../pages/RAW.html">raw</a> 文件读取。无需添加文件头。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Globals">全局函数</span></h2>
+<p>辅助函数定义在 <a href="../pages/Init.html">init</a>/globals.lua 中，任何脚本都可访问，即使 vanilla_procedural 未加载。
+</p>
+<h3><span class="mw-headline" id="Generation">生成</span></h3>
+<p>此函数定义在 init/generators.lua 中。
+</p>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>说明</th></tr>
+<tr><td><code>table add_generated_info(table tbl)</code></td><td>把 [GENERATED] 加入输入表，若定义了 ID 还加入 [SOURCE_HFID] / [SOURCE_ENID]。生成 <a href="../pages/Raws.html">raws</a> 正确保存所必需。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Randomization">随机化</span></h3>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>说明</th></tr>
+<tr><td><code>value pick_random(table t)</code></td><td>返回表中一个随机值。</td></tr>
+<tr><td><code>value pick_random_no_replace(table t)</code></td><td>返回表中一个随机值，然后把它从表中移除。</td></tr>
+<tr><td><code>value pick_random_conditional(table t, function cond,...)</code></td><td>返回表中满足 cond(...) 的一个随机值。</td></tr>
+<tr><td><code>bool one_in(num x)</code></td><td>以 1/x 概率返回 true。</td></tr>
+<tr><td><code>value pick_random_pairs(table tbl)</code></td><td>返回表中一个随机键。例如 pick_random_pairs({<a href="../pages/Water.html">WATER</a> = true}) 返回 "<a href="Water.html">WATER</a>"。</td></tr>
+<tr><td><code>value pick_weighted_from_table(table tbl)</code></td><td>要求一张带 <a href="../pages/Weight.html">weight</a> 键的表之表。返回一个加权随机值。在 debug 等级 &gt;=4 时，记录掷骰结果（<a href="../pages/Logs.html">logs</a> the roll）。</td></tr>
+<tr><td><code>value generate_from_list(table tbl,...)</code></td><td>要求一张返回 weight 键的函数表。逐个运行函数，返回一个加权随机输出。兽人（<a href="../pages/Werebeasts.html">werebeasts</a>）用它生成一个交互并从中链接选项。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Tables">表</span></h3>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>说明</th></tr>
+<tr><td><code>table split_to_lines(table tbl, string str)</code></td><td>把一个字符串加入表中，每行单独成键。</td></tr>
+<tr><td><code>table map_merge(table tbl1, table tbl2)</code></td><td>合并两张表。若 tbl1 已有某键的值，它不会被覆盖。用于 { WATER = true } 之类的集合。</td></tr>
+<tr><td><code>table table_merge(table tbl1, table tbl2)</code></td><td>把 tbl2 的每个值加到 tbl1 末尾。</td></tr>
+<tr><td><code>bool find_in_array_part(table tbl, value item)</code></td><td>若 item 是 tbl 中的值，返回 true。</td></tr>
+<tr><td><code>void convert_array_to_set(table tbl)</code></td><td>把数组变成集合，例如把 {"a","b","c"} 变成 {a=true,b=true,c=true} 以便索引。</td></tr>
+<tr><td><code>void add_unique(table tbl, value item)</code></td><td>若 item 不已存在，把它加到 tbl 末尾。</td></tr>
+<tr><td><code>void remove_item(table tbl, value item)</code></td><td>移除 tbl 中 item 的全部实例。</td></tr>
+<tr><td><code>table shallow_copy(table tbl)</code></td><td>返回由输入表全部值复制的表。</td></tr>
+<tr><td><code>table deep_copy(table tbl)</code></td><td>返回递归复制输入表全部值的表。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Debug">调试</span></h3>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>说明</th></tr>
+<tr><td><code>void log(...)</code></td><td>把输入记入 Dwarf Fortress/lualog.txt。大多数情况下用它。</td></tr>
+<tr><td><code>string get_caller_loc_string()</code></td><td>返回调试源信息与当前行号。</td></tr>
+<tr><td><code>string get_debug_logger(num level=1,...)</code></td><td>若 debug_level 至少为 <a href="../pages/Level.html">level</a>，记 get_caller_loc_string() 及任何重载。debug_level 是全局变量，默认 0。</td></tr>
+<tr><td><code>function partial_function(function f, arg,...)</code></td><td>返回 f(arg,...)。</td></tr>
+<tr><td><code>function log_table(table tbl, num debug_level=0, num nest_level=0, num added_debug_from_nest=0)</code></td><td>若全局 debug_level 至少为输入 debug_level，记一张表。nest_level 从 0 起，每嵌套一级把 added_debug_from_nest 加入输入调试等级。</td></tr>
+<tr><td><code>function print_table(table tbl, num nest_level=0)</code></td><td>记一张表，无论调试等级如何。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Spheres">领域（<a href="../pages/Spheres.html">Spheres</a>）</span></h3>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>说明</th></tr>
+<tr><td><code>string get_random_sphere_adjective(string sphere)</code></td><td>从全局表 random_sphere_adjective[sph] 返回一个随机字符串。</td></tr>
+<tr><td><code>table get_random_sphere_noun(string sphere)</code></td><td>从全局表 random_sphere_nouns[sphere] 返回一张随机表 tbl。tbl 有两个成员：tbl.str（字符串）；tbl.flags（默认 {OF=true,PREPOS=true,PRE=true}，供语法用）。</td></tr>
+<tr><td><code>table add_sphere_mpp(table sphere_list, string new_s, table available_sphere, table available_sphere_cur)</code></td><td>把 new_s 加入 sphere_list 及全部父项与子项。把加入的领域在 available_sphere 与 available_sphere_cur 中设为 false，并把 available_sphere_cur 中全部敌人设为 false。在调试等级 &gt;= 2 时，会记日志。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Generation_tables">生成表</span></h2>
+<p>generate() 函数定义在 init/generators.lua 中，调用它生成对象。
+</p><p>每种随机对象都通过一个生成 raws 表的函数定义。若要为特定用途生成对象，generate() 可调用表中函数并提供输入，如 tok（唯一 token 字符串）。
+</p><p>例如，遗忘兽（<a href="../pages/Forgotten_Beasts.html">forgotten beasts</a>）是独特的，为每个洞穴区（<a href="../pages/Cave.html">cave</a> <a href="../pages/Region.html">region</a>）生成。若 <a href="../pages/Creatures.html">creatures</a>.<a href="../pages/Fb.html">fb</a> 中定义了多个函数，如 creatures.fb.default 和一个模组遗忘兽，游戏会用权重输出影响哪个被随机选中。
+</p><p>默认情况下，对象按此顺序生成：unittests *、preprocess、do_once、<a href="../pages/Materials.html">materials</a>、<a href="../pages/Items.html">items</a>、<a href="../pages/Languages.html">languages</a>、creatures、interactions、<a href="../pages/Entities.html">entities</a>、postprocess。请注意，你可在任何步骤注册 raws。例如，每个金库实体（<a href="../pages/Vault.html">vault</a> entity）在实体步骤生成一组神圣装备，兽人在生物步骤生成诅咒交互。
+</p>
+<h3><span class="mw-headline" id="Custom">自定义</span></h3>
+<p>主条目：<a href="Lua_scripting.html">Lua scripting</a>#Object generation（对象生成）
+</p><p>游戏用 generate() 生成对象时，下表中全部函数按顺序运行。
+</p><p>random_object_parameters.pre_gen_randoms 与 random_object_parameters.main_world_randoms 只在每次生成调用各为真一次，在世界生成开始时按此顺序各一次。
+</p><p>你无法预测 generate() 何时被调用。经 preprocess 与 postprocess 注册的 raws 应检查任一变量，以免进一步调用无止境地注册 raws。
+</p><p>经这些表存储和调用的函数不传入参数。
+</p>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>说明</th></tr>
+<tr><td><code>preprocess</code></td><td>每次 generate() 调用开始时运行，在单元测试之后。默认含两个函数：<br />preprocess.<a href="Demon.html">demon</a>()，填充 demon_type 字符串输入的分布<br />preprocess.bogeyman_polymorph()，若存在夜鬼（<a href="../pages/Bogeymen.html">bogeymen</a>），生成其变形交互（polymorph interactions）</td></tr>
+<tr><td><code>do_once_early</code></td><td>如同 do_once，但仅当 random_object_parameters.pre_gen_randoms == true 时运行（地图存在之前）。推荐用于生成需放入地图的自定义对象，如动物种群（<a href="../pages/Animal.html">animal</a> populations）、矿物（minerals）。</td></tr>
+<tr><td><code>do_once</code></td><td>在 preprocess 中全部函数之后、其他所有生成步骤之前立即运行。仅当 random_object_parameters.main_world_randoms == true 时运行（史前时期，地图定型后）。推荐用于生成大多数自定义对象。默认含一个函数：<br />do_once.rcp_mat_emission()，加入 RCP_MATERIAL_EMISSION 交互</td></tr>
+<tr><td><code>postprocess</code></td><td>在所有其他生成步骤完成后运行。</td></tr>
+<tr><td><code>unittests</code></td><td>若全局 debug_level 大于 0，在 preprocess 之前运行。期望返回布尔值。</td></tr>
+<tr><td><code>languages</code></td><td>对表中每个函数，注册一种语言。期望键值对表，其中键是单词 token，值是译文字符串。仅初始生成调用。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Creatures">生物</span></h3>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>条目</th></tr>
+<tr><td><code>creatures.angel.great_beast</code><br /><code>creatures.angel.humanoid_generic</code><br /><code>creatures.angel.humanoid_warrior</code></td><td>function(tok)</td><td><a href="../pages/Angel.html">Angel</a>（天使，见类型）</td></tr>
+<tr><td><code>creatures.demon</code></td><td>function(demon_type, <a href="Difficulty.html">difficulty</a>, tok)</td><td>Demon（恶魔）</td></tr>
+<tr><td><code>creatures.experiment.beast_large</code><br /><code>creatures.experiment.beast_small</code><br /><code>creatures.experiment.failed_large</code><br /><code>creatures.experiment.failed_small</code><br /><code>creatures.experiment.humanoid_giant</code><br /><code>creatures.experiment.humanoid</code></td><td>function(tok)</td><td><a href="../pages/Experiment.html">Experiment</a>（实验体）</td></tr>
+<tr><td><code>creatures.fb</code></td><td>function(layer_type, tok)</td><td><a href="Forgotten_beast.html">Forgotten beast</a>（遗忘兽）</td></tr>
+<tr><td><code>creatures.night_creature.bogeyman</code></td><td>function(tok)</td><td><a href="Bogeyman.html">Bogeyman</a>（夜鬼）</td></tr>
+<tr><td><code>creatures.night_creature.nightmare</code></td><td>function(tok)</td><td><a href="../pages/Nightmare.html">Nightmare</a>（噩梦）</td></tr>
+<tr><td><code>creatures.night_creature.troll</code></td><td>function(tok)</td><td><a href="../pages/Night_troll.html">Night troll</a>（夜巨魔）</td></tr>
+<tr><td><code>creatures.night_creature.werebeast</code><br /><code>werebeast_origin_interactions *</code></td><td>function(tok)<br />function(tok, <a href="../pages/Name.html">name</a>, <a href="../pages/Options.html">options</a>)</td><td><a href="../pages/Werebeast.html">Werebeast</a>（兽人）</td></tr>
+<tr><td><code>creatures.titan</code></td><td>function(subregion, tok)</td><td><a href="../pages/Titan.html">Titan</a>（泰坦）</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Creature_patching">生物修补</span></h4>
+<p>主条目：Lua scripting#Tweaks（微调）
+</p><p>虽然 SELECT_CREATURE 无法定向生成对象，但有全局表在构建生物时追加数据。这些表包含能访问 build_body_from_rcp() 中 token、选项与本地函数的函数。这些表中全部函数在构建函数对应阶段运行。
+</p><p>lines、options 与 <a href="../pages/Rcp.html">rcp</a> 是生物的 raw 行与数据，可在这些函数中读取或修改。
+</p>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>时机</th></tr>
+<tr><td><code>btc1_tweaks</code></td><td>function(lines, options, add_to_body, add_to_body_unique, add_tweak_candidate)</td><td>在决定 options.btc（第一个 <a href="../pages/Tweak.html">tweak</a>）之前。</td></tr>
+<tr><td><code>feature_tweaks</code></td><td>function(rcp, options, add_to_body, add_to_body_unique, add_tweak_candidate)</td><td>在设定 options.btc2 之后。add_tweak_candidate() 在 vanilla 此阶段未用。</td></tr>
+<tr><td><code>post_attack_tweaks</code></td><td>function(lines, options, is_in_body)</td><td>在设定 options.attack_tweak 之后。默认运行函数为身体部位加 [<a href="../pages/Attack.html">ATTACK</a>]。</td></tr>
+<tr><td><code>post_gait_tweaks</code></td><td>function(lines, options)</td><td>这是构建函数的最后一项操作。默认含 bogey_polymorph() 函数，检查 options.can_bogey_polymorph 以加该交互。</td></tr></tbody></table>
+<table class="wikitable">
+<tbody><tr><th>本地函数</th><th>效果</th></tr>
+<tr><td><code>void add_to_body(str)</code></td><td>把输入的身体 token 加入 options.body_string 表。</td></tr>
+<tr><td><code>void add_to_body_unique(str)</code></td><td>如同 add_to_body() 与 add_unique()，仅当不存在时才加。</td></tr>
+<tr><td><code>void add_tweak_candidate(str)</code></td><td>把输入加入 options.body_tweak_candidate，指向 tweaks 表中的键。</td></tr>
+<tr><td><code>bool is_in_body(str)</code></td><td>检查输入的身体 token 是否在 options.body_string 中。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Entities">实体</span></h3>
+<p>生成实体会传入 idx 参数，它是为该类型每个实体从 1 起、每增 1 的数字。它可用来给神圣装备赋予唯一 ID。
+</p>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>条目</th></tr>
+<tr><td><code>entities.vault_guardian</code></td><td>function(idx,tok)</td><td>Vault（金库）（angels 天使）</td></tr>
+<tr><td><code>entities.mythical_guardian</code></td><td>function(idx,tok)</td><td><a href="../pages/Mysterious_dungeon.html">Mysterious dungeon</a>（神秘地牢）（<a href="../pages/Dungeon.html">dungeon</a> guardians 地牢守护者）</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Interactions">交互</span></h3>
+<h4><span class="mw-headline" id="World">世界</span></h4>
+<p>世界交互在 generators.lua 的 generate_random_interactions() 步骤生成。
+</p>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>示例</th></tr>
+<tr><td><code>interactions.blessing.minor</code><br /><code>interactions.blessing.medium</code></td><td>function(idx)</td><td><a href="../pages/Die.html">Die</a> roll 效果：luck（幸运）、holy item（圣物）、<a href="../pages/Healing.html">healing</a>（治疗）等</td></tr>
+<tr><td><code>interactions.curse.minor</code><br /><code>interactions.curse.medium</code></td><td>function(idx)</td><td>Die roll 效果：一周诅咒（week of curse）之类</td></tr>
+<tr><td><code>interactions.curse.major</code></td><td>function(idx,tok)</td><td><a href="../pages/Vampire.html">Vampire</a>（吸血鬼）</td></tr>
+<tr><td><code>interactions.disturbance</code></td><td>function(idx)</td><td><a href="../pages/Mummy.html">Mummy</a>（木乃伊）</td></tr>
+<tr><td><code>interactions.mythical</code></td><td>function(idx,power_level, sphere)</td><td><a href="../pages/Dungeon_guardian.html">Dungeon guardian</a>（地牢守护者）</td></tr>
+<tr><td><code>interactions.mythical_item_power</code></td><td>spheres={}, interaction=function()</td><td><a href="../pages/Primordial_remnant.html">Primordial remnant</a>#List of powers（原初残骸力量列表）</td></tr>
+<tr><td><code>interactions.regional</code></td><td>function(idx)</td><td>Reanimating <a href="../pages/Evil.html">evil</a> <a href="../pages/Biomes.html">biomes</a>（复活邪恶生态群落）</td></tr>
+<tr><td><code>interactions.secrets</code></td><td>function(idx, sphere)</td><td><a href="../pages/Necromancer.html">Necromancer</a>（死灵术士）</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Powers">力量</span></h4>
+<p>力量存放在 interactions.powers 表中，可由其他交互生成。每条力量条目的结构包含若干键，决定它如何加入交互的综合征（syndrome）。
+</p>
+<table class="wikitable">
+<tbody><tr><th>键</th><th>输入</th><th>注记</th></tr>
+<tr><td><code>tags</code></td><td><a href="../pages/Table.html">table</a></td><td>用户定义值表，可被其他函数检查。</td></tr>
+<tr><td><code>tags.lieutenant</code></td><td>bool</td><td>若为真，对有智慧亡灵（<a href="Intelligent_undead.html">intelligent undead</a>）可用。</td></tr>
+<tr><td><code>rarity</code></td><td>number n</td><td>越大越罕见。有智慧亡灵以 1/n 概率获得此力量。</td></tr>
+<tr><td><code>gen</code></td><td>table tbl, table end_tbl function(name)</td><td>生成并返回 raws 行。tbl 由 [CE_CAN_DO_INTERACTION] 与 CDI 组成的综合征行构成。end_tbl 由定义该交互的行构成。</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Interaction_helpers">交互辅助</span></h4>
+<p>交互辅助函数由 vanilla_procedural 定义。
+</p>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>注记</th></tr>
+<tr><td><code>table tbl, table end_tbl basic_lieutenant(string name, string name_plural, string token)</code></td><td>生成一个复活有智慧亡灵的交互，调用 basic_lieutenant_powers(token)。</td></tr>
+<tr><td><code>table tbl, table end_tbl basic_lieutenant_powers(string token)</code></td><td>把任意数量的力量（从 interaction.powers 中选）与 0-5 个致病效果（来自 add_curses()）加入当前定义。</td></tr>
+<tr><td><code>table tbl, table end_tbl, int idx add_curses(table tbl, table end_tbl, string token, int num, int start_idx, int sev, table good_effects)</code></td><td>把 num 个诅咒/疾病加入当前定义。good_effects 列出 default_curse_effects 中可造的诅咒，sev 是综合征严重度。基础副官（Basic lieutenants）用严重度 500。</td></tr>
+<tr><td><code>string get_abstract_gesture()</code></td><td>从 gestures 或 gestures_abstract 返回一个随机字符串，用于 [VERB]。</td></tr>
+<tr><td><code>populate_monotone_color_pattern()</code></td><td>把 world.descriptor.color_pattern 中全部 MONOTONE 颜色图案写入全局表 monotone_color_pattern（若未填充）。勿与键相同但为颜色而非图案的 world.descriptor.color 混淆。</td></tr>
+<tr><td><code>add_base_poison_effects(mat, good_effects, sev, max_eff, min_start, max_start, min_peak, max_peak, min_end, max_end, terminal_chance, resist_chance, size_delay_chance, size_dilute_chance)</code></td><td>把 1 到 max_eff 个综合征效果从 good_effects 写入 mat（一张 raw 行表）。有 1/terminal_chance 概率不终结。若该效果为 [RESISTABLE]……（原文句未完）</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Items">物品</span></h3>
+<h4><span class="mw-headline" id="Instruments">乐器</span></h4>
+<p>默认乐器系统目前未对 Lua 开放，但 generators.lua 为每个 token 定义了表。
+</p>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>Token</th></tr>
+<tr><td><code>items.instruments.keyboard</code></td><td>N/A</td><td>[GENERATE_KEYBOARD_INSTRUMENTS]</td></tr>
+<tr><td><code>items.instruments.stringed</code></td><td>N/A</td><td>[GENERATE_STRINGED_INSTRUMENTS]</td></tr>
+<tr><td><code>items.instruments.wind</code></td><td>N/A</td><td>[GENERATE_WIND_INSTRUMENTS]</td></tr>
+<tr><td><code>items.instruments.percussion</code></td><td>N/A</td><td>[GENERATE_PERCUSSION_INSTRUMENTS]</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Divine_equipment">神圣装备</span></h4>
+<p>主条目：<a href="../pages/Divine_equipment.html">Divine equipment</a>（神圣装备）
+</p><p>entities.vault_guardian.default 从列表 angel_item_gens 生成，其默认函数再调用 angel_item_info 中的函数。除非另有说明，Behavior（行为）列指 angel_item_gens.default 如何从这些列表生成。
+</p>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>行为</th></tr>
+<tr><td><code>angel_item_gens</code></td><td>function(prefix,tokens)</td><td>由 entities.vault_guardian.default 调用，后者传入唯一前缀，不提供 tokens。</td></tr>
+<tr><td><code>angel_item_info.armor.pants.gen</code><br /><code>angel_item_info.armor.armor.gen</code><br /><code>angel_item_info.armor.helm.gen</code><br /><code>angel_item_info.armor.gloves.gen</code><br /><code>angel_item_info.armor.shoes.gen</code><br /><code>angel_item_info.shield.gen</code></td><td>function(i,prefix)</td><td>为每个槽位生成 1 件护甲和 1 面盾。</td></tr>
+<tr><td><code>angel_item_info.clothing.pants.gen</code><br /><code>angel_item_info.clothing.armor.gen</code><br /><code>angel_item_info.clothing.helm.gen</code><br /><code>angel_item_info.clothing.gloves.gen</code><br /><code>angel_item_info.clothing.shoes.gen</code></td><td>function(i,prefix)</td><td>为每个槽位生成 1 件衣物。</td></tr>
+<tr><td><code>angel_item_info.weapon.PIKE.gen</code><br /><code>angel_item_info.weapon.WHIP.gen</code><br /><code>angel_item_info.weapon.BOW.gen</code><br /><code>angel_item_info.weapon.BLOWGUN.gen</code><br /><code>angel_item_info.weapon.AXE.gen</code><br /><code>angel_item_info.weapon.SWORD.gen</code><br /><code>angel_item_info.weapon.DAGGER.gen</code><br /><code>angel_item_info.weapon.MACE.gen</code><br /><code>angel_item_info.weapon.HAMMER.gen</code><br /><code>angel_item_info.weapon.SPEAR.gen</code><br /><code>angel_item_info.weapon.CROSSBOW.gen</code></td><td>function(i,prefix)</td><td>生成 5 件武器。这些表对应战斗技能，且不重复。例如，金库不能生成两种剑。</td></tr>
+<tr><td><code>angel_item_info.ammo.ARROW</code><br /><code>angel_item_info.ammo.BOLT</code><br /><code>angel_item_info.ammo.BLOWDART</code></td><td>function()</td><td>当生成远程武器时，还会生成其合适弹药的一个随机子类型。</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Materials">材料</span></h4>
+<table class="wikitable">
+<tbody><tr><th>表</th><th>输入</th><th>条目</th><th>注记</th></tr>
+<tr><td><code>materials.clouds</code><br /><code>materials.rain</code></td><td>function()</td><td><a href="../pages/Evil_Weather.html">Evil weather</a>（邪恶天气）</td><td>相关区域交互由 init/generators.lua 自动写入。</td></tr>
+<tr><td><code>materials.divine.metal</code><br /><code>materials.divine.silk</code></td><td>function(sphere)</td><td><a href="../pages/Divine_metal.html">Divine metal</a>（神圣金属）<br /><a href="../pages/Divine_fabric.html">Divine fabric</a>（神圣织物）</td><td>潜在领域列表由各函数决定。见 <a href="Lua_script_examples.html">Lua script examples</a>#New divine <a href="Metal.html">metal</a>（新神圣金属示例）。[DIVINE] 与 [SPHERE] 由 generators.lua 加，而非各函数内。</td></tr>
+<tr><td><code>materials.mythical_remnant</code></td><td>function(sphere)</td><td>Primordial <a href="../pages/Remnant.html">remnant</a>（原初残骸）</td><td>可能领域由 random_object_parameters.mythical_sphere 决定。</td></tr>
+<tr><td><code>materials.mythical_healing</code></td><td>function()</td><td><a href="../pages/Mythical_substance.html">Mythical substance</a>（神话物质）</td><td></td></tr></tbody></table>
+<h2><span class="mw-headline" id="Random_creatures">随机生物</span></h2>
+<p>vanilla_procedural 生成的生物使用若干共享函数决定其属性。本地 options 表存放这些步骤用的大多数据。
+</p>
+<h3><span class="mw-headline" id="rcp_functions">rcp 函数</span></h3>
+<p>随机生物档案（<a href="../pages/Random_creature_profile.html">random creature profile</a>）决定生成生物的基本身体形态，如“<a href="../pages/Humanoid.html">humanoid</a>（类人）”或“<a href="../pages/Toad.html">toad</a>（蟾蜍）”，并提供选项与数据供后续构建真正的生物定义。
+</p>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>注记</th></tr>
+<tr><td><code>table get_random_creature_profile(options,blacklist)</code></td><td>从 random_creature_types 中、满足 options 中设定参数（如 options.do_water 等）与 blacklist 的选项里加权随机选一。回退到 random_creature_types.GENERAL_BLOB。在 debug_level &gt;= 3 时记录失败；&gt;= 4 时还记录成功。</td></tr>
+<tr><td><code>bool is_valid_random_creature(string creature, bool do_water, bool humanoidable_only, bool is_good, bool beast_only)</code></td><td>按参数检查 creature 是否为某些表中有效键：<a href="../pages/Aquatic.html">aquatic</a>（do_water）、可“twisted into humanoid form（扭成类人形态）”（humanoidable_only）、不是“evil（邪恶）”物种（is_good）、是动物物种（beast_only）。在 debug_level &gt;= 3 时记录。</td></tr>
+<tr><td><code>void finalize_random_creature_types()</code></td><td>若 random_creature_types_finalized 为 false：把它设为 true，并遍历 random_creature_types 清理某些输入。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Shared_functions">共享函数</span></h3>
+<p>默认生物以 add_regular_tokens()、populate_sphere_info()、get_random_creature_profile()、add_body_size() 与 build_procgen_creature() 为生成 raws 的主要步骤。
+</p>
+<table class="wikitable">
+<tbody><tr><th>函数</th><th>注记</th></tr>
+<tr><td><code>add_regular_tokens(tbl,options)</code></td><td>把 token 加到 tbl。设 [PETVALUE]，计算材料弱点（若 options.material_weakness），并按 options.normal_biological 加若干免疫 token。</td></tr>
+<tr><td><code>tile_string(arg)</code></td><td>返回可用于 [CREATURE_TILE] 的字符串。把数字参数括在 ' 中。</td></tr>
+<tr><td><code>add_body_size(tbl,size,options)</code></td><td>加 [BODY_SIZE] 并设 options.body_size。调用 body_size_properties()。</td></tr>
+<tr><td><code>body_size_properties(tbl,size,options)</code></td><td>若 <a href="../pages/Size.html">size</a> &gt; 80,000，加 [<a href="../pages/BUILDINGDESTROYER.html">BUILDINGDESTROYER</a>]；若 size &gt; 100,000，加 [GRASSTRAMPLE] 与 [<a href="../pages/Trapavoid.html">TRAPAVOID</a>]。</td></tr>
+<tr><td><code>populate_sphere_info(tbl,options)</code></td><td>从 options.spheres 加 [SPHERE] token。若 options.do_sphere_rcm，以 1/2 概率设 options.sphere_rcm。</td></tr>
+<tr><td><code>add_poison_bits(tbl,options)</code></td><td>按 options.poison_state 与 options.sickness_name 生成毒性材料。</td></tr>
+<tr><td><code>build_procgen_creature(rcp,tbl,options)</code></td><td>调用 build_body_from_rcp()、build_description() 与 build_pcg_graphics()。</td></tr>
+<tr><td><code>build_body_from_rcp(rcp,tbl,options)</code></td><td>按 rcp 与 options 生成，分配 tweaks（基本身体的变异）、组织、器官、特殊攻击。</td></tr>
+<tr><td><code>build_description(tbl,options)</code></td><td>写入 [DESCRIPTION] 与任何 [PREFSTRING]。</td></tr>
+<tr><td><code>build_pcg_graphics(tbl,options)</code></td><td>按 build_body_from_rcp() 设的 options.pcg_layering 键分配程序图形层。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Options">选项（Options）</span></h3>
+<table class="wikitable">
+<tbody><tr><th>键</th><th>用法</th><th>注记</th></tr>
+<tr><td><code>token</code></td><td>add_poison_bits()<br />build_body_from_rcp()</td><td>该生物的 token。</td></tr>
+<tr><td><code>do_water</code></td><td>get_random_creature_profile()</td><td>使用水生 rcp（water_based_random_creature）。</td></tr>
+<tr><td><code>humanoidable_only</code></td><td>get_random_creature_profile()<br />build_body_from_rcp()</td><td>使用可扭成类人形态的 rcp（humanoidable_random_creature），并自动应用 MAKE_HUMANOID 微调。哪怕身体已类人也会应用。</td></tr>
+<tr><td><code>beast_only</code></td><td>get_random_creature_profile()</td><td>禁止通用类人/ blob /四足 rcp（not_beast_random_creature）。</td></tr>
+<tr><td><code>normal_biological</code></td><td>add_regular_tokens()</td><td>若非真，加 [<a href="../pages/Amphibious.html">AMPHIBIOUS</a>]、[SWIMS_INNATE]、[NONAUSEA]、[NOEXERT]、[NO_DIZZINESS]、[NOPAIN]、[NOSTUN]。实验体（experiments）使用。</td></tr>
+<tr><td><code>always_nobreathe</code></td><td>build_body_from_rcp()</td><td>加 [NOBREATHE]，哪怕不统一（<a href="../pages/Uniform.html">uniform</a>）。</td></tr>
+<tr><td><code>no_general_poison</code></td><td>build_body_from_rcp()</td><td>若非真且生物有血或血浆（<a href="../pages/Ichor.html">ichor</a>），加 [CREATURE_CLASS:GENERAL_POISON]。</td></tr>
+<tr><td><code>fire_immune</code></td><td>build_body_from_rcp()</td><td>加 [FIREIMMUNE]。不影响材料。若生物有火交互则设此项。</td></tr>
+<tr><td><code>material_weakness</code></td><td>add_regular_tokens()</td><td>会对随机武器金属获得 10x [MATERIAL_FORCE_MULTIPLIER]，以及 [GENERAL_MATERIAL_FORCE_MULTIPLIER:1:2]。</td></tr>
+<tr><td><code>is_good</code></td><td>get_random_creature_profile()<br />build_body_from_rcp()<br />build_description()</td><td>禁止“evil（邪恶）”rcp（cannot_be_good_random_creature）。影响材料、tweaks、描述的选项。除非 rcp 强制，否则不能有攻击 tweaks。</td></tr>
+<tr><td><code>is_evil</code></td><td>build_body_from_rcp()<br />build_description()</td><td>影响材料、tweaks、描述的选项。</td></tr>
+<tr><td><code>spheres</code></td><td>populate_sphere_info()<br />color_picker_functions<br />build_description()</td><td>该生物领域（spheres）的集合。</td></tr>
+<tr><td><code>do_sphere_rcm</code></td><td>populate_sphere_info()</td><td>以 1/2 概率把 options.sphere_rcm 设为与其领域相关的材料。</td></tr>
+<tr><td><code>pick_sphere_rcm</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>若统一，以额外 1/2 概率使用与其领域相关的材料。</td></tr>
+<tr><td><code>pos_sphere_rcm</code></td><td>populate_sphere_info()</td><td>populate_sphere_info() 期间可能的领域 RCM 的临时数据存储。</td></tr>
+<tr><td><code>sphere_rcm</code></td><td>build_body_from_rcp()</td><td>强制生物统一，且由该 random_creature_material 制成。</td></tr>
+<tr><td><code>always_insubstantial</code></td><td>build_body_from_rcp()</td><td>若统一，总从 insubstantial_materials 选一种无实体材料。</td></tr>
+<tr><td><code>never_uniform</code></td><td>build_body_from_rcp()</td><td>若 options.r_class 是 UNIFORM，改为 FLESHY。</td></tr>
+<tr><td><code>always_make_uniform</code></td><td>build_body_from_rcp()</td><td>把 options.r_class 改为 UNIFORM。</td></tr>
+<tr><td><code>do_not_make_uniform</code></td><td>build_body_from_rcp()</td><td>不随机把 options.r_class 改为 UNIFORM（通常 1/20 概率），除非设了 options.sphere_rcm。</td></tr>
+<tr><td><code>walk_var</code></td><td>build_body_from_rcp()</td><td>[APPLY_CREATURE_VARIATION] 的字符串，如 "STANDARD_WALKING_GAITS"。通常由 rcp.body_base 设定。</td></tr>
+<tr><td><code>walk_speed</code><br /><code>special_walk_speed</code></td><td>build_body_from_rcp()</td><td>生物步态的基本行走速度。若两者都存在，用 options.special_walk_speed 而非 options.walk_speed。爬行身体用 options.walk_speed 2900，行走身体用 900。</td></tr>
+<tr><td><code>add_fly_gaits</code></td><td>build_body_from_rcp()</td><td>哪怕不加翅膀，生物也有飞行步态。本地 add_fly_gaits 供有翅生物使用。</td></tr>
+<tr><td><code>intangible_flier</code></td><td>build_body_from_rcp()</td><td>若 options.intangible（由某些统一材料设定），设 options.add_fly_gaits 并加 [FILER]。</td></tr>
+<tr><td><code>cannot_swim</code></td><td>build_body_from_rcp()</td><td>不加游泳步态。</td></tr>
+<tr><td><code>no_tweak</code></td><td>build_body_from_rcp()</td><td>不给基本生物加任何 rcp 未指定的随机 tweaks（如身体部位或攻击）。</td></tr>
+<tr><td><code>always_glowing_eyes</code></td><td>build_body_from_rcp()</td><td>若生物有 options.eyes，总加发光眼。</td></tr>
+<tr><td><code>no_glowing_eyes</code><br /><code>cannot_have_antennae</code><br /><code>cannot_have_mandibles</code></td><td>build_body_from_rcp()</td><td>不加列出的身体 tweaks。</td></tr>
+<tr><td><code>no_random_attack_tweak</code></td><td>build_body_from_rcp()</td><td>不加 rcp 未指定的攻击 tweaks（或赋予它们的身体部位）。</td></tr>
+<tr><td><code>strong_attack_tweak</code></td><td>build_body_from_rcp()</td><td>准入攻击 tweaks。除非 rcp 已指定，否则总获得一个攻击 tweak。</td></tr>
+<tr><td><code>experiment_attack_tweak</code></td><td>build_body_from_rcp()</td><td>以 1/4 时间准入有限的攻击 tweaks 集。</td></tr>
+<tr><td><code>sickness_name</code></td><td>add_poison_bits()</td><td>决定此生物所致综合征的名称。</td></tr>
+<tr><td><code>poison_state</code></td><td>add_poison_bits()<br />build_body_from_rcp()</td><td>接受 "<a href="../pages/Liquid.html">LIQUID</a>"（默认）、"GAS" 或 "SOLID_POWDER"。决定此生物毒液的状态。</td></tr>
+<tr><td><code>prioritize_bite</code></td><td>post_attack_tweaks</td><td>若为真，非咬攻击得 [<a href="../pages/Priority.html">PRIORITY</a>:SECOND]；若非真，非咬攻击得 [PRIORITY:MAIN]。</td></tr>
+<tr><td><code>bite_interaction</code></td><td>post_attack_tweaks</td><td>给咬攻击加 [SPECIALATTACK_INTERACTION]。</td></tr>
+<tr><td><code>can_bogey_polymorph</code></td><td>post_gait_tweaks</td><td>允许生物使用夜鬼变形交互（bogeyman polymorph interaction）。</td></tr>
+<tr><td><code>rcp</code></td><td>build_body_from_rcp()<br />build_description()</td><td>在 build_body_from_rcp() 中从 rcp 参数设定。通常派生自 random_creature_types，传递随机生物档案的信息。</td></tr>
+<tr><td><code>r_class</code></td><td>build_body_from_rcp()</td><td>设为 random_creature_class 中的表。描述生物的基本组织/特征，如 FLESHY、CHITIN_EXO 或 UNIFORM。</td></tr>
+<tr><td><code>surface</code></td><td>build_body_from_rcp()</td><td>生物的表层组织。按其 random_creature_class 与任何 tweaks 设定。</td></tr>
+<tr><td><code>rcm</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>由 random_creature_class.UNIFORM.body_fun() 设。若提供了 options.sphere_rcm 则用它，否则按 options.is_evil、options.is_good、options.pick_sphere_rcm、options.rcp.requires_flexible_material 与 options.always_insubstantial 随机选。</td></tr>
+<tr><td><code>post_mat_adj</code></td><td>build_description()</td><td>说明“composed of X（由 X 组成）”之类字符串。通常由 random_creature_material 提供。</td></tr>
+<tr><td><code>matgloss</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>从 random_creature_material 调用无机材料时的临时数据存储。</td></tr>
+<tr><td><code>tok1</code><br /><code>tok2</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>统一生物的 [TISSUE_MATERIAL:options.tok1:options.tok2]。必须由 random_creature_material 提供。</td></tr>
+<tr><td><code>mat_temp1</code><br /><code>mat_temp2</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>统一生物的 [USE_MATERIAL_TEMPLATE:options.tok1:options.tok2]。可由 random_creature_material 提供以加有机材料。</td></tr>
+<tr><td><code>st_tok</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>统一生物的 [TISSUE_MAT_STATE]。必须由 random_creature_material 提供。</td></tr>
+<tr><td><code>fixed_temp</code></td><td>random_creature_class.UNIFORM.body_fun()</td><td>统一生物的 [FIXED_TEMP]。可由 random_creature_material 提供。若用材料模板，加 [MAT_FIXED_TEMP]。</td></tr>
+<tr><td><code>intangible</code></td><td>build_body_from_rcp()</td><td>通常由 random_creature_material 提供的标志。生物为非实体，是 options.intangible_flier 的条件。限制攻击 tweak 的准入。</td></tr>
+<tr><td><code>fire_mat</code></td><td>build_body_from_rcp()</td><td>通常由 random_creature_material 提供的标志。阻止火焰呼吸攻击。</td></tr>
+<tr><td><code>body_string</code></td><td>build_body_from_rcp()</td><td>所用全部 [<a href="Body_token.html">BODY] token</a> 的数组。</td></tr>
+<tr><td><code>body_size</code></td><td>build_description()<br />build_pcg_graphics()</td><td>由 body_size_properties() 设。存放生物体积供以后使用。</td></tr>
+<tr><td><code>body_tweak_candidate</code></td><td>build_body_from_rcp()</td><td>分配 tweaks 的临时数据存储。</td></tr>
+<tr><td><code>tweak</code></td><td>quadruped_function_curry()</td><td>四足腿 tweaks 的临时数据存储。</td></tr>
+<tr><td><code>attack_tweak</code><br /><code>btc</code><br /><code>btc2</code></td><td>build_body_from_rcp()<br />build_description()</td><td>用作检索所选 tweaks 信息键的字符串。由 build_body_from_rcp() 设。</td></tr>
+<tr><td><code>eyes</code><br /><code>beak</code><br /><code>brain</code><br /><code>cheeks</code><br /><code>eyelids</code><br /><code>guts</code><br /><code>heart</code><br /><code>lips</code><br /><code>lungs</code><br /><code>mouth</code><br /><code>neck</code><br /><code>nose</code><br /><code>ribs</code><br /><code>skull</code><br /><code>spine</code><br /><code>teeth</code><br /><code>throat</code><br /><code>tongue</code></td><td>build_body_from_rcp()</td><td>通常由生物的 random_creature_class（MAMMAL、CHITIN_EXO 等）设定。把列出的部位加入生物的身体计划。</td></tr>
+<tr><td><code>blood</code><br /><code>ichor</code><br /><code>goo</code></td><td>build_body_from_rcp()</td><td>通常由生物的 random_creature_class（MAMMAL、CHITIN_EXO 等）设定。设定生物默认的 [<a href="../pages/Blood.html">BLOOD</a>] 类型。</td></tr>
+<tr><td><code>force_goo</code><br /><code>force_ichor</code></td><td>build_body_from_rcp()</td><td>若生物不统一，覆盖生物默认的 [<a href="Blood.html">BLOOD</a>] 类型。</td></tr>
+<tr><td><code>blood_color</code></td><td>build_body_from_rcp()</td><td>期望一个函数，取颜色 HSV 值并返回布尔值。把生物血色设为该函数返回 true 的任何颜色。仅适用于 options.blood 的标准血液。</td></tr>
+<tr><td><code>glowing_eyes</code><br /><code>fingers</code><br /><code>toes</code><br /><code>finger_claws</code><br /><code>toe_claws</code><br /><code>finger_nails</code><br /><code>toe_nails</code><br /><code>finger_talons</code><br /><code>toe_talons</code><br /><code>bat_wings</code><br /><code>lacy_wings</code><br /><code>feathered_wings</code><br /><code>has_proboscis</code><br /><code>do_webs</code></td><td>build_procgen_creature()</td><td>构建身体时若生物有这些特征则设。描述与构建图形时可调用。指甲、爪与利爪会被赋予攻击。</td></tr>
+<tr><td><code>eye_count</code></td><td>build_procgen_creature()</td><td>生物眼睛数量。构建身体时设定。</td></tr>
+<tr><td><code>tail_count</code></td><td>build_procgen_creature()</td><td>生物尾巴数量。可在构建身体前设定。</td></tr>
+<tr><td><code>clp</code></td><td>build_procgen_creature()</td><td>生物身体颜色。除非 rcp.cannot_have_color 为真，否则随机选或按材料选。</td></tr>
+<tr><td><code>eye_clp</code></td><td>build_procgen_creature()</td><td>生物眼睛颜色。构建身体时设定。</td></tr>
+<tr><td><code>color_f</code><br /><code>color_b</code><br /><code>color_br</code></td><td>build_body_from_rcp()</td><td>按 options.clp 设定，除非提供了 options.forced_color。加 [COLOR:options.color_f:options.color_b:options.color_br]。</td></tr>
+<tr><td><code>forced_color</code></td><td>build_body_from_rcp()</td><td>加 [COLOR:options.forced_color.f:options.forced_color.b:options.forced_color.br] 与 [NO_UNIT_TYPE_COLOR]。</td></tr>
+<tr><td><code>animal_coloring_allowed</code></td><td>build_body_from_rcp()</td><td>颜色须为棕色系。</td></tr>
+<tr><td><code>experiment_colors</code></td><td>build_body_from_rcp()</td><td>使用分配给实验体的颜色集。</td></tr>
+<tr><td><code>exp_proc_surface_color</code></td><td>build_pcg_graphics</td><td>存放实验体颜色的索引，供肖像使用。</td></tr>
+<tr><td><code>name_mat</code><br /><code>flavor_adj</code><br /><code>potential_end_phrase</code></td><td>Custom names（自定义名）</td><td>生物材料的名称数组。可由 random_creature_material 提供。</td></tr>
+<tr><td><code>feature_flavor_adj</code></td><td>Custom names</td><td>build_description() 运行时，按生物 tweaks 与颜色的字符串填充 options.flavor_adj。</td></tr>
+<tr><td><code>can_learn</code></td><td>build_description()</td><td>启用某些描述字符串，如“it knows and intones the names of all it encounters（它知道并吟诵它遇到的所有名字）”。默认有智生物使用。</td></tr>
+<tr><td><code>no_extra_description</code></td><td>build_description()</td><td>不在描述末尾加 default_desc_adds / good_desc_adds / evil_desc_adds 的字符串。</td></tr>
+<tr><td><code>custom_desc_func</code></td><td>build_description()</td><td>加一个字符串的输出，而非 default_desc_adds 等。不能有 options.no_extra_description。</td></tr>
+<tr><td><code>end_phrase</code></td><td>build_description()</td><td>在全部其他生成描述部分之后加一短语，如“Now you know why you fear the night.（现在你知道为何惧怕黑夜。）”</td></tr>
+<tr><td><code>and_add</code></td><td>build_description()</td><td>描述语法的临时存储。</td></tr>
+<tr><td><code>pref_str</code></td><td>build_description()</td><td>可能 [PREFSTRING] 的表。</td></tr>
+<tr><td><code>fallback_pref_str</code></td><td>build_description()</td><td>若 options.pref_str 为空时加入的字符串。</td></tr>
+<tr><td><code>odor_string</code><br /><code>odor_level</code></td><td>build_body_from_rcp()</td><td>分别设 [ODOR_STRING] 与 [ODOR_LEVEL]。可由 random_creature_material 提供。</td></tr>
+<tr><td><code>forced_odor_string</code><br /><code>forced_odor_level</code><br /><code>forced_odor_chance</code></td><td>build_body_from_rcp()</td><td>设 [ODOR_STRING] 与 [ODOR_LEVEL]（默认 90），以 1 in options.forced_odor_chance 的时间。</td></tr>
+<tr><td><code>always_odor</code></td><td>build_body_from_rcp()</td><td>哪怕生物统一，也可使用 options.forced_odor_string。</td></tr>
+<tr><td><code>pcg_layering</code></td><td>build_pcg_graphics()</td><td>程序图形层的集合。由 build_pcg_graphics() 设。</td></tr>
+<tr><td><code>pcg_layering_base</code></td><td>build_pcg_graphics()</td><td>基本 PCG 图层集字符串，拼接成 options.pcg_layering 键。由 build_body_from_rcp() 设。</td></tr>
+<tr><td><code>pcg_layering_modifier</code></td><td>build_pcg_graphics()</td><td>PCG 分层额外信息，如实验体皮肤类型。由 build_body_from_rcp() 设。</td></tr>
+<tr><td><code>use_werebeast_pcg</code></td><td>build_pcg_graphics()</td><td>若为真，用兽人的图层。</td></tr>
+<tr><td><code>experiment_layering</code></td><td>build_pcg_graphics()</td><td>若为真，用类人实验体的图层。期望 options.experiment_colors 为真。</td></tr>
+<tr><td><code>is_male_version</code><br /><code>night_creature_strength_pref</code><br /><code>night_creature_agile_pref</code><br /><code>night_creature_strength_agile_pref</code></td><td>night_troll_names</td><td>Night trolls（夜巨魔）使用的标志。</td></tr>
+<tr><td><code>no_default_werebeast_curse</code></td><td>werebeast_origin_interactions.default()</td><td>若自定义函数 creatures.night_creature.werebeast 中此项为真，generate_from_list(werebeast_origin_interactions,tok,rcp.name_string,options) 将无法使用 werebeast_origin_interactions.default。这让模组能更好地控制兽人诅咒的准入。</td></tr>
+<tr><td><code>amalgam_experiment</code><br /><code>failed_experiment</code></td><td>experiment_description()</td><td>默认实验体使用的标志。</td></tr>
+<tr><td><code>experiment_name_type</code><br /><code>experiment_name_token</code></td><td></td><td>代替 ropar.making_experiment 为实验体命名的名词数组。</td></tr>
+<tr><td><code>is_large</code></td><td>make_failed_rcp()</td><td>用于大型失败实验体。把生物图块首字母大写。</td></tr>
+<tr><td><code>eadj</code><br /><code>fadj</code></td><td>Custom names</td><td>复杂名称生成的临时数据存储。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="rcp_parameters">rcp 参数</span></h3>
+<p>见随机生物参数（<a href="Lua_scripting.html#Random_creature_parameters" title="Lua scripting">Random creature parameters</a>）。
+</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

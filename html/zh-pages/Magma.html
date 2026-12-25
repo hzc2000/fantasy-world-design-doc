@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magma - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Magma" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Magma.html">英文原页</a></nav>
+<h1>Magma<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 322420（2026-10-23T16:54:14Z）· <a href="https://dwarffortresswiki.org/index.php/Magma" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（7 节）</summary><ul><li style="margin-left:16px"><a href="#Magma_sources">岩浆来源</a></li><li style="margin-left:32px"><a href="#Magma_pools">岩浆池</a></li><li style="margin-left:32px"><a href="#Volcanoes">火山</a></li><li style="margin-left:32px"><a href="#Magma_sea">岩浆海</a></li><li style="margin-left:16px"><a href="#Finding_magma">寻找岩浆</a></li><li style="margin-left:16px"><a href="#Working_with_magma">处理岩浆</a></li><li style="margin-left:16px"><a href="#Bringing_magma_up">把岩浆运上来</a></li><li style="margin-left:32px"><a href="#Pump_stacks">泵塔</a></li><li style="margin-left:32px"><a href="#Magma_pistons">岩浆活塞</a></li><li style="margin-left:32px"><a href="#Minecarts">矿车</a></li><li style="margin-left:48px"><a href="#Design_1">设计 1</a></li><li style="margin-left:48px"><a href="#Design_2">设计 2</a></li><li style="margin-left:48px"><a href="#Design_3:_Minimalist_magma_moving">设计 3：极简岩浆搬运</a></li><li style="margin-left:48px"><a href="#Design_4:_Urist.27s_Cradle">设计 4：Urist 的摇篮</a></li><li style="margin-left:48px"><a href="#Design_5:_Fill_Station">设计 5：填充站</a></li><li style="margin-left:48px"><a href="#Recovering_stuck_carts">回收卡住的矿车</a></li><li style="margin-left:16px"><a href="#Using_magma">使用岩浆</a></li><li style="margin-left:16px"><a href="#Properties_of_magma">岩浆的性质</a></li><li style="margin-left:16px"><a href="#Dangers_of_magma">岩浆的危险</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Magma">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p><span class="img-ph">🖼 Magma levels anim.gif</span> Magma（岩浆）是炽热的熔融岩石，从地下深处涌出（但也没深到矮人找不到的地方），通过地图边缘或岩浆池下方的区域进入地图。涌出地表面的 Magma 称为 <a href="../pages/Lava.html">Lava</a>（熔岩）；然而，物质本身并无不同。Magma 非常 <a href="../pages/Fun.html">Fun</a>（有趣／致命乐子）。Magma 可作为热源，在 <a href="Magma_Smelter.html">magma smelters</a>（岩浆熔炉）、<a href="Magma_Forge.html">magma forges</a>（岩浆锻炉）、<a href="Magma_Glass_Furnace.html">magma glass furnaces</a>（岩浆玻璃炉）和 <a href="Magma_Kiln.html">magma kilns</a>（岩浆窑）中替代 <a href="Fuel.html">fuel</a>（燃料）。Magma 极其炽热，这可能导致更多 Fun。能承受 magma 温度的材料称为 <a href="Magma-safe.html">magma-safe</a>（耐岩浆），清单相当长。Magma 从不冷却，但如果长时间停留在 1/7 深度会<a href="Water.html#Evaporation">蒸发</a>，很像 <a href="../pages/Water.html">water</a>（水）。没有 <a href="Screw_pump.html">screw pumps</a>（螺旋泵）施加<a href="Pressure.html">pressure</a>（压力）时，magma 的流动与无压水相同，这意味着填充大片区域需要特别考虑（见下文）。当 magma 与 water 混合时，会形成 <a href="Obsidian.html">obsidian</a>（黑曜石）（以及 <a href="Steam.html">steam</a>，蒸汽）。注意，位于半熔融岩石上方的 magma 与 water 混合时会消失（而不是冷却成 <a href="../pages/Obsidian.html">obsidian</a>）。一些基于 <a href="Fire.html">fire</a>（火）的<a href="Creature.html">creature</a><a href="../pages/%s.html">s</a>（生物）以 magma 为家，或干脆对它免疫。</p>
+<h2 id="Magma_sources">岩浆来源</h2>
+<p><span class="img-ph">🖼 Magma_spill_anim.gif</span> 岩浆涌入，点燃作坊。</p>
+<p>Magma 出现在几种不同的地质构造中：</p>
+<h3 id="Magma_pools">岩浆池</h3>
+<p><span class="img-ph">🖼 Magma_preview.png</span> 不太走运的 7。</p>
+<p>尽管名为 <a href="../pages/Magma_Pool.html">magma pool</a>（岩浆池），它们更像管道。它们可以在地下找到，但很少能到达上层 z-levels（40+）。大多数在岩浆海上方几个 <a href="../pages/Z.html">z</a> 层就终止了，不过有些可能跨越 100 多个 z 层。</p>
+<p>Magma pools 似乎总与 <a href="../pages/Magma_sea.html">magma sea</a>（岩浆海）相连，海与管道偶尔能达到同一层高，因而难以区分。不过，magma pools 可以通过周围的 obsidian（黑曜石）墙壁来辨认。Magma pools 会慢慢自行补充，为玩家提供无限的 magma 来源。包含该 <a href="../pages/Pool.html">pool</a> 的整个 <a href="Embark.html">embark</a> 地块会间歇性地喷出 magma，直到其中的 magma 达到其自然水平（即出发时的 magma 水平），或直到被一座桥、地板或墙的底部拦住为止。</p>
+<h3 id="Volcanoes">火山</h3>
+<p><a href="Volcano.html">Volcanoes</a>（火山）是直达地面的 magma pools。<a href="../pages/Volcanoes.html">Volcanoes</a> 是无尽的 magma 来源，因为它们总会自行补充。它们从不喷发，与现实中的对应物不同。Volcanoes 是在 <a href="Location.html">location</a>（地点）界面上可见的地理特征，因此在为你的要塞选址时要容易得多。</p>
+<h3 id="Magma_sea">岩浆海</h3>
+<p><a href="Magma_sea.html">Magma sea</a>（岩浆海）是地下深处的一大片 magma。几乎所有地图在最低的 z-levels 都包含一片 magma <a href="../pages/Sea.html">sea</a>，不过它不便的位置可能会促使你的矮人把 magma <a href="#Bringing_magma_up">bring the magma up</a>（运上来）到要塞 proper（proper 本体区）。</p>
+<h2 id="Finding_magma">寻找岩浆</h2>
+<p>几乎所有地图在最低的 z-levels 都有可用的 magma，但选择一个来源更易于到达的地点可能更有利，尤其是刚起步时。</p>
+<p>在 ASCII 模式下，volcanoes 在 starting <a href="../pages/Location.html">location</a> chooser（起始地点选择器）的 “local”（局部）界面上显示为 <code>≈</code>——本质上就是红色的水——在 “<a href="../pages/Region.html">region</a>”（区域）界面上显示为 <code>^</code>。注意 “region” 界面上的 <code>≈</code> 意思完全不同（红色沙）。在图形版中 volcanoes 看起来像 <span class="img-ph">🖼 <a href="../pages/Volcano.html">Volcano</a> <a href="../pages/Neutral.html">neutral</a>.png</span>。</p>
+<p>当你在有 volcano 的地方 embark 后，矮人抵达目标地点，你应该会在地图上看到一大片红色的 <a href="Lava.html">lava</a> 池。如果没有，你的 volcano 应该在地下某处。你需要用 <a href="Exploratory_mining.html">exploratory mining</a>（勘探挖掘）来找到它。如果你能在地表找到一大片没有巨石的 obsidian，很可能下面有 <a href="../pages/Magma_vent.html">magma vent</a>（岩浆喷口），那会是个不错的挖掘起点。</p>
+<p>比简单找到一座 volcano 更难的是，找到一座同时靠近适合建筑的地形的 volcano。取决于你的需求——你可能在寻找流动水源、一座有矿物的 <a href="Mountain.html">mountain</a>（山）、健康的 <a href="Tree.html">tree</a>（树木）种群、用于<a href="Steel.html">steel</a>（钢）生产的 <a href="../pages/FLUX.html">flux</a>（熔剂）层，甚至四者兼备——合适的建筑地点可能极其稀缺。</p>
+<h2 id="Working_with_magma">处理岩浆</h2>
+<p>尽管 magma 是液体，但除非被泵送，否则它不会通过 <a href="Pressure.html">pressure</a>（压力）移动。一条 1 格宽的沟渠或隧道要将 magma 带过整张地图，可能需要长达一年才能填满。再加上它会蒸发，填充一座水库可能变得困难而乏味。经验法则：从无压的 1 格宽源头流出的区域，宽度不应超过约三格、长度不应超过 20 格，否则蒸发速度会与填充速度一样快。</p>
+<p>这种较慢的流速可以让矿工在挖进 magma <a href="../pages/Reservoir.html">reservoir</a>（岩浆水库）时存活，前提是他们足够幸运。不过，有办法将这种风险降到最低：</p>
+<p><b>从上方挖掘（<a href="../pages/Digging.html">Digging</a> From Above）：</b>如果你能在 magma 上方找到合适位置，你的矿工可以在保持高于 magma 水平的情况下挖一条 <a href="Channel.html">channel</a>（沟渠）。不过要警告的是，你的矮人可能会把通往 magma 沟渠的 <a href="../pages/Ramp.html">ramp</a>（斜坡）当作捷径；建议预先把该沟渠指定为限制 <a href="Traffic.html">traffic</a>（通行）的区域。</p>
+<p><b>忙到离开（Busy To Leave）：</b> <a href="http://www.bay12forums.com/smf/index.php?topic=111883">（见论坛）</a> 挖进 magma 的矮人常常不是因为无法逃跑而死，而是因为他们选择不逃。通过确保矮人手头还有另一项任务在等着（理想情况下在很远的地方），他们会立即远离随之而来的 magma 流。</p>
+<p>只需挖到 lava <a href="../pages/Tube.html">tube</a>（熔岩管）的一角，然后把最后一块平滑掉。在你将要 breach（凿穿）的位置几格之内挖一段楼梯，向上并回到你的要塞内，这样你的矮人就能在 magma 追上他之前逃出去。现在把被平滑的角指定为 carved（雕刻）成 <a href="../pages/Fortification.html">fortification</a>（工事）。现在矮人刚开始雕刻工事时——这是最重要的部分！——立即指定一大堆其他格子去平滑／雕刻。你的矮人实际上是否真的去平滑、雕刻或 <a href="../pages/Engrave.html">engrave</a>（雕刻铭文）那些格子并不重要，重要的是当他们完成当前任务时，他们立即在要塞别处接下另一项平滑／雕刻／<a href="Engrave.html">engrave</a> 任务。如果没有，他们会在挑选新任务时停顿哪怕最短的一瞬，从而导致死亡。但如果他们手头有工作，他们会瞬间转身冲上楼梯，阻止 magma 追上并杀死他们。”</p>
+<p><b>多一点离开时间（A Little More <a href="../pages/Time.html">Time</a> To Leave）：</b>如果你发现你的矮人从 flowing magma（流动的岩浆）中逃跑仍不够快，可以通过把 magma/volcano shaft（岩浆／火山竖井）的一个角落格向下开凿、而不是雕刻工事，来为他们争取一些额外的逃跑时间。这样，从竖井逃出的最初几层 magma 实际上会落入开凿的沟渠，而不是径直流向矿工的路径。对逃跑路径和 breach 格周围的某些格向下开凿，可能有助于买到一点额外时间，只需确保逃跑路径本身没有被开凿。</p>
+<p><b>从下方利用（<a href="Exploit.html">Exploit</a> From Below）：</b> <a href="http://www.bay12forums.com/smf/index.php?topic=110724">（见论坛）</a> 矿工能够挖出他们头顶斜上方的格子，<b>哪怕头顶有一座桥</b>，但前提是他们脚下有 <a href="Ramp.html">ramp</a>（斜坡）或上楼梯可站。先挖出你的 magma <a href="../pages/Tunnel.html">tunnel</a>，把 magma 输送到要塞中任何需要的地方，一直挖到紧贴 volcano <a href="../pages/Pipe.html">pipe</a>（火山管道）。然后沿管道开凿一条沟渠，宽度可按隧道宽度来开，确保留住开凿产生的 ramp。如果开凿后因任何原因没有留下 ramp，就在桥下方的格子里建一个。在沟渠上方建一座 <a href="../pages/Magma-safe.html">magma-safe</a> 的 retracting <a href="Bridge.html">bridge</a>（可收缩桥，rising bridge 起桥不管用），确保完全覆盖，然后封死进入 magma <a href="Tunnel.html">tunnel</a> 的通路。另挖一条新路径，以进入现在被桥盖住的沟渠。最后，把 magma tunnel 所在 Z 层上的 magma <a href="../pages/Wall.html">wall</a> 指定为挖掘。你的矮人会站在桥下沟渠中的 ramp/楼梯上，却不知怎么仍能挖出斜上方的格子，使 magma 安全地流到桥上，而矮人毫发无损。</p>
+<p>示例（用 <kbd>&lt;</kbd> <kbd>&gt;</kbd> 导航）：</p>
+<pre>Z=0      
+═════╗≈≈≈
+....╥║≈≈≈
+....║║≈≈≈
+....╨║≈≈≈
+═══╦═╣≈≈≈
+   ║X║≈≈≈
+   ╚═╝≈≈≈</pre>
+<pre>Z=1      
+      ≈≈≈
+      ≈≈≈
+      ≈≈≈
+      ≈≈≈
+═════╗≈≈≈
+....X║≈≈≈
+═════╝≈≈≈</pre>
+<pre>Z=-1     
+   ╔═╗≈≈≈
+   ║▲║≈≈≈
+   ║▲║≈≈≈
+   ║▲║≈≈≈
+   ║.║≈≈≈
+   ║X║≈≈≈
+   ╚═╝≈≈≈</pre>
+<p>务必把最上层 <a href="../pages/Z-level.html">z-level</a> 与矿工隔绝，并对上层高亮的格子 <b><a href="Mining.html">Mine</a>（挖掘）</b>（<kbd>m</kbd>）<span class="img-ph">🖼 Ui m.png</span>。</p>
+<h2 id="Bringing_magma_up">把岩浆运上来</h2>
+<p>Magma 可以通过三种不同方法运到地面：<a href="../pages/Pump.html">pump</a> stacks（泵塔）、magma pistons（岩浆活塞）和 <a href="../pages/Minecarts.html">minecarts</a>（矿车）。Pump stacks 概念上最简单，但制作需要巨量的游戏内时间。Magma pistons 制作往往更快，但理解如何建造它们需要更多时间。Minecarts 是个简单方案，但比 pump stacks 需要更多管理，因为它们可能会把水库装得溢出。</p>
+<h3 id="Pump_stacks">泵塔</h3>
+<p>通过常规的 <a href="Screw_pump.html#Example_layouts_23pump_stack">pump stack</a>（泵塔）从 <a href="Magma_sea.html">magma sea</a>（岩浆海）向上泵送 magma 是大量工作，需要几十台泵和可观的动力。把所有泵都做成 <a href="Magma_safe.html">magma safe</a>（耐岩浆）也需要大量宝贵材料，如 <a href="../pages/Iron.html">iron</a>（铁），或一套运转中的玻璃产业。</p>
+<h3 id="Magma_pistons">岩浆活塞</h3>
+<p><a href="Magma_piston.html">Magma pistons</a>（岩浆活塞）是把 magma 移到近地面的另一种方法。与 pump stacks 相比，magma pistons 建造所需的时间更少、宝贵材料也更少。不过，magma pistons 比 pump stacks 稍复杂一些，因此理解如何操作和建造它们需要更多时间。</p>
+<h3 id="Minecarts">矿车</h3>
+<p><a href="Minecart.html">Minecarts</a>（矿车）浸入 6/7 或 7/7 的 magma 中会装满 magma。每辆 <a href="../pages/Minecart.html">minecart</a> 可容纳价值 2/7 的 magma，这会从格子中的 magma 量中扣除（一辆被倾倒的 minecart 扣除略少于 2/7（但仍会装到 833），留下 6/7）。随后 minecart 会显示为含有 magma [833]。用于此目的的 minecarts 必须由 <a href="Magma-safe.html">magma-safe</a>（耐岩浆）材料制成。</p>
+<p>装满 magma 的 minecarts 可以在 <a href="../pages/Track_stop.html">track stop</a>（轨道终点站）倾斜，会从终点站向指定方向倾倒出 magma。因此，难题在于把装满 magma 的 minecart 送到 track stop。这里有两个后勤难关，以及几种应对方法。</p>
+<p>第一个决定是如何把 minecart 从 magma 格子中分离出来。“显而易见”的方法是在 magma 中建造 <a href="Roller.html">rollers</a>（滚轮）把 minecarts 拉出来；这样的 <a href="../pages/Rollers.html">rollers</a> 也需要是 magma-safe 的。另一种方法是排干 magma，然后等待蒸发。第三种方法是把 minecart 填充区的 magma 泵出去。</p>
+<p>第二项任务是如何把解放出来的装载 magma 的 minecart(s) 送到将要建造你的 <a href="../pages/Smelters.html">smelters</a>/<a href="../pages/Forges.html">forges</a>（熔炉／锻炉）的 track stop。这里同样有多种有效方法。“显而易见”的方法是修建从 magma sea 到地面的轨道。Minecart 轨道可以由矮人操作，也可以用 powered rollers（动力滚轮）或 <a href="Minecart.html#Impulse_ramps">impulse ramps</a>（冲量斜坡）全自动运行。取决于 track stop 的位置，可以把 track stop 做成在岩浆水库（reservoir）开始溢出时会熔化／燃烧的材料，从而防止危险的溢出。</p>
+<p>一种不那么明显的方法是直接<em>搬运（carry）</em>它们。<a href="../pages/Dwarves.html">Dwarves</a> 可以安全地搬运一辆装满 magma 的 minecart（尽管因其重量而缓慢）。可以用 <a href="Wheelbarrow.html">Wheelbarrows</a>（手推车）大幅加快搬运速度；不过，如果 wheelbarrows 不是 <a href="Magma-safe.html">magma-safe</a>* 的（例如它们是 <a href="Wood.html">wooden</a>（木制的）），它们会很快<a href="Wear.html">磨损</a>，最有可能在搬运工作中途解体。如果一辆 minecart 被滞留在半路（要么因为搬运者累了，要么因为 <a href="../pages/Wheelbarrow.html">wheelbarrow</a> 烧毁了），会分配另一项搬运任务把它移走，或移回其来源 <a href="../pages/Stockpile.html">stockpile</a>（堆放区），或沿目的地更远处移动。务必让你的 <a href="Stockpile.html">stockpile</a> 设置考虑到这些可能性，以免浪费大量时间把一辆 minecart 搬到一半又搬回去，陷入循环。</p>
+<dl><dd>(* 最便宜的耐岩浆手推车金属是 <a href="Nickel.html">nickel</a>（镍），它没什么其他特殊用途。尽管 <a href="Nether-cap.html">nether-cap</a>（幽暗帽菇）木材有一些耐岩浆性能，但若用作 minecart 会燃烧。）</dd></dl>
+<h4 id="Design_1">设计 1</h4>
+<pre>▒▒▒
+▒#▒    # = floor grate
+▒%▒    % = south facing pump
+▒%▒▒
+▒▲▲▒    Left ramp ▲ has a left-pushing roller
+▒▒▒▒    Right ramp ▲ has a retracting bridge</pre>
+<p>gchristopher 在论坛上发布的<a href="http://www.bay12forums.com/smf/index.php?topic=125679.msg4217863#msg4217863">一个设计</a>中，一台泵可以为 <a href="Roller.html">roller</a>（滚轮）供能，使该 ramp（斜坡）符合建造 <a href="../pages/Roller.html">roller</a> 的条件，并让沟渠保持 7 的 magma 量、使矿车瞬间装满。</p>
+<p>如果你从至少高出 2 个 z 级别的地方把 minecarts 直接落到右侧 ramp 上，这个装置具有神奇性质：它能处理任意数量的 minecarts，并以恒定的受控速度分发它们。矿车由 roller 推上左侧 ramp。</p>
+<p>如果你延长右侧的桥，那个格子就不再是 ramp 了。恰好一辆 minecart 会落到那个格子上并停留在那里，所有其他从上方落下的 minecarts 会在上方 1 个 z 级别形成 quantum pile（量子堆）。</p>
+<p>gchristopher 说，他上次建造时测得矿车分发速度为每 8 ticks（<a href="../pages/Tick.html">tick</a>）1 辆。这慢到可以用 impulse ramp（冲量斜坡）螺旋把矿车送到地面，但又快到仍能迅速用 magma 覆盖大片区域。</p>
+<p>同样的设计也适用于水，可以在不需 pump stacks 的情况下快速廉价地营造各种高大的 <a href="../pages/Waterfall.html">waterfall</a>（瀑布），灵活性很强。</p>
+<h4 id="Design_2">设计 2</h4>
+<p>Rafal99 发布了另一个<a href="http://www.bay12forums.com/smf/index.php?topic=109460.msg3374816#msg3374816">设计</a>，使用矮人驱动的手推车，把装满 magma 的 minecarts 从一座 minecart stockpile 运到另一座。</p>
+<pre>▒ddddd=====S==&lt;&lt;Zccccc      Near the surface (top view)
+           U
+
+▒bbbbb==      ==&lt;&lt;Xaaaaa    Near the magma (side view)
+        \7777/
+
+\7777/   - Magma reservoir, with tracks in it and rollers to bring minecart up 
+                the ramp
+U        - Here we want magma
+aabbccdd - Stockpiles accepting minecarts
+===&lt;&lt;    - Track and rollers
+S        - Track stop, set to lowest friction (so it doesn't stop the minecart), 
+                set to dump the contents into the U
+XZ       - Track stops set to dump their contents to the left
+▒        - Wall to stop minecarts</pre>
+<p>空 minecarts 被放入 stockpile aaaaa。</p>
+<p>有一条 <a href="Hauling.html">hauling</a> <a href="../pages/Route.html">route</a>（搬运路线），在 X 处有一个停靠点，分配了载具，设置为从 stockpile aaaaa 取 furniture-&gt;minecarts（家具-&gt;矿车）。</p>
+<p>空 minecarts 被放入 track stop X 上的 minecart，track stop 把它们向左倾倒，放上 rollers。</p>
+<p>Rollers 把空 minecarts 移入 magma reservoir，它们装满 magma，然后 ramp 上的 roller 把它们往上移。它们沿轨道前进，然后离开轨道并停在墙边；实际上装满 magma 的 minecart 被放进了 stockpile bbbbb。</p>
+<p>Stockpile ccccc 设置为从 stockpile bbbbb 取货，并分配了 3 辆 wheelbarrows。Dwarves 安全地把 minecarts 连同其中的 magma 用 wheelbarrows 运到地面的 stockpile ccccc。</p>
+<p>有一条 hauling route，在 Z 处有一个停靠点，分配了载具，设置为从 stockpile ccccc 取 furniture-&gt;minecarts。</p>
+<p>装满 magma 的 minecarts 被放入 track stop Z 上的 minecart，track stop 把它们向左倾倒，放上 rollers。（同第 3 点。）</p>
+<p>Rollers 把装满 magma 的 minecarts 沿轨道移动。它们穿过 track stop S 并在目的地 U 处倾倒 magma，然后沿轨道前进，离开轨道并停在墙边；实际上清空的 minecart 被放进了 stockpile ddddd。</p>
+<p>Stockpile aaaaa 设置为从 stockpile ddddd 取货。Dwarves 把空 minecarts 搬回地下靠近 magma 的 stockpile aaaaa。</p>
+<p>然后回到起点，整个过程重复。</p>
+<h4 id="Design_3:_Minimalist_magma_moving">设计 3：极简岩浆搬运</h4>
+<p>你需要两台 magma-safe pumps（耐岩浆泵）、一辆 magma-safe wheelbarrow（耐岩浆手推车），以及至少一辆 magma-safe minecart（耐岩浆矿车）。</p>
+<pre>        sideview
+ ░░░░░░░░░░░░░░░░░░░░░░░
+ ░░░     %% ░░░░░░░░░░░░
+ ░░░░░░░░░░▲%%_░░░░░░░░░
+ ░░░░░░░░░░░░░7777777░░░</pre>
+<ol><li>向下挖到 magma sea，并在 magma 上方开凿一格</li><li>可选：在洞口上方建造一层 <a href="../pages/Floor_grate.html">floor grate</a>（地板格栅）（_），以挡住 magma critters（岩浆生物）</li><li>建造第一台泵，把 magma 抽进一个带 ramp（▲）的 1x1 房间</li><li>建造第二台泵，把 magma 从 1x1 房间抽出并处置掉（一个 3x3 蒸发室就很好用）</li><li>在 1×1 房间内指定一个 <a href="../pages/Garbage_dump.html">garbage dump</a> <a href="../pages/Zone.html">zone</a>（垃圾倾倒区），把你所有的 magma-safe minecarts 都倒进去</li><li>等所有 minecarts 都被搬到 <a href="../pages/Dump.html">dump</a> zone</li><li>短暂操作泵 1，然后停下并短暂启动泵 2（minecarts 此时应该含有 magma 了）</li><li>在你希望的 magma <a href="../pages/Workshops.html">workshops</a>（岩浆作坊）附近指定一座 minecart stockpile，并设置为使用你的 magma-safe wheelbarrow</li><li>解除（unforbid）你的 minecarts，并等矮人用手推车把它们运到 stockpile</li><li>建造一个 <a href="../pages/Dumping.html">dumping</a> track stop（倾倒站），把 magma 放到你想要的位置</li><li>新建一条 hauling route，在已建好的 track stop 上指定一个新停靠点，并给路线分配一辆 magma minecart</li><li>取消分配该矿车，并标记为倾倒；清空所有矿车后回到第 6 步</li></ol>
+<p>WARNING（警告）：不要试图把多格 magma <a href="../pages/Pit.html">pit</a>（岩浆坑）填满到顶（例如一个 3x1 的坑每格深度 6），magma 很可能不是流入另一个 magma 格而是向外流出，导致矮人被烧和 FUN。注意：如有必要，用 hatches（舱口盖）来控制泵的运行。</p>
+<p>这个设计只适用于搬运少量 magma，但简单且灵活。运气好的话，你的地表岩浆作坊第一年就能跑起来。</p>
+<h4 id="Design_4:_Urist.27s_Cradle">设计 4：<a href="../pages/Urist.html">Urist</a> 的摇篮</h4>
+<p>这个设计相当可靠，且不需要 powered rollers（动力滚轮）。它利用 impulse <a href="../pages/Ramps.html">ramps</a>（冲量斜坡）工作，因此被认为是一种 exploit（漏洞利用）。</p>
+<p>从侧面（南面）看：</p>
+<pre> 0:    ██
+-1: ██▲▲▲▲██
+Legend:
+▲: impulse ramp (south-east or north-east oriented) , 7/7 magma
+█: solid wall / ground</pre>
+<p>Minecarts 从左侧高速到达，撞上墙壁，落入 7/7 的 magma，并被 impulse ramps 加速。由于 <em>*<a href="../pages/Physics.html">physics</a>*</em>（物理），minecarts 会卡在最右侧的最后一个 impulse ramp 处。第二辆 minecart 也从左侧过来，会把第一辆装满 magma 的 minecart 推出来。</p>
+<h4 id="Design_5:_Fill_Station">设计 5：填充站</h4>
+<p>100% 可靠，没有 minecart 撞击或 magma 暴露的危险。不需要动力，因为没有 rollers 或 pumps。与 wheelbarrow stockpile hauling（手推车堆放搬运）兼容，虽然没有它也能工作。缺点是它不容易自动化。简而言之，0 是填充层级，minecarts 被放在一座 magma-safe 的 retracting <a href="../pages/Drawbridge.html">drawbridge</a>（可收缩吊桥）上，通过 Minecart Hauling 菜单放置（或从 +Z 层级倾倒）。可以用 <a href="../pages/Floodgate.html">floodgate</a>（水闸）或 <a href="../pages/Screw_pump.html">screw pump</a> 装入 magma，只要源头可控以便日后取回 minecarts。-1 层级有 magma-safe <a href="../pages/Bars.html">bars</a>（耐岩浆栅栏）接住 minecarts，同时让多余的 magma 通过。-2 层级是一个 <a href="../pages/Evaporation.html">evaporation</a> chamber（蒸发室），用于处置多余的 magma。参见<a href="https://youtu.be/KjdcOYHdZjQ">这个视频</a>了解该方法的一个例子。</p>
+<h4 id="Recovering_stuck_carts">回收卡住的矿车</h4>
+<p>偶尔，一辆 minecart 会卡在 magma 中的轨道上，超出搬运矮人的够得着范围，且用 magma pumps 救援不切实际或难以安排。通常下一辆通过的矿车会把它撞出去，但这会导致那辆车自己卡住，仅仅是替换了第一辆。用一辆非 magma-safe 金属制成的矿车去撞，然后让它熔化离开，就能消除阻塞。这会留下一团 “molten &lt;<a href="Metal.html">metal</a>&gt;”（熔融金属团），它不会干扰轨道，并且过一小会儿后会自行消失。</p>
+<p><a href="../pages/Copper.html">Copper</a>（铜）是便宜的选择，尽管它在熔化前只能坚持（非常）短时间（熔点仅比 magma 低约 50°）；<a href="../pages/Zinc.html">zinc</a>（锌）的熔点比 magma 低几千度，会熔化得更快，但也不会快到完不成这项工作。</p>
+<p>普通木材一接触 magma 就会消失，所以不能用于这个小技巧。</p>
+<h2 id="Using_magma">使用岩浆</h2>
+<p>Magma 的主要用途是淹没（<a href="Flood.html">flood</a>）你的要塞，为 magma smelters、magma <a href="../pages/Glass.html">glass</a> <a href="../pages/Furnaces.html">furnaces</a>、magma kilns 和 magma forges 供能。要用 magma 为建筑供能，外部八格中至少有一格必须是下方一层有一格 magma（深度 4/7 或更大）的洞口上方一格。由于 workshops 不再有 <a href="Impassable_tile.html">impassable tiles</a>（不可通行格），必须小心防止笨拙的矮人掉出去，或 magma critters 从路径进来。以这种方式使用的 magma 不会被消耗；一格 magma 可以无限期地驱动熔炉。</p>
+<p>Magma 的其他用途包括 <a href="Obsidian_farming.html">obsidian farming</a>（黑曜石农业）、<a href="Trap_design.html#Magma_and_fire_traps">trap design</a>（陷阱设计）、<a href="Ice.html">melting ice</a>（熔冰）、<a href="Fire.html">igniting fires</a>（点火），甚至 <a href="Garbage_disposal.html">garbage disposal</a>（垃圾处置）。未知 <a href="#Bugs">flow push Bug</a>：5458 是否会对 magma 构成问题，所以如果你想保险起见，进水口要用 <a href="../pages/Floor.html">floor</a> <a href="../pages/Grate.html">grate</a> 保护——就像 water 一样，只是它不会自己重新上来。</p>
+<p>Magma 省去了燃料（但不省钢所需的 flux）的工作，所以“挖到 magma”是启动金属／玻璃／陶瓷产业的合理策略。至于其他 magma 用途——如果运气好，第一支矮人 <a href="../pages/Caravan.html">caravan</a> 会带来你需要的所有工具。如果运气不好，你可以熔化 <a href="Caravan.html">caravan</a> 携带的多余 <a href="../pages/Anvils.html">anvils</a>（铁砧）自己锻造工具，或者出发时带几块 <a href="../pages/Iron_ore.html">iron ore</a>（铁矿石）或现成的 <a href="../pages/Nickel.html">nickel</a>（镍）条（更便宜，但其他用途很少）。如果你赶时间，通常可以在出发时带一辆 nickel 矿车（与铁砧同价），但要想有 magma-safe rollers，你无论如何都需要一座 <a href="../pages/Forge.html">forge</a>：金属链条似乎在出发时永远买不到 <sup>[<a href="https://dwarffortresswiki.org/index.php/Talk:Magma">Verify</a>]</sup>。</p>
+<h2 id="Properties_of_magma">岩浆的性质</h2>
+<p>Magma 的行为与 <a href="../pages/Water_pressure.html">water 相同，但不受 pressure</a> 影响（被 <a href="Screw_pump.html">screw pump</a>（螺旋泵）移动时除外），且显然不显示 <a href="Flow.html">flow</a>（流动）。Magma 碰到 water 后会变成 obsidian 1 <a href="Inorganic_material_definition_token.html#LAVA">[LAVA]</a>。在游戏中，magma 的温度为 12000 °U。关于哪些材料可以（或不可以）安全浸入 magma，参见 magma-safe 材料清单以了解更多信息。</p>
+<p>与 magma 直接相邻的格子会被加热到 10075 °U，这在放置挖掘指定时会使已revealed（已探明）的未挖掘格子闪烁 ☼，并使未探明的已指定挖掘格子在探明时以 “<a href="../pages/Warm_stone.html">warm stone</a>”（暖石）警告取消其指定（链接：<a href="Digging_designation_canceled.html">cancel their designation with a “warm stone” warning</a>）。</p>
+<p>Magma 可以熔化 “warm”（温暖）墙之外的 <a href="../pages/Ice.html">ice</a>，但这只在 magma <em>移动进来</em>时发生：之后即使 magma 不在了，同一水库也可能像往常一样结冰。Magma 是否需要移出再移入、还是深度重算就足够，目前未知 <sup>[<a href="https://dwarffortresswiki.org/index.php/Talk:Magma">Verify</a>]</sup>。</p>
+<p>上述两个效果的含义是，当 magma 在某处出现或消失时，那一格以及相邻的几格开始或停止成为 ☼ “warm”——并且它们相邻的格子可能会有温度重算——之外，还要加上移动 water 时的处理。这意味着岩浆流被改变或被泵送（因为泵会抽干其源头）往往导致严重的 <a href="../pages/FPS.html">FPS</a> 下降，这可以通过用小缓冲水库让受影响的格子持续保持 “warm” 来防止（参见 NecroRebel 的 <a href="Screw_pump.html#Improved_Magma_Pump_Stack">Improved Magma Pump Stack</a> 设计）。</p>
+<p>任何材料的 <a href="Construction.html">Constructions</a>（建造物）（<a href="Wall.html">walls</a>（墙）、<a href="Floor.html">floors</a>（地板）等）都可以安全地盛装 magma。与 magma 接触的非建造物建筑（<a href="Door.html">doors</a>（门）、<a href="Bridge.html">bridges</a>（桥）、<a href="Screw_pump.html">pumps</a>（泵）等）应完全由 magma-safe 材料建成。非耐岩浆部件最终会熔化，建筑便会解体。任何可能接触 magma 的 <a href="Mechanism.html">mechanisms</a>（机关件）也应由 magma-safe 材料制成。</p>
+<p>1 - 具体而言，是带有 [LAVA] 标签的无机材料之一，在世界生成时按生物群系随机选取。</p>
+<h2 id="Dangers_of_magma">岩浆的危险</h2>
+<p>任何与 magma 接触都会几乎瞬间自燃，若手边没有水，随后就会死亡。此外，把大件物品扔进 magma 会产生 <a href="../pages/Magma_mist.html">magma mist</a>（岩浆雾）云，如果不小心会点燃你的搬运者。Magma 也是各种 fiery <a href="../pages/Creatures.html">creatures</a>（火焰生物）的家园，它们可能对没有准备的要塞构成重大威胁。</p>
+<p>Magma 因是矮人遇到的任何问题的完美解法而闻名。<a href="../pages/Giant_badger.html">Giant badger</a>（巨獾）入侵？倒 magma 烧它。<a href="../pages/Noble.html">Noble</a> 一如既往地势利、没用又傲慢？倒 magma 烧它。门因入侵者而锁死？倒 magma 烧它！要塞被 magma 淹了？恭喜，你赢了游戏！（原文链接：<a href="Fun.html">Congratulations, you just won the game!</a>）</p>
+<p>Magma 常被称为大地的血液。一些矮人对此深信不疑，担忧大地会流血至死。这导致矮人环境保护主义者们（<a href="Elf.html">conservationists</a>）宣称 magma 是有限资源，主张对 magma-powered workshops（岩浆动力作坊）的使用制定更严格的法规。</p>
+<p>然而，这一假设有缺陷。生物越大，血越多。世界至少是已知最大生物 <a href="Giant_sperm_whale.html">giant sperm whale</a>（巨型抹香鲸）的两倍大。因此，任何能把世界放干血的<a href="https://dwarffortresswiki.org/index.php/Bloodline:Boatmurdered">pumping operation</a>（泵送作业），都会把地表和 <a href="../pages/Caverns.html">caverns</a>（洞穴）淹到无法居住的程度。另一方面，这会开启 <a href="Calendar.html">age of death</a>（死亡纪元），于是大地确实会被视为已死。</p>
+<p><span class="img-ph">🖼 D4Dwarf.png</span> 本篇文章或章节已被评为 <a href="../pages/D_for_dwarf.html">D for Dwarf</a>（矮人 D 级）。其中可能包含机智的幽默、不那么机智的幽默、糟糕的幽默、内部笑话、流行文化引用和对 Bay12 论坛的引用。不要相信你读到的一切，如果你错过了一些引用，也不要担心——那是不可避免的。</p>
+<p><span class="img-ph">🖼 Magma_preview2.jpg</span> 矮人可以在 magma 里游泳，但只能游一次。🌋</p>
+<p><b><a href="../pages/Raws.html">Raws</a></b> [<a href="Material.html">MATERIAL</a>:INORGANIC] - reconstructed from code disassembly [SOLID_DENSITY:2000] [LIQUID_DENSITY:2000] [STATE_NAME_ADJ:ALL_SOLID:<a href="../pages/Rock.html">rock</a>] [STATE_NAME_ADJ:<a href="../pages/Liquid.html">LIQUID</a>:magma] [STATE_NAME_ADJ:GAS:boiling magma] [BENDING_YIELD:10000] [BENDING_FRACTURE:10000] [BENDING_STRAIN_AT_YIELD:0] [SHEAR_YIELD:10000] [SHEAR_FRACTURE:10000] [SHEAR_STRAIN_AT_YIELD:0] [TORSION_YIELD:10000] [TORSION_FRACTURE:10000] [TORSION_STRAIN_AT_YIELD:0] [IMPACT_YIELD:10000] [IMPACT_FRACTURE:10000] [IMPACT_STRAIN_AT_YIELD:0] [TENSILE_YIELD:10000] [TENSILE_FRACTURE:10000] [TENSILE_STRAIN_AT_YIELD:0] [COMPRESSIVE_YIELD:10000] [COMPRESSIVE_FRACTURE:10000] [COMPRESSIVE_STRAIN_AT_YIELD:0] [MATERIAL_VALUE:1] [MELTING_POINT:11500] [BOILING_POINT:13000] [MAT_FIXED_TEMP:12000] [SPEC_HEAT:1000] [BASIC_COLOR:7:0] [BUILD_COLOR:7:0:0] [STATE_COLOR:ALL_SOLID:GRAY] [STATE_COLOR:LIQUID:RED] [STATE_COLOR:GAS:RED] [EXTRACT_STORAGE_ITEM:<a href="../pages/Barrel.html">BARREL</a>]</p>
+<p><b>V · T · E 材料（<a href="../pages/Materials.html">Materials</a>）</b> 更多：<a href="https://dwarffortresswiki.org/index.php/Template:V50_gems">Gems</a> • <a href="https://dwarffortresswiki.org/index.php/Template:V50_metals">Metals</a> • <a href="https://dwarffortresswiki.org/index.php/Template:V50_stones">Stones</a> | <b><a href="Creature.html">Creature</a>（生物）</b>：<a href="../pages/Blood.html">Blood</a> • <a href="../pages/Bone.html">Bone</a> • <a href="../pages/Cartilage.html">Cartilage</a> • <a href="../pages/Cheese.html">Cheese</a> • <a href="../pages/Chitin.html">Chitin</a> • <a href="../pages/Egg.html">Egg</a> • <a href="../pages/Fat.html">Fat</a> • <a href="../pages/Feather.html">Feather</a> • <a href="../pages/Hair.html">Hair</a>（<a href="../pages/Wool.html">Wool</a> • <a href="../pages/Yarn.html">Yarn</a>）• <a href="../pages/Hoof.html">Hoof</a> • <a href="../pages/Horn.html">Horn</a> • <a href="../pages/Ichor.html">Ichor</a> • <a href="../pages/Leather.html">Leather</a> • <a href="../pages/Milk.html">Milk</a> • <a href="../pages/Meat.html">Meat</a> • <a href="../pages/Nail.html">Nail</a> • <a href="../pages/Nervous_tissue.html">Nervous tissue</a> • Organs • <a href="../pages/Parchment.html">Parchment</a> • <a href="../pages/Pearl.html">Pearl</a> • <a href="../pages/Scale.html">Scale</a> • <a href="../pages/Shell.html">Shell</a> • <a href="../pages/Silk.html">Silk</a> • <a href="../pages/Skin.html">Skin</a> • <a href="../pages/Spit.html">Spit</a> • <a href="../pages/Sweat.html">Sweat</a> • <a href="../pages/Tallow.html">Tallow</a> • <a href="../pages/Tears.html">Tears</a> • <a href="../pages/Teeth.html">Teeth</a> • <a href="../pages/Wax.html">Wax</a> | <b><a href="Plant.html">Plant</a>（植物）</b>：Fiber（<a href="../pages/Paper.html">Paper</a> • <a href="../pages/Slurry.html">Slurry</a>）• <a href="../pages/Flower.html">Flower</a> • <a href="../pages/Fruit.html">Fruit</a> • <a href="../pages/Leaf.html">Leaf</a> • <a href="../pages/Oil.html">Oil</a> • Plant powders（<a href="../pages/Dye.html">Dye</a> • <a href="../pages/Flour.html">Flour</a> • <a href="../pages/Sugar.html">Sugar</a>）• <a href="../pages/Seed.html">Seed</a>（<a href="../pages/Press_cake.html">Press cake</a>）• <a href="Wood.html">Wood</a> | <b>Creature/Plant（生物／植物）</b>：<a href="Alcohol.html">Alcohol</a> • <a href="../pages/Cloth.html">Cloth</a> / <a href="../pages/Thread.html">Thread</a> • <a href="../pages/Extract.html">Extract</a>（<a href="../pages/Golden_salve.html">Golden salve</a> • <a href="../pages/Gnomeblight.html">Gnomeblight</a> • <a href="../pages/Honey.html">Honey</a> • <a href="../pages/Royal_jelly.html">Royal jelly</a> • <a href="../pages/Syrup.html">Syrup</a> • <a href="../pages/Venom.html">Venom</a>）• <a href="../pages/Glob.html">Glob</a> • <a href="../pages/Liquids.html">Liquids</a> • <a href="../pages/Soap.html">Soap</a> | <b>Inorganic（无机）</b>：Metal • <a href="../pages/Milk_of_lime.html">Milk of lime</a> • <a href="../pages/Soil.html">Soil</a>（<a href="../pages/Clay.html">Clay</a> • <a href="../pages/Sand.html">Sand</a>）• <a href="../pages/Stone.html">Stone</a>（<a href="../pages/Ash_glaze.html">Ash glaze</a> • <a href="../pages/Earthenware.html">Earthenware</a> • <a href="Gem.html">Gem</a> • <a href="../pages/Gypsum_plaster.html">Gypsum plaster</a> • <a href="../pages/Porcelain.html">Porcelain</a> • <a href="../pages/Quicklime.html">Quicklime</a> • <a href="../pages/Stoneware.html">Stoneware</a> • <a href="../pages/Tin_glaze.html">Tin glaze</a>）| <b>Hardcoded（硬编码）</b>：<a href="../pages/Amber.html">Amber</a> • <a href="../pages/Ash.html">Ash</a> • <a href="../pages/Coral.html">Coral</a> • <a href="../pages/Filth.html">Filth</a> • <a href="../pages/Fuel.html">Fuel</a> • <a href="Glass.html">Glass</a> • <a href="../pages/Grime.html">Grime</a> • Ice • <a href="../pages/Lye.html">Lye</a> • Magma • <a href="../pages/Mud.html">Mud</a> • <a href="../pages/Pearlash.html">Pearlash</a> • <a href="../pages/Potash.html">Potash</a> • <a href="../pages/Salt.html">Salt</a> • <a href="../pages/Unknown_substance.html">Unknown substance</a> • <a href="../pages/Vomit.html">Vomit</a> • Water | <b>Glitch（故障）</b>：<a href="../pages/Unknown_material.html">Unknown material</a> • <a href="../pages/Unknown_frozen_creature_substance.html">Unknown frozen creature substance</a> • <a href="../pages/Unknown_frozen_plant_substance.html">Unknown frozen plant substance</a> | 另见：<a href="Material_science.html">Material science</a></p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

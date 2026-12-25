@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beard - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Beard" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Beard.html">英文原页</a></nav>
+<h1>Beard<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 303736（2024-10-06T03:35:44Z）· <a href="https://dwarffortresswiki.org/index.php/Beard" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Beard" title="DF2014:Beard"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<div class="floatright"><span class="img-ph">🖼 Beard sprites preview.png</span></div>
+<h2><span class="mw-headline" id="Dwarven_beards">矮人胡须</span></h2>
+<p>游戏中的许多生物，包括矮人、人类、地精，以及与它们当前精灵图和肖像相反的精灵和哥布林，都有 together 称为胡须的一组组织。玩家最最常见遇到的胡须类型是矮人胡须。
+</p><p>矮人“胡须”由腮须与颏须组成，为男性专有。（启用女性胡须的代码在 creature_standard.txt 里，但默认被注释掉。）游戏为每种组织追踪一个隐藏的“length”（长度）属性。出生时，男婴矮人的胡须长度为零。此后他们每天获得长 1，直到长 1000。
+</p><p>胡须对除描述外的一切影响都很小，因为它只会被钝击影响到，且其材质性质太差，提供不了有意义的防御。有趣的是，不同矮人、精灵和人类文明往往有不同的文化发型，包括胡须样式。
+</p><p>图例（<a href="../pages/Legend.html">Legend</a>）：
+</p>
+<dl>
+<dt>“Facial <a href="../pages/Hair.html">Hair</a>”（面部毛发）</dt><dd>此处指 <code>[BODY_DETAIL_PLAN:FACIAL_HAIR_TISSUE_LAYERS]</code>——一组面部毛发，由小胡子、颏须、腮须和鬓角组成。</dd>
+<dt>“Beard <a href="../pages/Name.html">Name</a>”（胡须名）</dt><dd>此处指 <code>[TISSUE_STYLE_UNIT:BEARD:.*][TSU_NOUN:beard:SINGULAR]</code>——将“beard”名称施于生物的颏须和腮须。</dd>
+<dt>“<a href="../pages/Civ.html">Civ</a> Beard”（文明胡须）</dt><dd>此处指其文明有偏好胡须样式。精灵和人类文明偏好标准胡须，而矮人文明偏好双胡须。</dd>
+<dt>“Prefstring”（偏好串）</dt><dd>指某人可喜欢某事物的理由（如“<a href="../pages/Likes.html">likes</a> <a href="Mountain.html">Mountain</a> Goats for their <a href="../pages/Beards.html">Beards</a>”，因其胡须而喜欢山羊）。</dd>
+<dt>“Description”（描述）</dt><dd>指生物的描述文本。</dd>
+</dl>
+<h2><span class="mw-headline" id="Beards_around_the_world">世界各地的胡须</span></h2>
+<p>矮人毛发极其坚韧；平均矮人毛发比平均人发长数倍、粗数倍。颜色范围相当大；常见色包括深蓝、黑色、任意程度的灰色、银色、白色、棕色、铜色、锈色，甚至火焰橙红色。
+</p>
+<h2><span class="mw-headline" id="Characteristics">特性</span></h2>
+<p>因为它们长到了惊人的长度和粗细，矮人胡须充当抵御外部危险的额外防护层——胡须的韧性帮助保护矮人面部免受物理打击，胡须的庞大帮助保护面部和上半身免受辐射源伤害；正常状态下，胡须几乎完全覆盖鼻孔和嘴，充当一种天然防毒面具，阻止有害气体和其它空气污染物被吸入。此外，每根毛发都覆有独特油脂，使其能吸引和困住某些细菌和病毒，然后它们或在洗澡时被刷掉，或（更常见地）浸入因蹩脚瞄准的畅饮而喝的烈酒中。
+</p>
+<h2><span class="mw-headline" id="Dwarven_beards_as_a_sensory_organ">作为感觉器官的矮人胡须</span></h2>
+<p>雄性矮人胡须的毛发异常粗，是生物学的奇迹。每根毛发含有数百万个感官受体，种类惊人多样，包括但不限于：测量湿度和气流的毛发、对酒高度敏感的毛发、感知气压的“Bad <a href="../pages/Fun.html">Fun</a> Decision”（坏乐趣决定）毛发（直接连到大脑愉悦中心，在矮人深挖时以化学方式奖励他们），甚至在矮人地下待得越久就产生越多维生素 D 的毛发，以至于任何接触阳光都会导致维生素过量和立即恶心。矮人胡须唯一缺乏的感觉是热觉感受器。
+</p><p>矮人们也用胡须繁殖。女性矮人用她们又长又奢华的指节毛做同样的事。
+</p>
+<h2><span class="mw-headline" id="Dwarven_beards_as_a_symbiotic_organism">作为共生生物的矮人胡须</span></h2>
+<p>实际上，矮人不是像人类那样的单一生物，而是由一个类人身体（此处简称为“<a href="Dwarf.html">Dwarf</a>”）和一群胡须纤维组成的群体生物。多年来矮人与胡须形成了共生关系，以至于两者都无法在没有对方的情况下生存，类似僧帽水母（Portuguese <a href="../pages/Man.html">Man</a> o' <a href="../pages/War.html">War</a>）。
+</p><p>奇怪的是，群落的较高智力、能动性和决策能力并不是由类人部分处理的，而是由栖居在胡须中的蜂群思维处理的——这很能解释为何矮人的类人脑必须被酒精冲晕，才能让群落以良好状态运作，即由胡须掌舵。虽然每根胡须纤维很小，但正如云计算一样，它们合起来能形成复杂思想。因为它们各自相当简单，它们往往会同时对齐到同一想法，导致矮人决定“不惜一切代价得到 -<a href="../pages/Troll.html">troll</a> fur sock-（巨魔皮袜）”是此刻唯一值得做的事。身体本质上是一袋肉，用来把胡须从一处搬到另一处。
+</p><p>据观察，矮人胡须纤维会试图与人类结合，因为身体结构相似，但这种共生对人类而言总是短命的。
+</p><p>“矮人幽灵”（<a href="../pages/Dwarven.html">Dwarven</a> <a href="../pages/Ghosts.html">Ghosts</a>）实际上是‘身体’段死亡后残存的胡须纤维。这些纤维类似肌肉记忆，假定其曾经栖居身体的形态并试图执行其日常。由于它们只是人形薄纤维，它们在旁观者眼中显得轻纱般虚无缥缈，物体穿过它们时从纤维间滑过。这也解释了幽灵为何会老死；需要一段时间，但最终纤维耗尽营养供应，无法从死去的宿主汲取。
+</p>
+<h2><span class="mw-headline" id="Elven_Commentary_on_Beards">精灵对胡须的评论</span></h2>
+<p><b>精灵 1</b>：长官！这是我们上次进攻矮人后的报告！
+</p><p><b>精灵 2</b>：啊，好。我们这次把他们全灭了吗？
+</p><p><b>精灵 1</b>：没有，长官。所有人都死了……不过，我们发现了一些奇怪的事。
+</p><p><b>精灵 2</b>：嗯，是什么……？
+</p><p><b>精灵 1</b>：检查我们一位同族被肢解的尸体时，我们的侦察兵注意到他似乎紧握着什么看似粗糙的发丝。我让他带回来了。
+</p><p><b>精灵 2</b>：好吧，让我来看看，我想…… *精灵仔细端详这些头发片刻*
+</p><p><b>精灵 2</b>：哦……我的……天哪……是胡须们……
+</p><p><b>精灵 1</b>：您说什么，长官？
+</p><p><b>精灵 2</b>：是胡——须——们！！！
+</p><p><b>精灵 2</b>：*跑向森林里最高的树* 是胡——须——们！！！！
+</p><p><b>精灵 2</b>：备战部队！今晚，我们攻城！！不是攻他们的要塞……而是攻。他们。的。下巴。
+</p>
+<table>
+<tbody><tr>
+<td><span class="img-ph">🖼 D4Dwarf.png</span>
+</td>
+<td>本节被评为 <b><a href="../pages/D_for_dwarf.html">D for Dwarf</a></b>（矮人分级）。它可能包含机智的幽默、不那么机智的幽默、坏幽默、圈内梗、流行文化引用，以及对 <a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf">Bay12 论坛</a>的引用。不要相信你读到的一切，如果错过了某些引用也别担心——这无可避免。
+</td></tr></tbody></table>
+<table class="wikitable floatright">
+<tbody><tr>
+<td>其它<b><a href="Language.html" title="Language">语言</a></b>中的“Beard” <span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table>
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">矮人语</a></b>：
+</th>
+<td>durad
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">精灵语</a></b>：
+</th>
+<td>eslome
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">哥布林语</a></b>：
+</th>
+<td>xubngesp
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">人类语</a></b>：
+</th>
+<td>resmi
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

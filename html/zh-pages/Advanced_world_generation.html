@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced world generation - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Advanced_world_generation" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Advanced_world_generation.html">英文原页</a></nav>
+<h1>Advanced world generation<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 325904（2026-12-21T03:54:03Z）· <a href="https://dwarffortresswiki.org/index.php/Advanced_world_generation" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.18</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Advanced_world_generation" title="DF2014:Advanced world generation"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<dl><dd><i>本文介绍高级世界生成的信息。基本世界生成的介绍见 <a href="World_generation.html" title="World generation">World generation</a>。按 <tt>world_gen.txt</tt> 文件中使用的名称查找信息，见 <a href="World_token.html" title="World token">World token</a>；关于世界一直被拒的解决办法，见 <a href="World_rejection.html" title="World rejection">World rejection</a>；示例世界见 <a href="Worldgen_examples.html" title="Worldgen examples">Worldgen examples</a>。</i></dd></dl>
+<div class="thumb tright"><div class="thumbinner" style="width:402px;"><span class="img-ph">🖼 Adv_worldgen_v50.png</span>  <div class="thumbcaption">高级世界生成界面。<br /><small><i>（点击放大）</i></small></div></div></div><p><b>高级世界生成（Advanced <a href="World_generation.html">world generation</a>）</b>，也标注为<b>详细模式（<a href="../pages/Detailed_mode.html">detailed mode</a>）</b>，比标准的基本世界生成提供细致得多的定制选项。这让玩家对世界如何生成有更大的控制权。想更好地理解本文，建议先阅读<a href="World_generation.html" title="World generation"><b>基本世界生成</b></a>。
+</p><p>高级世界生成界面可通过主菜单点击 “Create new <a href="../pages/World.html">world</a>”（创建新世界），再点击 “Detailed mode”（详细模式）到达。到达该界面后，点击 “Basic <a href="../pages/Options.html">options</a>”（基本选项）会返回标准世界生成界面。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Parameter_sets"><span class="tocnumber">1</span> <span class="toctext">参数集</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#User_interface"><span class="tocnumber">2</span> <span class="toctext">用户界面</span></a><ul><li class="toclevel-2 tocsection-3"><a href="#World_painter"><span class="tocnumber">2.1</span> <span class="toctext">世界绘制工具</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-4"><a href="#Generating_a_world"><span class="tocnumber">3</span> <span class="toctext">生成世界</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Seed_notes"><span class="tocnumber">4</span> <span class="toctext">种子说明</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Advanced_parameters"><span class="tocnumber">5</span> <span class="toctext">高级参数</span></a>
+<ul>
+<li class="toclevel-2 tocsection-7"><a href="#Parameter_set_title"><span class="tocnumber">5.1</span> <span class="toctext">参数集标题</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#World_dimensions"><span class="tocnumber">5.2</span> <span class="toctext">世界尺寸</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Seed_values"><span class="tocnumber">5.3</span> <span class="toctext">种子值</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#World_name"><span class="tocnumber">5.4</span> <span class="toctext">世界名称</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Embark_Points"><span class="tocnumber">5.5</span> <span class="toctext">出发点数</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#End_year"><span class="tocnumber">5.6</span> <span class="toctext">结束年份</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Population_cap_after_civ_creation"><span class="tocnumber">5.7</span> <span class="toctext">文明创建后人口上限</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Site_cap_after_civ_creation"><span class="tocnumber">5.8</span> <span class="toctext">文明创建后站点上限</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Beast_control"><span class="tocnumber">5.9</span> <span class="toctext">野兽控制</span></a><ul><li class="toclevel-3 tocsection-16"><a href="#Percentage_of_Megabeasts_and_Titans_Dead_for_Stoppage"><span class="tocnumber">5.9.1</span> <span class="toctext">巨兽与泰坦死亡百分比阈值</span></a></li><li class="toclevel-3 tocsection-17"><a href="#Year_to_Begin_Checking_Megabeast_Percentage"><span class="tocnumber">5.9.2</span> <span class="toctext">开始检查巨兽百分比的年份</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-18"><a href="#Cull_Unimportant_Historical_Figures"><span class="tocnumber">5.10</span> <span class="toctext">清理不重要历史人物</span></a></li>
+<li class="toclevel-2 tocsection-19"><a href="#Reveal_All_Historical_Events"><span class="tocnumber">5.11</span> <span class="toctext">公开全部历史事件</span></a></li>
+<li class="toclevel-2 tocsection-20"><a href="#Terrain_Parameters"><span class="tocnumber">5.12</span> <span class="toctext">地形参数</span></a><ul><li class="toclevel-3 tocsection-21"><a href="#Minima_and_Maxima"><span class="tocnumber">5.12.1</span> <span class="toctext">最小值与最大值</span></a></li><li class="toclevel-3 tocsection-22"><a href="#X_and_Y_Variance"><span class="tocnumber">5.12.2</span> <span class="toctext">X 与 Y 方差</span></a></li><li class="toclevel-3 tocsection-23"><a href="#Elevation"><span class="tocnumber">5.12.3</span> <span class="toctext">海拔</span></a></li><li class="toclevel-3 tocsection-24"><a href="#Rainfall"><span class="tocnumber">5.12.4</span> <span class="toctext">降雨量</span></a></li><li class="toclevel-3 tocsection-25"><a href="#Temperature"><span class="tocnumber">5.12.5</span> <span class="toctext">温度</span></a></li><li class="toclevel-3 tocsection-26"><a href="#Drainage"><span class="tocnumber">5.12.6</span> <span class="toctext">排水量</span></a></li><li class="toclevel-3 tocsection-27"><a href="#Volcanism"><span class="tocnumber">5.12.7</span> <span class="toctext">火山活动</span></a></li><li class="toclevel-3 tocsection-28"><a href="#Savagery"><span class="tocnumber">5.12.8</span> <span class="toctext">凶暴度</span></a></li><li class="toclevel-3 tocsection-29"><a href="#Configuration_Tokens"><span class="tocnumber">5.12.9</span> <span class="toctext">配置标记</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-30"><a href="#Terrain_Mesh_Sizes_and_Range_Weights"><span class="tocnumber">5.13</span> <span class="toctext">地形网格尺寸与范围权重</span></a><ul><li class="toclevel-3 tocsection-31"><a href="#Interaction_between_Mesh_Size_and_Weighted_Ranges"><span class="tocnumber">5.13.1</span> <span class="toctext">网格尺寸与加权范围的相互作用</span></a></li><li class="toclevel-3 tocsection-32"><a href="#Interaction_between_these_and_Variances"><span class="tocnumber">5.13.2</span> <span class="toctext">这些与方差的相互作用</span></a></li><li class="toclevel-3 tocsection-33"><a href="#Configuration_Tokens_2"><span class="tocnumber">5.13.3</span> <span class="toctext">配置标记</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-34"><a href="#Poles"><span class="tocnumber">5.14</span> <span class="toctext">极地</span></a></li>
+<li class="toclevel-2 tocsection-35"><a href="#Minimum_Mountain_Peak_Number"><span class="tocnumber">5.15</span> <span class="toctext">山峰数量下限</span></a></li>
+<li class="toclevel-2 tocsection-36"><a href="#Minimum_Partial_Edge_Oceans"><span class="tocnumber">5.16</span> <span class="toctext">部分边缘海洋下限</span></a></li>
+<li class="toclevel-2 tocsection-37"><a href="#Minimum_Complete_Edge_Oceans"><span class="tocnumber">5.17</span> <span class="toctext">完整边缘海洋下限</span></a></li>
+<li class="toclevel-2 tocsection-38"><a href="#Minimum_Volcano_Number"><span class="tocnumber">5.18</span> <span class="toctext">火山数量下限</span></a></li>
+<li class="toclevel-2 tocsection-39"><a href="#Mineral_Scarcity"><span class="tocnumber">5.19</span> <span class="toctext">矿物稀缺度</span></a></li>
+<li class="toclevel-2 tocsection-40"><a href="#Real-world_extinct_creatures"><span class="tocnumber">5.20</span> <span class="toctext">现实世界灭绝生物</span></a></li>
+<li class="toclevel-2 tocsection-41"><a href="#Max_Megabeast_Caves"><span class="tocnumber">5.21</span> <span class="toctext">巨兽洞穴上限</span></a></li>
+<li class="toclevel-2 tocsection-42"><a href="#Max_Semi-Megabeast_Caves"><span class="tocnumber">5.22</span> <span class="toctext">半巨兽洞穴上限</span></a></li>
+<li class="toclevel-2 tocsection-43"><a href="#Titan_Parameters"><span class="tocnumber">5.23</span> <span class="toctext">泰坦参数</span></a><ul><li class="toclevel-3 tocsection-44"><a href="#Number"><span class="tocnumber">5.23.1</span> <span class="toctext">数量</span></a></li><li class="toclevel-3 tocsection-45"><a href="#Attack_Population_Requirement"><span class="tocnumber">5.23.2</span> <span class="toctext">进攻人口需求</span></a></li><li class="toclevel-3 tocsection-46"><a href="#Exported_Wealth_Requirement"><span class="tocnumber">5.23.3</span> <span class="toctext">出口财富需求</span></a></li><li class="toclevel-3 tocsection-47"><a href="#Created_Wealth_Requirement"><span class="tocnumber">5.23.4</span> <span class="toctext">创造财富需求</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-48"><a href="#Number_of_Demon_Types"><span class="tocnumber">5.24</span> <span class="toctext">恶魔类型数量</span></a></li>
+<li class="toclevel-2 tocsection-49"><a href="#Number_of_Night_Troll_Types"><span class="tocnumber">5.25</span> <span class="toctext">夜晚巨魔类型数量</span></a></li>
+<li class="toclevel-2 tocsection-50"><a href="#Number_of_Bogeyman_Types"><span class="tocnumber">5.26</span> <span class="toctext">Bogeyman 类型数量</span></a></li>
+<li class="toclevel-2 tocsection-51"><a href="#Number_of_Nightmare_Types"><span class="tocnumber">5.27</span> <span class="toctext">噩梦生物类型数量</span></a></li>
+<li class="toclevel-2 tocsection-52"><a href="#Number_of_Vampire_Curse_Types"><span class="tocnumber">5.28</span> <span class="toctext">吸血鬼诅咒类型数量</span></a></li>
+<li class="toclevel-2 tocsection-53"><a href="#Werebeast_Parameters"><span class="tocnumber">5.29</span> <span class="toctext">狼人兽参数</span></a><ul><li class="toclevel-3 tocsection-54"><a href="#Number_of_Werebeast_Curse_Types"><span class="tocnumber">5.29.1</span> <span class="toctext">狼人兽诅咒类型数量</span></a></li><li class="toclevel-3 tocsection-55"><a href="#Attack_Population_Requirement_2"><span class="tocnumber">5.29.2</span> <span class="toctext">进攻人口需求</span></a></li><li class="toclevel-3 tocsection-56"><a href="#Exported_Wealth_Requirement_2"><span class="tocnumber">5.29.3</span> <span class="toctext">出口财富需求</span></a></li><li class="toclevel-3 tocsection-57"><a href="#Created_Wealth_Requirement_2"><span class="tocnumber">5.29.4</span> <span class="toctext">创造财富需求</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-58"><a href="#Number_of_Secret_Types"><span class="tocnumber">5.30</span> <span class="toctext">秘密类型数量</span></a></li>
+<li class="toclevel-2 tocsection-59"><a href="#Number_of_Regional_Interaction_Types"><span class="tocnumber">5.31</span> <span class="toctext">区域互动类型数量</span></a></li>
+<li class="toclevel-2 tocsection-60"><a href="#Number_of_Disturbance_Interaction_Types"><span class="tocnumber">5.32</span> <span class="toctext">扰动互动类型数量</span></a></li>
+<li class="toclevel-2 tocsection-61"><a href="#Number_of_Evil_Cloud_.2F_Evil_Rain_Types"><span class="tocnumber">5.33</span> <span class="toctext">邪云/邪雨类型数量</span></a></li>
+<li class="toclevel-2 tocsection-62"><a href="#Generate_Divine_Materials"><span class="tocnumber">5.34</span> <span class="toctext">生成神圣材料</span></a></li>
+<li class="toclevel-2 tocsection-63"><a href="#Generate_Mythical_Materials"><span class="tocnumber">5.35</span> <span class="toctext">生成神话材料</span></a></li>
+<li class="toclevel-2 tocsection-64"><a href="#Allow_Mythical_Healing"><span class="tocnumber">5.36</span> <span class="toctext">允许神话治疗</span></a></li>
+<li class="toclevel-2 tocsection-65"><a href="#Allow_Divination.2C_Experiments.2C_and_Necromancy_types"><span class="tocnumber">5.37</span> <span class="toctext">允许占卜、实验与死灵术类型</span></a></li>
+<li class="toclevel-2 tocsection-66"><a href="#Desired_Good.2FEvil_Square_Counts"><span class="tocnumber">5.38</span> <span class="toctext">期望善恶方格数</span></a></li>
+<li class="toclevel-2 tocsection-67"><a href="#Minimum_Biome_Square_Counts"><span class="tocnumber">5.39</span> <span class="toctext">生物群系方格数下限</span></a><ul><li class="toclevel-3 tocsection-68"><a href="#Biome_Type_Requirement_Table"><span class="tocnumber">5.39.1</span> <span class="toctext">生物群系类型需求表</span></a></li><li class="toclevel-3 tocsection-69"><a href="#Minimum_Initial_Square_Count"><span class="tocnumber">5.39.2</span> <span class="toctext">初始方格数下限</span></a></li><li class="toclevel-3 tocsection-70"><a href="#Minimum_Initial_Region_Count"><span class="tocnumber">5.39.3</span> <span class="toctext">初始区域数下限</span></a></li><li class="toclevel-3 tocsection-71"><a href="#Minimum_Final_Region_Count"><span class="tocnumber">5.39.4</span> <span class="toctext">最终区域数下限</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-72"><a href="#Erosion_Cycle_Count"><span class="tocnumber">5.40</span> <span class="toctext">侵蚀周期数</span></a></li>
+<li class="toclevel-2 tocsection-73"><a href="#Minimum.2FDesired_River_Start_Locations"><span class="tocnumber">5.41</span> <span class="toctext">河流起点下限/期望</span></a></li>
+<li class="toclevel-2 tocsection-74"><a href="#Periodically_Erode_Extreme_Cliffs"><span class="tocnumber">5.42</span> <span class="toctext">周期性侵蚀极端峭壁</span></a></li>
+<li class="toclevel-2 tocsection-75"><a href="#Do_Orographic_Precipitation_and_Rain_Shadows"><span class="tocnumber">5.43</span> <span class="toctext">地形降水与雨影</span></a></li>
+<li class="toclevel-2 tocsection-76"><a href="#Maximum_Number_of_Subregions"><span class="tocnumber">5.44</span> <span class="toctext">子区域数量上限</span></a></li>
+<li class="toclevel-2 tocsection-77"><a href="#Cavern_Parameters"><span class="tocnumber">5.45</span> <span class="toctext">洞穴参数</span></a></li>
+<li class="toclevel-2 tocsection-78"><a href="#Cavern_Layout_Parameters"><span class="tocnumber">5.46</span> <span class="toctext">洞穴布局参数</span></a><ul><li class="toclevel-3 tocsection-79"><a href="#Layer_Openness_min.2Fmax"><span class="tocnumber">5.46.1</span> <span class="toctext">层开放度 min/max</span></a></li><li class="toclevel-3 tocsection-80"><a href="#Layer_Passage_Density_min.2Fmax"><span class="tocnumber">5.46.2</span> <span class="toctext">层通道密度 min/max</span></a></li><li class="toclevel-3 tocsection-81"><a href="#Layer_Water_min.2Fmax"><span class="tocnumber">5.46.3</span> <span class="toctext">层水量 min/max</span></a></li><li class="toclevel-3 tocsection-82"><a href="#Magma_Layer"><span class="tocnumber">5.46.4</span> <span class="toctext">岩浆层</span></a></li><li class="toclevel-3 tocsection-83"><a href="#Bottom_Layer"><span class="tocnumber">5.46.5</span> <span class="toctext">底层</span></a></li><li class="toclevel-3 tocsection-84"><a href="#Z_Levels_.28Depth.29_Settings"><span class="tocnumber">5.46.6</span> <span class="toctext">Z 层（深度）设置</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-85"><a href="#Minimum.2FMaximum_Natural_Cave_Size"><span class="tocnumber">5.47</span> <span class="toctext">天然洞穴尺寸下限/上限</span></a></li>
+<li class="toclevel-2 tocsection-86"><a href="#Number_of_Caves"><span class="tocnumber">5.48</span> <span class="toctext">洞穴数量</span></a></li>
+<li class="toclevel-2 tocsection-87"><a href="#Number_of_Mythical_Sites"><span class="tocnumber">5.49</span> <span class="toctext">神话站点数量</span></a></li>
+<li class="toclevel-2 tocsection-88"><a href="#Make_Caves_Visible"><span class="tocnumber">5.50</span> <span class="toctext">使洞穴可见</span></a></li>
+<li class="toclevel-2 tocsection-89"><a href="#Allow_Init_Options_to_Show_Tunnels"><span class="tocnumber">5.51</span> <span class="toctext">允许 Init 选项显示隧道</span></a></li>
+<li class="toclevel-2 tocsection-90"><a href="#Number_of_Civilizations"><span class="tocnumber">5.52</span> <span class="toctext">文明数量</span></a></li>
+<li class="toclevel-2 tocsection-91"><a href="#Playable_Civilization_Required"><span class="tocnumber">5.53</span> <span class="toctext">必须有可玩文明</span></a></li>
+<li class="toclevel-2 tocsection-92"><a href="#Minimum_Number_of_Mid.2FLow.2FHigh_Characteristic_Squares"><span class="tocnumber">5.54</span> <span class="toctext">中/低/高特征方格数下限</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-93"><a href="#World_rejection"><span class="tocnumber">6</span> <span class="toctext">世界被拒</span></a></li>
+<li class="toclevel-1 tocsection-94"><a href="#Parameter_set_examples"><span class="tocnumber">7</span> <span class="toctext">参数集示例</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Parameter_sets">参数集</span></h2>
+<p><i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中硬编码了多套默认的高级世界生成参数，如果主 <i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 目录中存在 <tt>prefs/world_gen.txt</tt> 文件，就会被它覆盖。默认情况下该文件不存在，必须由你创建，可以通过保存默认参数集，或从 wiki 的 <a href="World_gen.txt.html" title="World gen.txt">world_gen.txt</a> 页面或别处保存一份拷贝。该文件随后可以用文本编辑器编辑，你也可以把其他玩家的参数集拷贝粘贴进去。参数集来源见下文 <a href="Advanced_world_generation.html#Parameter_set_examples" title="Advanced world generation">参数集示例</a>。
+</p><p>要恢复默认参数集，把现有的 <tt>prefs/world_gen.txt</tt> 移到别处（如文档文件夹），或如果不想保留改动就删掉，然后在游戏中加载参数集，它就会使用硬编码默认值。
+</p><p>用于生成现有世界的参数可以用 <a href="DFHack.html" class="mw-redirect" title="DFHack">DFHack</a> 中的 <a rel="nofollow" class="external text" href="https://docs.dfhack.org/en/stable/docs/tools/export-worldgen.html">export-worldgen</a> 导出。
+</p>
+<h2><span class="mw-headline" id="User_interface">用户界面</span></h2>
+<p>首先，屏幕顶部有一行文本输入框和按钮，从左到右分别是：
+</p>
+<ul><li>已定义参数集的下拉菜单，点击下箭头选择你要处理的参数集。当前选中的参数集可以通过点击当前名称或 <span class="img-ph">🖼 Quill.png</span> 按钮重命名。文件中的第一个参数集默认被选中，通常是 “LARGE <a href="../pages/Island.html">ISLAND</a>”。参见 <a href="#Parameter_set_title">参数集标题</a>。</li>
+<li>当前选定参数集的世界尺寸，见 <a href="#World_dimensions">世界尺寸</a>。</li>
+<li>一个文本输入框，用于把全部种子选项设为同一个种子，会显示 “Random <a href="../pages/Seed.html">seed</a>”、“Various seeds”，或者如果四个种子都设为同一个值，则显示该值。参见 <a href="Advanced_world_generation.html#Seed_values" title="Advanced world generation">种子值</a>和 <a href="Advanced_world_generation.html#Seed_values" title="Advanced world generation">种子说明</a>。</li>
+<li>Copy（复制）按钮，把当前选中的参数集复制一份并追加到列表底部。</li>
+<li>红色 <a href="../pages/Delete.html">Delete</a>（删除）按钮，删除当前选中的参数集，删除时会提示确认。</li>
+<li>New parameter set（新建参数集），创建一个新的参数集并追加到列表底部。这似乎就是复制默认的 “LARGE <a href="../pages/Region.html">REGION</a>” 参数集。</li>
+<li><a href="../pages/Save.html">Save</a>（保存）按钮，把当前全部参数集保存到 <tt>prefs/world_gen.txt</tt> 文件。</li>
+<li>Load（加载）按钮，从同一文件加载，没有确认，<b>任何未保存的改动都会丢失</b>。如果该文件不存在，这会把全部参数集重置为默认值。</li></ul>
+<p><br />
+中间的大部分是参数本身，右侧有滚动条。列表的每一行可以包含：
+</p>
+<ul><li>选项的名称</li>
+<li>可接受值的范围；不是每个选项都有，而且不总与显示值相符，例如 “0 to 1” 可能显示为 “No” 和 “Yes”。</li></ul>
+<dl><dd><ul><li>有时本应显示的范围起初不会显示在行上，用 Load 按钮重新加载参数集有时能修复这个问题。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=13176">13176</a></sup></span></li></ul></dd></dl>
+<ul><li>一个加号按钮，用于增加数值或循环选项（如适用；如果范围缺失，这个按钮会缺失。）</li>
+<li>当前值；可以点击编辑，要真正设定一个值必须按 <kbd>enter</kbd>，不这样做的话，点击另一个输入框或右键会改为重置为当前已设定的值。</li>
+<li>一个编辑按钮，表示前一个框可编辑，与点击文本框相同。</li>
+<li>一个减号按钮，用于减小数值或循环选项（如适用；如果范围缺失，这个按钮会缺失）。</li>
+<li>一个红色按钮，用于禁用该参数（如适用），通常把值设为 0 或 -1。</li></ul>
+<div class="usermessage plainlinks" style="background-color:#faa;border-color:#f00; border-radius: 5px;">下方全部按钮都会离开这个界面，且不会提示保存参数集，未保存的改动可能会丢失。</div>
+<p>右下角还有 3 或 4 个按钮：
+</p>
+<ul><li>Create world（创建世界）按钮，用当前选中的参数集执行创建，<b>未保存的改动会丢失</b>。</li>
+<li>Basic options（基本选项）按钮，返回正常的世界生成界面，如果你直接回到详细模式，未保存的改动不会丢失。</li>
+<li><a href="Mods.html" class="mw-redirect" title="Mods">Mods</a>（模组）按钮，进入模组选择界面，如果你直接回到详细模式，未保存的改动不会丢失。仅在有可用模组时显示。</li>
+<li>Back to main <a href="../pages/Menu.html">menu</a>（返回主菜单）按钮，执行返回主菜单，<b>未保存的改动会丢失</b>。</li></ul>
+<h3><span class="mw-headline" id="World_painter">世界绘制工具</span></h3>
+<dl><dd><i>主条目：<a href="World_painter.html" title="World painter">World painter</a></i></dd></dl>
+<p><b>世界绘制工具（<a href="../pages/World_painter.html">world painter</a>）</b>不在当前版本的 <i>Dwarf Fortress</i> 中；它以前允许你把特征画到地图上。<b>不过</b>，那些地图仍可在生成世界时使用，把用旧版本创建的世界绘制工具参数集地图粘贴到 <tt>prefs/world_gen.txt</tt> 文件中即可。<a href="Utilities.html#Perfect_World_DF" title="Utilities">Perfect World DF</a> 是一个工具，使用与世界绘制工具相同的参数功能来绘制地图，并且也能用于当前版本的 <i>Dwarf Fortress</i>。
+</p>
+<h2><span class="mw-headline" id="Generating_a_world">生成世界</span></h2>
+<p>你既可以使用已定义的参数集，也可以编辑它们，不过强烈建议编辑默认参数集的一份拷贝。参数满意后，在点击 Create world 按钮之前应先保存刚刚编辑的值。每个参数的信息记录在下面。
+</p><p>世界生成过程的阶段是（此顺序并不完全正确）：
+</p>
+<ul><li>Preparing <a href="../pages/Elevation.html">elevation</a>... 准备海拔中……</li>
+<li>Setting <a href="../pages/Temperature.html">temperature</a>... 设定温度中……</li>
+<li>Running <a href="../pages/Rivers.html">rivers</a>... 运行河流中……</li>
+<li>Forming lakes and minerals... 形成湖泊与矿物中……</li>
+<li><a href="../pages/Growing.html">Growing</a> <a href="../pages/Vegetation.html">vegetation</a>... 生长植被中……</li>
+<li>Verifying terrain... 验证地形中……</li>
+<li>Importing wildlife... 导入野生动物中……</li>
+<li>Recounting <a href="../pages/Legends.html">legends</a>... 重述传奇中……</li>
+<li>Placing <a href="../pages/Civilizations.html">civilizations</a>... 放置文明中……</li>
+<li>Making <a href="../pages/Cave.html">cave</a> civilizations... 制作洞穴文明……</li>
+<li>Making <a href="Cave.html">cave</a> pops... 制作洞穴人口……</li>
+<li>Placing other beasts... 放置其他野兽……</li>
+<li>Placing <a href="../pages/Megabeasts.html">megabeasts</a>... 放置巨兽……</li>
+<li>Placing <a href="../pages/Good.html">good</a>/<a href="../pages/Evil.html">evil</a>... 放置善恶……</li>
+<li>Placing <a href="../pages/Caves.html">caves</a>... 放置洞穴……</li>
+<li>Prehistory generation 史前生成</li>
+<li>Finalizing <a href="../pages/Civ.html">civ</a> mats... 定稿文明材料……</li>
+<li>Finalizing <a href="../pages/Art.html">art</a>... 定稿艺术……</li>
+<li>Finalizing <a href="../pages/Uniforms.html">uniforms</a>... 定稿制服……</li>
+<li>Finalizing sites... 定稿站点……</li></ul>
+<h2><span class="mw-headline" id="Seed_notes">种子说明</span></h2>
+<p>世界生成过程使用 PRNG（伪随机数生成器）算法。PRNG 会产生一串看起来随机的数字，哪怕实际上只要 PRNG 用同一个种子值启动，这串数字就总是一样。也就是说，如果你在自己的电脑上用某个种子值运行世界生成，别人用同一个种子值在他们的电脑上运行世界生成，两台电脑上生成的随机数序列相同。实际影响是，别人只要输入你用的同一个种子值，就能生成与你完全同样的世界。
+</p><p>当前版本中，世界本身和名称的种子值似乎产生相同的结果，但你会得到不同的事件，从而导致非常不同的世界历史。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=6934">6934</a></sup></span> 如果你想重新生成某个特定的世界，要牢记这一点。
+</p><p>世界的生成方式也会受某些世界标记影响。改变它们会导致那段代码使用更多或更少的 PRNG 值，从而让后续使用得到序列的不同部分。所以，例如你不能改动降雨量的最小值和最大值就得到“同一个世界，只是更干或更湿”，而是会生成一个不同的世界。不过，某些对这些世界标记的小改动有时也可能生成非常相似的世界，尽管其他标记更为敏感。更多信息见论坛帖子 <a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112132.msg3404199#msg3404199">here</a>。
+</p><p>下面这些标记以改变后很可能引起更广泛变化的方式使用 PRNG 值：
+</p>
+<ul><li>[DIM:X:X]</li>
+<li>[ELEVATION:X:X:X:X]</li>
+<li>[RAINFALL:X:X:X:X]</li>
+<li>[<a href="Temperature.html">TEMPERATURE</a>:X:X:X:X]</li>
+<li>[DRAINAGE:X:X:X:X]</li>
+<li>[VOLCANISM:X:X:X:X]</li>
+<li>[SAVAGERY:X:X:X:X]</li>
+<li>[ELEVATION_FREQUENCY:X:X:X:X:X:X]</li>
+<li>[RAIN_FREQUENCY:X:X:X:X:X:X]</li>
+<li>[DRAINAGE_FREQUENCY:X:X:X:X:X:X]</li>
+<li>[TEMPERATURE_FREQUENCY:X:X:X:X:X:X]</li>
+<li>[SAVAGERY_FREQUENCY:X:X:X:X:X:X]</li>
+<li>[VOLCANISM_FREQUENCY:X:X:X:X:X:X]</li>
+<li>[PARTIAL_OCEAN_EDGE_MIN:X]</li>
+<li>[COMPLETE_OCEAN_EDGE_MIN:X]</li>
+<li>[HAVE_BOTTOM_LAYER_1:X]</li>
+<li>[MINERAL_SCARCITY:X] <sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Advanced world generation">&#91;1&#93;</a></sup></li></ul>
+<p>许多其他世界参数，比如结束年份和出发点数，可以改动而不影响由种子值生成的世界的地理。
+</p><p>通常你不会输入这些种子值，游戏会根据当前日期和时间等某种其他伪随机信息得出值。
+</p><p>生成世界时，<i>Dwarf Fortress</i> 会把所用种子记录在 <a href="Gamelog.txt.html" title="Gamelog.txt">gamelog.txt</a> 中；也可以用 <a href="DFHack.html" class="mw-redirect" title="DFHack">DFHack</a> 中的 <a rel="nofollow" class="external text" href="https://docs.dfhack.org/en/stable/docs/tools/export-worldgen.html">export-worldgen</a> 导出。
+</p>
+<h2><span class="mw-headline" id="Advanced_parameters">高级参数</span></h2>
+<p>表面地图的生成基本上有 4 类控制：
+</p><p><b>地形参数</b>：如下文所述，这 5 个变量定义了基础的世界背景、冷热程度、降雨量、山有多高。世界会自动沿 Y 轴经历温度范围，尽管有时北方更热，有时南方更热，或南北都冷。最小值、最大值和 X、Y 方差能极大地改变世界。
+</p><p><b>加权网格（Weighted meshes）</b>：这是微调地图上 5 个基本变量所占比例的方法。例如可以用它们来设定不同海拔或降雨区域的具体分布。
+</p><p><b>特征参数</b>：比如河流、山峰、火山和海洋，如果地形参数不允许足够合适的放置位置，它们可能导致世界被拒。
+</p><p><b>拒绝参数</b>：<i>Dwarf Fortress</i> 在世界生成中使用“双保险”方法。上述控制让你塑造世界，然后拒绝参数会在它不满足某些标准时将其抛弃。拒绝参数有多个，针对 5 个基本变量的数量和程度、生物群系类型等等。如果世界不满足任何一个拒绝参数的要求，世界会被拒绝并重新随机化。另见 <a href="World_rejection.html" title="World rejection">World rejection</a>。
+</p><p>在 <tt>world_gen.txt</tt>的参数集中省略标记，会导致游戏使用默认值，而这些默认值并非针对较小的世界尺寸调整过，这可能导致小世界总是被拒。
+</p><p>如果你在试验世界设计，还有一个<a href="Settings.html#Feature_toggles" title="Settings">游戏设置</a>会把拒绝理由记录到 <code><a href="Map_rejection_log.txt.html" class="mw-redirect" title="Map rejection log.txt">map_rejection_log.txt</a></code>。有了这些信息，你就可以调整拒绝参数来允许那些世界，或调整其他参数来阻止它们尝试生成。<i>Dwarf Fortress</i> 会不断往文件里追加，所以你可能想时不时修剪或删除它。
+</p><p>参数在下文按它们在游戏列表中出现的顺序描述，这不一定是它们在 <tt>world_gen.txt</tt>中出现的顺序。按标记名查找的索引见 <a href="World_token.html" title="World token">world token</a>。<tt>world_gen.txt</tt>中使用的标记位于下面每组参数描述的末尾。
+</p>
+<h3><span class="mw-headline" id="Parameter_set_title">参数集标题</span></h3>
+<p>这设定参数集本身的名称，如参数集列表中所用（与生成的世界的名称无关）。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd">
+<th>标记
+</th>
+<th>示例
+</th>
+<th>说明
+</th></tr>
+<tr>
+<td><tt>[TITLE:&lt;<a href="../pages/Name.html">name</a>&gt;]</tt>
+</td>
+<td><tt>[TITLE:MEDIUM ISLAND]</tt>
+</td>
+<td>必填
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="World_dimensions">世界尺寸</span></h3>
+<p>当前参数集的地图尺寸可以通过改动参数集标题旁的 Width（宽度）和 Height（高度）值来改变。你需要确认此改动，因为改变世界尺寸会改变其他参数，因为许多参数的默认值取决于可用表面积。
+</p><p>更大的地图通常生成更久，游戏中也可能降低 <a href="Frames_per_second.html" title="Frames per second">FPS</a>（帧率），尽管这真正是因为大世界通常有更多的文明、站点、历史人物和事件；限制这些的数量可以加速这一过程。非方形地图可能导致崩溃<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=2928">2928</a></sup></span>。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd">
+<th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[DIM:&lt;width&gt;:&lt;height&gt;]</tt></td><td><tt>[DIM:257:257]</tt></td><td>有效值为 17、33、65、129 和 257，其他值会取用其中之一。在文件中改尺寸而不调整其他参数会导致大量世界被拒。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Seed_values">种子值</span></h3>
+<p>启用并指定世界生成过程不同部分的种子值。仅仅输入一个具体种子值并不会启用它，那必须单独做，尽管用顶部文本框把全部种子设为同一值会把它们全部启用。启用一个种子会把该标记以文本框下面的任何内容填入。如果你启用了种子却不输入种子值，会用到字符串 “<a href="Seed.html">Seed</a> text”（<tt>[SEED:Seed text]</tt>）。在文件中的字符串里尝试使用 <tt>]</tt> 会在那里结束种子，因为它关闭了标记，其后的任何文本都会被忽略。通常把这些留在 Random（随机），除非试图重现先前世界生成的结果。另见上文的<a href="Advanced_world_generation.html#Seed_notes" title="Advanced world generation">种子说明</a>一节。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[SEED:&lt;text&gt;]</tt></td><td><tt>[SEED:31337]</tt></td><td rowspan="4"><p>对于配置文件中缺失的每一项，都会使用随机种子，第一个种子不用于生成其他种子。所用种子会在世界生成开始时输出到 <a href="Gamelog.txt.html" title="Gamelog.txt">gamelog.txt</a>。</p></td></tr>
+<tr><td><tt>[HISTORY_SEED:&lt;text&gt;]</tt></td><td><tt>[HISTORY_SEED:31337]</tt></td></tr>
+<tr><td><tt>[NAME_SEED:&lt;text&gt;]</tt></td><td><tt>[NAME_SEED:31337]</tt></td></tr>
+<tr><td><tt>[CREATURE_SEED:&lt;text&gt;]</tt></td><td><tt>[CREATURE_SEED:31337]</tt></td></tr></tbody></table>
+<h3><span class="mw-headline" id="World_name">世界名称</span></h3>
+<p>如前所述，参数集标题不影响世界的名称。你可以为世界指定一个名称，或把该值留空以得到随机名称。（<a href="DFHack.html" class="mw-redirect" title="DFHack">DFHack</a> 工具增加了用游戏内语言重命名世界的选项。）
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CUSTOM_NAME:&lt;name&gt;]</tt></td><td><tt>[CUSTOM_NAME:Realm of <a href="../pages/Cheese.html">Cheese</a> <a href="../pages/Engravings.html">Engravings</a>]</tt></td><td>想要随机名称，就不要用这个标记。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Embark_Points">出发点数</span></h3>
+<p>要塞模式出发时的装备和动物点数（冒险模式没有等价设定）。通常默认 1504 就行，但可以为了实验或帮助矮人在特别邪恶的世界生存等目的增加，或为了某些<a href="Challenges.html" class="mw-redirect" title="Challenges">挑战</a>而减少。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[EMBARK_POINTS:&lt;number&gt;]</tt></td><td><tt>[EMBARK_POINTS:1504]</tt></td><td>0 到 10,000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="End_year">结束年份</span></h3>
+<p>为世界生成的最大年数，尽管生成可以在第二年之后随时暂停并原样使用该世界；与基本世界生成中的<a href="World_generation.html#History" title="World generation">History</a>（历史）参数相同，只不过你可以输入精确值。历史太短会限制文明可获得的材料，<a href="Chosen.html" title="Chosen">某些冒险模式要素</a>只有在某些站点事件之后才可用，而历史太长往往导致文明消亡。
+</p><p>关于游戏历史方面的更多信息，见 <a href="Legends.html" title="Legends">Legends</a> 和 <a href="Calendar.html#Ages" title="Calendar">Ages</a>。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[END_YEAR:&lt;number&gt;]</tt></td><td><tt>[END_YEAR:250]</tt></td><td>2 到 10,000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Population_cap_after_civ_creation">文明创建后人口上限</span></h3>
+<p>对所有文明在世界生成期间及生成后同一时间存活的<a href="Historical_figure.html" title="Historical figure">历史人物</a>总量的软上限，只阻止新的历史人物出生。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=140544.msg5701667#msg5701667">&#91;2&#93;</a></sup> 每个文明按其控制站点所占比例分配总量的一定百分比。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=159164.msg7553641#msg7553641">&#91;3&#93;</a></sup> 文明还有非历史人口，没有设置可以限制那些（早期版本中，所有文明成员都是历史人物，这也是该设置名称具误导性的原因）。每个<a href="Entity.html" class="mw-redirect" title="Entity">实体</a>的 <a href="../pages/Raws.html">raws</a> 中还有各自的限制，见 <a href="Entity_token.html#Population" title="Entity token">population</a> 实体标记，把这项设为无限也不会移除那些限制。
+</p><p>历史人物人口过多会拖慢生成和整个游戏。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[TOTAL_CIV_POPULATION:&lt;number&gt;]</tt></td><td><tt>[TOTAL_CIV_POPULATION:15000]</tt></td><td>-1 到 100,000，-1 表示无上限</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Site_cap_after_civ_creation">文明创建后站点上限</span></h3>
+<p>所有文明合起来可以直接创建的<a href="Site.html" title="Site">站点</a>总数，比如 <a href="Hillocks.html" title="Hillocks">hillock</a>、<a href="Hamlet.html" title="Hamlet">hamlet</a>、<a href="Dark_pits.html" title="Dark pits">dark pit</a>、<a href="Forest_retreat.html" title="Forest retreat">forest retreat</a> 等等。这不会阻止初始文明站点的放置，不过它们随后会被计入上限。这不影响生物站点如<a href="Cave.html" title="Cave">cave</a>或<a href="Lair.html" title="Lair">lair</a>，群体站点如<a href="Castle.html" title="Castle">castle</a>、<a href="Monastery.html" title="Monastery">monastery</a>、<a href="Tower_(necromancy).html" title="Tower (necromancy)">tower</a>、<a href="Fort.html" title="Fort">fort</a>或<a href="Camp.html" title="Camp">camp</a>，或无人站点如<a href="Tomb.html" title="Tomb">tomb</a>。达到这个上限后，没有文明能再放置新站点。文明站点放置的其他限制方式见 <a href="Entity_token.html#Placement" title="Entity token">placement</a> 实体标记。
+</p><p>提高这一上限会拖慢生成，并减少可供玩家使用的地点。由于 <code><a href="Entity_token.html#MAX_SITE_POP_NUMBER" title="Entity token">[MAX_SITE_POP_NUMBER]</a></code> 实体标记限制每站点历史人物人口，这个站点上限也能限制所有文明合起来的历史人物总人口，而且有些文明扩张得比其他文明快，在达到上限前得到更多站点。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[SITE_CAP:&lt;number&gt;]</tt></td><td><tt>[SITE_CAP:1500]</tt></td><td>-1 到 100,000，-1 表示无上限</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Beast_control">野兽控制</span></h3>
+<p>这些参数通常不太重要，但对少量的野兽可能重要。
+</p>
+<h4><span class="mw-headline" id="Percentage_of_Megabeasts_and_Titans_Dead_for_Stoppage">巨兽与泰坦死亡百分比阈值</span></h4>
+<p>世界开始时存在一定数量的强力巨兽和泰坦实体。如果一定百分比的巨兽和泰坦人口在历史生成期间消亡，历史生成就会提前停止。例如，如果消除值是 80%，生成历史以 200 个实体开始，且在达到结束年份之前，这 200 个实体中有 160 个被历史事件消除，历史生成会立即停止。
+</p><p>如果你想在某个时代开始时结束世界创建，选择以下值：
+</p>
+<ul><li><a href="Age.html">Age</a> of Legends（传奇时代）：约 34%</li>
+<li>Age of Heroes（英雄时代）：约 67%</li></ul>
+<p>如果你的世界里有三个或更少的泰坦或巨兽，时代会被赋予一个反映剩余巨兽/泰坦的特殊名称，而不是这个。
+</p>
+<h4><span class="mw-headline" id="Year_to_Begin_Checking_Megabeast_Percentage">开始检查巨兽百分比的年份</span></h4>
+<p>历史生成到这一年之前，不会检查用于停滞的死亡<a href="Megabeast.html" title="Megabeast">巨兽</a>和<a href="Titan.html" title="Titan">泰坦</a>百分比。这能用来确保一个世界即使世界中的全部巨兽提前被杀，也能达到某一年。
+</p><p>如果存活<a href="Megabeast.html" title="Megabeast">巨兽</a>和<a href="Titan.html" title="Titan">泰坦</a>的数量开始时就是或降至不足四只，那么只要当前年份等于或晚于“开始检查巨兽百分比的年份”，世界生成总是会停止，<i>无论</i>有多少<a href="Megabeast.html" title="Megabeast">巨兽</a>和<a href="Titan.html" title="Titan">泰坦</a>死亡——“巨兽与泰坦死亡百分比阈值”会被忽略。世界开始时的巨兽和泰坦数量由 <a href="Advanced_world_generation.html#Max_Megabeasts_Caves" title="Advanced world generation">Max Megabeasts Caves</a> 和 <a href="Advanced_world_generation.html#Titan_Parameters" title="Advanced world generation">Titan Number</a> 参数之和设定。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[BEAST_END_YEAR:&lt;<a href="../pages/Year.html">year</a>&gt;:&lt;percentage or -1&gt;]</tt></td><td><tt>[BEAST_END_YEAR:200:80]</tt></td><td>百分比用 -1 表示禁用。年数仍必须至少为 2。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Cull_Unimportant_Historical_Figures">清理不重要历史人物</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Historical_figure.html" title="Historical figure">Historical figure</a></i></div></dd></dl>
+<p>是否在历史生成后移除不重要的已死历史人物；这是一步短暂且耗 CPU 的操作，但能节省空间，加快有大量历史的游戏的加载、保存和运行速度。传奇模式会把被清理的生物称作 “an <a href="../pages/Unknown.html">unknown</a> <a href="Creature.html">creature</a>”（某个未知生物），他们也不会出现在雕刻中，但本来大概也不会。
+</p><p>究竟什么算重要并不清楚。抽象团体的成员杀死一个有名有姓的生物不重要，制造一件神器也不重要，哪怕那件神器有重要历史。未被清理的历史人物，其父母身份可能被描述为 “The identity of” 该父母 “has been lost to <a href="../pages/Time.html">time</a>”（该父母的身份已被时间遗忘），所以仅仅有孩子还不算重要，不过有在世的直系亲属似乎能防止被清理。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CULL_HISTORICAL_FIGURES:&lt;0 or 1&gt;]</tt></td><td><tt>[CULL_HISTORICAL_FIGURES:0]</tt></td><td>0 = 否，1 = 是</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Reveal_All_Historical_Events">公开全部历史事件</span></h3>
+<p>设为 Yes（是）会允许在<a href="Legends_mode.html" class="mw-redirect" title="Legends mode">传奇模式</a>中访问世界历史的大部分信息。全部事件都会公开，但一些<a href="Historical_figure.html" title="Historical figure">历史人物</a>、<a href="Site.html" title="Site">站点</a>、<a href="Region.html" title="Region">区域</a>和<a href="Civilization.html" title="Civilization">文明</a>及其他实体可能不会，可能是因为没有任何文明知道他们。若设为 No（否），你就必须在<a href="Adventure_mode.html" class="mw-redirect" title="Adventure mode">冒险模式</a>中探索发现历史信息，或指示矮人制作雕刻。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="The page content near this tag is possibly inaccurate or nonfactual.">验证</span></a>&#93;</sup>
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[REVEAL_ALL_HISTORY:&lt;0 or 1&gt;]</tt></td><td><tt>[REVEAL_ALL_HISTORY::1]</tt></td><td>0 = 否，1 = 是</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Terrain_Parameters">地形参数</span></h3>
+<p>这些参数设定地形海拔、降雨量、温度、排水量、火山活动和凶暴度的限值与方差，决定这些值如何生成。世界中存在哪些生物群系随后由这些因素如何相互重叠决定。
+</p>
+<h4><span class="mw-headline" id="Minima_and_Maxima">最小值与最大值</span></h4>
+<p>这些是某地图方格特征可能生成的绝对最小值和最大值。通过<i>微妙地</i>调整最小值和最大值，可以造出迥然不同的地图。改变这些值会使某些<a href="Biome.html" title="Biome">生物群系</a>的出现变成不可能，所以你可能想改用<a href="#Terrain_Mesh_Sizes_and_Weights">加权范围</a>。
+</p>
+<h4><span class="mw-headline" id="X_and_Y_Variance">X 与 Y 方差</span></h4>
+<p>这些参数控制海拔和降雨量等数值在相邻地图方格之间能变化多剧烈。例如若海拔方差设为最大值 3,200，那么你最终会得到紧挨着的非常低洼和非常高耸的区域。X 的数字决定东西向方差，Y 的数字决定南北向方差。只把其中一个设为高值，例如就能造出横向或纵向的、彼此更相似的区域带。
+</p><p>一般来说，提高这两个值都会造出许多小生物群系的、更随机的“拼凑”世界，而把 x 和 y 都设为 0 会让地图上每个方格对给定特征使用一个单一随机值。
+</p><p>为避免“拼凑”世界被拒，<a href="#Maximum_Number_of_Subregions">子区域数量上限</a>大概需要从默认值上调。
+</p>
+<h4><span class="mw-headline" id="Elevation">海拔</span></h4>
+<p>这控制世界中可能出现的地形海拔范围。通常你只想放着最小/最大值不管。提高最低海拔能例如使海洋不可能存在。这<i>不</i>直接控制某个站点可获得的 <a href="../pages/Z.html">Z</a> 层数量，尽管高最大值可能有助于形成山峰、提高地面以上 Z 层数量——换句话说，最大海拔 400、最小 1 并不意味着你得到 400 个 Z 层，但可能在某些区域比其他区域多一些 Z 层。提高方差会导致更崎岖不平的地貌。
+</p><p>受海拔影响的一些生物群系/要素：
+</p>
+<ul><li>高最小值（超过 99）意味着没有海洋，因为海洋需要低于 100 的海拔。</li>
+<li>低最大值（低于 300）意味着没有山脉，因为山脉需要高于 300 的海拔。</li>
+<li>当海拔最大值达到 104 或更高时，会放置河流。因此，把两个值都保持在 100 以上、104 以下，可阻止一切水面出现。</li>
+<li>山峰只能在海拔 400 处形成。</li></ul>
+<h4><span class="mw-headline" id="Rainfall">降雨量</span></h4>
+<p>控制世界各处的可能降雨量，这会带来各种影响。把最小值或最大值设得过高或过低会使某些生物群系的形成不可能，见下文<a href="Advanced_world_generation.html#Biome_Type_Requirement_Table" title="Advanced world generation">生物群系需求</a>。它还会让世界地图上出现更多河流。
+</p><p>如果<a href="#Do_Orographic_Precipitation_and_Rain_Shadows">地形降水与雨影</a>开启，那么山脉会引起降雨量的额外方差，所以（例如）山脉一侧可能出现低于非零最小值的降雨量。如果你想让该参数的最小值和最大值得到绝对遵守，必须关闭地形降水选项。另外，开启 “Orthographic Precipitation”（源文如此）时，地形降水和雨影只会在排水量大于或等于 50 的区域发生。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=139916.msg5437643#msg5437643">&#91;4&#93;</a></sup><sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=140685.msg5484064#msg5484064">&#91;5&#93;</a></sup>
+</p>
+<h4><span class="mw-headline" id="Temperature">温度</span></h4>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Climate.html" title="Climate">Climate</a> 和 <a href="Temperature.html" title="Temperature">Temperature</a></i></div></dd></dl>
+<p>这些参数控制各个区域会多热或多冷。若你降低最小值和最大值，世界整体会更冷，例如。与其他参数一样，改动过大可能使某些生物群系不可能存在。本设置使用的温标与常规的 degrees <a href="../pages/Urist.html">Urist</a>（乌鲁斯特度）关系为 “local temp = world temp * 0.75 + 10000”（局部温度 = 世界温度 × 0.75 + 10000）。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8395484#msg8395484">&#91;6&#93;</a></sup> 该温标在游戏别处似乎没用过。更多信息见 <a href="Climate.html" title="Climate">Climate</a>。
+</p><p>这些参数构成一个区域的“基础”温度，描述夏季峰值温度，采用一种游戏别处未用的尺度。该数字也不与最终气候 1:1 对应。<a href="Temperature.html" title="Temperature">温度</a>总受多个变量影响，包括海拔、季节、茂密森林，以及如果启用了<a href="Advanced_world_generation.html#Poles" title="Advanced world generation">极地</a>的话纬度。这些其他变量在温度网格应用之后才计入，常常把温度推到设定最小/最大值之外。<i>极地在这一点上尤其强，因为它允许纬度把温度抬高和/或降低超过 75 摄氏度！不过，温度抬高或降低，超出设定最小和最大值的幅度也不会超过约 65 度。此外，对典型范围而言，温度抬高超过最大值不会超过约 25 度（但仍可能降到最小值以下约 65 摄氏度）。</i>（确切数值不确定，需要研究）
+</p><p>精灵可以在温度 10 度或更暖的地方生成，人类可以在温度 0 度或更暖的地方生成。
+</p>
+<h4><span class="mw-headline" id="Drainage">排水量</span></h4>
+<p>改变排水参数会改变受水影响的生物群系的形成方式。低排水有助于形成<a href="Lake.html" title="Lake">湖泊</a>、<a href="River.html" title="River">河流</a>和<a href="Swamp.html" class="mw-redirect" title="Swamp">沼泽</a>。高排水会让水沉入地下而非停在地表，这对形成丘陵很重要。见下文<a href="Advanced_world_generation.html#Biome_Type_Requirement_Table" title="Advanced world generation">生物群系需求</a>。
+</p><p>据报告，低排水值有助于形成更厚的土壤层，尽管目前还不清楚其它因素（比如海拔或雨量）如何影响土壤形成。
+</p>
+<h4><span class="mw-headline" id="Volcanism">火山活动</span></h4>
+<p>火山活动控制火成<a href="Layer.html" class="mw-redirect" title="Layer">层</a>的出现和火山的形成。火山形成要求某方格火山活动值为 100，所以把最大值从 100 降低会使火山不可能存在。提高最小值会增加非火成层的稀有度。
+</p><p>把最小值设高并不是产出多座火山的好办法，因为你很可能得到 “Volcanism not evenly distributed”（火山活动分布不均）的拒绝。改用火山数量下限参数，并可能按下文调整火山活动加权范围。
+</p>
+<h4><span class="mw-headline" id="Savagery">凶暴度</span></h4>
+<p>这些参数控制地图上的<a href="Surroundings.html#Savage" title="Surroundings">凶暴</a>程度。把最小凶暴度提得太高可能让某些种族不可能存在，同样把最大值降得太低也可能让某些生物不可能存在。地图不可用的最大几率来自过高的凶暴值。
+</p>
+<h4><span class="mw-headline" id="Configuration_Tokens">配置标记</span></h4>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[ELEVATION:&lt;min&gt;:&lt;max&gt;:&lt;x variance&gt;:&lt;y variance&gt;]</tt></td><td><tt>[ELEVATION:1:400:401:401]</tt></td><td>范围：0 到 400<br />山峰需要最大值 400。<br />方差范围：0-3200</td></tr>
+<tr><td><tt>[RAINFALL:&lt;min&gt;:&lt;max&gt;:&lt;x variance&gt;:&lt;y variance&gt;]</tt></td><td><tt>[RAINFALL:0:100:200:200]</tt></td><td>范围：0 到 100<br />方差范围：0-3200</td></tr>
+<tr><td><tt>[TEMPERATURE:&lt;min&gt;:&lt;max&gt;:&lt;x variance&gt;:&lt;y variance&gt;]</tt></td><td><tt>[TEMPERATURE:25:75:200:200]</tt></td><td>范围：-1000 到 1000<br />方差范围：0-3200</td></tr>
+<tr><td><tt>[DRAINAGE:&lt;min&gt;:&lt;max&gt;:&lt;x variance&gt;:&lt;y variance&gt;]</tt></td><td><tt>[DRAINAGE:0:100:200:200]</tt></td><td>范围：0 到 100<br />方差范围：0-3200</td></tr>
+<tr><td><tt>[VOLCANISM:&lt;min&gt;:&lt;max&gt;:&lt;x variance&gt;:&lt;y variance&gt;]</tt></td><td><tt>[VOLCANISM:1:100:200:200]</tt></td><td>范围：0 到 100<br />火山需要最大值 100。<br />方差范围：0-3200</td></tr>
+<tr><td><tt>[SAVAGERY:&lt;min&gt;:&lt;max&gt;:&lt;x variance&gt;:&lt;y variance&gt;]</tt></td><td><tt>[SAVAGERY:1:100:200:200]</tt></td><td>范围：0 到 100<br />方差范围：0-3200</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Terrain_Mesh_Sizes_and_Range_Weights">地形网格尺寸与范围权重</span></h3>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 World_map-large-32x32-elevation-mesh.png</span>  <div class="thumbcaption">一个用海拔网格尺寸 32×32、范围权重设为 1:0:0:0:1（即只有极端高低海拔）生成的大世界。注意网格交点要么设得非常高（山脉），要么非常低（海洋），二者之间被抹平。</div></div></div>
+<p>这些参数影响地形特征范围的相对比例，而不让其他范围不可能。例如，为了让低海拔方格多得多，又不使高海拔不可能；这使改这些参数往往优于单纯改上面的 min/max 值。示例见右边图片。
+</p><p>应用加权范围的基本步骤如下：
+</p>
+<ol><li>把世界在 X 和 Y 两个方向都划分为数量为 <code>2<sup><i>MeshSize</i> - 1</sup></code> 的网格区域。</li>
+<li>在每个网格交点，按加权范围设定值。</li>
+<li>把交点之间的区域抹平。</li>
+<li>按方差参数加入噪声。</li></ol>
+<p>其中 <i>MeshSize</i> 是 <code><a href="World_gen.txt.html" title="World gen.txt">world_gen.txt</a></code> 中的原始参数值。
+</p>
+<h4><span class="mw-headline" id="Interaction_between_Mesh_Size_and_Weighted_Ranges">网格尺寸与加权范围的相互作用</span></h4>
+<p>网格尺寸决定世界会有多少交点。例如设为 2×2 意味着世界被划分为 4 个区域，横 2、竖 2，总共有 9 个交点（3×3），包括最外围的角。网格交点位于世界格子的中间，网格区域的最小尺寸是任一方向跨 9 个世界格，相邻区域共享一个重叠的世界格。在袖珍世界上，一个网格格跨 9×9 个世界格，而在大世界上，一个网格格跨 129×129 个世界格。袖珍世界总是使用 9×9 世界格的 2×2 网格，因为它总共只有 17×17 格（哪怕游戏 UI 允许把这些世界设为 4×4 网格，这种情况可能在改世界尺寸时发生；改世界尺寸不会调整网格尺寸限制，但保存后重新加载参数会）。宽 17 格、高 257 格、网格尺寸设为 32×32 的世界，会有 3×33 个交点。
+</p><p>把网格尺寸设为 Ignore 以外的任何值，会在这些交点应用随机值，那些随机值更可能落在权重复合的范围。设为 Ignore 会让加权范围设置对该地形特征被忽略；代之把世界四个角设为完全随机值并在其间抹平，换言之对方形世界用 1×1 网格；而对矩形世界，用与世界尺寸相同的比例、窄维度为 1（例如 17×257 世界用 1×16 网格）。
+</p><p>例如，若海拔加权范围参数设为 <code>60:10:10:10:10</code>（从 0-20 范围开始，这些值不必加总为任何特定数字），而海拔 min 和 max 留在默认的 1 和 400，则平均约 60% 的网格线交点会被设为 1-80 的海拔（0% 到 20%），其余范围各约占交点的 10%。确切分布仍由概率决定，不过<i>平均而言</i>会接近此规格。这让随机数生成对给定地形特征是非线性的。
+</p><p>把某范围权重设为 None，只会阻止交点被设为该范围的值；交点之间的地形仍可被抹平到设为 None、但介于交点值之间的范围值。把全部权重都设为 None，只是把它们都放到同一权重，与全部默认为 1 相同。
+</p><p>加权范围不做拒绝检查，尽管如果你忽略调整或禁用某些<a href="#Minimum_Number_of_Mid.2FLow.2FHigh_Characteristic_Squares">中/低/高特征方格数下限</a>（例如），它们可能要为许多拒绝负责。
+</p>
+<h4><span class="mw-headline" id="Interaction_between_these_and_Variances">这些与方差的相互作用</span></h4>
+<p>最终结果会随相应的 <a href="#X_and_Y_Variance">X 与 Y 方差</a>参数如何设定而大相径庭。首先，若方差太高，它加入的噪声能完全抵消加权范围的效果。例如在 2×2 网格下，默认方差参数高到通常几乎认不出网格。方差效果的强度还取决于网格尺寸。网格尺寸越大（即网格格越小），方差也须越高才有可见效果。例如方差 400，在 2×2 网格下效果明显，在 8×8 网格下几乎看不到。注意这一效果直接取决于网格尺寸，而不像预期那样取决于网格格的实际尺寸。这意味着，大世界用 32×32 网格看起来基本与袖珍世界用 2×2 网格相同，只是拉伸到 256 倍大小。
+</p><p>另见这篇<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=139916.0">论坛帖子</a>了解详情。
+</p>
+<h4><span class="mw-headline" id="Configuration_Tokens_2">配置标记</span></h4>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[ELEVATION_FREQUENCY:&lt;mesh&gt;:&lt;0-20 <a href="../pages/Weight.html">weight</a>&gt;:&lt;20-40 weight&gt;:&lt;40-60 weight&gt;:&lt;60-80 weight&gt;:&lt;80-100 weight&gt;]</tt></td><td><tt>[ELEVATION_FREQUENCY:2:1:2:3:4:5]</tt></td><td rowspan="6">有效网格值：<p>1 = Ignore（忽略）</p><p>2 = 2x2</p><p>3 = 4x4</p><p>4 = 8x8</p><p>5 = 16x16</p><p>6 = 32x32</p><p>（受世界尺寸限制）</p></td></tr>
+<tr><td><tt>[RAIN_FREQUENCY:&lt;mesh&gt;:&lt;0-20 weight&gt;:&lt;20-40 weight&gt;:&lt;40-60 weight&gt;:&lt;60-80 weight&gt;:&lt;80-100 weight&gt;]</tt></td><td><tt>[RAIN_FREQUENCY:3:1:2:3:4:5]</tt></td></tr>
+<tr><td><tt>[DRAINAGE_FREQUENCY:&lt;mesh&gt;:&lt;0-20 weight&gt;:&lt;20-40 weight&gt;:&lt;40-60 weight&gt;:&lt;60-80 weight&gt;:&lt;80-100 weight&gt;]</tt></td><td><tt>[DRAINAGE_FREQUENCY:4:1:2:3:4:5]</tt></td></tr>
+<tr><td><tt>[SAVAGERY_FREQUENCY:&lt;mesh&gt;:&lt;0-20 weight&gt;:&lt;20-40 weight&gt;:&lt;40-60 weight&gt;:&lt;60-80 weight&gt;:&lt;80-100 weight&gt;]</tt></td><td><tt>[SAVAGERY_FREQUENCY:5:1:2:3:4:5]</tt></td></tr>
+<tr><td><tt>[TEMPERATURE_FREQUENCY:&lt;mesh&gt;:&lt;0-20 weight&gt;:&lt;20-40 weight&gt;:&lt;40-60 weight&gt;:&lt;60-80 weight&gt;:&lt;80-100 weight&gt;]</tt></td><td><tt>[TEMPERATURE_FREQUENCY:1:1:1:1:1:1]</tt></td></tr>
+<tr><td><tt>[VOLCANISM_FREQUENCY:&lt;mesh&gt;:&lt;0-20 weight&gt;:&lt;20-40 weight&gt;:&lt;40-60 weight&gt;:&lt;60-80 weight&gt;:&lt;80-100 weight&gt;]</tt></td><td><tt>[VOLCANISM_FREQUENCY:1:1:1:1:1:1]</tt></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Poles">极地</span></h3>
+<p>用这个参数，你可以影响极地地区如何加入。极地可以位于北缘或南缘，赤道在对面边缘，或在有两个极地时在中间。极地会让世界生成的温度区域随向赤道地区（或只有一个极地时向地图南北）移动而从冷到热形成梯度。在其他默认设置下，用一个或两个极地生成的世界，热带/温带区域沿一条笔直的横向分界线划分，热带区约占世界面积的百分之三十，无论设定的基础温度如何。
+</p><p>如果极地设为 NONE，那么天气就不会有季节变化（例如温带生物群系不会有冬天积雪）。气候区域往往会比选极地时多得多、破碎得多。没有极地时，温带区域也似乎有很强的偏向，用默认温度设置时常根本生成不出任何热带生物群系；把温带最小值和最大值翻倍，就会开始生成数量与带极地的世界相近的热带生物群系。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[POLE:&lt;placement&gt;]</tt></td><td><tt>[POLE:NORTH]</tt></td><td>可选值：NONE、NORTH_OR_SOUTH、NORTH_AND_OR_SOUTH、NORTH、SOUTH、NORTH_AND_SOUTH</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Minimum_Mountain_Peak_Number">山峰数量下限</span></h3>
+<p>这会让世界在地图上存在少于此数量的山峰（按海拔计）时被拒。例如：山峰出现要求海拔 400 必须可能。设为零时，世界不会按山峰数量被拒。
+</p><p>为得到为数较多山峰所需的海拔 400 方格数量，你可能需要调整海拔参数，比如最高加权范围。和火山一样，山峰能让出发区更有意思（据说它们会提高同一区域所有出发区的最高地面 Z 层，哪怕所选出发区不包含山峰），除此之外，它们似乎没有特别的“作用”。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[PEAK_NUMBER_MIN:&lt;number&gt;]</tt></td><td><tt>[PEAK_NUMBER_MIN:20]</tt></td><td>山峰形成要求出现海拔 400。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Minimum_Partial_Edge_Oceans">部分边缘海洋下限</span></h3>
+<p>这会让世界在触及地图边缘的海洋少于此数量时被拒。设为零时，世界不会按此标准被拒。把这个参数和完整边缘海洋下限都设为加起来超过 4 的值，可能导致所有世界都被拒，因为同一条边不可能既是部分边缘海洋又是完整边缘海洋。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[PARTIAL_OCEAN_EDGE_MIN:&lt;number&gt;]</tt></td><td><tt>[PARTIAL_OCEAN_EDGE_MIN:2]</tt></td><td>最大值 4</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Minimum_Complete_Edge_Oceans">完整边缘海洋下限</span></h3>
+<p>这会让世界在完全覆盖地图一条边的海洋少于此数量时被拒。由于方形地图只有 4 条边，可能的最大值是 4。设为零时世界不会按此标准被拒，但仍可能碰巧出现完整边缘海洋。
+</p><p>注意，这么多边缘海洋能否存在会受海拔限制。因此要真正造出大片海洋，你大概需要改动海拔网格尺寸和加权范围等，来增加地图上极低海拔方格的数量和分布。此外，如果完整边缘海洋设为<i>不是</i> 0 或 4 的任何值，你可能需要降低至少一条轴线的海拔方差：若设得太高，比如 X、Y 两轴方差都是 1600（Large Island 和 Medium Island 参数集的默认值），游戏可能生成世界非常慢，甚至卡死。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=565">565</a></sup></span>
+</p><p>若对海拔等给定合适的权重、范围和方差值，设置如下结果：1 会造出像一块海岸一样世界。地图的一边会完全在水下，那里海洋占了地图大半（想一想美国的东海岸或西海岸、加拿大的北海岸，或南欧）。如果你的边缘海洋碰巧选了世界冰冻的那一侧，大部分会是冰川。
+</p>
+<ul><li>2 会在第一个之外再造出另一条海岸线——如果海洋选在地图对面，地图可能看起来像巴拿马。</li>
+<li>3 会造出半岛，像美国的佛罗里达。地图三面会被海洋包围，陆地只触及地图的一边。</li>
+<li>4 会根据海拔方差和权重等造出一座或多座岛屿。无论你得到一座岛还是多座岛，整张地图都会被水包围。</li></ul>
+<p>不幸的是，除了或许把 X/Y 方差设为不同值外，没有容易的办法控制哪些海洋落在哪条边。
+</p><p>边缘海洋还会占到其他边的部分。例如东侧的一条完整边缘海洋会让南北两边部分位于水下，但这<i>不会</i>计入<i>部分</i>边缘海洋数。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[COMPLETE_OCEAN_EDGE_MIN:&lt;number&gt;]</tt></td><td><tt>[COMPLETE_OCEAN_EDGE_MIN:0]</tt></td><td>最大值 4</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Minimum_Volcano_Number">火山数量下限</span></h3>
+<p>游戏会试图放置这么多火山，但至少必须有这么多火山活动值为 100 的方格，若没有，世界会被拒。因此，上面的<a href="Advanced_world_generation.html#Volcanism" title="Advanced world generation">最大火山活动</a>必须设为 100，把上文 80-100 的<a href="Advanced_world_generation.html#Configuration_Tokens_2" title="Advanced world generation">火山活动加权范围</a>调高能增加那些方格的数量。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[VOLCANO_MIN:&lt;number&gt;]</tt></td><td><tt>[VOLCANO_MIN:15]</tt></td><td>火山出现需要火山活动值 100。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Mineral_Scarcity">矿物稀缺度</span></h3>
+<p>控制矿物的出现频率；把该值调高会同时减少地图上不同类型及数量的矿石和宝石。默认值会得到多种金属矿石，而旧默认值 <i>sparse</i>（稀疏）则只有少数几种矿石，在能请求并交易得到其他金属之前可能受限。注意，丰度是通过把某些 Z 层的大型矿簇和/或矿脉生成类型完全移除来限制的，这反直觉地反而可能增加某一种特定矿石或矿物的丰度。小型矿簇沉积物（包括宝石）的丰度不受显著影响，只有类型多样性受影响。
+</p><p><a href="World_generation.html#Basic_world_generation_menu" title="World generation">基本世界生成菜单</a>中的 “Very Rare”、“Rare”、“Sparse”、“Frequent” 和 “Everywhere” 选项，分别使用值 50000、10000、2500、500 和 100。
+</p><p>据 Shandra 在 v0.31.25 的<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=79018.msg2063804#msg2063804">研究</a>，这个设置的价值与近似宝石和矿石数量之间的关系是：
+</p><p><span class="img-ph">🖼 MineralSetting v25 limit10k.png</span>
+</p><p>这针对同一个其他方面相同的世界的同一个 8x8 出发区域，只是矿物稀缺度参数不同（尽管大部分详细数据来自以往版本的实验）。（图表图例有错误，第一个 “<a href="../pages/Pot.html">Pot</a>.(Types)” 应读作 “Pot.(Amount)”）。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[MINERAL_SCARCITY:&lt;number&gt;]</tt></td><td><tt>[MINERAL_SCARCITY:100]</tt></td><td>范围：100 到 100,000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Real-world_extinct_creatures">现实世界灭绝生物</span></h3>
+<p>控制灭绝动物和兽人能否存在，以及在哪里存在；或者完全不存在，存在于<a href="Savage.html" class="mw-redirect" title="Savage">凶暴</a>或<a href="Surroundings.html#Neutral" title="Surroundings">荒野</a>区域，或作为文明中的<a href="Domestic_animal.html" title="Domestic animal">家畜</a>。<small><sup>v53.15</sup></small>
+这一世界生成设置还影响下列情况：
+在 vanilla（原版）中，所有非灭绝设定都会让——在世界生成中——于包含恐龙的区域定居的精灵和人类文明，能把陆生、地上、非害虫的恐龙选作（异域）宠物（从而得到驯养的恐龙），精灵在这方面以拿手著称（而且往往甚至把带有 “<a href="../pages/Exotic_pet.html">exotic pet</a>”（异域宠物）标记的动物当作普通“<a href="../pages/Pets.html">pets</a>”（宠物）看待）。矮人在区域中定居（世界生成时）通常——如果有的话——只会把地上周围的驮畜选作新驯养动物，因此他们只有可能通过在世界生成中增建站点，才可能得到同样是驮畜的恐龙。哥布林在建立新站点时不会得到任何新驯养的地上动物。此外，domesticated（驯养）选项让 vanilla 中的矮人、精灵和人类文明能在（世界生成开始时）把恐龙选作驯养动物，但这些动物目前——至少对矮人文明而言——没有被加入 resources.<a href="../pages/Animals.html">animals</a>.pet_races（或 resources.animals.exotic_pet_races），只加入对应文明实体的 resources.animals.mount_races、resources.animals.pack_animal_races、resources.animals.minion_races、resources.animals.wagon_puller_races（在所有情况下，前提恐龙带有合适的生物标记，即可训练、狩猎可训或战争可训）。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[REAL_WORLD_EXTINCT:&lt;option&gt;]</tt></td><td><tt>[REAL_WORLD_EXTINCT:UNTAMED_WILDS]</tt></td><td><a href="../pages/Extinct.html">EXTINCT</a>、ISOLATED、UNTAMED_WILDS、<a href="../pages/Wilderness.html">WILDERNESS</a> 或 DOMESTICATED</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Max_Megabeast_Caves">巨兽洞穴上限</span></h3>
+<p>这是历史开始时放置的<a href="Megabeast.html" title="Megabeast">巨兽</a>数量。巨兽包括 <a href="Hydra.html" title="Hydra">hydra</a>、<a href="Bronze_colossus.html" title="Bronze colossus">bronze colossus</a>、<a href="Roc.html" title="Roc">roc</a> 和 <a href="Dragon.html" title="Dragon">dragon</a>，它们按相等比例放置<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112465.msg3415177#msg3415177"><sup>data</sup></a>。
+</p><p>提高这个值可能导致文明早期灭绝。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[MEGABEAST_CAP:&lt;number&gt;]</tt></td><td><tt>[MEGABEAST_CAP:75]</tt></td><td>巨兽计入 BEAST_END_YEAR 计算。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Max_Semi-Megabeast_Caves">半巨兽洞穴上限</span></h3>
+<p>这是历史开始时放置的<a href="Semi-megabeast.html" title="Semi-megabeast">半巨兽</a>数量。半巨兽包括 <a href="Giant.html" title="Giant">giant</a>、<a href="Ettin.html" title="Ettin">ettin</a>、<a href="Minotaur.html" title="Minotaur">minotaur</a> 和 <a href="Cyclops.html" title="Cyclops">cyclops</a>，按相等比例放置<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112465.msg3415188#msg3415188"><sup>data</sup></a>。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[SEMIMEGABEAST_CAP:&lt;number&gt;]</tt></td><td><tt>[SEMIMEGABEAST_CAP:150]</tt></td><td>半巨兽不计入 BEAST_END_YEAR 计算。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Titan_Parameters">泰坦参数</span></h3>
+<h4><span class="mw-headline" id="Number">数量</span></h4>
+<p>这控制历史开始时存在的<a href="Titan.html" title="Titan">泰坦</a>数量<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112465.msg3415203#msg3415203"><sup>data</sup></a>。遗忘兽的数量不受此参数影响<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112465.msg3415155#msg3415155"><sup>data</sup></a>。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[TITAN_NUMBER:&lt;number&gt;]</tt></td><td><tt>[TITAN_NUMBER:33]</tt></td><td>泰坦计入 BEAST_END_YEAR 计算。</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Attack_Population_Requirement">进攻人口需求</span></h4>
+<p><a href="Titan.html" title="Titan">泰坦</a>会在你的要塞至少有这么多矮人时开始进攻你的要塞，不管其他任何进攻标准是否满足。
+</p><p>该数字默认为 80，通常不算太难对付。
+</p>
+<h4><span class="mw-headline" id="Exported_Wealth_Requirement">出口财富需求</span></h4>
+<p>泰坦会在你出口了至少这么多价值 <a href="Currency.html" title="Currency">dwarfbucks</a> 的货物时开始进攻你的要塞，不管其他任何标准是否满足。该参数默认为 None（禁用）。
+</p>
+<h4><span class="mw-headline" id="Created_Wealth_Requirement">创造财富需求</span></h4>
+<p>泰坦会在要塞总财富价值达到这么多 <a href="Currency.html" title="Currency">dwarfbucks</a> 时开始进攻你的要塞。这与人口等其他任何标准是否满足无关；因此，哪怕只有 1 名矮人，只要要塞价值至少达到该值，要塞也可能遭到进攻。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[TITAN_ATTACK_TRIGGER:&lt;<a href="../pages/Population.html">population</a>&gt;:&lt;exp <a href="Wealth.html">wealth</a>&gt;:&lt;<a href="../pages/Created_wealth.html">created wealth</a>&gt;]</tt></td><td><tt>[TITAN_ATTACK_TRIGGER:80:0:100000]</tt></td><td>0 = None（禁用）。只需满足一项需求即可进攻。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Demon_Types">恶魔类型数量</span></h3>
+<p><a href="Demon.html" title="Demon">恶魔</a>与<a href="Titan.html" title="Titan">泰坦</a>和<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a>相似，都是程序生成的，但大多数并不唯一。因此，世界中可以存在许多不同类型的恶魔，但大多数类型也会有许多个体。拜<a href="Underworld_spire.html" title="Underworld spire">某些好玩的东西</a>之赐，恶魔类型越少也意味着哥布林文明越少。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112465.msg7392706#msg7392706">&#91;7&#93;</a></sup> 你至少需要 2 种恶魔类型，否则哥布林文明起初不会存在，不过如果矮人在世界生成期间突破了冥界，届时至少会生成一个。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[DEMON_NUMBER:&lt;number&gt;]</tt></td><td><tt>[DEMON_NUMBER:52]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Night_Troll_Types">夜晚巨魔类型数量</span></h3>
+<p>世界中存在的不同<a href="Night_troll.html" title="Night troll">夜晚巨魔</a>（同样程序生成）的数量。设为零意味着世界没有夜晚巨魔，无论自定义与否。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[NIGHT_TROLL_NUMBER:&lt;number&gt;]</tt></td><td><tt>[NIGHT_TROLL_NUMBER:77]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Bogeyman_Types"><a href="../pages/Bogeyman.html">Bogeyman</a> 类型数量</span></h3>
+<p>世界中存在的不同 <a href="Bogeyman.html" title="Bogeyman">bogeyman</a> 形态的数量。Bogeyman 是程序生成的，尽管其形态变化不大。设为零意味着世界没有 bogeyman，无论自定义与否。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[BOGEYMAN_NUMBER:&lt;number&gt;]</tt></td><td><tt>[BOGEYMAN_NUMBER:27]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Nightmare_Types">噩梦生物类型数量</span></h3>
+<p>世界中存在的不同 <a href="Nightmare.html" title="Nightmare">nightmare</a>（噩梦生物）形态的数量。噩梦生物是程序生成的。设为零意味着世界没有噩梦生物，无论自定义与否。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[NIGHTMARE_NUMBER:&lt;number&gt;]</tt></td><td><tt>[NIGHTMARE_NUMBER:27]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Vampire_Curse_Types">吸血鬼诅咒类型数量</span></h3>
+<p>世界中存在的不同种类的<a href="Vampire.html" title="Vampire">吸血鬼</a>数量。尽管它们在新世界开始时生成，但彼此之间没有区别。设为零意味着不存在吸血鬼。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[VAMPIRE_NUMBER:&lt;number&gt;]</tt></td><td><tt>[VAMPIRE_NUMBER:72]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Werebeast_Parameters">狼人兽参数</span></h3>
+<h4><span class="mw-headline" id="Number_of_Werebeast_Curse_Types">狼人兽诅咒类型数量</span></h4>
+<p>世界中可能存在的不同种类的<a href="Werebeast.html" title="Werebeast">狼人兽</a>数量。与吸血鬼不同，狼人兽通常会呈现多种不同的形态和变体，其中最著名的归结为不同种类的动物，从蜥蜴到狼，甚至熊。设为零意味着不存在狼人兽，也会从游戏中移除大量 <a href="Fun.html" class="mw-redirect" title="Fun">fun</a>。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[WEREBEAST_NUMBER:&lt;number&gt;]</tt></td><td><tt>[WEREBEAST_NUMBER:58]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Attack_Population_Requirement_2">进攻人口需求</span></h4>
+<p>狼人兽会在你的要塞至少有这么多矮人时开始进攻你的要塞，不管其他任何进攻标准是否满足。该数字默认为 50，通常在要塞第二年就会达到。
+</p>
+<h4><span class="mw-headline" id="Exported_Wealth_Requirement_2">出口财富需求</span></h4>
+<p>狼人兽会在你出口了至少这么多价值 <a href="Currency.html" title="Currency">dwarfbucks</a> 的货物时开始进攻你的要塞，不管其他任何标准是否满足。该参数默认为 5000。
+</p>
+<h4><span class="mw-headline" id="Created_Wealth_Requirement_2">创造财富需求</span></h4>
+<p>狼人兽会在要塞总财富价值达到这么多 <a href="Currency.html" title="Currency">dwarfbucks</a> 时开始进攻你的要塞。这与人口等其他任何标准是否满足无关；因此，哪怕只有 1 名矮人，只要要塞价值至少达到该值，要塞也可能遭到进攻。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[WEREBEAST_ATTACK_TRIGGER:&lt;population&gt;:&lt;exp wealth&gt;:&lt;created wealth&gt;]</tt></td><td><tt>[WEREBEAST_ATTACK_TRIGGER:50:5000:50000]</tt></td><td>0 = None（禁用）。只需满足一项需求即可进攻。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Secret_Types">秘密类型数量</span></h3>
+<p>世界中存在的秘密数量。目前，所有秘密都是生死秘密，持有这些秘密的是<a href="Necromancer.html" title="Necromancer">死灵法师</a>，因此设为零意味着不会出现死灵法师。
+零个秘密时非死灵法师塔仍可能（极其罕见地）出现，由独立亡灵团体建造。
+秘密之间的主要区别是死灵法师能创造的<a href="Intelligent_undead.html" title="Intelligent undead">智能亡灵</a>类型，以及秘密能赋予的额外能力，比如召唤 <a href="Bogeymen.html" class="mw-redirect" title="Bogeymen">bogeyman</a>。秘密越多，世界出现死灵法师<a href="Tower_(necromancy).html" title="Tower (necromancy)">高塔</a>的几率越高。数量为 1 时几率低。数量为默认时似乎必然出现。
+哪怕只有 1 个秘密，只要你有任何死灵法师塔，很可能在世界生成中会很快出现大量死灵法师塔（尽管这并不保证）。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[SECRET_NUMBER:&lt;number&gt;]</tt></td><td><tt>[SECRET_NUMBER:52]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Regional_Interaction_Types">区域互动类型数量</span></h3>
+<p>能在区域中引起的互动数量，可能包含邪雨和邪云类型。目前，只有邪恶区域互动是这样生成的。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[REGIONAL_INTERACTION_NUMBER:&lt;number&gt;]</tt></td><td><tt>[REGIONAL_INTERACTION_NUMBER:20]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Disturbance_Interaction_Types">扰动互动类型数量</span></h3>
+<p>世界中可能存在的不同<a href="Mummy.html" title="Mummy">被惊扰的亡者</a>数量。设为零应该能阻止任何木乃伊出现<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="The page content near this tag is possibly inaccurate or nonfactual.">验证</span></a>&#93;</sup>，但不会阻止<a href="Tomb.html" title="Tomb">墓室</a>的生成。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[DISTURBANCE_INTERACTION_NUMBER:&lt;number&gt;]</tt></td><td><tt>[DISTURBANCE_INTERACTION_NUMBER:10]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span id="Number_of_Evil_Cloud_/_Evil_Rain_Types"></span><span class="mw-headline" id="Number_of_Evil_Cloud_.2F_Evil_Rain_Types">邪云/邪雨类型数量</span></h3>
+<p>这个数字指明你的世界中可能出现多少种<a href="Weather.html#Evil_weather" title="Weather">各种融脸、沸眼、且丧尸化般好玩</a>的纯邪恶云。设为零意味着你再也不必在这个世界中应付逼近的厄运尘墙。一般建议把这个值保持低……
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[EVIL_CLOUD_NUMBER:&lt;number&gt;]</tt></td><td><tt>[EVIL_CLOUD_NUMBER:45]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<p>后一个数字说明你的世界中能出现多少种不同类型的绿黏液淋浴、令人不安的血淋，以及病态的黄色黏液浴。与邪云相比，这一个通常不值得紧张……设为零意味着从天而降的半固体到全液体流体只剩纯 H2O（水）。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[EVIL_RAIN_NUMBER:&lt;number&gt;]</tt></td><td><tt>[EVIL_RAIN_NUMBER:352]</tt></td><td>0 到 1000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Generate_Divine_Materials">生成神圣材料</span></h3>
+<p>这开关<a href="Divine_metal.html" title="Divine metal">神圣金属</a>的生成。它不影响<a href="Vault.html" title="Vault">金库</a>的创建。大概决定占卜骰子是否会刷出武器。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[GENERATE_DIVINE_MATERIALS:&lt;1 or 0&gt;]</tt></td><td><tt>[GENERATE_DIVINE_MATERIALS:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Generate_Mythical_Materials">生成神话材料</span></h3>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[GENERATE_MYTHICAL_MATERIALS:&lt;1 or 0&gt;]</tt></td><td><tt>[GENERATE_MYTHICAL_MATERIALS:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Allow_Mythical_Healing">允许神话治疗</span></h3>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[ALLOW_MYTHICAL_HEALING:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_MYTHICAL_HEALING:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span id="Allow_Divination,_Experiments,_and_Necromancy_types"></span><span class="mw-headline" id="Allow_Divination.2C_Experiments.2C_and_Necromancy_types">允许占卜、实验与死灵术类型</span></h3>
+<p>这些开关允许或禁止<a href="Die.html" title="Die">占卜</a>、恶魔或死灵法师<a href="Experiment.html" title="Experiment">实验</a>，以及更高级的<a href="Necromancer.html" title="Necromancer">死灵法师</a>能力。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[ALLOW_DIVINATION:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_DIVINATION:1]</tt></td><td>1/0 = 是/否</td></tr>
+<tr><td><tt>[ALLOW_DEMONIC_EXPERIMENTS:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_DEMONIC_EXPERIMENTS:1]</tt></td><td>1/0 = 是/否</td></tr>
+<tr><td><tt>[ALLOW_NECROMANCER_EXPERIMENTS:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_NECROMANCER_EXPERIMENTS:1]</tt></td><td>1/0 = 是/否</td></tr>
+<tr><td><tt>[ALLOW_NECROMANCER_LIEUTENANTS:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_NECROMANCER_LIEUTENANTS:1]</tt></td><td>1/0 = 是/否</td></tr>
+<tr><td><tt>[ALLOW_NECROMANCER_GHOULS:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_NECROMANCER_GHOULS:1]</tt></td><td>1/0 = 是/否</td></tr>
+<tr><td><tt>[ALLOW_NECROMANCER_SUMMONS:&lt;1 or 0&gt;]</tt></td><td><tt>[ALLOW_NECROMANCER_SUMMONS:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span id="Desired_Good/Evil_Square_Counts"></span><span class="mw-headline" id="Desired_Good.2FEvil_Square_Counts">期望善恶方格数</span></h3>
+<p>这些值改变地图上<a href="Surroundings.html#Good" title="Surroundings">善或恶</a>格子的数量，取决于考虑区域的大小。计数是对给定大小的全部子区域的所有格子合在一起计的，<i>不是</i>对每个子区域单独计数（同一子区域的所有格子共享相同的<a href="Surroundings.html" title="Surroundings">周围环境</a>值）。
+</p><p>这里所谓的“subregion”（子区域）是一个有名称的世界区域。生成世界的子区域名称和位置可以在传奇模式的 “<a href="../pages/Regions.html">Regions</a>” 下查看。子区域按大小分类对所有地图尺寸都相同：1-24 格为 Small（小）、25-99 格为 Medium（中）、100+ 格为 Large（大）。
+</p><p>这里用的计数总是被限制在给定大小的区域内，无论计数多大。另外，计数更像是一个目标，而不是最小值或最大值。因此在某些情况下，你最终得到的方格可能比要求的或多或少。特别是，如果某个世界只有 3 个大区域，而你要求大区域有 “1 evil square”（1 个邪恶方格），你最终会有一个大区域<i>完全邪恶</i>。所以这些设置中的任何非零值本质上都是说“强制至少一个该大小的区域全善/全恶。”
+</p><p>注意，邪恶生物群系的“邪恶程度”也受凶暴度影响。某些文明不能存在于善和/或恶方格中，所以任一种太多都可能限制某些类型文明的规模——例如，矮人需要非对齐生物群系。制造过多邪恶生物群系似乎会导致许多文明早期灭绝的危险。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[GOOD_SQ_COUNTS:&lt;small region&gt;:&lt;med region&gt;:&lt;lg region&gt;]</tt></td><td><tt>[GOOD_SQ_COUNTS:100:1000:2000]</tt></td><td rowspan="2">该区域大小的计数设为零即禁用。</td></tr>
+<tr><td><tt>[EVIL_SQ_COUNTS:&lt;small region&gt;:&lt;med region&gt;:&lt;lg region&gt;]</tt></td><td><tt>[EVIL_SQ_COUNTS:100:1000:2000]</tt></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Minimum_Biome_Square_Counts">生物群系方格数下限</span></h3>
+<p>这些数字控制是否会因缺少不同<a href="Biome.html" title="Biome">生物群系</a>而拒绝一个世界。提高这些数字并<i>不会</i>自动生成给定生物群系的方格数！生物群系存在需要海拔、降雨量等特定条件存在。
+</p><p>这些参数只是筛选掉（例如）随机不足够高海拔方格来支撑给定数量山脉等的世界。有些设置可能导致世界总是被拒。例如，如果海拔最大值不知为何被设为低于能支撑山脉生物群系的值，那么就不可能满足山脉方格的非零需求。对低海拔与海洋等其它条件和生物群系也是同一原则。
+</p><p>某些文明需要不同生物群系存在（比如矮人需要山脉），所以消除某些生物群系会使某些文明无法形成。
+</p><p>这些参数常导致无限的世界拒绝问题。关于因其中一项或多项参数导致世界总是被拒的解决办法，见 <a href="World_rejection.html" title="World rejection">World rejection</a>。
+</p><p>0 表示拒绝时无下限——设为 0 并不能保证该生物群系有 0 个方格。
+</p>
+<h4><span class="mw-headline" id="Biome_Type_Requirement_Table">生物群系类型需求表</span></h4>
+<p>各种生物群系的地形需求在下面描述。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="The page content near this tag is possibly inaccurate or nonfactual.">验证</span></a>&#93;</sup> 注意，有些确切范围未知。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd">
+<th rowspan="2">生物群系</th>
+<th colspan="4">地形需求</th></tr>
+<tr><th>海拔</th><th>降雨量</th><th>温度</th><th>排水量</th></tr>
+<tr><td><a href="../pages/Swamp.html">Swamp</a>/<a href="../pages/Marsh.html">Marsh</a>（沼泽/湿地）</td><td>100-299</td><td>33-100</td><td>非冰冻</td><td>0-32</td></tr>
+<tr><td><a href="../pages/Desert.html">Desert</a>/<a href="../pages/Badland.html">Badland</a>（沙漠/荒地）</td><td>100-299</td><td>0-9</td><td>非冰冻</td><td>注<sup>1</sup></td></tr>
+<tr><td><a href="../pages/Forest.html">Forest</a>（森林）</td><td>100-299</td><td>66-100</td><td>非冰冻</td><td>66-100</td></tr>
+<tr><td><a href="../pages/Mountains.html">Mountains</a>（山脉）</td><td>300-400</td><td>不适用</td><td>不适用</td><td>不适用</td></tr>
+<tr><td><a href="../pages/Ocean.html">Ocean</a>（海洋）</td><td>0-99</td><td>不适用</td><td>不适用</td><td>不适用</td></tr>
+<tr><td><a href="../pages/Glacier.html">Glacier</a>（冰川）</td><td>100-299</td><td>不适用</td><td>冰冻</td><td>80(?)-100</td></tr>
+<tr><td><a href="../pages/Tundra.html">Tundra</a>（苔原）</td><td>100-299</td><td>不适用</td><td>冰冻</td><td>0-66</td></tr>
+<tr><td><a href="Grassland.html">Grassland</a>（草原）</td><td>100-299</td><td>0-66</td><td>非冰冻</td><td>0-66</td></tr>
+<tr><td><a href="../pages/Hills.html">Hills</a>（丘陵）</td><td>100-299</td><td>0-66</td><td>非冰冻</td><td>66-100</td></tr></tbody></table>
+<p>注<sup>1</sup> 排水量：00-32 沙漠沙地，33-49 岩石荒原，50-65 岩石荒原但字符/外观不同，66-100 恶地
+</p>
+<h4><span class="mw-headline" id="Minimum_Initial_Square_Count">初始方格数下限</span></h4>
+<p><b>注意：这些参数的唯一目的是导致世界被拒。</b>
+</p><p>这是给定生物群系方格数在侵蚀等发生之前必须存在的下限。要记住的是给定尺寸地图的方格总数——如果地图方格总数低于全部方格数参数之和，你会得到无限的世界拒绝。
+</p><p>要确定地图的方格数，把尺寸相乘即可。实际上这些参数之和需要低于最大值，因为“slack”（余量）需要一些空间。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>地图尺寸</th><th>方格数</th></tr>
+<tr><td>17×17</td><td>289</td></tr>
+<tr><td>33×33</td><td>1089</td></tr>
+<tr><td>65×65</td><td>4225</td></tr>
+<tr><td>129×129</td><td>16614</td></tr>
+<tr><td>257×257</td><td>66049</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Minimum_Initial_Region_Count">初始区域数下限</span></h4>
+<p>这是生物群系连通方格区域的数量下限，在侵蚀等其他过程发生之前必须存在。
+</p>
+<h4><span class="mw-headline" id="Minimum_Final_Region_Count">最终区域数下限</span></h4>
+<p>侵蚀及类似生成阶段完成后，给定生物群系必须存在的区域数。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th></tr>
+<tr><td><tt>[REGION_COUNTS:SWAMP:&lt;<a href="../pages/Init.html">init</a> sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:SWAMP:1032:7:6]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:<a href="Desert.html">DESERT</a>:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:DESERT:1032:7:6]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:<a href="Forest.html">FOREST</a>:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:FOREST:4128:13:12]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:MOUNTAINS:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:MOUNTAINS:8256:9:9]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:OCEAN:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:OCEAN:8256:7:6]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:<a href="Glacier.html">GLACIER</a>:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:GLACIER:0:0:0]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:TUNDRA:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:TUNDRA:0:0:0]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:GRASSLAND:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:GRASSLAND:8256:13:12]</tt></td></tr>
+<tr><td><tt>[REGION_COUNTS:HILLS:&lt;init sq&gt;:&lt;init rg&gt;:&lt;final rg&gt;]</tt></td><td><tt>[REGION_COUNTS:HILLS:8256:13:12]</tt></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Erosion_Cycle_Count">侵蚀周期数</span></h3>
+<p>告诉世界生成器，在世界创建的“运行河流……”阶段，世界有多少时间把高峰侵蚀成山坡。该数字越高，世界越不锯齿，主要河流越宽。如果你用最大值，你的山脉会眼睁睁消融成平原，可能导致河流起点和矮人文明起源点不足的拒绝。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[EROSION_CYCLE_COUNT:&lt;number&gt;]</tt></td><td><tt>[EROSION_CYCLE_COUNT:250]</tt></td><td>范围：0 到 1000</td></tr></tbody></table>
+<h3><span id="Minimum/Desired_River_Start_Locations"></span><span class="mw-headline" id="Minimum.2FDesired_River_Start_Locations">河流起点下限/期望</span></h3>
+<p>这是侵蚀发生前后都必须存在的河源数量下限。不满足这些数字的世界会被拒。与生物群系下限一样，提高这个数字不会自动造出这么多河源。河流形成还需要地形、降雨量等其他条件存在。
+</p><p>侵蚀前极高的值会大幅加速侵蚀，而侵蚀后低值有助于限制因缺少河流起点导致的拒绝。你可以试试 800 这个值来得到更多湖泊。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[RIVER_MINS:&lt;min pre-erosion&gt;:&lt;des post-erosion&gt;]</tt></td><td><tt>[RIVER_MINS:200:400]</tt></td><td>范围：0 到 800</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Periodically_Erode_Extreme_Cliffs">周期性侵蚀极端峭壁</span></h3>
+<p>如果启用，会把每一面无法通行的岩墙变成一列斜坡。有人喜欢把侵蚀提高到约 250、把“Desired pre-erosion <a href="../pages/River.html">river</a> <a href="../pages/Count.html">count</a>”（期望的侵蚀前河流数）设为 0，以获得良好侵蚀且没有多余峡谷。
+</p><p>通常这设为 Yes（是，1）。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[PERIODICALLY_ERODE_EXTREMES:&lt;1 or 0&gt;]</tt></td><td><tt>[PERIODICALLY_ERODE_EXTREMES:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Do_Orographic_Precipitation_and_Rain_Shadows">地形降水与雨影</span></h3>
+<p>让地形高度影响降雨量的开关。例如，来自海洋的湿空气吹过陆地。地形越高，它越迫使湿空气上升，导致在山脉迎海一侧降雨。若山够高，最终所有的雨都会在那里落下。所以当微风翻过山顶时，另一侧已没有水分可落，形成雨影。当前版本中，排水量高于 50 的区域也会形成雨影，无论底层生物群系和海拔如何。<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=140685.msg5484064#msg5484064">&#91;5&#93;</a></sup>
+</p><p>开启它应在区域内造出更极端的降雨倾向，形成更多的森林、沙漠、沼泽地和草原。还要注意，它能在 min-max 降雨量设置之外造出降雨，所以哪怕在最大降雨量为 0 的世界，你也可能得到降雨生物群系。关闭它应导致基于降雨参数的、更可控、更不复杂的降雨条件，因为它会加入一个可能扭曲或弄乱预生成地图气候的随机因素。
+</p><p>如果你在导入地图，或使用带天气的预置地图文件，应禁用它。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[OROGRAPHIC_PRECIPITATION:&lt;1 or 0&gt;]</tt></td><td><tt>[OROGRAPHIC_PRECIPITATION:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Maximum_Number_of_Subregions">子区域数量上限</span></h3>
+<p>这是整张地图上允许存在的独立生物群系数量。把它设得很低会导致大量拒绝，取决于<a href="#X_and_Y_Variance">方差参数</a>。若方差值设得很高，会造出许多小生物群系，若该参数值不从默认值上调，就会引起拒绝。生成生物群系方差很大的“拼凑”世界时，上调这个值往往是必须的，但单纯上调它、而不上调方差参数，并不能保证更多生物群系。还有一点有趣：最大子区域数的上限是 5000，比袖珍或小地图的方格总数还多。不过对中或大地图（16641 或 66049 方格）来说，它很快只是可能子区域总数的一小部分——实际上在大地图上很容易最终子区域过多，并陷入这种类型的无限拒绝。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[SUBREGION_MAX:&lt;number&gt;]</tt></td><td><tt>[SUBREGION_MAX:2750]</tt></td><td>范围：1 到 5000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Cavern_Parameters">洞穴参数</span></h3>
+<p><a href="Caverns.html" class="mw-redirect" title="Caverns">洞穴</a>是地下的空洞区域，矮人在挖掘时往往会遇到。<b>洞穴层数量</b>参数决定生成多少个洞穴系统，不包括岩浆层或底层。默认为三——设为更低值可能有助于 <a href="../pages/FPS.html">FPS</a>。设为 2 会把洞穴 3 的物种合并到第 2 洞穴，设为 1 会全部合并为一个洞穴。不过完全禁用（设为 0）会使任何地下植物都不可能生长，因为没有地下植物可供你的文明栽培，出发时也不会有。
+</p>
+<ul><li>把洞穴设为低于 3 的数字（剧透预警，高亮查看）<span style="color:#f8f8f8;">会抹掉约三分之一的 <a href="../pages/HFS.html">HFS</a> 尖塔<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=10267">10267</a></sup></span>，并防止深挖灾害。</span> 此外，随机植物或动物物种可能更经常缺失。</li></ul>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CAVERN_LAYER_COUNT:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_COUNT:3]</tt></td><td>范围：0 到 3</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Cavern_Layout_Parameters">洞穴布局参数</span></h4>
+<p>开阔洞穴与密集通道并不互斥。两者都提高时，会出现离奇结果，比如一层同时呈现开阔洞穴、网状通道簇、以及散布在本来开阔洞穴内部的天然墙壁。<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=76355.msg1936859#msg1936859">Reference</a>
+</p><p>如果你想要尽可能大的开阔空间，就降低密度、提高开放度。如果你想要迷宫式通道，就降低开放度、提高通道密度。
+</p><p>关于洞穴层还有一点有趣的须知：种子和恶魔类型数量会影响洞穴布局。
+</p>
+<ul class="gallery mw-gallery-traditional" style="max-width: 486px;">
+<li class="gallerybox" style="width: 235px"><div style="width: 235px"><div class="thumb" style="width: 230px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Open00Density100.jpg</span></div></div><div class="gallerytext"><p>洞穴切片，开放度 0、密度 100</p></div></div></li>
+<li class="gallerybox" style="width: 235px"><div style="width: 235px"><div class="thumb" style="width: 230px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Open100Density00.jpg</span></div></div><div class="gallerytext"><p>洞穴切片，开放度 100、密度 0</p></div></div></li>
+<li class="gallerybox" style="width: 235px"><div style="width: 235px"><div class="thumb" style="width: 230px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Open100Density100.jpg</span></div></div><div class="gallerytext"><p>洞穴切片，开放度 100、密度 100</p></div></div></li>
+<li class="gallerybox" style="width: 235px"><div style="width: 235px"><div class="thumb" style="width: 230px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Open50Density50.jpg</span></div></div><div class="gallerytext"><p>洞穴切片，开放度 50、密度 50</p></div></div></li>
+</ul>
+<h5><span id="Layer_Openness_min/max"></span><span class="mw-headline" id="Layer_Openness_min.2Fmax">层开放度 min/max</span></h5>
+<p>决定洞穴通道的大小。当通道密度（见下文）设为最小值（0）时，洞穴将是开阔的空地。提高最大值会增大洞穴的尺寸。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CAVERN_LAYER_OPENNESS_MIN:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_OPENNESS_MIN:0]</tt></td><td rowspan="2">范围：0 到 100</td></tr>
+<tr><td><tt>[CAVERN_LAYER_OPENNESS_MAX:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_OPENNESS_MAX:100]</tt></td></tr></tbody></table>
+<h5><span id="Layer_Passage_Density_min/max"></span><span class="mw-headline" id="Layer_Passage_Density_min.2Fmax">层通道密度 min/max</span></h5>
+<p>决定有多少通道构成洞穴。如果开放度（见上文）设为最小值而密度提高，你会得到一张迷宫般的小纵横通道网。进一步提高数值会增加迷宫式通道的数量。
+</p><p>密度为 0 时洞穴是大片开阔空间，为 100 时由许多小竖直岩石轴构成。两值设为相同会让洞穴外观均匀。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="The page content near this tag is possibly inaccurate or nonfactual.">验证</span></a>&#93;</sup>
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CAVERN_LAYER_PASSAGE_DENSITY_MIN:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_PASSAGE_DENSITY_MIN:0]</tt></td><td rowspan="2">范围：0 到 100</td></tr>
+<tr><td><tt>[CAVERN_LAYER_PASSAGE_DENSITY_MAX:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_PASSAGE_DENSITY_MAX:100]</tt></td></tr></tbody></table>
+<h5><span id="Layer_Water_min/max"></span><span class="mw-headline" id="Layer_Water_min.2Fmax">层水量 min/max</span></h5>
+<p>决定每个洞穴可包含的水的最小和最大百分比。
+</p><p>水位 10 或以上的洞穴能支撑 “<a href="../pages/Subterranean.html">Subterranean</a> <a href="../pages/Water.html">Water</a>”（地下水）生物群系的生物和植物，水位 90 或以下的洞穴能支撑 “Subterranean <a href="../pages/Chasm.html">Chasm</a>”（地下裂隙）生物群系；水位 10-90 能同时支撑<i>两个</i>生物群系，而低于 10 或高于 90 则只支撑一个。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CAVERN_LAYER_WATER_MIN:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_WATER_MIN:0]</tt></td><td rowspan="2">范围：0 到 100</td></tr>
+<tr><td><tt>[CAVERN_LAYER_WATER_MAX:&lt;number&gt;]</tt></td><td><tt>[CAVERN_LAYER_WATER_MAX:100]</tt></td></tr></tbody></table>
+<h4><span class="mw-headline" id="Magma_Layer">岩浆层</span></h4>
+<p>这个参数控制<a href="Magma_sea.html" title="Magma sea">岩浆海</a>是否存在。
+</p><p>设为 1/Yes 会让岩浆层存在，值 0/No 会阻止它存在。似乎对火山和火山活动没有任何影响，所以哪怕是 0/No，仍会有带岩浆的出发地点。如果一座<a href="Volcano.html" title="Volcano">火山</a>存在，它似乎总是连通岩浆海，但显示火山不会显示岩浆海。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th></tr>
+<tr><td><tt>[HAVE_BOTTOM_LAYER_1:&lt;1 or 0&gt;]</tt></td><td><tt>[HAVE_BOTTOM_LAYER_1:1]</tt></td></tr></tbody></table>
+<h4><span class="mw-headline" id="Bottom_Layer">底层</span></h4>
+<p>决定岩浆海下方的空间是否存在。若为 Yes，“HFS”层总是存在。正常情况下你想把它留在 Yes 以获得最大 <a href="../pages/Fun.html">fun</a>。
+</p><p>若启用，它会强制上方的岩浆层存在。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th></tr>
+<tr><td><tt>[HAVE_BOTTOM_LAYER_2:&lt;1 or 0&gt;]</tt></td><td><tt>[HAVE_BOTTOM_LAYER_2:1]</tt></td></tr></tbody></table>
+<h3><span id="Z_Levels_(Depth)_Settings"></span><span class="mw-headline" id="Z_Levels_.28Depth.29_Settings">Z 层（深度）设置</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Z-level.html" title="Z-level">Z-level</a></i></div></dd></dl>
+<p>这些参数控制地图上生成的“深度区域”集合的竖直厚度，每组由跨度 Z 层构成，并相对于地图地质特征（最显著的是洞穴）的位置量度。这些设置的数值控制在其所述特征之上生成多少 Z 层；这些设置<i>不</i>控制那些特征本身的高度——后者可以（并且几乎总会）由多个 Z 层构成。
+</p><p>注意，这些设置与<a href="Stone_Layers.html" title="Stone layers">石层</a>的生成无关，目前石层还无法直接控制。石层生成似乎是独立过程；一个深度区域内可以有多层石层（例如地表与第一洞穴层之间），石层厚度也可以相差极大（例如多层每层只有一个 Z 层，后面跟一层 300+ Z 层深）。这些设置中输入较大的值可能导致站点总体含更多石层，反之亦然。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="The page content near this tag is possibly inaccurate or nonfactual.">验证</span></a>&#93;</sup>
+</p><p>下表假定你有默认的全部 3 个洞穴层（可在<a href="Advanced_world_generation.html#Cavern_Parameters" title="Advanced world generation">洞穴参数</a>中设为 0–3）。注意，非常大或非常小的值会导致怪异结果。
+</p>
+<table style="margin:1em 1em 1em 0;background:#F9F9F9;border:1px #AAA solid;border-collapse:collapse;" class="wikitable">
+<tbody><tr style="background:#F2F2F2;text-align:center;">
+<th style="border:1px #AAA solid;padding:0.2em;" width="120">设置名称</th>
+<th style="border:1px #AAA solid;padding:0.2em;" width="300">标记</th>
+<th style="border:1px #AAA solid;padding:0.2em;">描述</th></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;"><a href="../pages/Above_ground.html">Above Ground</a>（地面以上）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_ABOVE_GROUND:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">最高地表层之上空气的 Z 层数量。<br />对地表层本身有多深没有影响。<br />该值适用于整个 16x16 区域，不只是出发区：因此哪怕一个 16x16 区域完全平坦、但远角有一座高山，整个区域都会有相当于该最高点的全部空层（极端情况下，哪怕此设置很小，地表之上也可能有 200+ 层空气）。</td></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;">Above <a href="../pages/Layer.html">layer</a> 1（第 1 层之上）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_ABOVE_LAYER_1:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">第一洞穴层之上岩石的 Z 层数量。<br />该设置保证一层<i>至少</i>有那么多 Z 层厚，但对站点地表层（例如土壤层）厚度没有影响，意味着没有办法直接决定第一洞穴层到底在多深。此外，由于该值是从第一洞穴的顶部层量起的、该顶部可能伸得比其主体形状更高，实际上可供要塞使用的 Z 层很可能更多（受洞穴参数影响）。<br />截至版本 0.31.25 该设置并不精确：实际 Z 层数可能相差约 ±5，这可能导致地表层与第一洞穴层之间根本不存在任何实心 Z 层。</td></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;">Above Layer 2（第 2 层之上）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_ABOVE_LAYER_2:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">第二洞穴层之上岩石的 Z 层数量，即第一洞穴底部与第二洞穴顶部之间。<br />不清楚该设置是否对洞穴高度有任何影响。<a href="Deep_pit.html" title="Deep pit">深坑</a>和<a href="Passage.html" title="Passage">通道</a>会按需要延伸高度以抵达两个洞穴，无论它们之间有多少 Z 层。</td></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;">Above Layer 3（第 3 层之上）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_ABOVE_LAYER_3:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">第三洞穴层之上岩石的 Z 层数量，即第二洞穴底部与第三洞穴顶部之间。<br />不清楚该设置是否对洞穴高度有任何影响。深坑和通道会按需要延伸高度以抵达两个洞穴，无论它们之间有多少 Z 层。</td></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;">Above Layer 4（第 4 层之上）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_ABOVE_LAYER_4:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">第三洞穴层之上岩石的 Z 层数量，即第三洞穴底部与岩浆海顶部之间<br />隐藏剧透（选中不可见文字阅读）：<span style="color:#eee;">提高该值会增加 HFS 脉生成的可用区域，降低它们与第三洞穴层重叠、进而被切掉的可能性，因此有可能让玩家能采/探的 HFS 更多。</span></td></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;">Above Layer 5（第 5 层之上）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_ABOVE_LAYER_5:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">具体实现细节不清楚，但似乎是 HFS 与岩浆海之间<a href="Semi-molten_rock.html" title="Semi-molten rock">半熔岩</a>的 Z 层数量、岩浆海的 Z 层数量，或两者皆是。<br />仅当岩浆海存在时适用（由<a href="Advanced_world_generation.html#Magma_Layer" title="Advanced world generation">岩浆层</a>设置控制）。<br />隐藏剧透：<span style="color:#eee;">HFS 脉至少伸到岩浆海顶部一样高，意味着此设置是控制可采 HFS 数量的唯一保证方法（不过提高该值也会增加无用的半熔岩 Z 层的厚度）。</span></td></tr>
+<tr>
+<td style="border:1px #AAA solid;padding:0.2em;">At Bottom（底层处）</td>
+<td style="border:1px #AAA solid;padding:0.2em;">[LEVELS_AT_BOTTOM:&lt;number&gt;]</td>
+<td style="border:1px #AAA solid;padding:0.2em;">似乎是 HFS 室的 Z 层数量，但常常没有明显影响。仅当 HFS 室存在时适用（由<a href="Advanced_world_generation.html#Bottom_Layer" title="Advanced world generation">底层</a>设置控制）。<br />值大于默认会导致怪事。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="Ambiguous, needs further explanation">验证</span></a>&#93;</sup></td></tr></tbody></table>
+<h3><span id="Minimum/Maximum_Natural_Cave_Size"></span><span class="mw-headline" id="Minimum.2FMaximum_Natural_Cave_Size">天然洞穴尺寸下限/上限</span></h3>
+<p>目前不清楚这些参数有何影响，改动它们除了多少改变洞穴位置外，似乎别无他效。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="The page content near this tag is possibly inaccurate or nonfactual.">验证</span></a>&#93;</sup>
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[CAVE_MIN_SIZE:&lt;number&gt;]</tt></td><td><tt>[CAVE_MIN_SIZE:5]</tt></td><td rowspan="2">范围：1 到 500</td></tr>
+<tr><td><tt>[CAVE_MAX_SIZE:&lt;number&gt;]</tt></td><td><tt>[CAVE_MAX_SIZE:25]</tt></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Caves">洞穴数量</span></h3>
+<p>在山区和非山区生成的洞穴数量，山洞总是生成在山脉边缘、临接非山区处。蛰伏的<a href="Kobold.html" title="Kobold">狗头人</a>在洞穴里扎营，把偷来的物品存放在那里——两项都设为 0 会阻止狗头人文明出现。特别注意：洞穴起初不是<a href="Lair.html" title="Lair">巢穴（lair）</a>，尽管野兽后来可以用它们作巢穴。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[MOUNTAIN_CAVE_MIN:&lt;number&gt;]</tt></td><td><tt>[MOUNTAIN_CAVE_MIN:100]</tt></td><td rowspan="2">范围：0 到 800</td></tr>
+<tr><td><tt>[NON_MOUNTAIN_CAVE_MIN:&lt;number&gt;]</tt></td><td><tt>[NON_MOUNTAIN_CAVE_MIN:200]</tt></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Mythical_Sites">神话站点数量</span></h3>
+<p>在世界周围生成的<a href="Mysterious_dungeon.html" title="Mysterious dungeon">神秘站点</a>数量。设为 0 的扩展影响尚未确定<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_world_generation" title="Talk:Advanced world generation"><span title="is chosen still available? is quest still given? etc.">验证</span></a>&#93;</sup>。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[MYTHICAL_SITE_NUM:&lt;number&gt;]</tt></td><td><tt>[MYTHICAL_SITE_NUM:200]</tt></td><td rowspan="2">范围：0 到 800</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Make_Caves_Visible">使洞穴可见</span></h3>
+<p>若设为 no（否，默认），洞穴位置不会标在地图上。若设为 yes（是），洞穴会出现在地图上，可按意愿去搜寻或避开。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[ALL_CAVES_VISIBLE:&lt;1 or 0&gt;]</tt></td><td><tt>[ALL_CAVES_VISIBLE:0]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Allow_Init_Options_to_Show_Tunnels">允许 Init 选项显示隧道</span></h3>
+<p>若启用，你就能在世界地图上看到矮人常建的地下隧道，它们会像道路一样显示成黑线。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[SHOW_EMBARK_TUNNEL:&lt;0-2&gt;]</tt></td><td><tt>[SHOW_EMBARK_TUNNEL:2]</tt></td><td>0 = 否<br />1 = 仅在 <a href="../pages/Finder.html">Finder</a>（查找器）中<br />2 = 总是</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Number_of_Civilizations">文明数量</span></h3>
+<p>这个数量的<a href="Civilization.html" title="Civilization">文明</a>会在历史生成开始之前被放到地图上。这些文明后来可能因历史事件而消亡。值得注意的是，任一给定文明被巨兽摧毁的几率，会随地图上文明总数增加而降低<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?PHPSESSID=7348f68f41a9659443c05b2acf534e6c&amp;topic=112465.15"><sup>data</sup></a>。五大种族是 <a href="Dwarf.html">dwarf</a>、<a href="Elf.html">elf</a>、<a href="../pages/Human.html">human</a>、<a href="Goblin.html">goblin</a> 和 <a href="../pages/Kobold.html">kobold</a>；它们一般被平均放置，直到配额达到。如果生物群系不足以均匀分布、或其它世界生成先决条件不足，某些文明会比其他文明多得多或少得多<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?PHPSESSID=7348f68f41a9659443c05b2acf534e6c&amp;topic=112465.15"><sup>data</sup></a>。如果文明数量为奇数（不能被 5 整除），余数随机分布。Kobold 文明需要洞穴才能被放置；若没有洞穴，kobold 会被跳过、不会出现。这不会导致拒绝<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=112465.msg3415125#msg3415125"><sup>data</sup></a>。哥布林文明需要多种恶魔，见上文<a href="#Number_of_Demon_Types">恶魔类型数量</a>一节。
+</p><p>注意，这里数值过高可能导致大量地图拒绝，尤其在小地图上，因为根本没有足够空间或区域放下它们全部。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[TOTAL_CIV_NUMBER:&lt;number&gt;]</tt></td><td><tt>[TOTAL_CIV_NUMBER:40]</tt></td><td>范围：0 到 300</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Playable_Civilization_Required">必须有可玩文明</span></h3>
+<p>若设为 yes（是，默认），如果没有任何带有 <a href="Entity_token.html" title="Entity token">CIV_CONTROLLABLE</a> 的文明能被放置，世界会被拒。在未模组化的游戏中，只有矮人拥有此标记。
+</p><p>若设为 no（否），结果可能是要在塞模式中无法游玩的世界。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[PLAYABLE_CIVILIZATION_REQUIRED:&lt;1 or 0&gt;]</tt></td><td><tt>[PLAYABLE_CIVILIZATION_REQUIRED:1]</tt></td><td>1/0 = 是/否</td></tr></tbody></table>
+<h3><span id="Minimum_Number_of_Mid/Low/High_Characteristic_Squares"></span><span class="mw-headline" id="Minimum_Number_of_Mid.2FLow.2FHigh_Characteristic_Squares">中/低/高特征方格数下限</span></h3>
+<p>设定各区域品质（如海拔、降雨、排水、火山活动、凶暴度和温度）的某些范围内方格的最小可能数量。这些值需要随你的区域网格和权重调整，也是导致地图被拒的<i>巨大</i>来源之一。这些值全可设为 0，以大幅减少地图拒绝，尤其对更疯狂、非标准的地图。
+</p><p>这些值会导致世界在没有随机生成出给定类型至少给定数量方格时被拒。若把这些值设得太高，而海拔等的 min/max 等其他参数又不允许生成足够的那些方格，就可能导致世界总是被拒。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>标记</th><th>示例</th><th>说明</th></tr>
+<tr><td><tt>[ELEVATION_RANGES:&lt;low sq&gt;:&lt;mid sq&gt;:&lt;high sq&gt;]</tt></td><td><tt>[ELEVATION_RANGES:8256:16512:8256]</tt></td><td rowspan="5">给定属性必须具有低、中、高数量的方格数的下限。<br /><p>0 = 无下限</p></td></tr>
+<tr><td><tt>[RAIN_RANGES:&lt;low sq&gt;:&lt;mid sq&gt;:&lt;high sq&gt;]</tt></td><td><tt>[RAIN_RANGES:8256:16512:8256]</tt></td></tr>
+<tr><td><tt>[DRAINAGE_RANGES:&lt;low sq&gt;:&lt;mid sq&gt;:&lt;high sq&gt;]</tt></td><td><tt>[DRAINAGE_RANGES:8256:16512:8256]</tt></td></tr>
+<tr><td><tt>[SAVAGERY_RANGES:&lt;low sq&gt;:&lt;mid sq&gt;:&lt;high sq&gt;]</tt></td><td><tt>[SAVAGERY_RANGES:8256:16512:8256]</tt></td></tr>
+<tr><td><tt>[VOLCANISM_RANGES:&lt;low sq&gt;:&lt;mid sq&gt;:&lt;high sq&gt;]</tt></td><td><tt>[VOLCANISM_RANGES:8256:16512:8256]</tt></td></tr></tbody></table>
+<h2><span class="mw-headline" id="World_rejection">世界被拒</span></h2>
+<dl><dd><i>主条目：<a href="World_rejection.html" title="World rejection">World rejection</a></i></dd></dl>
+<p>如果你遇到了常见问题——生成世界总是被世界生成器拒绝，见 <a href="https://dwarffortresswiki.org/index.php/v0.31:World_rejection" title="v0.31:World rejection">Solving World Rejection Problems (v0.31 page)</a>，其中包含许多关于如何排查和解决这些问题的详细建议。
+</p>
+<h2><span class="mw-headline" id="Parameter_set_examples">参数集示例</span></h2>
+<p>如果你想做某项具体的事，<a href="Worldgen_examples.html" title="Worldgen examples">Worldgen examples</a>——完整的参数集，可以直接拷贝到你的 <i>world_gen.txt</i> 文件并按需定制——可能会有帮助。
+</p><p>更多示例见：
+</p>
+<ul><li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=101280">DF2012 (v0.34) WorldGen "Cookbook" Thread</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=140180">DF2014 (v0.40) WorldGen "Cookbook" Thread</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=168543.0">DF2014 (v0.44.02+) WorldGen "Cookbook" Thread</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=175538">DF2014 (v0.47.01+) WorldGen "Cookbook" Thread</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=180805.0">DF2022 (v0.50.01+) WorldGen "Cookbook" Thread</a></li></ul>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #b0eac9;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_world" title="Template:V50 world"><span title="View this template">V</span></a><span style="font-weight: bold; user-select: none;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_world" class="new" title="Template talk:V50 world (page does not exist)"><span title="Discuss this template">T</span></a><span style="font-weight: bold; user-select: none;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_world"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+世界</div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #b0eac9;">通用</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="World_generation.html" title="World generation">World generation</a>（<a class="mw-selflink selflink">Advanced</a> • <a href="World_rejection.html" title="World rejection">Rejection</a>） • <a href="World_activities.html" title="World activities">World activities</a> • <a href="Calendar.html" title="Calendar">Calendar</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #b0eac9;">地图</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Climate.html" title="Climate">Climate</a> • <a href="Map_legend.html" title="Map legend">Map legend</a> • <a href="Region.html" title="Region">Region</a> • <a href="Surroundings.html" title="Surroundings">Surroundings</a><br /><a href="Biome.html" title="Biome">Biomes</a>：<a href="Chasm.html" title="Chasm">Chasm</a> • <a href="Desert.html" title="Desert">Desert</a> • <a href="Forest.html" title="Forest">Forest</a> • <a href="Glacier.html" title="Glacier">Glacier</a> • <a href="Grassland.html" title="Grassland">Grassland</a> • <a href="Lake.html" title="Lake">Lake</a> • <a href="Mountain.html" title="Mountain">Mountain</a> • <a href="Murky_pool.html" title="Murky pool">Murky pool</a> • <a href="Ocean.html" title="Ocean">Ocean</a> • <a href="River.html" title="River">River</a> • <a href="Savanna.html" title="Savanna">Savanna</a> • <a href="Shrubland.html" title="Shrubland">Shrubland</a> • <a href="Tundra.html" title="Tundra">Tundra</a> • <a href="Wetland.html" title="Wetland">Wetland</a><br />Features（要素）：<a href="Aquifer.html" title="Aquifer">Aquifer</a> • <a href="Brook.html" title="Brook">Brook</a> • <a href="Deep_pit.html" title="Deep pit">Deep pit</a> • <a href="Island.html" title="Island">Island</a> • <a href="Magma_Pool.html" title="Magma pool">Magma pool</a> • <a href="Passage.html" title="Passage">Passage</a> • <a href="Road.html" title="Road">Road</a> • <a href="Tunnel.html" title="Tunnel">Tunnel</a> • <a href="Volcano.html" title="Volcano">Volcano</a> • <a href="Waterfall.html" title="Waterfall">Waterfall</a><br /><a href="../pages/Underground.html">Underground</a>（地下）：<a href="Cavern.html" title="Cavern">Cavern</a> • <a href="Magma_sea.html" title="Magma sea">Magma sea</a> • <a href="Underworld.html" title="Underworld">Underworld</a> • <a href="Unusual_volcanic_wall.html" title="Unusual volcanic wall">Unusual volcanic wall</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #b0eac9;"><a href="Civilization.html" title="Civilization">Civilization</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Site.html" title="Site">Sites</a>：<a href="Camp.html" title="Camp">Camp</a> • <a href="Castle.html" title="Castle">Castle</a> • <a href="Cave.html" title="Cave">Cave</a> • <a href="Dark_fortress.html" title="Dark fortress">Dark fortress</a> • <a href="Dark_pits.html" title="Dark pits">Dark pits</a> • <a href="Forest_retreat.html" title="Forest retreat">Forest retreat</a> • <a href="Fort.html" title="Fort">Fort</a> • <a href="Fortress.html" title="Fortress">Fortress</a> • <a href="Hamlet.html" title="Hamlet">Hamlet</a> • <a href="Hillocks.html" title="Hillocks">Hillocks</a> • <a href="Labyrinth.html" title="Labyrinth">Labyrinth</a> • <a href="Lair.html" title="Lair">Lair</a> • <a href="Monastery.html" title="Monastery">Monastery</a> • <a href="Mountain_halls.html" title="Mountain halls">Mountain halls</a> • <a href="Ruin__page32314.html" title="Ruin">Ruins</a> • <a href="Shrine_(megabeast).html" title="Shrine">Shrine</a> • <a href="Tomb.html" title="Tomb">Tomb</a> • <a href="Tower_(necromancy).html" title="Tower">Tower</a> • <a href="Town.html" title="Town">Town</a> • <a href="Vault.html" title="Vault">Vault</a> • <a href="Structure.html" title="Structure">Structures</a><br />Structures：<a href="Counting_house.html" title="Counting house">Counting house</a> • <a href="Catacombs.html" title="Catacombs">Catacombs</a> • <a href="Dungeon.html" title="Dungeon">Dungeon</a> • <a href="Guildhall.html" title="Guildhall">Guildhall</a> • <a href="Keep.html" class="mw-redirect" title="Keep">Keep</a> • <a href="Library.html" title="Library">Library</a> • <a href="Market.html" class="mw-redirect" title="Market">Market</a> • <a href="Mead_hall.html" title="Mead hall">Mead hall</a> • <a href="Sewers.html" title="Sewers">Sewers</a> • <a href="Tavern.html" title="Tavern">Tavern</a> • <a href="Temple.html" title="Temple">Temple</a> • <a href="Tomb.html" title="Tomb">Tomb</a> • <a href="Tower_(structure).html" title="Tower">Tower</a> • <a href="Treasure_room.html" title="Treasure room">Treasure room</a> • <a href="Underworld_spire.html" title="Underworld spire">Underworld spire</a><br />Other：<a href="Holding.html" title="Holding">Holding</a></div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

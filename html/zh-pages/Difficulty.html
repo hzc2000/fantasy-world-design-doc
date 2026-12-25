@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Difficulty - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Difficulty" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Difficulty.html">英文原页</a></nav>
+<h1>Difficulty<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 324945（2026-11-14T05:39:19Z）· <a href="https://dwarffortresswiki.org/index.php/Difficulty" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="padding:0.2em; border:1px solid #9df; border-radius: 2px; background:#cce4ff; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Difficulty" class="new" title="DF2014:Difficulty (page does not exist)"><span style="text-decoration: none; color: #888;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Default_settings"><span class="tocnumber">1</span> <span class="toctext">默认设置</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Enemy_settings"><span class="tocnumber">2</span> <span class="toctext">敌人设置</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Individual_enemy_toggles"><span class="tocnumber">2.1</span> <span class="toctext">单个敌人开关</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Megabeasts"><span class="tocnumber">2.2</span> <span class="toctext">巨兽</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Forgotten_beasts"><span class="tocnumber">2.3</span> <span class="toctext">遗忘兽</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Wilderness_irritation"><span class="tocnumber">2.4</span> <span class="toctext">荒野激怒</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Werebeasts"><span class="tocnumber">2.5</span> <span class="toctext">兽人化者</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Vampires"><span class="tocnumber">2.6</span> <span class="toctext">吸血鬼</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Invasion_caps"><span class="tocnumber">2.7</span> <span class="toctext">入侵上限</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Raids"><span class="tocnumber">2.8</span> <span class="toctext">突袭</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Cavern_dwellers"><span class="tocnumber">2.9</span> <span class="toctext">洞穴居民</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Tree_quota"><span class="tocnumber">2.10</span> <span class="toctext">伐树配额</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Siege_invaders"><span class="tocnumber">2.11</span> <span class="toctext">围攻入侵者</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-14"><a href="#Economy_settings"><span class="tocnumber">3</span> <span class="toctext">经济设置</span></a>
+<ul>
+<li class="toclevel-2 tocsection-15"><a href="#Fortress_rank"><span class="tocnumber">3.1</span> <span class="toctext">要塞等级</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Land_holder"><span class="tocnumber">3.2</span> <span class="toctext">土地所有者</span></a></li>
+<li class="toclevel-2 tocsection-17"><a href="#Temples"><span class="tocnumber">3.3</span> <span class="toctext">神殿</span></a></li>
+<li class="toclevel-2 tocsection-18"><a href="#Guilds"><span class="tocnumber">3.4</span> <span class="toctext">行会</span></a></li>
+<li class="toclevel-2 tocsection-19"><a href="#Mandates_and_demands"><span class="tocnumber">3.5</span> <span class="toctext">命令与要求</span></a></li>
+<li class="toclevel-2 tocsection-20"><a href="#Fortress_dig_speed"><span class="tocnumber">3.6</span> <span class="toctext">要塞挖掘速度</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Default_settings">默认设置</span></h2>
+<p><b>Difficulty（难度）</b>是 <a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式</a>里游戏呈现的挑战等级，大多由玩家自行定制。设置会影响你的要塞能否被外部势力攻击、这类攻击频率、入侵军团规模、贵族的难缠程度，等等。你可在出发前后随时修改这些设置，该标签页只在加载要塞后出现在设置界面。由于它们是每个存档特有的，因此会存储为存档的一部分，不能在游戏外编辑。
+</p><p>它们分为两组：敌人（enemies）和经济（<a href="../pages/Economy.html">economy</a>）；敌人可禁用，两组都有普通（normal）与困难（hard）预设，所有单项设置都可在 Custom（自定义）设置中调整。每个预设所用数值可通过选中预设、再在 Custom 设置中查看。
+</p><p><b>Enemies（敌人）</b>有 3 个选项：
+</p>
+<ul><li><b>Off（关闭）</b>将禁用<a href="Ambush.html" title="Ambush">伏击</a>、<a href="Siege.html" title="Siege">围攻</a>、不请自来的<a href="Megabeast.html" title="Megabeast">巨兽</a>与<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a>、<a href="Werebeast.html" class="mw-redirect" title="Werebeast">兽人化者</a>和激怒野生动物攻击，但不会禁用<a href="Intrigue.html" title="Intrigue">阴谋</a>、<a href="HFS.html" class="mw-redirect" title="HFS">HFS</a> 或捣乱的矮人，所以仍推荐训练一支<a href="Military.html" title="Military">军团</a>。</li>
+<li><b>Normal（普通）</b>是标准 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 体验。</li>
+<li><b>Hard（困难）</b>确保一场无休止的 <a href="Fun.html" class="mw-redirect" title="Fun">Fun（乐子）</a> 洪流，让入侵者更早出现、更频繁出现，并带着更多尸体来撞城门。</li></ul>
+<hr />
+<p><b>Economy（经济）</b>有 2 个选项：
+</p>
+<ul><li><b>Normal（普通）</b>是标准 <i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 经济。</li>
+<li><b>Hard（困难）</b>要求你生产更多财富才能得到更高等级的<a href="Noble.html" title="Noble">贵族</a>，要求<a href="Temple.html" title="Temple">神殿</a>与<a href="Guildhall.html" title="Guildhall">行会大厅</a>更有价值才能满足请愿，并让贵族发布更多<a href="Mandate.html" title="Mandate">命令</a>与<a href="Demand.html" title="Demand">要求</a>。</li></ul>
+<h2><span class="mw-headline" id="Enemy_settings">敌人设置</span></h2>
+<p>若你愿意，也可微调单项设置——比如你可能只想让巨兽袭击你的要塞、宁愿精灵别来打扰。敌人设置可选项如下：
+</p>
+<h3><span class="mw-headline" id="Individual_enemy_toggles">单个敌人开关</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Civilizations.html">Civilizations</a> can <a href="../pages/Attack.html">attack</a>（文明可攻击）</td><td>是/否</td><td>控制<a href="Ambush.html" title="Ambush">伏击</a>与<a href="Siege.html" title="Siege">围攻</a>能否发生。</td><td>否；是；是</td></tr>
+<tr><td><a href="../pages/Megabeasts.html">Megabeasts</a> can <a href="Attack.html">attack</a>（巨兽可攻击）</td><td>是/否</td><td>控制<a href="Megabeast.html" title="Megabeast">巨兽</a>与<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a>能否攻击。</td><td>否；是；是</td></tr>
+<tr><td><a href="../pages/Werebeasts.html">Werebeasts</a> can attack（兽人化者可攻击）</td><td>是/否</td><td>控制兽人化者能否攻击。</td><td>否；是；是</td></tr>
+<tr><td>Curious <a href="../pages/Wilderness.html">wilderness</a> <a href="../pages/Creatures.html">creatures</a> can come to cause trouble（好奇的荒野生物可来捣乱）</td><td>是/否</td><td>控制激怒的动物能否袭击你的要塞，以及动物是否会带着偷物品的目的生成。</td><td>否；是；是</td></tr></tbody></table>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Population.html">Population</a> triggers（人口触发器）</td><td>1 至 300</td><td>设置每级 [ATTACK_TRIGGER]（第一值）、[PROGRESS_TRIGGER_POPULATION] 与 [PROGRESS_TRIGGER_POP_SIEGE] 的人口数值；详情见这些标记，说明玩家要塞达到此人口将如何影响它们。</td><td>0/0/0/0/0；20/50/80/110/140；15/30/40/55/70</td></tr>
+<tr><td>Production triggers（生产触发器）</td><td>0 至 100,000,000</td><td>设置每级 [ATTACK_TRIGGER]（第二值）、[PROGRESS_TRIGGER_PRODUCTION] 与 [PROGRESS_TRIGGER_PROD_SIEGE] 的创造财富数值；详情见这些标记。</td><td>0/0/0/0/0；5,000/25,000/100,000/200,000/300,000；2,500/12,500/50,000/100,000/150,000</td></tr>
+<tr><td><a href="../pages/Trade.html">Trade</a> triggers（贸易触发器）</td><td>0 至 100,000,000</td><td>设置每级 [ATTACK_TRIGGER]（第三值）、[PROGRESS_TRIGGER_TRADE] 与 [PROGRESS_TRIGGER_TRADE_SIEGE] 的出口财富数值；详情见这些标记。</td><td>0/0/0/0/0；500/2,500/10,000/20,000/30,000；250/1,250/5,000/10,000/15,000</td></tr></tbody></table>
+<table class="wikitable">
+<tbody><tr><th><a href="../pages/Civilization.html">Civilization</a> Type（文明类型）</th><th>贸易人口</th><th>贸易生产</th><th>贸易贸易</th><th>围攻人口</th><th>围攻生产</th><th>围攻贸易</th></tr>
+<tr><td><a href="Dwarf.html">Dwarf</a> (<a href="../pages/Mountain.html">Mountain</a>)（矮人（山地））</td><td>default（默认）</td><td>default</td><td>default</td><td>default</td><td>default</td><td>default</td></tr>
+<tr><td><a href="Elf.html">Elf</a> (<a href="../pages/Forest.html">Forest</a>)（精灵（森林））</td><td>1</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td></tr>
+<tr><td><a href="Goblin.html">Goblin</a> (<a href="../pages/Evil.html">Evil</a>)（哥布林（邪恶））</td><td>2</td><td>2</td><td>2</td><td>3</td><td>0</td><td>0</td></tr>
+<tr><td><a href="../pages/Human.html">Human</a> (Plains)（人类（平原））</td><td>default</td><td>default</td><td>1</td><td>3</td><td>0</td><td>0</td></tr>
+<tr><td><a href="../pages/Kobold.html">Kobold</a> (Skulking)（狗头人（潜行））</td><td>1</td><td>1</td><td>1</td><td>3</td><td>0</td><td>0</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Megabeasts">巨兽</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Megabeast.html">Megabeast</a> attack period (<a href="../pages/Seasons.html">seasons</a>)（巨兽攻击周期，季）</td><td>0 至 100</td><td>巨兽可攻击你的要塞前必须过去的季数。 [<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Verify" title="Dwarf Fortress Wiki:Verify">Verify</a>]</td><td>10；10；8</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Forgotten_beasts">遗忘兽</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="Forgotten_beast.html">Forgotten beast</a> sensitivity（遗忘兽敏感度）</td><td>1 至 100,000</td><td>在洞穴内进行扰乱自然的行为会激怒遗忘兽，可能导致它们攻击。噪音也会增加激怒程度。数值越小，在最大攻击概率达成前所需行为越少。</td><td>10,000；10,000；10,000</td></tr>
+<tr><td>Forgotten beast irritation minimum（遗忘兽激怒下限）</td><td>1 至 100,000</td><td>若隐藏激怒计数器等于或低于此值，无遗忘兽会攻击。</td><td>5,000；5,000；2,000</td></tr>
+<tr><td>Forgotten beast <a href="Wealth.html">wealth</a> divisor（遗忘兽财富除数）</td><td>1 至 100,000</td><td>你当前要塞财富除以此数——结果加到有效激怒上，以决定遗忘兽攻击。数值越小，遗忘兽攻击越早。</td><td>40；40；40</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Wilderness_irritation">荒野激怒</span></h3>
+<p>这些设置只适用于出发区域包含野蛮（savagery）的要塞。
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td>Wilderness sensitivity（荒野敏感度）</td><td>1 至 100,000</td><td>进行扰乱自然的行为如砍树会激怒野生动物，可能导致它们攻击。数值越小，在最大攻击概率达成前所需行为越少。</td><td>10,000；10,000；10,000</td></tr>
+<tr><td>Wilderness irritation minimum（荒野激怒下限）</td><td>1 至 100,000</td><td>若隐藏激怒计数器等于或低于此值，无激怒的野生动物会生成。</td><td>2,000；2,000；0</td></tr>
+<tr><td>Wilderness irritation decay（荒野激怒衰减）</td><td>0 至 100,000</td><td>使野生动物每年后不那么激怒。数值越高，消气越快。</td><td>500；500；100</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Werebeasts">兽人化者</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Werebeast.html">Werebeast</a> attack period (seasons)（兽人化者攻击周期，季）</td><td>0 至 100</td><td>兽人化者可攻击你的要塞前必须过去的季数。 [<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Verify" title="Dwarf Fortress Wiki:Verify">Verify</a>]</td><td>10；10；8</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Vampires">吸血鬼</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Vampire.html">Vampire</a> <a href="../pages/Migrant.html">migrant</a> fraction（吸血鬼移民比例）</td><td>1 至 1,000</td><td>影响新移民中吸血鬼的百分比。值 0 将禁用吸血鬼移民。（仅限关闭难度）</td><td>0；100；75</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Invasion_caps">入侵上限</span></h3>
+<p>这些在围攻更新中被更改。v53.07
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td>Invasion <a href="Creature.html">creature</a> <a href="../pages/Cap.html">cap</a> (excluding mounts)（入侵生物上限，不含坐骑）</td><td>0 至 5,000</td><td>文明围攻你时能投向你的敌人的最大数量，不含坐骑。</td><td>0；140；140</td></tr>
+<tr><td>Invasion difficulties（入侵难度）</td><td>0 至 30,000</td><td>连续围攻力量的强度 [<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Verify" title="Dwarf Fortress Wiki:Verify">Verify</a>]，第三次之后每场围攻难度按第四值递增。 [<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Verify" title="Dwarf Fortress Wiki:Verify">Verify</a>] 按文明、按要塞追踪<sup><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8291592#msg8291592">[1]</a></sup>。</td><td>0/0/0/0；50/300/1000/500；100/600/1500/750</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Raids">突袭</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td>Minimum raids before <a href="../pages/First.html">first</a> <a href="Siege.html">siege</a> (per <a href="../pages/Civ.html">civ</a>)（首次围攻前最少突袭次数，每文明）</td><td>0 至 500</td><td>影响文明首次尝试正式围攻前必须完成的伏击次数。</td><td>0；2；2</td></tr>
+<tr><td>Minimum raids between <a href="../pages/Sieges.html">sieges</a> (per civ)（围攻间最少突袭次数，每文明）</td><td>0 至 500</td><td>影响文明从第二次起尝试正式围攻前必须完成的伏击次数。</td><td>0；3；1</td></tr>
+<tr><td>Siege frequency (percentage, otherwise <a href="../pages/Raid.html">raid</a>)（围攻频率，百分比，否则为突袭）</td><td>0 至 100</td><td>收到围攻而非伏击的百分比概率。</td><td>0；25；50</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Cavern_dwellers">洞穴居民</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="Cavern.html">Cavern</a> dweller <a href="../pages/Scale.html">scale</a> (increase per attack)（洞穴居民规模，每次攻击增量）</td><td>0 至 100</td><td>洞穴居民每次攻击你的要塞时，攻击者最大数量增加此数。</td><td>0；10；20</td></tr>
+<tr><td>Cavern dweller maximum attackers（洞穴居民最大攻击者）</td><td>0 至 500</td><td>洞穴居民攻击时能投向你的敌人的最大数量。</td><td>0；50；75</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Tree_quota">伐树配额</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Diplomacy.html">Diplomacy</a> tree-fell <a href="../pages/Count.html">count</a>（外交伐树数）</td><td>1 至 1000</td><td>影响精灵外交官默认要求你把伐树量限制到的数量。你的谈判员仍会试着提高伐树上限。</td><td>25；25；10</td></tr>
+<tr><td>Diplomacy tree-fell count (<a href="../pages/Untamed_Wilds.html">untamed wilds</a>)（外交伐树数，未驯荒野）</td><td>1 至 1000</td><td>影响你定居在野蛮区域时，精灵外交官默认要求你把伐树量限制到的数量。你的谈判员仍会试着提高伐树上限。</td><td>5；5；1</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Siege_invaders">围攻入侵者</span></h3>
+<p>这些都是围攻更新时加入的。v53.01 厌恶值（aversion）是寻路成本的乘数；例如，对拆除的厌恶为 20，意味着他们宁愿拆除 5 格，如同挖 2 格天然格一样（走 100 步），因为每种成本相同（5×20 = 2×50 = 1×100）。材料不在此计算中使用，只看该格必须被拆除还是被挖穿。<sup><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Dwarf_Talk:Siege_update_-_interactions_and_Pathfinding#Source_1">(likely Devlog)</a></sup>
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Break.html">Break</a> constructed <a href="../pages/Walls.html">walls</a>（破坏建成墙壁）</td><td>是/否</td><td>加固墙壁破坏耗时更长。速度与厌恶可下文调整。</td><td>否；是；是</td></tr>
+<tr><td><a href="../pages/Dig.html">Dig</a> natural walls（挖天然墙壁）</td><td>是/否</td><td>巨魔现在可带大镐来。延迟、速度与厌恶可下文调整。</td><td>否；是；是</td></tr>
+<tr><td>Build <a href="../pages/Floors.html">floors</a> and <a href="../pages/Stairs.html">stairs</a>（建地板与楼梯）</td><td>是/否</td><td>速度与厌恶可下文调整。</td><td>否；是；是</td></tr>
+<tr><td>Free creatures from <a href="../pages/Cages.html">cages</a>（释放笼中生物）</td><td>是/否</td><td>这仅指笼子陷阱？还是也包括建成笼子与/或已堆存笼子？</td><td>否；是；是</td></tr></tbody></table>
+<p><b>破坏建成墙壁（Break constructed walls）：</b>
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td><a href="../pages/Speed.html">Speed</a>（速度）</td><td>1 至 1000</td><td>拆除的基础速率，数值越小越慢，加固墙壁破坏耗时更长。</td><td>10；50；100</td></tr>
+<tr><td>Aversion（厌恶）</td><td>1 至 1000</td><td>他们尝试拆除的可能性，数值越小越可能尝试。</td><td>20；20；20</td></tr></tbody></table>
+<p><b>挖天然墙壁（Dig natural walls）：</b>
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td>Speed（速度）</td><td>1 至 1000</td><td>挖掘的基础速率，数值越小越慢。</td><td>10；50；100</td></tr>
+<tr><td>Horizontal aversion（水平厌恶）</td><td>1 至 1000</td><td>他们尝试在同一 <a href="../pages/Z.html">z</a> 层挖掘的可能性，数值越小越可能尝试。</td><td>50；50；50</td></tr>
+<tr><td>Vertical aversion（垂直厌恶）</td><td>1 至 1000</td><td>他们尝试挖到另一 z 层的可能性，数值越小越可能尝试。</td><td>1,000；1,000；1,000</td></tr>
+<tr><td>Days to delay vertical <a href="../pages/Digging.html">digging</a>（垂直挖掘延迟天数）</td><td>1 至 10,000</td><td>这是指第一次尝试前，还是每次尝试前？每次围攻是否重置？</td><td>84；84；84</td></tr></tbody></table>
+<p><b>建地板与楼梯（Build floors and stairs）：</b>
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td>Speed（速度）</td><td>1 至 1000</td><td>建造的基础速率，数值越小越慢，加固墙壁破坏耗时更长。</td><td>10；50；100</td></tr>
+<tr><td>Aversion（厌恶）</td><td>1 至 1000</td><td>他们尝试建造的可能性，数值越小越可能尝试。</td><td>5；5；5</td></tr></tbody></table>
+<p><b>死亡威慑（<a href="../pages/Death.html">Death</a> deterrence）：</b>
+</p>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（关闭；普通；困难）</th></tr>
+<tr><td>One <a href="Death.html">death</a>（一次死亡）</td><td>1 至 1000</td><td>一处地点的一个死亡在多大程度上威慑未来在该地点活动。</td><td>0；0；0</td></tr>
+<tr><td>Two deaths（两次死亡）</td><td>1 至 1000</td><td>一处地点的两个死亡在多大程度上威慑未来在该地点活动。</td><td>0；0；0</td></tr>
+<tr><td>Three deaths（三次死亡）</td><td>1 至 1000</td><td>一处地点的三个死亡在多大程度上威慑未来在该地点活动。</td><td>0；0；0</td></tr>
+<tr><td>Four deaths（四次死亡）</td><td>1 至 1000</td><td>一处地点的四个死亡在多大程度上威慑未来在该地点活动。</td><td>0；0；0</td></tr>
+<tr><td>Five deaths（五次死亡）</td><td>1 至 1000</td><td>一处地点的五个死亡在多大程度上威慑未来在该地点活动。</td><td>5；5；5</td></tr>
+<tr><td>Six deaths（六次死亡）</td><td>1 至 1000</td><td>一处地点的六个死亡在多大程度上威慑未来在该地点活动。</td><td>6；6；6</td></tr>
+<tr><td>Seven deaths（七次死亡）</td><td>1 至 1000</td><td>一处地点的七个死亡在多大程度上威慑未来在该地点活动。</td><td>8；8；8</td></tr>
+<tr><td>Eight deaths（八次死亡）</td><td>1 至 1000</td><td>一处地点的八个死亡在多大程度上威慑未来在该地点活动。</td><td>10；10；10</td></tr>
+<tr><td>Nine deaths（九次死亡）</td><td>1 至 1000</td><td>一处地点的九个死亡在多大程度上威慑未来在该地点活动。</td><td>20；20；20</td></tr>
+<tr><td>Ten or more deaths（十次或更多死亡）</td><td>1 至 1000</td><td>一处地点超过 9 个死亡在多大程度上威慑未来在该地点活动。</td><td>100；100；100</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Economy_settings">经济设置</span></h2>
+<p>经济设置可选项如下：
+</p>
+<h3><span class="mw-headline" id="Fortress_rank">要塞等级</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（普通；困难）</th></tr>
+<tr><td>Economy population triggers（经济人口触发器）</td><td>1 至 300</td><td>影响你需要多少公民才能提升要塞等级。须同时满足人口与生产或贸易中之一。触发器 1 至 5 对应 <a href="../pages/Hamlet.html">Hamlet</a>（村落）、<a href="../pages/Village.html">Village</a>（村庄）、<a href="../pages/Town.html">Town</a>（城镇）、<a href="../pages/City.html">City</a>（城市）和 <a href="../pages/Metropolis.html">Metropolis</a>（大都会）。</td><td>20/50/80/110/140；20/50/80/110/140</td></tr>
+<tr><td>Economy production triggers（经济生产触发器）</td><td>1 至 100,000,000</td><td>影响你需要多少创造财富才能提升要塞等级。须同时满足人口与生产或贸易中之一。触发器 1 至 5 对应 Hamlet、Village、Town、City 和 Metropolis。把触发器设为 0 会使其立即满足。</td><td>5,000/25,000/100,000/200,000/300,000；25,000/125,000/500,000/1,000,000/1,500,000</td></tr>
+<tr><td>Economy trade triggers（经济贸易触发器）</td><td>1 至 100,000,000</td><td>影响你需要多少出口财富才能提升要塞等级。须同时满足人口与生产或贸易中之一。触发器 1 至 5 对应 Hamlet、Village、Town、City 和 Metropolis。把触发器设为 0 会使其立即满足。</td><td>500/2,500/10,000/20,000/30,000；2,500/12,500/50,000/100,000/150,000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Land_holder">土地所有者</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（普通；困难）</th></tr>
+<tr><td><a href="../pages/Land_holder.html">Land holder</a> population triggers（土地所有者人口触发器）</td><td>1 至 300</td><td>影响如何获得男爵及以上头衔。见 <a href="../pages/Noble.html">noble</a> triggers。值 4 至 10 在原版游戏中不使用。</td><td>20/20/20；20/20/20</td></tr>
+<tr><td>Land holder production triggers（土地所有者生产触发器）</td><td>1 至 100,000,000</td><td>影响如何获得男爵及以上头衔。值 4 至 10 在原版游戏中不使用。</td><td>100,000/200,000/300,000；500,000/1,000,000/1,500,000</td></tr>
+<tr><td>Land holder trade triggers（土地所有者贸易触发器）</td><td>1 至 100,000,000</td><td>影响如何获得男爵及以上头衔。值 4 至 10 在原版游戏中不使用。</td><td>10,000/20,000/30,000；50,000/100,000/150,000</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Temples">神殿</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（普通；困难）</th></tr>
+<tr><td><a href="../pages/Value.html">Value</a> of <a href="../pages/Temple.html">temple</a>（神殿价值）</td><td>1 至 100,000,000</td><td>影响指定神殿区域须有多有价值才能满足创建它的请愿。</td><td>2,000；6,000</td></tr>
+<tr><td><a href="Value.html">Value</a> of temple complex（神殿建筑群价值）</td><td>1 至 100,000,000</td><td>影响指定神殿区域须有多有价值才能满足升级它的请愿。</td><td>10,000；30,000</td></tr>
+<tr><td>Priesthood unit count（祭司单位数）</td><td>1 至 300</td><td>影响某宗教须有多少成员是你的要塞公民，才会提出建神殿请愿。</td><td>10；10</td></tr>
+<tr><td>High priesthood unit count（大祭司单位数）</td><td>1 至 300</td><td>影响某宗教须有多少成员是你的要塞公民，才会提出升级已有神殿请愿。</td><td>25；25</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Guilds">行会</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（普通；困难）</th></tr>
+<tr><td>Value of <a href="../pages/Guildhall.html">guildhall</a>（行会大厅价值）</td><td>1 至 100,000,000</td><td>影响指定行会大厅区域须有多有价值才能满足创建它的请愿。</td><td>2,000；6,000</td></tr>
+<tr><td>Value of grand guildhall（大行会大厅价值）</td><td>1 至 100,000,000</td><td>影响指定行会大厅区域须有多有价值才能满足升级它的请愿。</td><td>10,000；30,000</td></tr>
+<tr><td><a href="../pages/Guild.html">Guild</a> unit count（行会单位数）</td><td>1 至 300</td><td>影响某职业须有多少成员是你的要塞公民，才会提出建行会大厅请愿。</td><td>10；10</td></tr>
+<tr><td>Grand guild unit count（大行会单位数）</td><td>1 至 300</td><td>影响某职业须有多少成员是你的要塞公民，才会提出升级已有行会大厅请愿。</td><td>25；25</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Mandates_and_demands">命令与要求</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（普通；困难）</th></tr>
+<tr><td><a href="../pages/Mandate.html">Mandate</a> period (more = fewer)（命令周期，越大越少）</td><td>1 至 10,000</td><td>影响贵族发布新命令前须等多久。值越大，他们下命令前等得越久。</td><td>1,000；500</td></tr>
+<tr><td><a href="../pages/Demand.html">Demand</a> period (more = fewer)（要求周期，越大越少）</td><td>1 至 10,000</td><td>影响贵族提出新要求前须等多久。值越大，他们提要求前等得越久。</td><td>500；250</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Fortress_dig_speed">要塞挖掘速度</span></h3>
+<table class="wikitable">
+<tbody><tr><th>设置项</th><th>可能值</th><th>说明</th><th>默认值（普通；困难）</th></tr>
+<tr><td><a href="../pages/Citizen.html">Citizen</a>/resident dig speed (more = faster)（公民/居民挖掘速度，越大越快）</td><td>1 至 10,000</td><td>影响玩家要塞生物挖掘天然墙壁与移除建成建筑的速度。</td><td>100；100</td></tr></tbody></table>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

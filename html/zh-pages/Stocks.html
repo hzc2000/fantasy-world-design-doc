@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stocks - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Stocks" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Stocks.html">英文原页</a></nav>
+<h1>Stocks<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 325796（2026-12-11T22:42:29Z）· <a href="https://dwarffortresswiki.org/index.php/Stocks" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Stocks" title="DF2014:Stocks"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="thumb tright"><div class="thumbinner" style="width:308px;"><span class="img-ph">🖼 DF-status-bar-stocks.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:DF-status-bar-stocks.png" class="internal" title="Enlarge"></a></div>状态栏上的 stocks（库存）；不同的 UI 尺寸设置可显示更多或更少类别。</div></div></div>
+<p><b>Stocks</b>（库存）窗口，可通过顶部状态栏的按钮或 <kbd>k</kbd> 访问，是你的要塞全部库存的记录，由<a href="Bookkeeper.html" title="Bookkeeper">记账员</a>（<a href="../pages/BookKeeper.html">bookkeeper</a>）管理，他或她必须定期更新<a href="Stockpile.html" title="Stockpile">库存堆放区</a>（stockpile）记录，取决于要塞<a href="Wealth.html" title="Wealth">财富</a>（wealth）增长或消耗的速度。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Layout"><span class="tocnumber">1</span> <span class="toctext">布局</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Contents"><span class="tocnumber">2</span> <span class="toctext">内容</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Bookkeeping_.26_precision"><span class="tocnumber">3</span> <span class="toctext">记账与精度</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Inventory"><span class="tocnumber">4</span> <span class="toctext">库存</span></a>
+<ul><li class="toclevel-2 tocsection-5"><a href="#Bracketing"><span class="tocnumber">4.1</span> <span class="toctext">括号标记</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-6"><a href="#Item_counts"><span class="tocnumber">5</span> <span class="toctext">物品计数</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Interacting_with_items"><span class="tocnumber">6</span> <span class="toctext">与物品交互</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Layout">布局</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 DF-stocks-window.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:DF-stocks-window.png" class="internal" title="Enlarge"></a></div>Stocks 窗口；显示 <a href="../pages/Barrels.html">Barrels</a>（桶）类别的准确计数与内容。</div></div></div>
+<p>Stocks 窗口左侧显示物品类别列表，选中某类别后右侧显示该类物品列表。右侧顶部有筛选输入框，只显示匹配字符串的物品及其所属类别。
+</p>
+<h2><span class="mw-headline" id="Contents">内容</span></h2>
+<ul><li><a href="Ammunition.html" title="Ammunition">弹药</a>（<a href="../pages/Ammunition.html">Ammunition</a>）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">护身符</a>（Amulets）</li>
+<li><a href="Animal_Trap.html" title="Animal trap">动物陷阱</a>（<a href="../pages/Animal_traps.html">Animal traps</a>）</li>
+<li><a href="Anvil.html" title="Anvil">铁砧</a>（<a href="../pages/Anvils.html">Anvils</a>）</li>
+<li><a href="Armor.html" title="Armor">盔甲</a>（Armor）——链甲衫、胸甲与斗篷等 "covers"</li>
+<li><a href="Armor_Stand.html" title="Armor stand">盔甲架</a>（Armor stands）</li>
+<li><a href="Backpack.html" class="mw-redirect" title="Backpack">背包</a>（Backpacks）</li>
+<li><a href="Bag.html" title="Bag">袋子</a>（<a href="../pages/Bags.html">Bags</a>）</li>
+<li><a href="../pages/Ballista.html">Ballista</a> arrowheads（弩炮箭头）——尚未装箭的弩炮箭头</li>
+<li><a href="Ballista.html" class="mw-redirect" title="Ballista">弩炮</a>（Ballista）部件</li>
+<li><a href="Barrel.html" title="Barrel">桶</a>（Barrels）</li>
+<li><a href="Bar.html" title="Bar">条锭</a>（<a href="Bars.html">Bars</a>）</li>
+<li><a href="Bed.html" title="Bed">床</a>（<a href="../pages/Beds.html">Beds</a>）</li>
+<li><a href="Bin.html" title="Bin">箱筐</a>（<a href="../pages/Bins.html">Bins</a>）</li>
+<li><a href="Block.html" title="Block">块砖</a>（<a href="../pages/Blocks.html">Blocks</a>）</li>
+<li><a href="Body_parts.html" title="Body parts">身体部位</a>（<a href="../pages/Body_parts.html">Body parts</a>）</li>
+<li><a href="Coffer.html" class="mw-redirect" title="Coffer">盒子</a>（Boxes）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">手镯</a>（<a href="../pages/Bracelets.html">Bracelets</a>）</li>
+<li>Branches（树枝）——仅可在<a href="Adventurer_mode.html" title="Adventurer mode">冒险模式</a>采集</li>
+<li><a href="Bucket.html" title="Bucket">桶</a>（Buckets）</li>
+<li><a href="Cabinet.html" title="Cabinet">柜子</a>（<a href="../pages/Cabinets.html">Cabinets</a>）</li>
+<li><a href="Cage.html" title="Cage">笼子</a>（<a href="../pages/Cages.html">Cages</a>）</li>
+<li><a href="Catapult.html" class="mw-redirect" title="Catapult">抛石机</a>（<a href="../pages/Catapult.html">Catapult</a>）部件</li>
+<li><a href="Chain.html" title="Chain">链</a>（<a href="../pages/Chains.html">Chains</a>）</li>
+<li><a href="Cheese.html" title="Cheese">奶酪</a>（Cheese）</li>
+<li><a href="Cloth.html" title="Cloth">布</a>（Cloth）</li>
+<li><a href="Codices.html" class="mw-redirect" title="Codices">手抄本</a>（<a href="../pages/Codices.html">Codices</a>）</li>
+<li><a href="Coffin.html" title="Coffin">棺材</a>（<a href="../pages/Coffins.html">Coffins</a>）</li>
+<li><a href="Coin.html" class="mw-redirect" title="Coin">硬币</a>（<a href="../pages/Coins.html">Coins</a>）</li>
+<li><a href="Corpse.html" title="Corpse">尸体</a>（Corpses）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">冠冕</a>（Crowns）</li>
+<li><a href="Crutch.html" title="Crutch">拐杖</a>（<a href="../pages/Crutches.html">Crutches</a>）</li>
+<li><a href="Cut_gem.html" class="mw-redirect" title="Cut gem">切割宝石</a>（Cut <a href="../pages/Gems.html">gems</a>）</li>
+<li><a href="Door.html" title="Door">门</a>（<a href="../pages/Doors.html">Doors</a>）</li>
+<li><a href="Drink.html" class="mw-redirect" title="Drink">饮料</a>（Drinks）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">耳环</a>（Earrings）</li>
+<li><a href="Egg.html" title="Egg">蛋</a>（Eggs）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">小雕像</a>（Figurines）</li>
+<li><a href="Fish.html" title="Fish">鱼</a>（Fish）——清理后的鱼、<a href="Oyster.html" title="Oyster">牡蛎</a>、<a href="Cave_lobster.html" title="Cave lobster">洞穴龙虾</a>、<a href="Pond_turtle.html" title="Pond turtle">池塘龟</a></li>
+<li><a href="Flask.html" title="Flask">水袋</a>（Flasks）</li>
+<li><a href="Floodgate.html" title="Floodgate">水门</a>（Floodgates）</li>
+<li><a href="Clothing.html" title="Clothing">鞋</a>（Footwear）</li>
+<li><a href="Glob.html" title="Glob">团块</a>（<a href="../pages/Glob.html">Glob</a>）——<a href="Fat.html" title="Fat">脂肪</a>与<a href="Tallow.html" title="Tallow">牛油</a></li>
+<li><a href="Goblet.html" class="mw-redirect" title="Goblet">高脚杯</a>（<a href="../pages/Goblets.html">Goblets</a>）——含马克杯与杯子</li>
+<li><a href="Grate.html" title="Grate">格栅</a>（<a href="../pages/Grates.html">Grates</a>）</li>
+<li><a href="Clothing.html" title="Clothing">手套</a>（Handwear）</li>
+<li><a href="Hatch.html" class="mw-redirect" title="Hatch">舱盖</a>（<a href="../pages/Hatch.html">Hatch</a> covers）</li>
+<li><a href="Clothing.html" title="Clothing">头饰</a>（Headwear）</li>
+<li><a href="Gem_Industry.html#Large_gems" title="Gem industry">大宝石</a>（<a href="../pages/Large_gems.html">Large gems</a>）</li>
+<li><a href="Leaves.html" class="mw-redirect" title="Leaves">叶子</a>与<a href="Fruit.html" class="mw-redirect" title="Fruit">水果</a>（<a href="../pages/Leaves.html">Leaves</a> and fruit）</li>
+<li><a href="Clothing.html" title="Clothing">腿衣</a>（Legwear）</li>
+<li><a href="Cast.html" class="mw-redirect" title="Cast">夹板/石膏</a>（Limb/<a href="../pages/Body.html">body</a> casts）</li>
+<li><a href="Liquid.html" title="Liquid">液体</a>（<a href="../pages/Liquid.html">Liquid</a>）——<a href="Water.html" title="Water">水</a>在<a href="Bucket.html" title="Bucket">桶</a>中</li>
+<li><a href="Wood.html" title="Wood">原木</a>（<a href="../pages/Logs.html">Logs</a>）</li>
+<li><a href="Meat.html" title="Meat">肉</a>（<a href="../pages/Meat.html">Meat</a>）——肉与<a href="Prepared_organs.html" title="Prepared organs">处理过的内脏</a></li>
+<li><a href="Mechanism.html" title="Mechanism">机关</a>（<a href="../pages/Mechanisms.html">Mechanisms</a>）</li>
+<li><a href="Millstone.html" title="Millstone">磨石</a>（Millstones）</li>
+<li><a href="Instrument.html" title="Instrument">乐器</a>（Musical <a href="../pages/Instruments.html">instruments</a>）</li>
+<li><a href="Pipe_Section.html" title="Pipe section">管段</a>（<a href="../pages/Pipe.html">Pipe</a> sections）</li>
+<li><a href="Plant.html" title="Plant">植物</a>（<a href="../pages/Plants.html">Plants</a>）——未加工植物</li>
+<li><a href="Powder.html" title="Powder">粉末</a>（<a href="../pages/Powder.html">Powder</a>）——<a href="Dye.html" title="Dye">染料</a>、<a href="Dwarven_sugar.html" title="Dwarven sugar">矮人糖</a>、<a href="Sand.html" title="Sand">沙</a>、<a href="Flour.html" title="Flour">面粉</a>、<a href="Plaster.html" class="mw-redirect" title="Plaster">灰泥</a></li>
+<li><a href="Prepared_meal.html" class="mw-redirect" title="Prepared meal">预制餐</a>（<a href="../pages/Prepared_meals.html">Prepared meals</a>）</li>
+<li><a href="Quern.html" title="Quern">磨盘</a>（Querns）</li>
+<li><a href="Quiver.html" class="mw-redirect" title="Quiver">箭袋</a>（Quivers）</li>
+<li><a href="Raw_fish.html" class="mw-redirect" title="Raw fish">生鱼</a>（<a href="../pages/Raw_fish.html">Raw fish</a>）——未清理的鱼或其他捕鱼产出食物</li>
+<li><a href="Remains.html" title="Remains">遗骸</a>（<a href="../pages/Remains.html">Remains</a>）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">戒指</a>（<a href="../pages/Rings.html">Rings</a>）</li>
+<li><a href="Gem.html" title="Gem">粗宝石</a>（Rough gems）</li>
+<li><a href="Useless_crap.html" class="mw-redirect" title="Useless crap">权杖</a>（Scepters）</li>
+<li><a href="Seed.html" title="Seed">种子</a>（Seeds）</li>
+<li><a href="Sheet.html" title="Sheet">薄板</a>（<a href="../pages/Sheets.html">Sheets</a>）</li>
+<li><a href="Armor.html#Shield_user" title="Armor">盾/小圆盾</a>（<a href="../pages/Shields.html">Shields</a>/<a href="../pages/Bucklers.html">bucklers</a>）</li>
+<li><a href="Ballista_arrow.html" title="Ballista arrow">攻城弹药</a>（<a href="../pages/Siege_ammo.html">Siege ammo</a>）</li>
+<li><a href="Slab.html" title="Slab">石板</a>（<a href="../pages/Slabs.html">Slabs</a>）</li>
+<li>小型活体动物（Small live <a href="../pages/Animals.html">animals</a>）</li>
+<li>小石块（Small <a href="Rock.html">rock</a>）——仅可在<a href="Adventurer_mode.html" title="Adventurer mode">冒险模式</a>采集</li>
+<li><a href="Vermin.html" title="Vermin">害虫</a>（<a href="../pages/Vermin.html">Vermin</a>）<a href="Animal_Training.html" class="mw-redirect" title="Animal training">驯服</a>的<a href="Vermin.html" title="Vermin">小动物</a>（small <a href="../pages/Tame_animals.html">tame animals</a>）</li>
+<li><a href="Splint.html" class="mw-redirect" title="Splint">夹板</a>（Splints）</li>
+<li><a href="Statue.html" title="Statue">雕像</a>（<a href="../pages/Statues.html">Statues</a>）</li>
+<li><a href="Stone.html" title="Stone">石料</a>（<a href="../pages/Stones.html">Stones</a>）</li>
+<li><a href="Table.html" title="Table">桌子</a>（Tables）</li>
+<li><a href="Tanned_hide.html" class="mw-redirect" title="Tanned hide">鞣制兽皮</a>（Tanned hides）</li>
+<li><a href="Thread.html" title="Thread">线</a>（Threads）</li>
+<li><a href="Throne.html" title="Throne">王座</a>（Thrones）</li>
+<li><a href="Tool.html" title="Tool">工具</a>（<a href="../pages/Tools.html">Tools</a>）</li>
+<li><a href="Totem.html" class="mw-redirect" title="Totem">图腾</a>（Totems）</li>
+<li><a href="Toy.html" class="mw-redirect" title="Toy">玩具</a>（<a href="../pages/Toys.html">Toys</a>）</li>
+<li><a href="Traction_bench.html" class="mw-redirect" title="Traction bench">牵引床</a>（Traction benches）</li>
+<li><a href="Trap_component.html" title="Trap component">陷阱组件</a>（<a href="../pages/Trap_components.html">Trap components</a>）</li>
+<li><a href="Weapon_rack.html" title="Weapon rack">武器架</a>（<a href="Weapon.html">Weapon</a> racks）</li>
+<li><a href="Weapon.html" title="Weapon">武器</a>（<a href="../pages/Weapons.html">Weapons</a>）</li>
+<li><a href="Window.html" title="Window">窗户</a>（Windows）</li></ul>
+<h2><span class="mw-headline" id="Bookkeeping_.26_precision">记账与精度</span></h2>
+<p>Precision（精度）决定记账员记录所有物品数量的准确程度。物品被归入一般类别——例如所有手武器、弩与镐都是 "weapons"（武器）。最大的通常是 "stones"（石料）——你挖出的所有石料都归入一个类别。
+</p><p>Stocks 窗口的精度取决于<a href="BookKeeper.html" title="Bookkeeper">记账员</a>（bookkeeper）<a href="Noble.html" title="Noble">贵族</a>（noble）的设置。（用 <span class="img-ph">🖼 Ui_n.png</span><kbd>n</kbd> 访问该窗口。）精度影响两件事——在该劳工上花费的时间（更高精度耗时更长）、有效位数（见下紧接内容）。<sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Stocks" class="new" title="Talk:Stocks (page does not exist)"><span title="it also used to limit whether the player could interact with items from this window but that doesn't to be true anymore">核查</span></a>]</sup>
+</p>
+<dl><dt>1 - 最低精度（Lowest Precision）</dt>
+<dd>这是默认设置，只精确到一位有效数字。仅在你的初始出发到你感到需要准确计数、并有时间把一把<a href="Chair.html" class="mw-redirect" title="Chair">椅子</a>（可能在你的第一间<a href="Dining_Room.html" title="Dining room">餐厅</a>里，至少先开始）指定为<a href="Office.html" title="Office">办公室</a>/书房之前，才够用。
+<ul><li>0 到 9 的任何数字都是精确的。</li>
+<li>10 到 99 的数字四舍五入到最近的 10。</li>
+<li>100 到 999 的数字四舍五入到最近的 100。</li>
+<li>1,000 到 9,999 的数字四舍五入到最近的 1,000。</li>
+<li>等于 10,000 或以上的数字四舍五入到最近的 10,000。</li></ul></dd></dl>
+<dl><dt>2 - 低精度（Low Precision）</dt>
+<dd>此设置精确到两位有效数字。对起步要塞够用，因为很少有物品超过 99 件，石料通常是第一个例外。
+<ul><li>0 到 99 的任何数字都是精确的。</li>
+<li>100 到 999 的数字四舍五入到最近的 10。</li>
+<li>1,000 到 9,999 的数字四舍五入到最近的 100。</li>
+<li>等于 10,000 或以上的数字四舍五入到最近的 1,000。</li></ul></dd></dl>
+<dl><dt>3 - 中精度（Medium Precision）</dt>
+<dd>此设置精确到三位有效数字。对早期要塞维持库存记录是个好且实用的等级，因为通常只有石料会在头几年超过 999 件。（注意虽然你有多种石料，但对任一此类别而言是总量决定的。）
+<ul><li>0 到 999 的任何数字都是精确的。</li>
+<li>1,000 到 9,999 的数字四舍五入到最近的 10。</li>
+<li>等于 10,000 或以上的数字四舍五入到最近的 100。</li></ul></dd></dl>
+<dl><dt>4 - 高精度（High Precision）</dt>
+<dd>此设置精确到四位有效数字，满足大多数需求。此设置最适合管理石料（如完全禁止某种）。最终其他物品，如食物或饮料，也可能达到此范围，取决于游戏风格。
+<ul><li>0 到 9,999 的任何数字都是精确的。</li>
+<li>等于 10,000 或以上的数字四舍五入到最近的 10。</li></ul></dd></dl>
+<dl><dt>5 - 最高精度（Highest Precision）</dt>
+<dd>对任何类别中的任何数量物品都完全精确。所有库存记录都是精确的。</dd>
+<dd>把库存记录维持在此等级，开始时是全职工作，但一旦达到该等级就更容易维持。</dd></dl>
+<p>若数字被四舍五入，它会带尾随问号显示，例如 "20?" 而非 "17"。低于最低精度之上，你的<a href="BookKeeper.html" title="Bookkeeper">记账员</a>需要一间简朴的办公室，每提高一级精度，他或她更新库存记录的时间就更长。
+</p>
+<h2><span class="mw-headline" id="Inventory">库存</span></h2>
+<p>窗口左侧显示物品类别及其该类别物品数量；若你的记账员精度不够，只显示近似数量。白色数字表示可供使用的数量，橙色数字表示已使用的数量。
+</p><p>选中某类别时，右侧显示库存显示。无论精度等级如何<sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Stocks" class="new" title="Talk:Stocks (page does not exist)"><span title="maybe the thresholds changed?">核查</span></a>]</sup>，它都显示该类别所有物品，带交互按钮；悬停按钮时在小地图中显示其功能。
+</p><p>右侧物品按类型进一步分组，点任一组第一行可折叠或展开该组。第一行还提供与整组交互的按钮。每组中的物品按不计内容的价值列出。
+</p>
+<h4><span class="mw-headline" id="Bracketing">括号标记</span></h4>
+<p>除 bracketing（括号标记）物品以指示其<a href="Item_quality.html" title="Item quality">品质</a>（<a href="../pages/Quality.html">quality</a>）外，还有某些符号括住物品以指示其与常规不同。
+</p>
+<ul><li>用 <b><code>(圆括号)</code></b> 括住表示该物品不是你的矮人生产的。这包括你开局所带的一切物品、<a href="Immigration.html" title="Immigration">移民</a>（<a href="../pages/Immigrants.html">immigrants</a>）带来的物品，以及<a href="Caravan.html" title="Caravan">商队</a>（traders）与<a href="Siege.html" title="Siege">入侵者</a>（<a href="../pages/Invaders.html">invaders</a>）的物品。你可以通过把它变成别的东西（如把一根<a href="Log.html" class="mw-redirect" title="Log">原木</a>做成<a href="Bed.html" title="Bed">床</a>）或<a href="Decoration.html" title="Decoration">装饰</a>（decorating）它，让物品计作矮人产出。</li>
+<li>用 <b><code>{花括号}</code></b> 括住表示该物品被禁止（<a href="../pages/Forbidden.html">forbidden</a>）。</li>
+<li>用 <b><code>xcrossesx</code></b> 或 <b><code>Xcapital crossesX</code></b> 或 <b><code>XXdouble capital crossesXX</code></b> 括住表示该物品部分<a href="Wear.html" title="Wear">磨损</a>（worn out）。这主要适用于<a href="Clothing.html" title="Clothing">衣服</a>磨损、<a href="Food.html" title="Food">食物</a>腐烂，以及<a href="Building.html" title="Building">建筑</a>被<a href="Building_destroyer.html" title="Building destroyer">建筑破坏者</a>攻击。</li>
+<li>用 <b><code>‼double exclamation marks‼</code></b> 括住表示该物品处于<a href="Fire.html" title="Fire">着火</a>（on fire）状态。</li></ul>
+<h2><span class="mw-headline" id="Item_counts">物品计数</span></h2>
+<p>显示在类别上的数字分为两组：
+</p>
+<ul><li><b>Available <a href="../pages/Items.html">Items</a></b>（可用物品，白色数字）：包括可被使用的物品。
+<ul><li>在途物品计入库存水平，但不可用于建造。（例如在途的床在库存菜单显示为可用，但试图放床时无法使用。）</li></ul></li>
+<li><b>Restricted Items</b>（受限物品，橙色数字）：包括不可用物品，如：
+<ul><li>倾倒/熔炼物品（<a href="../pages/Dump.html">Dump</a> / <a href="../pages/Melt.html">Melt</a> items）</li>
+<li>禁止的物品：
+<ul><li>这些以花括号 {} 标记</li>
+<li>已建造物品：指向时几乎全部以青色显示，或用于创建建筑的一切：</li>
+<li>已建造家具：门、床、王座、椅子、桌子、水门、笼子等</li>
+<li>陷阱</li>
+<li>建材：石料、块砖、铁砧、桶、桶子等</li></ul></li>
+<li>施工材料：用于墙、地板等</li>
+<li><b>未认领物品</b>（Unclaimed Items）：
+<ul><li>未收获作物：在农田格中生长的植物。</li>
+<li>已播种种子：这些被放入农田格。</li>
+<li><a href="Hive.html" title="Hive">蜂巢</a>中已安装<a href="Honey_bee.html" title="Honey bee">蜜蜂</a>殖民地的内容物：蜂蜜与蜂巢，直到采集出来；蜜蜂本身。所有这些 "items"（物品）在该类别中以橙色数字计数。</li></ul></li>
+<li><b>非要塞所有</b>（Not Owned by <a href="../pages/Fort.html">fort</a>）：
+<ul><li>洞穴中未采集的蛛网（uncollected webs in <a href="../pages/Caverns.html">caverns</a>）</li></ul></li></ul></li></ul>
+<p>在此窗口把物品标为禁止或倾倒，并不更新计数，直到窗口关闭并重新打开。
+</p>
+<h2><span class="mw-headline" id="Interacting_with_items">与物品交互</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:165px;"><span class="img-ph">🖼 DF-stocks-interaction-buttons.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:DF-stocks-interaction-buttons.png" class="internal" title="Enlarge"></a></div>某物品类型组与单个物品上的交互按钮。</div></div></div>
+<p>在此窗口，物品可被<a href="Forbid.html" title="Forbid">禁止</a>（forbidden）、<a href="Garbage_dump.html" title="Garbage dump">倾倒</a>（dumped）、<a href="Melt.html" class="mw-redirect" title="Melt">熔炼</a>（<a href="../pages/Melted.html">melted</a>）或<a href="Hide_Items_or_Buildings.html" title="Hide Items or Buildings">隐藏</a>（hidden），可单件操作，也可对同类型所有物品批量操作。熔炼按钮只显示在可熔炼的物品上。使用组按钮时，已建在建筑/施工中的物品不会被标记。单个物品也可缩放定位或查看。
+</p><p>因一个缺陷，若同类型任一物品同时已建在建筑/施工中且被禁止，则无法禁止整组。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=5734">5734</a></sup></span> 若你先解除整组禁止，再手动解除剩余物品的禁止，应能再次禁止整组。<sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Stocks" class="new" title="Talk:Stocks (page does not exist)"><span title="unknown if bug or work around still true on premium">核查</span></a>]</sup>
+</p>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #cebedf;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_menus" title="Template:V50 menus"><span title="View this template">V</span></a><span style="font-weight: bold;">&#160;&#183;&#32;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_menus" title="Template talk:V50 menus"><span title="Discuss this template">T</span></a><span style="font-weight: bold;">&#160;&#183;&#32;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_menus"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;"><a href="Menu.html" title="Menu">菜单标签</a>（Menu Tabs）</div></th></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">生物（<a href="../pages/Creatures.html">Creatures</a>） <span class="img-ph">🖼 Ui_u.png</span><kbd>u</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Citizens • <a href="../pages/Pets.html">Pets</a>/<a href="../pages/Livestock.html">Livestock</a> • Others • <a href="../pages/Dead.html">Dead</a>/Missing</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">任务（Tasks） <span class="img-ph">🖼 Ui_t.png</span><kbd>t</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Tasks</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">地点（<a href="../pages/Places.html">Places</a>） <span class="img-ph">🖼 Ui_P.png</span><kbd>P</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Zones.html">Zones</a> • <a href="../pages/Locations.html">Locations</a> • <a href="../pages/StockPiles.html">Stockpiles</a> • <a href="../pages/Workshops.html">Workshops</a> • <a href="../pages/Farm_Plots.html">Farm plots</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">劳工（<a href="Labor.html">Labor</a>） <span class="img-ph">🖼 Ui_y.png</span><kbd>y</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Work details • <a href="../pages/Standing_orders.html">Standing orders</a> • <a href="Kitchen.html">Kitchen</a> • Stone use</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">工作订单（<a href="../pages/Work_orders.html">Work orders</a>） <span class="img-ph">🖼 Ui_o.png</span><kbd>o</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Work <a href="../pages/Orders.html">orders</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">贵族与管理者（<a href="../pages/Nobles.html">Nobles</a> and Administrators） <span class="img-ph">🖼 Ui_n.png</span><kbd>n</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Nobles and Administrators</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">物品（<a href="../pages/Objects.html">Objects</a>） <span class="img-ph">🖼 Ui_O.png</span><kbd>O</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Artifacts.html">Artifacts</a> • <a href="../pages/Symbols.html">Symbols</a> • <a href="../pages/Named_objects.html">Named objects</a> • Written <a href="../pages/Content.html">content</a></div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">司法（<a href="Justice.html">Justice</a>） <span class="img-ph">🖼 Ui_j.png</span><kbd>j</kbd></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">Open cases • Closed cases • Cold cases • <a href="Fortress_guard.html">Fortress Guard</a> • Convicts • Intelligence</div></td></tr>
+<tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;">其他（Other）</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em"><a href="../pages/Civilization_and_World_Info.html">Civilization and World Info</a> • <a href="../pages/Designations_menu.html">Designations menu</a> • <a href="../pages/Status.html">Status</a> • <a class="mw-selflink selflink">Stocks</a> • <a href="../pages/Squads.html">Squads</a></div></td></tr></tbody></table>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

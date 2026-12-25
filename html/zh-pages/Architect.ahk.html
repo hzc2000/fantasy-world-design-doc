@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architect.ahk - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Architect.ahk" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Architect.ahk.html">英文原页</a></nav>
+<h1>Architect.ahk<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 245891（2019-07-21T17:20:17Z）· <a href="https://dwarffortresswiki.org/index.php/Architect.ahk" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<p>用于自动化区域的 <a href="../pages/Designation.html">designation</a>（指定）。更多脚本见 <a href="Macros_and_keymaps.html#AutoHotKey_Examples" class="mw-redirect" title="Macros and Keymaps">Macros and Keymaps</a>（宏与键位映射）。
+</p>
+<pre>#EscapeChar \
+; 示例：带菜单栏的简易文本编辑器。
+
+Gui, Font,, Courier new
+; 为菜单栏创建子菜单：
+Menu, FileMenu, Add, &amp;New, FileNew
+Menu, FileMenu, Add, &amp;Open, FileOpen
+Menu, FileMenu, Add, &amp;Save, FileSave
+Menu, FileMenu, Add, Save &amp;As, FileSaveAs
+Menu, FileMenu, Add  ; 分隔线。
+Menu, FileMenu, Add, Run, FileRun
+Menu, FileMenu, Add  ; 分隔线。
+Menu, FileMenu, Add, E&amp;xit, FileExit
+Menu, HelpMenu, Add, &amp;About, HelpAbout
+
+; 通过把子菜单挂到其上创建菜单栏：
+Menu, MyMenuBar, Add, &amp;File, :FileMenu
+Menu, MyMenuBar, Add, &amp;Help, :HelpMenu
+
+; 把菜单栏挂到窗口上：
+Gui, Menu, MyMenuBar
+
+; 创建主 Edit 控件并显示窗口：
+Gui, +Resize  ; 使窗口可调整大小。
+Gui, Add, Checkbox, vConstruction, Construction?
+Gui, Add, Edit, vDesignations W600 R19
+Gui, Show,, YAMS
+CurrentFileName =  ; 表示当前没有文件。
+return
+
+FileNew:
+GuiControl,, Designations  ; 清空 Edit 控件。
+return
+
+FileOpen:
+Gui +OwnDialogs  ; 强制用户关掉 FileSelectFile 对话框后才能返回主窗口。
+FileSelectFile, SelectedFileName, 3,, Open File, Text Documents (*.txt)
+if SelectedFileName =  ; 未选文件。
+    return
+Gosub FileRead
+return
+
+FileRead:  ; 调用者已为我们设置变量 SelectedFileName。
+FileRead, Designations, %SelectedFileName%  ; 把文件内容读进变量。
+if ErrorLevel
+{
+    MsgBox Could not open "%SelectedFileName%".
+    return
+}
+GuiControl,, Designations, %Designations%  ; 把文本放进控件。
+CurrentFileName = %SelectedFileName%
+Gui, Show,, %CurrentFileName%   ; 在标题栏显示文件名。
+return
+
+FileSave:
+if CurrentFileName =   ; 尚未选文件名，故改做另存为。
+    Goto FileSaveAs
+Gosub SaveCurrentFile
+return
+
+FileSaveAs:
+Gui +OwnDialogs  ; 强制用户关掉 FileSelectFile 对话框后才能返回主窗口。
+FileSelectFile, SelectedFileName, S16,, Save File, Text Documents (*.txt)
+if SelectedFileName =  ; 未选文件。
+    return
+CurrentFileName = %SelectedFileName%
+Gosub SaveCurrentFile
+return
+
+SaveCurrentFile:  ; 调用者已确保 CurrentFileName 非空。
+IfExist %CurrentFileName%
+{
+    FileDelete %CurrentFileName%
+    if ErrorLevel
+    {
+        MsgBox The attempt to overwrite "%CurrentFileName%" failed.
+        return
+    }
+}
+GuiControlGet, Designations  ; 取回 Edit 控件内容。
+FileAppend, %Designations%, %CurrentFileName%  ; 把内容存入文件。
+; 成功后在标题栏显示文件名（以防是 FileSaveAs 调用进来）：
+Gui, Show,, %CurrentFileName%
+return
+
+HelpAbout:
+Gui, 2:+owner1  ; 使主窗口（Gui #1）成为“关于框”（Gui #2）的所有者。
+Gui +Disabled  ; 禁用主窗口。
+Gui, 2:Add, Text,, Text for about box.
+Gui, 2:Add, Button, Default, OK
+Gui, 2:Show
+return
+
+2ButtonOK:  ; 此节供上面的“关于框”使用。
+2GuiClose:
+2GuiEscape:
+Gui, 1:-Disabled  ; 重新启用主窗口（必须先于下一步完成）。
+Gui Destroy  ; 销毁关于框。
+return
+
+GuiDropFiles:  ; 支持拖放。
+Loop, parse, A_GuiEvent, `n
+{
+    SelectedFileName = %A_LoopField%  ; 只取第一个文件（以防有多个）。
+    break
+}
+Gosub FileRead
+return
+
+GuiSize:
+if ErrorLevel = 1  ; 窗口已最小化。无需动作。
+    return
+; 否则，窗口已调整大小或最大化。调整 Edit 控件以匹配。
+NewWidth := A_GuiWidth - 20
+NewHeight := A_GuiHeight - 40
+GuiControl, Move, Designations, W%NewWidth% H%NewHeight%
+return
+
+FileExit:     ; 用户从 File 菜单选了“Exit”。
+GuiClose:  ; 用户关闭窗口。
+ExitApp
+
+
+FileRun:
+  arp := ""
+	ctr :=0
+  Gui, Submit , NoHide
+	if (construction) {
+	  preCommand   := "{RIGHT}"
+	  apresCommand := "{ENTER}{ENTER}"
+		spacer :="{RIGHT}"
+	} else {
+	  apresCommand := "{ENTER}{ENTER}{RIGHT}"
+		spacer := "x"
+	}
+ 	IfWinExist, Dwarf Fortress ; 确保 df 正在运行
+ 		WinActivate
+		
+ 		sleep, 3000
+  
+	chars = 0
+	StringReplace, arp, Designations, %A_Space%  , %spacer%,1	
+	Stringsplit, lines, arp
+	
+	Loop,
+	{
+	  ctr := a_index
+    thisLine  := lines%a_index%
+		if (thisLine ="") {
+			break
+		}
+		if (thisLine = "\r") {
+			continue
+		}
+			if (thisLine = "\n") {
+				
+				if (!Construction){
+					Send, {DOWN}
+					loop, %chars% {
+						Send, {LEFT}
+					}
+				} else {
+				  send, w		
+					Send, {DOWN}
+					loop, %chars% {
+						Send, {LEFT}
+					}
+					send, %a_space%
+				}
+					chars = 0
+				continue
+		} else {
+		}
+		
+    send, %thisLine%
+		sleep, 20
+		send, %apresCommand%
+		chars ++
+	  if (construction) {
+		  send, w		
+			send, {RIGHT}
+			send, %a_space%
+		}		
+		if (chars &gt;100) {
+		  break
+		}
+		;
+		;  清空 lines “数组”
+		;
+		lines%a_index% := ""
+	}
+	return
+</pre>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

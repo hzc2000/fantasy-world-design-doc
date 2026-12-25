@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stockpile - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Stockpile" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Stockpile.html">英文原页</a></nav>
+<h1>Stockpile<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Stockpile" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（7 节）</summary><ul><li style="margin-left:0px"><a href="#Creating_and_Removing_Stockpiles">1 创建与移除仓库</a></li><li style="margin-left:0px"><a href="#Using_stockpiles">2 使用仓库</a></li><li style="margin-left:0px"><a href="#Give_and.2For_take_from_a_stockpile.2Fworkshop">3 给予/取自仓库或作坊</a></li><li style="margin-left:0px"><a href="#Max_bin.2Fbarrel.2Fwheelbarrows">4 最大箱/桶/独轮车</a></li><li style="margin-left:0px"><a href="#Stockpile_categories">5 仓库分类</a></li><li style="margin-left:0px"><a href="#Additional_Options">6 附加选项</a></li><li style="margin-left:0px"><a href="#Custom_Stockpile_Uses">7 自定义仓库用途</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Stockpile">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。🖼 <span class="fname"><a href="../pages/File.html">File</a>:V50_stockpile_gui_preview.png</span>——囤积相关漏洞见 <a href="../pages/Quantum_Stockpile.html">Quantum stockpile</a>（量子仓库）。</p>
+<p>仓库（<a href="../pages/StockPiles.html">Stockpiles</a>）是矮人存放各类物品的地方，通常在对使用者更安全、更近或更方便处。带相应“<a href="Hauling.html">hauling</a>”（搬运）工作的矮人会寻找尚未在接受它的仓库上的物品，若有合适仓库便搬运过去。精心放置仓库以最小化往返搬运时间很重要。仓库中的物品可存放在袋子（<a href="../pages/Bags.html">bags</a>）、木桶（<a href="../pages/Barrels.html">barrels</a>）或大箱（<a href="../pages/Bins.html">bins</a>）等容器中（见 <a href="../pages/Using_bins_and_barrels.html">Using bins and barrels</a>）。种子袋、面粉袋与染料袋可放进木桶。空袋子则不能层叠。</p>
+<h2 id="Creating_and_Removing_Stockpiles">1 创建与移除仓库（Creating and <a href="../pages/Removing.html">Removing</a> Stockpiles）</h2>
+<p>创建仓库，点击 🖼 <span class="fname">File:Ui_p.png</span> <kbd>p</kbd> Stockpile（仓库）按钮，鼠标左键开始拉矩形，再左键结束矩形。点击左上角弹窗中的“Accept”（接受）完成仓库，或继续拉矩形扩大仓库。不连续区域是可能的，但后来管理可能混乱，益处甚少。若所选区域有不能成仓库的图块，如墙（<a href="Wall.html">wall</a>）、作坊（<a href="../pages/Workshop.html">workshop</a>）或已有仓库，仓库仍会创建，但它们不属于它。点击“accept”后，弹出新菜单窗格，列预设仓库规则，必须选其一，或选“Custom”（自定义）……</p>
+<p>创建仓库时，当前占据指定图块的任何可移动物品（如散石、未建家具等）自动视为仓库的一部分，哪怕仓库设置不允许那些特定物品。这些物品也把该图块标为“full”（满），在原物品全部搬走前不在该图块存新物。为处理 unwanted <a href="../pages/Items.html">items</a>（不需要的物品），你可指定仓库“gives”（给予）给接受那些物品的作坊或仓库，或用倾倒（<a href="../pages/Dump.html">dump</a>）命令让它们搬去垃圾区（garbage <a href="../pages/Zone.html">zone</a>）。</p>
+<p>编辑仓库时，在游玩区点击该仓库（不打开仓库绘制菜单时），或点地点（<a href="../pages/Locations.html">Locations</a>）的“Stockpiles”标签（🖼 <span class="fname">File:Ui_P.png</span> P 菜单）。预设右侧一排按钮可编辑名称、编辑边界、删除仓库、设定哪些仓库或作坊向此仓库给予或从此接收、或设定可用独轮车与容器数量（鼠标悬停看提示确定每按钮作用）。</p>
+<p>绘制仓库时，注意屏幕底部出现次级工具栏，可切换到单图块绘制模式或橡皮擦模式。</p>
+<h2 id="Using_stockpiles">2 使用仓库（Using stockpiles）</h2>
+<p>仓库分配后，默认矮人会在物品可用时自动把物品搬到仓库，只要仓库有空位。注意矮人会把物品放到离物品最近的空位，不计障碍 [<a href="../pages/Verify.html">Verify</a>]。矮人会先库存最新物品，未必是离仓库最近的物品。仅含禁用物品的仓库图块算作可用空间，可再积累一件物品而不利用 quantum stockpiling（量子囤积）。</p>
+<p>确保作坊手边有原料的一法，是在作坊旁放一个其输入材料的小仓库。这能加速生产，因为工匠只需走几步取料，防止他们拖着材料横穿全图。每当工匠从仓库取走材料，你的搬运矮人会自动取更多材料补满仓库。此法加速工作队列：其它矮人做耗时的远距离搬运，工匠专心造物品。</p>
+<p>不必为所有类型物体放仓库。若某物品类型无存储，矮人会如前所述去寻找物品所在处。这可能是优势——若你没有宝石仓库，你的珠宝匠会直接去取新鲜宝石，不等它们先被搬到堆上。然而，这也意味着你的珠宝匠要花很多时间取宝石。若你有足够搬运工可用，一般指定仓库比不指定更有优势。还记得作坊会因让荒谬数量的物品堆积而杂乱、生产放缓，所以偶尔清理很重要……</p>
+<h2 id="Give_and.2For_take_from_a_stockpile.2Fworkshop">3 给予/取自仓库或作坊（Give and/or take from a stockpile/workshop）</h2>
+<p>仓库的另一功能是让矮人在一仓库/作坊与另一之间转移物品。控制此功能的按钮在仓库创建时默认开启（🖼 <span class="fname">File:V50_stockpile_take_button.png</span>）。此按钮激活时，仓库从任何地方取指定物品；禁用时，只从指定作坊与仓库给予和索取。你选的仓库现将列出它将从哪个仓库取。这会使第二仓库的物品被搬到第一仓库。紧邻前述按钮的按钮（🖼 <span class="fname">File:V50_stockpile_give_button.png</span>、🖼 <span class="fname">File:V50_stockpile_shopadd_button.png</span>）允许玩家选择仓库物品将被给予或取自何处，其选择以……</p>
+<p>每仓库可从任意数量其它仓库取物。你不能让两仓库互相喂入，不过更大的环（e.g. 三仓库成圈互相喂入）是允许的。</p>
+<p>仓库从作坊取物时，作坊内生产的任何物品都有资格移到该仓库。注意作坊产出而链接仓库不接受的任何物品将根本不被移动。它们会留在作坊内，直到有链接仓库接受它们。</p>
+<p>足够的微操可实现有效且（相对）精简的供应链。例子如下：</p>
+<ul><li>通过在各伐木区附近放几个木材仓库、再在木匠作坊附近放一个大的“primary”（主）仓库从那些小仓取、最后在木熔炉附近放小仓库从主仓取，加速伐木、木工与灰和木炭生产。</li>
+<li>农田附近小植物仓库不准木桶，可让收割者花极少时间囤积刚收的作物。酿酒坊附近较大的仓库（此仓可准木桶）从小仓取，让通用搬运工做大部分从苦役——把植物就位供酿酒师。较大仓库应设为“take from links only”（仅从链接取），收割者便不会浪费时间。</li>
+<li>裁缝店（<a href="../pages/Clothier&#x27;s_shop.html">clothier's shop</a>）产出新衣物。目前无法只囤积新衣物而非穿过的衣物，除非新衣物正坐落在作坊这一事实。可设仓库从裁缝店取（并设“take from links only”），使其只取该作坊产的新衣物。若另建一个“take from anywhere”（从任何处取）且无链接的仓库，它接受所有穿过的衣物——它永远不会从链接裁缝店取物。此穿旧衣仓库可放贸易仓库附近，若你打算卖旧衣；或放垃圾处理处附近，若你不打算卖。</li></ul>
+<p>向仓库给予时，在反方向自动生成一个相等相反的“take from stockpile”（从仓库取）（反之亦然）。删除其中一条仓库间链接也会删除另一条。</p>
+<p>指定作坊或熔炉只从某仓库得材料，提供保证作坊产出皆为特定材料的方法。例如，把花岗岩（<a href="Granite.html">granite</a>）仓库设为给予石匠作坊（<a href="../pages/Mason&#x27;s_Workshop.html">mason's workshop</a>），确保作坊只用花岗岩作材料。此在作坊输入材料很重时（如石料）也极重要；把附近石料仓库链接到作坊，可防止石匠从数百图块外拖一块巨岩。</p>
+<p>此选项很强大，但应非常小心使用，因为链接作坊现只从设定给予它的仓库取物。若你用此功能，务必确保作坊在那里能得到其工作所需的全部材料。例如，若把矿石仓库链接到非岩浆冶炼炉（non-magma <a href="../pages/Smelter.html">smelter</a>），却不链接含燃料源的仓库，矮人便无法在那冶炼炉冶炼矿石due to lack of <a href="Fuel.html">fuel</a>（因缺燃料）。若设燃料仓库给予那冶炼炉，它仍无法熔化标记待熔的物品，因为它只从矿石与燃料仓库取物。另一常见错误是设植物仓库给予酿酒坊（<a href="../pages/Still.html">still</a>）……</p>
+<p>🖼 <span class="fname">File:V50_stockpile_workshop_button.png</span></p>
+<h2 id="Max_bin.2Fbarrel.2Fwheelbarrows">4 最大箱/桶/独轮车（Max <a href="Bin.html">bin</a>/<a href="Barrel.html">barrel</a>/wheelbarrows）</h2>
+<p>max bin、max barrel 与 max wheelbarrows 设定控制仓库内组织物品所用的木桶、大箱与独轮车数量。禁用某些仓库的箱桶可能是有用的，例如存种子的仓库或 <a href="../pages/Quantum_stockpiles.html">quantum stockpiles</a>（量子仓库），方法是把此设定减为 0。打开仓库自定义设定菜单可能重置这些选项，要求重新输入自定义设定。<a href="Bug.html">Bug</a>：12042</p>
+<p>通常无需增加这些数字——它们在仓库创建时被设为仓库的图块数，本来就是仓库最多能容纳的箱桶数。用哪种（箱或桶）由指定仓库时所选物品类型决定——例如食物仓库准木桶，锭仓库准大箱。然而，若改变仓库允许的物品类型，这些设定不会更新。若你改变允许物品类型，也可能值得改变允许的箱桶数，让矮人更高效存放那些物品。</p>
+<h2 id="Stockpile_categories">5 仓库分类（Stockpile categories）</h2>
+<h3 id="Ammo"><a href="../pages/Ammo.html">Ammo</a>（弹药）</h3>
+<p>此仓库存放各种需弹药武器（除攻城器械 <a href="../pages/Siege_Engines.html">siege engines</a> 外）的弹药。可用大箱合并堆叠。（🖼 <span class="fname">File:V50_stockpile_barrel_button.png</span>）</p>
+<h3 id="Animal"><a href="../pages/Animal.html">Animal</a>（动物）</h3>
+<p>未固定于地点的笼中动物存于此仓库。捕野兽的陷阱与空笼也存于此。此类仓库不能用大箱或木桶。</p>
+<h3 id="Armor"><a href="Armor.html">Armor</a>（护甲）</h3>
+<p>所有类型的护甲，即 [ARMORLEVEL] 大于 0 的物品，包括盾牌，存于此（ARMORLEVEL 为 0 者在 <a href="../pages/Finished_Goods.html">Finished Goods</a> 成品中）。具体类型按身体部位（及盾牌）分组；要允许任一那些类型，还须允许某些材料、品质、颜色、可用/不可用（不可用指主要塞种族穿不上之尺寸）、是否染色。磨损等级无过滤。所有类型护甲都可存于大箱。</p>
+<h3 id="Bar_.2F_Block"><a href="Bar.html">Bar</a> / <a href="../pages/Block.html">Block</a>（锭/砖）</h3>
+<p>熔炼金属锭与切割石料玻璃砖块在铜匠（smelter）、石匠作坊与玻璃熔炉加工后、用于其它目的前存于此。怪异的是，木熔炉、灰坊（<a href="../pages/Ashery.html">ashery</a>）、肥皂作坊（<a href="../pages/Soap_maker&#x27;s_workshop.html">soap maker's workshop</a>）与冶炼炉来的灰（ashes）、钾碱（<a href="Potash.html">potash</a>）、肥皂（<a href="Soap.html">soap</a>）、木炭（<a href="Charcoal.html">charcoal</a>）与焦炭（<a href="Coke.html">coke</a>）也存于此。与所有仓库一样，此可改为用自定义设定允许特定砖锭存放。大箱可合并至多 10 根锭/砖。</p>
+<p>燃料锭（Coke 与 Charcoal 焦炭与木炭）存放在 <a href="Bars.html">Bars</a>：other <a href="../pages/Materials.html">materials</a> → <a href="Coal.html">Coal</a>（锭：其他材料→煤）。</p>
+<h3 id="Cloth"><a href="Cloth.html">Cloth</a>（布料）</h3>
+<p>织布与线存于此（植物纤维、动物毛、丝绸）。大箱可合并物品。</p>
+<h3 id="Coins"><a href="../pages/Coins.html">Coins</a>（硬币）</h3>
+<p>铸造硬币存于此，数千枚可放入一个大箱。</p>
+<h3 id="Corpses">Corpses（尸体）</h3>
+<p>无安葬地点的死有智慧生物（矮人、哥布林、巨魔等）与宠物放于此。其它尸体算垃圾（<a href="../pages/Refuse.html">refuse</a>）类别。</p>
+<p>若放室内，腐烂尸体会产生瘴气（<a href="Miasma.html">miasma</a>），但季节结束时骨头不会被移除。腐烂的宠物或朋友会给矮人不快想法，除非在安葬容器（<a href="../pages/Burial_receptacle.html">burial receptacle</a>）中得到妥善安葬。</p>
+<p>尸体仓库 meant to be used as morgues（本用作停尸房），不过包含入侵者尸体使此稍难。</p>
+<h3 id="Finished_Goods">Finished <a href="../pages/Goods.html">Goods</a>（成品）</h3>
+<p>工艺矮人作坊产出的成品，以及裁缝店与制革所（<a href="../pages/Leather_works.html">leather works</a>）成品（[ARMORLEVEL] 为 0 者，更高护甲等级在 Armor 中），存于此。此类仓库可用大箱合并物品，放入大箱多少取决于物品尺寸（从 2,000 枚耳环到 20 根权杖）。</p>
+<p>由于此仓库也可含玩家可能不想贸易的补给（夹板 splints、拐杖 <a href="../pages/Crutches.html">crutches</a>、绳索 ropes、水袋 waterskins 等），为这些货物另建自定义仓库是明智的。</p>
+<p>虽未明确提及，<a href="../pages/Tool.html">Tool</a>（工具）子类包括以下物品：（原文列表接续，见原页 <a href="../pages/Tools.html">Tools</a> 子类：凿、锯等工具类——以原页为准。）</p>
+<h3 id="Food"><a href="Food.html">Food</a>（食物）</h3>
+<p>顾名思义，食物存于此，此外还有各类不可食植物与动物产品——种子（seeds）、碱液（<a href="../pages/Lye.html">lye</a>）、巨型沙漠蝎毒（<a href="Giant_desert_scorpion.html">giant desert scorpion</a> <a href="../pages/Venom.html">venom</a>）、染料袋（bags of <a href="Dye.html">dye</a>）与 <a href="../pages/Liquid_fire.html">liquid fire</a>（液体火）等。生鱼先送至此，渔业作坊加工成可食肉后。饮料总是存木桶或大陶罐。种子存袋中（袋可再存木桶/陶罐）；其它食物可存木桶或陶罐。</p>
+<p>木桶与陶罐至多装 60 份备餐。更大的堆（☼<a href="../pages/Dwarven_beer.html">Dwarven Beer</a> Roast [200]☼ 是可能的）放不进木桶，但仍只占一图块仓库空间。为腾出木桶，你可决定另设不接受木桶的备餐仓库——若你煮更大份的餐，这不该是问题。</p>
+<p>食物在仓库中永不腐坏，尽管可能吸引害虫（<a href="../pages/Vermin.html">vermin</a>）被吃。大多数情形食物仓库应限制为期望类型（如种子仓库、肉仓库或未处理鱼仓库）；要放进的东西实在太多。</p>
+<p><a href="../pages/Fat.html">Fat</a>（脂肪）与 <a href="../pages/Tallow.html">tallow</a>（牛脂）在同列表按动物列。要单独分离牛脂，搜索“tallow”并点该列的 all/none。此按钮只适用于显示物品。重置搜索会显示牛脂已被允许/禁用，但脂肪设定不受影响。</p>
+<p>已捕未清的鱼存 <a href="../pages/Unprepared_fish.html">Unprepared fish</a>（未处理鱼）。经渔业作坊 Prepare a <a href="../pages/Raw_fish.html">raw fish</a>（处理生鱼）清理后的鱼存 <a href="Fish.html">Fish</a>（鱼）。</p>
+<p>关于下述食物仓库类别的更多内容见原页链接：<a href="../pages/Crops.html">Crops</a>（作物）等。</p>
+<h3 id="Furniture_Storage"><a href="Furniture.html">Furniture</a> <a href="Storage.html">Storage</a>（家具储存）</h3>
+<p>木匠作坊、石匠作坊与机械师作坊的完成品，连同其它店产家具，在安置或用于另一建筑前存于此。装沙袋子也可存家具仓库，事实上会出现在任何家具仓库，除非被明令禁用，无论允许何种材料。</p>
+<p>由于这是非常宽泛的类别，通过仓库设定为特定类型物品（如木桶、大箱、机制装置）建仓库可能有用。</p>
+<p>家具不能存木桶或大箱。若你选择对家具应用高级囤积，如“make a stockpile for only Furniture &gt; <a href="../pages/Beds.html">Beds</a>”（只为家具＞床建仓库）。仅在“Type”类别下选“beds”不够。此情形还需确保选了必需品质！若想存所有品质床，只需在 <a href="../pages/Core_quality.html">Core Quality</a> 与 <a href="../pages/Total_quality.html">Total Quality</a> 类别都选“all”（全部）。</p>
+<p>铁砧（<a href="../pages/Anvils.html">Anvils</a>）、磨石（millstones）与手磨（querns）作家具存放，尽管它们是作坊核心部件。</p>
+<p>攻城器械物品也存此仓库：（原文列表接续见原页。）</p>
+<h3 id="Other_Large_Tools">Other Large Tools（其它大型工具）</h3>
+<p>虽未明确提及，以下物品存于“Other large tools”子类：（原文列表接续见原页。）</p>
+<h3 id="Gem"><a href="Gem.html">Gem</a>（宝石）</h3>
+<p>此仓库存宝石与原玻璃，切割与否皆可，及砂囊石（<a href="../pages/Gizzard.html">gizzard</a> <a href="../pages/Stones.html">stones</a>）。可用大箱合并宝石。</p>
+<h3 id="Leather"><a href="Leather.html">Leather</a>（皮革）</h3>
+<p>制革店（<a href="../pages/Tanner&#x27;s_Shop.html">tanner's shop</a>）产的皮革存于此。与大多数仓库一样，可用大箱合并物品。</p>
+<h3 id="Refuse">Refuse（垃圾）</h3>
+<p>由于矮人讨厌腐烂，封闭处（如洞穴）散发的瘴气，任何可腐的垃圾物品都会存垃圾仓库。还有，任何 XXdamaged itemsXX（受损物品，原文如此标记）将移到垃圾仓库。许多玩家偏好把此仓库放在洞穴外、入口外一小段距离，因为 <a href="../pages/Outside.html">Outside</a> <a href="../pages/Light.html">Light</a> <a href="../pages/Above_ground.html">Above Ground</a>（地面外光照）图块上的可腐物品不产生瘴气。</p>
+<p>若放在地下（<a href="../pages/Subterranean.html">Subterranean</a>）图块，腐烂物品会产生瘴气，蔓延过要塞，给路过的任何矮人一小不快想法。因此为所有室内垃圾仓库建门（如几扇，用几图块隔开形成 airlock 气闸）是明智的。瘴气不会穿过关着的门，所以只有在房内有事的矮人才会被腐烂困扰。</p>
+<p>替代法是从地表挖沟，向下造一片被视为 Light Above <a href="../pages/Ground.html">Ground</a>、却仍在要塞内的图块区。垃圾仓库可放此，虽在堡内，那些图块上腐烂物品不产生瘴气。若为安全和/或美观用墙或地板覆盖它们，会转成 <a href="../pages/Inside.html">Inside</a>（室内），但仍是 Light Above Ground 图块，同样腐烂物品不产生瘴气。（限制腐臭蔓延的更有创意的方法见 miasma（瘴气）页。）</p>
+<p>骨头、头骨与壳也存于此，无论来自战败敌人或生食加工——若留在害虫等级高的区域，它们会随机消失。垃圾仓库可限制只存骨头、头骨、壳、牙与角/蹄。</p>
+<p>注意，垃圾仓库不等同垃圾场（<a href="../pages/Garbage_dump.html">garbage dump</a>）——垃圾场只放手工标记倾倒的东西。此外，明令标为 <a href="../pages/Dwarves.html">Dwarves</a> Dump refuse type（矮人倾倒垃圾类型）的垃圾类型会被搬去垃圾场而非垃圾仓库。</p>
+<p>小心邪恶生态群系（<a href="../pages/Evil.html">evil</a> <a href="../pages/Biomes.html">biomes</a>），有些能复活死生物与身体部位。若要塞在部分邪恶部分不邪恶地图上，最好把垃圾仓库放在不邪恶部分。</p>
+<p>有智慧生物的尸体（哥布林、巨魔等）不再存垃圾仓库，而是尸体仓库。若你的矮人不清理尸体，多半就是这个原因。</p>
+<h3 id="Sheets"><a href="../pages/Sheets.html">Sheets</a>（纸张）</h3>
+<p>此仓库存纸张，包括纸与羊皮纸。与大多数仓库一样，可用大箱合并物品。</p>
+<h3 id="Stone"><a href="Stone.html">Stone</a>（石料）</h3>
+<p>粗石存于此，以及矿石。这些仓库不能用大箱或木桶，但强烈建议使用独轮车（wheelbarrows）。默认指派独轮车数为 1，同样若指派独轮车数设为零并进入自定义仓库设定，退出自定义仓库设定时，即使自定义设定未作任何更改，指派独轮车数也会从零重置为 1。</p>
+<p>石料管理是复杂话题；最简单说，大多数石料极重，所以你想最小化徒手搬运距离（如从石料仓库到石匠作坊或冶炼炉），方法是把这类仓库放得很靠近它们供料的作坊。</p>
+<h3 id="Weapons"><a href="../pages/Weapons.html">Weapons</a>（武器）</h3>
+<p>所有类型的武器默认存于此，包括镐（picks）、陷阱部件（<a href="../pages/Trap_components.html">trap components</a>）与矮人用不了太大的武器。大箱可合并任意类型武器。</p>
+<h3 id="Wood"><a href="Wood.html">Wood</a>（木材）</h3>
+<p>砍倒的树在被木匠作坊、木熔炉或攻城作坊使用前送至木材仓库。因木材搬运耗时长且常走很远，仓库应相对靠近要塞入口（不一定意味着上层 <a href="../pages/Z.html">Z</a> 层——下移一 Z 层只多一图块），除非你有地下树农场（<a href="../pages/Underground.html">underground</a> <a href="../pages/Tree_farm.html">tree farm</a>）。把此仓库靠近木匠作坊（或反之）是好主意，因为他多半是主要“客户”。木材仓库也会接受精灵带来的“grown”木原木。</p>
+<p>此类仓库不能用大箱或木桶。</p>
+<h3 id="None">None（无）</h3>
+<p>此类仓库不允许任何物品，所以永不会有物品被搬到此仓库，但仓库创建时已在仓库图块上的所有物品自动视为仓库的一部分。此类仓库可用来如：清除非经济石料区，在仓库被设为给予石匠、机械师或工艺矮人作坊后，把非经济石料变成其它有用货物（如石家具、石机制装置或石工艺品与杯子mus？<a href="../pages/Mugs.html">mugs</a>），留经济石料（及常驻命令中不被允许的非经济石料）behind（留后），此时应改变仓库类别（并……原文续接被截断处以原页为准）。</p>
+<h2 id="Additional_Options">6 附加选项（Additional <a href="../pages/Options.html">Options</a>）</h2>
+<p>选项为“Allow <a href="Plant.html">Plant</a>/Animal”（允许植物/动物，有机货物），显示为 🖼 <span class="fname">File:V50_stockpile_allowplants.png</span> 或 🖼 <span class="fname">File:V50_stockpile_allowplants_off.png</span>，与“Allow Non-Plant/Animal（non-organic goods）”（允许非植物/动物，无机货物），显示为 🖼 <span class="fname">File:V50_stockpile_allowmetals.png</span> 或 🖼 <span class="fname">File:V50_stockpile_allowmetals_off.png</span>。与其它所有类别不同，附加选项设定适用于所有其它活跃类别。不允许有机也不允许无机货物的仓库永远不会收到物品。禁用“Additional Options”是仓库问题的常见原因，这些选项一般也没什么用，除非你想合并可安全贸易给精灵商队（<a href="../pages/Elven.html">Elven</a> <a href="../pages/Caravans.html">caravans</a>）的贸易品。</p>
+<h2 id="Custom_stockpiles">自定义仓库（Custom stockpiles）</h2>
+<p>用自定义仓库，你可改此仓库可存放的材料、货物等类型。任何类型都可混合，所以你完全可建一个仓库放生龟（<a href="../pages/RAW.html">raw</a> <a href="../pages/Turtle.html">turtle</a>）、机制装置与除玛瑙（<a href="../pages/Onyx.html">onyx</a>）外所有石料类型，或只放高质量钢十字弩箭（高品质钢弩箭 Ammo）、所有箭袋（quivers，成品 <a href="../pages/Finished_good.html">Finished Good</a>）与金属十字弩（武器 <a href="Weapon.html">Weapon</a>）——组合无穷，可精细调校。注意许多子菜单有多页（石头（stone）的‘other’菜单有多页，而‘<a href="Metal.html">metal</a> <a href="../pages/Ores.html">ores</a>’（金属矿石）与‘<a href="../pages/Economic.html">economic</a>’（经济）只有一页）。</p>
+<h2 id="Stockpile_Settings">仓库设定（Stockpile <a href="../pages/Settings.html">Settings</a>）</h2>
+<p>在 Stockpile Settings 中，第一列是大类别。第二列可能有也可能没有子类。第三列见单件物品。第二、三列仅类别启用并选中时可见。任一选项可在任一类别中通过点击选中。每列有“All”或“None”按钮，启用或禁用整类别，玩家不必逐个点击每个选项来整表启用/禁用。</p>
+<p>在子类上选‘block all’（全禁）要小心，会使你的仓库无用。例如若全禁家具子类再在类型下重新启用床，仓库仍什么都不接受，因为它仍把所有材料与所有品质等级登记为禁用。正确方法是‘<a href="../pages/Forbid.html">forbid</a> types’（禁用类型）再重新启用床。</p>
+<p>还要注意，点子类的“all”或“none”按钮只会启用或禁用该子类当前列出的所有条目，不包括同属该子类、但未显示（列出）的条目，如因永不显示（如所有神圣布 divine cloth 类型）或当前被“filtered”（过滤）排除者。还有若仓库被设为特定类别（如进入仓库设定前），则所有可能的物品类型与材料都视为已选，包括该类别子类中从不出现的物品类型与材料（尽管如成品仓库允许的 <a href="../pages/Blocks.html">blocks</a> 或 <a href="../pages/Boulders.html">boulders</a>……原文续接以原页为准）。</p>
+<h3 id="Core_Quality">Core <a href="../pages/Quality.html">Quality</a>（核心品质）</h3>
+<p>Core quality（核心品质）指物品的工艺矮人工艺（craftsdwarfship）品质。无品质金属锭制成的大师护甲（masterfully crafted armor）核心品质为 masterful。以 <a href="../pages/Exceptional.html">exceptional</a>（exceptional exceptionally 纤维 cloth？例外级 <a href="../pages/Pig_Tail.html">pig tail</a> fiber cloth 猪尾纤维布）精细制成的连衣裙（finely-crafted dress）核心品质为 <a href="../pages/Fine.html">fine</a>（精细）（因为物品工艺为 fine）。</p>
+<h3 id="Total_Quality">Total Quality（总品质）</h3>
+<p>Total quality（总品质）指物品工艺与部件（或装饰）工艺中最高者。前面例子中精细连衣裙核心品质为 fine，但总品质为 exceptional，因为其部件——猪尾纤维布（pig tail fiber cloth）——品质 exceptional。同样，上等（superior）钢铠手（<a href="Steel.html">steel</a> <a href="../pages/Gauntlet.html">gauntlet</a>）以铜大师镶嵌，总品质为 masterful（核心品质 superior）。</p>
+<p>更复杂例子：一只 <a href="../pages/Rope_reed.html">rope reed</a> fiber <a href="../pages/Sock.html">sock</a>（绳芦纤维袜）以 <a href="../pages/Pond_turtle.html">pond turtle</a> <a href="../pages/Shell.html">shell</a>（池塘龟壳）上等装饰。以 rope reed fiber cloth 大师制成，该布以 <a href="../pages/Redroot_dye.html">redroot dye</a>（红根染料）精细染色。Core quality：masterful，Total quality：masterful。（记住，总品质取物品品质、部件品质或装饰品质中最佳者。）</p>
+<p>另见 Crafting <a href="../pages/Skills.html">Skills</a>（制作技能）、Quality（品质）与 Statistics research（统计研究）。</p>
+<h2 id="Notes">注意（<a href="../pages/Notes.html">Notes</a>）</h2>
+<p>有些类别将有一种可切换的特殊额外物品类型。包括：空笼与空动物陷阱；可用与不可用武器；可用与不可用护甲。</p>
+<p>若你禁用已坐在仓库中的物品或物品们，它们成为散落物品（<a href="../pages/Loose.html">loose</a> items）（给予与索取仓库设定对这些散落物品被忽略）。你的搬运工会把它们移到更合适的仓库，若有的话。所有现存仓库（与区域 <a href="../pages/Zones.html">zones</a>）可用 P 查看，浏览“Zones”与“Stockpiles”标签（🖼 <span class="fname">File:Ui_P.png</span>；🖼 <span class="fname">File:Ui_u.png</span>、🖼 <span class="fname">File:Ui_t.png</span>、🖼 <span class="fname">File:Ui_y.png</span>、🖼 <span class="fname">File:Ui_o.png</span>、🖼 <span class="fname">File:Ui_n.png</span>、🖼 <span class="fname">File:Ui_O.png</span>、🖼 <span class="fname">File:Ui_j.png</span> 为相关界面图标）。</p>
+<h2 id="Custom_Stockpile_Uses">7 自定义仓库用途（Custom Stockpile Uses）</h2>
+<p>自定义仓库对食物、家具与锭/砖仓库最有用，可防止碱液（lye）与毒液（venom）挨着厨房、水闸与机制装置挨着需要雕像与门的房间、石料砖挨着锻炉、金属锭挨着农场。</p>
+<p>建一个持多于一种原料的自定义仓库时，常最好为每种类型各建一个自定义仓库。否则你的仓库必被 lesser-used items（较少用物）填满，使自定义仓库几乎无用。</p>
+<p>一用途是门旁户外仓库只接受除骨头、壳、皮与头骨外所有垃圾，再让一个或多个室内堆靠近工艺矮人作坊，只接受这些。若你设定矮人从户外收集垃圾，肉从野兽尸体完全腐烂后，骨头会被带入。这意味着矮人若试图收集远门处垃圾，有额外风险与额外搬运。</p>
+<p>自定义仓库另一有效用途是精灵贸易。专为精灵安全贸易品建仓库：多数相关类别有‘materials’（材料）选项。注意，带木装饰的物品不会被排除。同样，常<a href="../pages/Mandate.html">mandate</a>受限贸易的贵族，其偏好货物可单独存放，远离贸易仓库。</p>
+<p>高效法是让木柴熔炉喂入‘charcoal only’（仅木炭）锭/砖仓库，该仓再靠近冶炼炉与锻炉。若你在木熔炉附近也放小木材仓库，加分。</p>
+<ul><li><b>Planter's <a href="../pages/Stock.html">stock</a>（种植者库存）</b>：种子与钾碱。若灰坊在附近，加灰与碱液。</li>
+<li><b>Smelter stock（冶炼库存）</b>：矿石、助熔剂（<a href="../pages/FLUX.html">flux</a>），且除非你用岩浆冶炼炉，加煤（coal）。</li>
+<li><b>Dyer's stock（染色库存）</b>：只含染料的食物仓库。</li>
+<li><b>Food Plus（加强食物）</b>：含木桶的食物仓库。此免你的矮人往返家具店搬空桶。</li>
+<li><b>Skins（皮）</b>：限于皮的垃圾仓库，略像上文骨壳仓库。置于制革厂附近。</li>
+<li><b>Brewer's stock（酿酒库存）</b>：可酿植物。</li>
+<li><b>Miller's stock（磨坊库存）</b>：可磨植物。（空袋仓库也会加速磨坊。）</li>
+<li><b>Refreshment stand（茶点站）</b>：因矮人喝的次数是吃的二倍，在要塞战略位置放几个只接受饮料的小食物仓库，可最小化 smoko breaks（茶歇式休息，原文如此）。此仓库用处常有争议，因为矮人去最满的桶先取，若你不能让仓库常满新满桶酒精，你的石匠可能决定一路跑去你为酿酒师或金属匠设的酒精仓库。若你能让每仓库常满新桶酒精，则可大增生产率。简法是每隔一段距离附近建酿酒坊……</li>
+<li><b><a href="../pages/Artifact.html">Artifact</a> materials（神器材料）</b>：神器巨大价值与有效性意味着所用材料可造成 drastic effects（巨大影响），有时甚至达数百万。有高价值金属、石料、宝石等特殊仓库，将大为便利确保每次怪心情（<a href="Strange_mood.html">strange mood</a>）物尽其用。（然而，哪怕材料专用仓库，让心情矮人用特定材料仍需相当微操。）</li>
+<li><b>Artifact storage（神器储存）</b>：神器为要塞已创财富添大量价值。把贵重神器保存在特殊“treasure”（宝藏）仓库。</li>
+<li><b>Ingredients（食材）</b>：把可烹但不可食的东西（如奶 <a href="Milk.html">milk</a> 与 <a href="../pages/Quarry_bush_leaves.html">quarry bush leaves</a> 采石场灌木叶）存厨房附近。还有更易挥发的食物（如肉 <a href="../pages/Meat.html">meat</a>）存厨房更近处，促厨师快速使用。</li>
+<li><b>Stone carver's stone（石雕匠石料）</b>：把单型或限型石料仓库链接到石匠作坊，可指定石雕匠确切使用哪种石料，提供一致产出（若用经济石则价值增加）。此外，若石雕匠偏好特定石料，让他用该石料可提高产出品质。</li>
+<li>贸易仓库附近的成品仓库，含你想卖的工艺品，却排除你想留用的普通衣物、背包、水袋、夹板与拐杖。</li></ul>
+<h2 id="Bugs">错误（<a href="../pages/Bugs.html">Bugs</a>）</h2>
+<ul><li>宝石仓库材料选项中的黏土（<a href="Clay.html">clay</a>）在 UI 中隐藏。Bug：9749</li>
+<li>搬运砖块阻碍容器中物品的进入；考虑建无容器“feeder”（喂料）仓库链接到储存仓库。</li>
+<li>研究表明仓库是卡顿（<a href="../pages/Lag.html">lag</a>）的重要成因；见 Quantum Stockpiles（量子仓库）最小化仓库图块的设计。</li>
+<li>在仓库菜单禁用“Additional Options”是仓库问题的常见来源。</li></ul>
+<h2 id="Troubleshooting">疑难排查（<a href="Troubleshooting.html">Troubleshooting</a>）</h2>
+<p>让矮人把物品搬到仓库常是令人沮丧之源。可检查以下事项：</p>
+<ul><li>你有闲置矮人吗？</li>
+<li>闲置矮人有适当搬运劳动启用吗？</li>
+<li>闲置矮人是否不断拿取并取消其它工作？</li>
+<li>你有想要此物品的仓库吗？</li>
+<li>仓库有空位吗？注意隐藏物品与独轮车会占仓库图块。</li>
+<li>闲置矮人能 <a href="../pages/Path.html">path</a> 到仓库与物品吗？</li>
+<li>仓库设定为从任何处接受，而非仅链接吗？</li>
+<li>在可过滤材料的仓库中，检查物品类型与材料。</li>
+<li>检查护甲/武器仓库设定是否“usable”（可用）和/或“unusable”（不可用）如恰当。</li>
+<li>检查“Additional Options”设定正确、允许期望物品吗？</li>
+<li>物品未被禁用（unforbidden）吗？</li>
+<li>物品可抵达吗（无平民警报、藏身区等）？</li>
+<li>物品未被任何矮人拥有吗？</li>
+<li>物品未被任务占用吗？</li>
+<li>物品未被指派用于任何建筑/结构吗？</li>
+<li>检查你的常驻命令（🖼 <span class="fname">File:Ui_o.png</span> <kbd>o</kbd>），确认此类物品可被收集。</li>
+<li>垃圾方面，确认矮人被允许收集“outside”（户外）的垃圾（<kbd>o</kbd> <kbd>r</kbd>）。</li>
+<li>仓库指派了独轮车吗？若是，全在用吗？</li>
+<li>若物品通常入容器，你有合适闲置容器吗？</li>
+<li>物品被某地点（医院、酒馆、图书馆、神殿）认领了吗？</li></ul>
+<p><b><a href="Labor.html">Labor</a>（劳动）导航框</b>：Citizens（公民）· <a href="../pages/Pets.html">Pets</a>/<a href="../pages/Livestock.html">Livestock</a>（宠物/牲畜）· Others（其它）· <a href="../pages/Dead.html">Dead</a>/Missing（死亡/失踪）；Tasks（任务，<kbd>t</kbd>）：Zones（区域）· Locations（地点）· Stockpiles（仓库）· <a href="../pages/Workshops.html">Workshops</a>（作坊）· <a href="../pages/Farm_Plots.html">Farm plots</a>（农田）；Labor（劳动，<kbd>y</kbd>）：Work details（工作详情）· <a href="../pages/Standing_orders.html">Standing orders</a>（常驻命令）· <a href="Kitchen.html">Kitchen</a>（厨房）· Stone use（用石）；<a href="../pages/Work_orders.html">Work orders</a>（工单，<kbd>o</kbd>）：Work <a href="../pages/Orders.html">orders</a>（工单）；<a href="../pages/Nobles.html">Nobles</a> and Administrators（贵族与管理者，<kbd>n</kbd>）；<a href="../pages/Objects.html">Objects</a>（物品，<kbd>O</kbd>）：<a href="../pages/Artifacts.html">Artifacts</a>（神器）· <a href="../pages/Symbols.html">Symbols</a>（符号）· <a href="../pages/Named_objects.html">Named objects</a>（命名物）· Written <a href="../pages/Content.html">content</a>（书面内容）；<a href="Justice.html">Justice</a>（司法，<kbd>j</kbd>）：Open cases（未结）· Closed cases（已结）· Cold cases（冷案）· <a href="Fortress_guard.html">Fortress Guard</a>（要塞卫队）· Convicts（罪犯）· Intelligence（情报）；Other（其它）：<a href="../pages/Civilization_and_World_Info.html">Civilization and World Info</a>（文明与世界信息）· <a href="../pages/Designations_menu.html">Designations menu</a>（指定菜单）· <a href="../pages/Status.html">Status</a>（状态）· <a href="Stocks.html">Stocks</a>（库存）· <a href="../pages/Squads.html">Squads</a>（小队）。（行头译中文，条目名保留英文，链接同原页紧凑罗列。）</p>
+</main>
+</body></html>

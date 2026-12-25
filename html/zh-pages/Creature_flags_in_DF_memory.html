@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creature flags in DF memory - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Creature_flags_in_DF_memory" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Creature_flags_in_DF_memory.html">英文原页</a></nav>
+<h1>Creature flags in DF memory<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 324185（2026-11-04T05:23:23Z）· <a href="https://dwarffortresswiki.org/index.php/Creature_flags_in_DF_memory" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Creature_flags_in_DF_memory" title="DF2014:Creature flags in DF memory"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p>感谢 ToadyOne 解释这些 bit 的作用。
+</p>
+<h2><span class="mw-headline" id="Creature_or_Unit_flags">生物或单位标志</span></h2>
+<h3><span class="mw-headline" id="Flags_Word_0_32_bits">标志字 0（32 位）</span></h3>
+<table class="wikitable"><tbody><tr><th>Bit（位）</th><th>整数值（hex）（Integer Value (hex)）</th><th>DwarfCompanion</th><th>含义（Meaning）</th></tr>
+<tr><td>0</td><td>0x00000001</td><td>0x1</td><td>矮人能否移动，或在等其移动计时器</td></tr>
+<tr><td>1</td><td>0x00000002</td><td>dead?</td><td>死亡（进出地图的活生物也可能被设）</td></tr>
+<tr><td>2</td><td>0x00000004</td><td>0x4</td><td>当前心情中</td></tr>
+<tr><td>3</td><td>0x00000008</td><td>artifact</td><td>曾有过怪心情</td></tr>
+<tr><td>4</td><td>0x00000010</td><td>0x10</td><td>“marauder”（掠夺者）——入侵者/内部生物攻击者的宽泛类</td></tr>
+<tr><td>5</td><td>0x00000020</td><td>0x20</td><td>溺亡中（Drowning）</td></tr>
+<tr><td>6</td><td>0x00000040</td><td>merch1?</td><td>活跃商人</td></tr>
+<tr><td>7</td><td>0x00000080</td><td>caravan guard?</td><td>“forest”（森林，用于不再连商人/外交的单位，它们只试图离开为主）</td></tr>
+<tr><td>8</td><td>0x00000100</td><td>0x100</td><td>已离去（离开了地图）</td></tr>
+<tr><td>9</td><td>0x00000200</td><td>0x200</td><td>骑手（Rider）</td></tr>
+<tr><td>10</td><td>0x00000400</td><td>!unitlist</td><td>进图中（Incoming）</td></tr>
+<tr><td>11</td><td>0x00000800</td><td>liaison?</td><td>外交官（Diplomat）</td></tr>
+<tr><td>12</td><td>0x00001000</td><td>zombie</td><td>僵尸（Zombie）</td></tr>
+<tr><td>13</td><td>0x00002000</td><td>skel</td><td>骷髅（Skeleton）</td></tr>
+<tr><td>14</td><td>0x00004000</td><td>working?</td><td>移动时可换格（防多次换格）</td></tr>
+<tr><td>15</td><td>0x00008000</td><td>prone</td><td>趴在地上（可有意识）</td></tr>
+<tr><td>16</td><td>0x00010000</td><td>0x1.4</td><td>投射物（Projectile）</td></tr>
+<tr><td>17</td><td>0x00020000</td><td>inv1</td><td>活跃入侵者（组织性入侵者用）</td></tr>
+<tr><td>18</td><td>0x00040000</td><td>hidden</td><td>埋伏中隐藏</td></tr>
+<tr><td>19</td><td>0x00080000</td><td>inv2</td><td>入侵者出身（可不活跃且逃跑中）</td></tr>
+<tr><td>20</td><td>0x00100000</td><td>0x1.5</td><td>入侵逆转时会逃跑</td></tr>
+<tr><td>21</td><td>0x00200000</td><td>0x2.5</td><td>向内移动中的活跃掠夺者/入侵者</td></tr>
+<tr><td>22</td><td>0x00400000</td><td>0x4.5</td><td>全程向内移动的掠夺者居民/入侵者</td></tr>
+<tr><td>23</td><td>0x00800000</td><td>0x8.5</td><td>有空时对照流体检查</td></tr>
+<tr><td>24</td><td>0x01000000</td><td>0x1.6</td><td>被骑乘（Ridden）</td></tr>
+<tr><td>25</td><td>0x02000000</td><td>0x2.6</td><td>已关笼（Caged）</td></tr>
+<tr><td>26</td><td>0x04000000</td><td>tame</td><td>驯服（Tame）</td></tr>
+<tr><td>27</td><td>0x08000000</td><td>0x8.6</td><td>已拴系（Chained）</td></tr>
+<tr><td>28</td><td>0x10000000</td><td>r.guard</td><td>王家卫队（Royal guard）</td></tr>
+<tr><td>29</td><td>0x20000000</td><td>f.guard</td><td>要塞卫队（Fortress guard）</td></tr>
+<tr><td>30</td><td>0x40000000</td><td>0x4.7</td><td>压制揍打等持械（Suppress wield for beatings/etc）</td></tr>
+<tr><td>31</td><td>0x80000000</td><td>0x8.7</td><td>是重要历史人物</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Flags_Word_1_32_bits">标志字 1（32 位）</span></h3>
+<table class="wikitable"><tbody><tr><th>Bit（位）</th><th>整数值（hex）（Integer Value (hex)）</th><th>DwarfCompanion</th><th>含义（Meaning）</th></tr>
+<tr><td>0</td><td>0x00000001</td><td>0x1b</td><td>游泳中</td></tr>
+<tr><td>1</td><td>0x00000002</td><td>0x2b</td><td>对练战斗练习</td></tr>
+<tr><td>2</td><td>0x00000004</td><td>0x4b</td><td>不通知等级提升（出发等用）</td></tr>
+<tr><td>3</td><td>0x00000008</td><td>0x8b</td><td>未使用</td></tr>
+<tr><td>4</td><td>0x00000010</td><td>0x10b</td><td>神经已计算</td></tr>
+<tr><td>5</td><td>0x00000020</td><td>0x20b</td><td>身体部件信息已计算</td></tr>
+<tr><td>6</td><td>0x00000040</td><td>0x4b</td><td>是重要历史人物（微变体）</td></tr>
+<tr><td>7</td><td>0x00000080</td><td>dead</td><td>已被击杀函数所杀（与死亡略异，不一定暴力死）</td></tr>
+<tr><td>8</td><td>0x00000100</td><td>vanish</td><td>须被遗忘函数遗忘（仅清理）</td></tr>
+<tr><td>9</td><td>0x00000200</td><td>0x200b</td><td>须被删除（清理）</td></tr>
+<tr><td>10</td><td>0x00000400</td><td>0x400b</td><td>近期被遗忘（清理）</td></tr>
+<tr><td>11</td><td>0x00000800</td><td>0x800b</td><td>已报价待售</td></tr>
+<tr><td>12</td><td>0x00001000</td><td>0x1000b</td><td>贸易已解决</td></tr>
+<tr><td>13</td><td>0x00002000</td><td>winded?</td><td>有骨折（Has breaks）</td></tr>
+<tr><td>14</td><td>0x00004000</td><td>0x4000b</td><td>被掏空内脏（Gutted）</td></tr>
+<tr><td>15</td><td>0x00008000</td><td>ground</td><td>循环喷溅</td></tr>
+<tr><td>16</td><td>0x00010000</td><td>flying</td><td>锁定以便交易（另一标志字中为投射物，或即 flying 所指）</td></tr>
+<tr><td>17</td><td>0x00020000</td><td>slaughter</td><td>标记待宰</td></tr>
+<tr><td>18</td><td>0x00040000</td><td>underwrld</td><td>冥界生物</td></tr>
+<tr><td>19</td><td>0x00080000</td><td>can't eat</td><td>当前居民</td></tr>
+<tr><td>20</td><td>0x00100000</td><td>0x1.5b</td><td>标记为盘上单位块无用载荷特殊清理</td></tr>
+<tr><td>21</td><td>0x00200000</td><td>0x2.5b</td><td>衣物保温已计算</td></tr>
+<tr><td>22</td><td>0x00400000</td><td>0x4.5b</td><td>不速之客</td></tr>
+<tr><td>23</td><td>0x00800000</td><td>visitor?</td><td>访客</td></tr>
+<tr><td>24</td><td>0x01000000</td><td>0x1.6b</td><td>物品栏顺序已计算</td></tr>
+<tr><td>25</td><td>0x02000000</td><td>0x2.6b</td><td>视觉——有完好部件</td></tr>
+<tr><td>26</td><td>0x04000000</td><td>0x4.6b</td><td>视觉——有受损部件</td></tr>
+<tr><td>27</td><td>0x08000000</td><td>0x8.6b</td><td>视觉——有缺失部件</td></tr>
+<tr><td>28</td><td>0x10000000</td><td>0x1.7b</td><td>呼吸——有完好部件</td></tr>
+<tr><td>29</td><td>0x20000000</td><td>winded?</td><td>呼吸——有问题</td></tr>
+<tr><td>30</td><td>0x40000000</td><td>0x4.7b</td><td>荒野漫游种群来源</td></tr>
+<tr><td>31</td><td>0x80000000</td><td>tame2</td><td>荒野漫游种群来源——非地图特征</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Checkbox_labels">复选框标签</span></h2>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquifer - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Aquifer" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Aquifer.html">英文原页</a></nav>
+<h1>Aquifer<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 320323（2026-09-26T07:15:15Z）· <a href="https://dwarffortresswiki.org/index.php/Aquifer" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Aquifer" title="DF2014:Aquifer"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress_Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="floatright"><a href="https://dwarffortresswiki.org/index.php/File:Aquifer_preview.png" class="image"><span class="img-ph">🖼 Aquifer preview.png</span></a></div>
+<p><b>Aquifer（含水层）</b>是一层地下蓄有地下水的<a href="Layer.html" class="mw-redirect" title="Layer">土壤</a>或<a href="Stone.html" title="Stone">石头</a>层。一旦暴露，它就会开始漏出<a href="Water.html" title="Water">水</a>，若放任不管，会导致大量<a href="Fun.html" class="mw-redirect" title="Fun">乐子</a>式的<a href="Flood.html" title="Flood">洪水</a>。出发矩形中的每块出发（<a href="Embark.html" title="Embark">embark</a>）格都可能含有含水层。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Leaking"><span class="tocnumber">1</span> <span class="toctext">渗漏</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Identifying"><span class="tocnumber">2</span> <span class="toctext">识别</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Types_of_aquifers"><span class="tocnumber">3</span> <span class="toctext">含水层类型</span></a>
+<ul>
+<li class="toclevel-2 tocsection-4"><a href="#Light_aquifers"><span class="tocnumber">3.1</span> <span class="toctext">轻含水层</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Heavy_aquifers"><span class="tocnumber">3.2</span> <span class="toctext">重含水层</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-6"><a href="#Where_they_are_found"><span class="tocnumber">4</span> <span class="toctext">出现位置</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Working_in_aquifers"><span class="tocnumber">5</span> <span class="toctext">在含水层中作业</span></a>
+<ul>
+<li class="toclevel-2 tocsection-8"><a href="#Probing_an_aquifer"><span class="tocnumber">5.1</span> <span class="toctext">探测含水层</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-9"><a href="#Dealing_with_heavy_aquifers"><span class="tocnumber">6</span> <span class="toctext">对付重含水层</span></a>
+<ul>
+<li class="toclevel-2 tocsection-10"><a href="#Going_around"><span class="tocnumber">6.1</span> <span class="toctext">绕行</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#The_double_slit_method"><span class="tocnumber">6.2</span> <span class="toctext">双缝法</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#The_hatch_trick"><span class="tocnumber">6.3</span> <span class="toctext">舱口诡计</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#The_ore_method"><span class="tocnumber">6.4</span> <span class="toctext">矿石法</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#The_.22Chicken_Run.22_technique"><span class="tocnumber">6.5</span> <span class="toctext">“Chicken Run” 技术</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Exploiting_cave-ins"><span class="tocnumber">6.6</span> <span class="toctext">利用塌方</span></a>
+<ul>
+<li class="toclevel-3 tocsection-16"><a href="#Cave-in_example"><span class="tocnumber">6.6.1</span> <span class="toctext">塌方示例</span></a></li>
+<li class="toclevel-3 tocsection-17"><a href="#Concentric_ring_method_for_multiple_layers"><span class="tocnumber">6.6.2</span> <span class="toctext">多层同心环法</span></a></li>
+<li class="toclevel-3 tocsection-18"><a href="#.22Chicken-Run.22_plug"><span class="tocnumber">6.6.3</span> <span class="toctext">“Chicken-Run” 堵塞法</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-19"><a href="#The_pump_method"><span class="tocnumber">6.7</span> <span class="toctext">水泵法</span></a>
+<ul>
+<li class="toclevel-3 tocsection-20"><a href="#Specific_pump_methods_in_detail"><span class="tocnumber">6.7.1</span> <span class="toctext">具体水泵法详解</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-21"><a href="#The_freezing_method"><span class="tocnumber">6.8</span> <span class="toctext">冷冻法</span></a></li>
+<li class="toclevel-2 tocsection-22"><a href="#The_magma.2Fobsidian_method"><span class="tocnumber">6.9</span> <span class="toctext">岩浆/黑曜石法</span></a></li>
+<li class="toclevel-2 tocsection-23"><a href="#The_drainage_method"><span class="tocnumber">6.10</span> <span class="toctext">排水法</span></a></li>
+<li class="toclevel-2 tocsection-24"><a href="#The_modding_method"><span class="tocnumber">6.11</span> <span class="toctext">模组法</span></a>
+<ul>
+<li class="toclevel-3 tocsection-25"><a href="#With_DFHack"><span class="tocnumber">6.11.1</span> <span class="toctext">用 DFHack</span></a>
+<ul>
+<li class="toclevel-4 tocsection-26"><a href="#With_DFHack.27s_gui.2Faquifer_command"><span class="tocnumber">6.11.1.1</span> <span class="toctext">用 DFHack 的 gui/aquifer 命令</span></a></li>
+</ul>
+</li>
+<li class="toclevel-3 tocsection-27"><a href="#Command-line_.28Linux.29"><span class="tocnumber">6.11.2</span> <span class="toctext">命令行（Linux）</span></a></li>
+<li class="toclevel-3 tocsection-28"><a href="#Text_editor_.28all_operating_systems.29"><span class="tocnumber">6.11.3</span> <span class="toctext">文本编辑器（所有操作系统）</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-29"><a href="#Benefits_of_aquifers"><span class="tocnumber">7</span> <span class="toctext">含水层的好处</span></a>
+<ul>
+<li class="toclevel-2 tocsection-30"><a href="#A_benefit_of_heavy_aquifers.3F"><span class="tocnumber">7.1</span> <span class="toctext">重含水层的好处？</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-31"><a href="#Technical_implementation_of_the_aquifer_type_split"><span class="tocnumber">8</span> <span class="toctext">含水层类型划分的技术实现</span></a></li>
+<li class="toclevel-1 tocsection-32"><a href="#Bugs"><span class="tocnumber">9</span> <span class="toctext">已知问题</span></a></li>
+<li class="toclevel-1 tocsection-33"><a href="#External_links"><span class="tocnumber">10</span> <span class="toctext">外部链接</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Leaking">渗漏</span></h2>
+<p>含水层格会在任何<i>相邻</i>的敞开格子里产水——<b>北、南、东、西</b>，以及<u><b>下方</b></u>。含水层产水量取决于类型。<b>重含水层</b>比<b>轻含水层</b>产水更快、也难管理得多。含水层无法排干；地下水无穷无尽，哪怕单个孤立的格子也会永远漏水。不过，被<a href="Smoothing.html" title="Smoothing">打磨过</a>、被开采过、被雕成楼梯、或被<a href="Channel.html" title="Channel">挖沟</a>的含水层格不再产水。<a href="Ocean.html" title="Ocean">海洋</a><a href="Biome.html" title="Biome">生物群系</a>中的含水层将产咸水；其他生物群系中的含水层将产淡水。
+</p>
+<h2><span class="mw-headline" id="Identifying">识别</span></h2>
+<p>若你向下挖一条 up/down（上下）楼梯并撞上了含水层，该含水层格将显露为<a href="Damp_stone.html" class="mw-redirect" title="Damp stone">潮湿的土壤</a>或石头，该格的挖掘标记会被取消，尽管该取消可在<a href="Standing_orders.html#Other" title="Standing orders">Standing orders</a> 中禁用<small><sup>v53.12</sup></small>。若你水平采矿，同样会在穿透含水层之前收到关于 “<a href="../pages/Damp_stone.html">damp stone</a>”（潮湿石头）的警告。若这些格子附近或上方没有水，它们就是含水层格。若你<i>向上</i>方向挖 up/down 楼梯、或挖一条 <a href="../pages/Ramp.html">ramp</a>（坡道），并从下方撞上含水层，该含水层格将立即开始在楼梯井中产水。
+</p>
+<h2><span class="mw-headline" id="Types_of_aquifers">含水层类型</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:160px;"><a href="https://dwarffortresswiki.org/index.php/File:Aqua_varied.png" class="image"><span class="img-ph">🖼 Aqua_varied.png</span></a>  <div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Aqua_varied.png" class="internal" title="Enlarge"></a></div>出发界面：含混合含水层的区域。</div></div></div>
+<p>出发（<a href="Embark.html" title="Embark">embark</a>）地点包含哪种类型的含水层，可在<a href="Embark_screen.html" class="mw-redirect" title="Embark screen">出发界面</a>上查看，出发矩形（默认 4×4）中的每一格都可能独立于其他格含有含水层。除了重含水层或轻含水层之外，若出发矩形内两种类型都有，<i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 还会显示 “Varied aquifer”（混合含水层）（另请注意，邻近格的生物群系可能“溢入”某格，导致那些部分出现不同的、未宣告的含水层）。
+</p>
+<h3><span class="mw-headline" id="Light_aquifers">轻含水层</span></h3>
+<p>轻含水层迄今最为常见（约每 20 个含水层中有 19 个），产水速度慢到可轻松穿透——逐层挖出、迅速将其围住，费不了多少功夫。轻含水层可用于需水量低的用途，如为水井缓慢蓄水的水井水箱，或喂养一道<a href="Waterfall.html" title="Waterfall">瀑布</a>。
+</p><p>敞开格只有在含水层格的正<b>北、南、东、西或下方</b>时，才会从轻含水层接收水（不在它们<b>上方</b>的格子里，也不在任何对角相邻格子里）。敞开格接收水量随机，平均每月四（单位），可能低至二、高至六。无论相邻含水层格有多少，接收的水量相同。
+</p><p>由于水会渗入含水层<b>下方</b>的格子，你必须在你希望利用的每个潮湿 <a href="Z-level.html" title="Z-level">Z 层</a>，都挖出并围住或打磨同样的格子，否则下层 <a href="../pages/Z.html">z</a> 层会从看似未知的来源被淹——从粗糙的含水层墙壁上方渗漏。这看起来像<a href="Floor.html" title="Floor">地板</a>在漏水，实际上是天花板。无需打磨或建造地板，因为只有粗糙的墙格会漏水。不过，若你的目的是挖水井水箱，最有效的方法是直接在含水层下方挖出一大片区域，因为每一格都会以稳定速率蓄水，直至达到 7/7。当你试图挖出的每一格都是潮湿石头、而下层干燥时，你就知道自己在正确的层级上建水箱了。
+</p><p>若你希望不费力地、不间断地围住，就在轻含水层内挖一大片区域，挖常规排水沟通往非含水层中的敞开区域，在那里水能比到来速度更快地蒸发。不过请注意，排水所去的敞开区域需要比已挖出的含水层面积大得多。或者把水排到地图边缘之外。
+</p><p>与重含水层不同，轻含水层格不吸收（排走）水。
+</p><p>尽管挖穿轻含水层墙壁并不十分危险，你的矮人会随着每块新格显露，不断以 “damp <a href="../pages/Stone.html">stone</a>” 警告取消标记，除非在<a href="Standing_orders.html#Other" title="Standing orders">Standing orders</a> 中禁用<small><sup>v53.12</sup></small>，否则玩家必须反复重新标记轻含水层方块才能让矮人开采它，使之成为一件乏味的事。
+</p>
+<h3><span class="mw-headline" id="Heavy_aquifers">重含水层</span></h3>
+<p>与轻含水层不同，重含水层几乎立刻产水，实际上会在含水层层级或其下 1 个 z 层处中止挖掘。这与它们常位于富含<a href="Loam.html" title="Loam">loam</a>和<a href="Sand.html" title="Sand">沙子</a>这一事实结合，使重含水层区域很难找到大量<a href="Stone.html" title="Stone">石头</a>，从而更具挑战。
+</p><p>粗糙的重含水层墙还像敞开的地图边缘一样，是水的无限<i>吸收池</i>。单个含水层格每 <a href="../pages/Tick.html">tick</a> 可吸收任意量的受压水，仅受供应量限制。一个不太明显的后果是：若多层含水层被打通一个开口，只有被打开的最低层会蓄水。
+</p><p>经验上，重含水层约每 14 ticks 获得 1/7 水，不过产速观察介于 2–28 ticks 之间。该速率似乎不随相邻含水层格数量显著变化。
+</p>
+<h2><span class="mw-headline" id="Where_they_are_found">出现位置</span></h2>
+<p>含水层的出现取决于地形的排水。低海拔——尤其靠近<a href="River.html" title="River">河流</a>与海洋处——更可能有含水层，而离山地更近的地点可能性低得多，但仍有可能。取决于<a href="Embark.html" title="Embark">出发</a>地点的生物群系，你可能出发到一片完全没有含水层的区域，或地图上多达数个含水层。
+</p><p><b>能</b>含有含水层的层：
+</p>
+<div class="div-col" style="column-width: 20em;">
+<ul><li><a href="Sandy_clay_loam.html" title="Sandy clay loam">sandy clay loam</a></li>
+<li><a href="Silty_clay_loam.html" title="Silty clay loam">silty clay loam</a></li>
+<li><a href="Loam.html" title="Loam">loam</a></li>
+<li><a href="Sandy_loam.html" title="Sandy loam">sandy loam</a></li>
+<li><a href="Silt_loam.html" title="Silt loam">silt loam</a></li>
+<li><a href="Loamy_sand.html" title="Loamy sand">loamy sand</a></li>
+<li><a href="Silt.html" title="Silt">silt</a></li>
+<li><a href="Sand_(tan).html" title="Sand (tan)">sand</a></li>
+<li><a href="Yellow_sand.html" title="Yellow sand">yellow sand</a></li>
+<li><a href="White_sand.html" title="White sand">white sand</a></li>
+<li><a href="Black_sand.html" title="Black sand">black sand</a></li>
+<li><a href="Red_sand.html" title="Red sand">red sand</a></li>
+<li><a href="Peat.html" title="Peat">peat</a></li>
+<li><a href="Pelagic_clay.html" title="Pelagic clay">pelagic clay</a></li>
+<li><a href="Calcareous_ooze.html" title="Calcareous ooze">calcareous ooze</a></li>
+<li><a href="Siliceous_ooze.html" title="Siliceous ooze">siliceous ooze</a></li>
+<li><a href="Sandstone.html" title="Sandstone">sandstone</a></li>
+<li><a href="Conglomerate.html" title="Conglomerate">conglomerate</a></li>
+<li><a href="Puddingstone.html" title="Puddingstone">puddingstone</a></li>
+<li><a href="Kaolinite.html" title="Kaolinite">kaolinite</a></li></ul>
+</div>
+<p><b>不能</b>含有含水层、尽管其名称可能暗示相反的层：
+</p>
+<div class="div-col" style="column-width: 20em;">
+<ul><li><a href="Clay.html" title="Clay">clay</a></li>
+<li><a href="Silty_clay.html" title="Silty clay">silty clay</a></li>
+<li><a href="Sandy_clay.html" title="Sandy clay">sandy clay</a></li>
+<li><a href="Clay_loam.html" title="Clay loam">clay loam</a></li>
+<li><a href="Siltstone.html" title="Siltstone">siltstone</a></li>
+<li><a href="Mudstone.html" title="Mudstone">mudstone</a></li>
+<li><a href="Claystone.html" title="Claystone">claystone</a></li></ul>
+</div>
+<h2><span class="mw-headline" id="Working_in_aquifers">在含水层中作业</span></h2>
+<p>须记在心的几条：
+</p>
+<ul><li>工人所在格上的水若太深，会导致工作取消。建造工作（如建墙）会在 2/7 水深时被中止，但采矿工作只会在 4/7 水深时被中止。</li>
+<li>流动的水会使父母丢下他们的<a href="Children.html" title="Children">婴儿</a>，导致工作取消，偶尔还会招来<a href="Fun.html" class="mw-redirect" title="Fun">乐子</a>。</li>
+<li>含水层不在对角格中产水，但会在正下方的敞开格中产水。因此，你会希望在继续经营要塞之前，先挖到最低含水层下方两个 z 层。</li></ul>
+<h3><span class="mw-headline" id="Probing_an_aquifer">探测含水层</span></h3>
+<p>你可以通过向下挖 up/down <a href="Stairs.html" title="Stairs">楼梯</a>进入含水层，来发现含水层下方是什么层。这样会显露含水层下方的一格，若那是 non-aquifer（如 <a href="Clay.html" title="Clay">clay</a>、<a href="Ore.html" title="Ore">矿石</a>或基岩），你便知道该地点含水层只有 1 个 Z 层深。这种方法只能确定含水层是 1 层深还是多层深，但这点信息已足以帮助规划如何穿透它。对多层重含水层，强烈推荐使用以水泵为基础的方法。
+</p>
+<h2><span class="mw-headline" id="Dealing_with_heavy_aquifers">对付重含水层</span></h2>
+<h3><span class="mw-headline" id="Going_around">绕行</span></h3>
+<p>若你的出发地由多个生物群系覆盖，重含水层可能并不是每个生物群系都有。在某些地图上这可能以一片主要由土壤构成的景观中露出的石头来指示；在另一些图上，生物群系变化可能以土壤类型、植被类型或密度的变化显现。你或许能穿过没有重含水层的生物群系向下挖，挖到重含水层下方的某个 Z 层，然后（若你愿意）在重含水层下方挖隧道通往此前无法抵达的区域。
+</p><p>即便你地点的所有生物群系都含有含水层，它们也可能不在同一 Z 层，所以你仍可能在一个生物群系中向下挖，在另一生物群系中抵达含水层下方的某个 Z 层。
+</p><p>此外，若你的生物群系含有深崖（如河谷峡谷），可能可以沿峡谷壁建造楼梯向下，越过含水层。
+</p>
+<h3><span class="mw-headline" id="The_double_slit_method">双缝法</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Double-slit_method.html" title="Double-slit method">Double-slit method</a></i></div></dd></dl>
+<p>因其方便与强大，这是最常用的方法之一。它最初由 QuantumMenace 开发，下文<a href="#The_pump_method">水泵法</a>一节也会提及。
+</p>
+<h3><span class="mw-headline" id="The_hatch_trick">舱口诡计</span></h3>
+<p><a href="Hatch.html" class="mw-redirect" title="Hatch">舱口</a>诡计是一种把一两名矮人送过单个重含水层的简单方法。（不要把它与只适用于单层含水层的方法混淆。）你可以用此诡计绕过多层含水层那麻烦的最后一层，在用密封楼梯穿透含水层之前，就能抵达岩层和洞穴。
+</p><p>首先必须挖一对 up/down 楼梯进入含水层（即如同 twin slit 双缝），同时用<a href="Screw_pump.html" title="Screw pump">螺旋泵</a>排掉其中一格，在该格上简单盖一个舱口（舱口必须建在楼梯或 up/down 楼梯上诡计才能起作用）。舱口建成后，水泵仍运转，在舱口下方标记一条 up/down 楼梯，矿工会站在舱口“上方”挖出楼梯，他便可穿过舱口继续挖，舱口会随他放进 1–2 份水，然后关闭、阻止更多水跟随矿工。矿工现在安全地在含水层下方了，可向下挖到洞穴或地图边缘并建一处排水口，让你能用快得多的<a href="#The_drainage_method">下方排水法</a>完成穿透含水层。对最后一层是沙子的多层含水层，这能省很多时间。若你打算反正把楼梯笔直延伸到洞穴，这也比塌方更快更干净（单层含水层而言，排水口基本上是白送的）。
+</p>
+<h3><span class="mw-headline" id="The_ore_method">矿石法</span></h3>
+<p>在含水层不是抱在土壤层中、而是抱在<a href="Sedimentary_layer.html" title="Sedimentary layer">沉积层</a>中（如 <a href="../pages/Sandstone.html">sandstone</a>）的地图上，可能可以穿过 <a href="Magnetite.html" title="Magnetite">magnetite</a> 之类的矿石矿床向下隧道穿过。要做到这点，你得找到恰好每个需挖的 Z 层上都有一处矿石矿床的地点。这只能通过累人的试错、或使用 <a href="../pages/DFHack.html">DFHack</a> 的 <tt><a href="../pages/Reveal.html">reveal</a></tt> 之类工具做到。试错法可稍容易些：挖 up/down 楼梯显露下方层，而不真正向下挖至该下层。这种方法对位于 <a href="Conglomerate.html" title="Conglomerate">conglomerate</a> 层中的含水层更复杂，因为大团的 <a href="Puddingstone.html" title="Puddingstone">puddingstone</a> 会支撑含水层，因此不能用它来提供通道。
+</p>
+<h3><span id="The_&quot;Chicken_Run&quot;_technique"></span><span class="mw-headline" id="The_.22Chicken_Run.22_technique">“<a href="../pages/Chicken.html">Chicken</a> Run” 技术</span></h3>
+<p>当新显露的潮湿格取消一项采矿标记、且没有其他采矿标记时，矿工会回归 “No <a href="../pages/Job.html">Job</a>”（无工作）状态，要花几十个 ticks 才恢复采矿。那工夫矿工会走开，地点会被淹，下方一格便无法抵达了。不过，该取消可在<a href="Standing_orders.html#Other" title="Standing orders">Standing orders</a> 中禁用<small><sup>v53.12</sup></small>。于是足够快的矿工便可（土壤层 Professional 左右应足以，取决于敏捷）在其中一格挖一条楼梯，在该格被淹之前，把相邻一格挖沟挖掉、穿透下层；若那层也是重含水层，它将成为来自上方的无限排水口。这便打开了在上层挖出作业空间的可能。
+</p><p>虽然不像原法那样是直接的楼梯，只用一把镐建排水口也是可能的，哪怕是 <a href="../pages/Dabbling.html">dabbling</a>（半吊子）矿工。你可从待挖沟格子四角所挖的至多四个斜坡上，对该含水层格挖沟，使挖沟优先级高于斜坡挖掘优先级。靠这个，你可把排水口建入下一个土壤含水层层级，因为挖掘进度会在已显露的格子中累积。
+</p><p>若你挖得不够快，或流动的水把矿工推下被挖沟的斜坡，矮人通常会上楼梯安全逃脱，但矿工可能 <s>溺死</s> 有乐子。石质含水层中，一名传奇矿工一次挖沟便可做到，至少一名熟练（<a href="../pages/Proficient.html">proficient</a>）矿工四次可做到，不过后者会冒溺亡风险，并且可能花数周时间挖下一条沟来扩大排水口。
+</p>
+<h3><span class="mw-headline" id="Exploiting_cave-ins">利用塌方</span></h3>
+<p>概念上，这种方法是用挖沟移除抱含水层的沙、土壤或岩石，然后把一块干燥沙、土壤或黏土的岛屿落入由此形成的水塘中，随后可穿过形成的人工岛中央挖一条楼梯。这至少需要一层天然干层，若有两层或更多则更灵活。这些方法的优点是只用一名矿工和一把镐便可实施，别无他需。
+</p><p><a href="Construction.html" title="Construction">建成</a>的墙壁不行，因为它们塌方时会自行拆解。
+</p><p><b>注：</b>有一处 <a href="../pages/Bug.html">bug</a><span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=1206">1206</a></sup></span> 偶尔会使此法失效。塌落的层常会变成被挖出层在落点的类型（例如干 <a href="../pages/Loam.html">loam</a> 变干 <a href="../pages/Sand.html">sand</a>）。偶尔，落入含水层的干层也会变成真正的含水层格（如 <a href="../pages/Dry.html">dry</a> loam 变成产水的 sand）。触发此行为的原因未知，但一旦发生，用塌方法便不可能刺穿含水层。
+</p><p>未开采的格子塌入液体时，被置换的液体会瞬移到塌落格子<i>顶部</i>。因此堵塞含水层时，通常建议在设计中纳入含水层排水空间来处理置换出的水。
+</p>
+<h4><span class="mw-headline" id="Cave-in_example">塌方示例</span></h4>
+<div class="thumb tnone"><div class="thumbinner" style="width:474px;"><a href="https://dwarffortresswiki.org/index.php/File:Aquifer-Plug.png" class="image"><span class="img-ph">🖼 Aquifer-Plug.png</span></a>  <div class="thumbcaption">侧视图</div></div></div>
+<ul><li>向下挖楼梯抵达含水层。在含水层之上、你 “plug”（堵塞块）之下挖（约）。你需要一块 5×5 的陆地。（幻灯片 2）</li>
+<li>把堵塞块落入的那片区域挖沟挖掉。（幻灯片 3）</li>
+<li>在堵塞块顶上留一格地板，把堵塞块外层挖空。堵塞块现在应是 3×3 的陆地。那一格地板必须托住堵塞块不让它落下。（幻灯片 3）</li>
+<li>把托住堵塞块的地板格挖沟挖掉。（幻灯片 4 与 5）</li>
+<li>建造地板格抵达堵塞块、穿其中央挖通到含水层下方。（幻灯片 6）</li></ul>
+<h4><span class="mw-headline" id="Concentric_ring_method_for_multiple_layers">多层同心环法</span></h4>
+<p>若你在最顶层坠落层中一环套一环地建许多环，便可用少至上方 2 层天然干土刺穿多层含水层。用建成的臂自外向内逐环落下环，把中央的环固定住。某环落入下方水中后，把中央的水泵出、再向下挖一层。完成后落下一环、继续进行，直至穿通。由于你从外层开始落环，开始之前必须知道含水层有多深。多含水层教程见此：<a href="https://dwarffortresswiki.org/index.php/User:Rhenaya/HowtoDualAquifer" title="User:Rhenaya/HowtoDualAquifer">User:Rhenaya/HowtoDualAquifer</a>
+</p>
+<h4><span id="&quot;Chicken-Run&quot;_plug"></span><span class="mw-headline" id=".22Chicken-Run.22_plug">“Chicken-Run” 堵塞法</span></h4>
+<p>这种方法为敌对生物群系上的单镐挑战开发。在特定（但常见）情况下——上方有两层干层的 2-Z 厚土壤含水层——可用塌方非常快速地穿透含水层，不必穿透地表、损害要塞安全。方法以 Chicken Run 开始（见上文），之后用排水到下层的方式清理上含水层的一片区域。下层干层随即被塌落，这意味着次地表层只需开采（释放堵塞块）即可，不必作为堵塞块的一部分塌落。
+</p><p>步骤详见<span class="plainlinks"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=129994.msg4620421#msg4620421">此帖及随后的帖子</a></span>。
+</p><p>虽然尚未展示，但应该可以用连续的 chicken-run 与清理循环，以这种方式刺穿任意深的土壤含水层。
+</p>
+<h3><span class="mw-headline" id="The_pump_method">水泵法</span></h3>
+<p>水泵法用一台或多台<a href="Screw_pump.html" title="Screw pump">水泵</a>让一片区域保持干燥足够久，以便打磨或<a href="Wall.html" title="Wall">砌墙</a>围住两侧，从而止水。它不需要特殊环境或额外资源，只需木头和矮人（和耐心）。最常见的做法是，把含水层的一小片区域挖沟挖掉，建几台螺旋泵朝向它。每台螺旋泵正后方挖几格来接收和处置抽出的水。水泵启动后，应抽水快于含水层产水，从而让石匠能为未来的楼梯打磨或建墙围起来。这一过程中你<i>会</i>遇到工作取消，因为零星的 2/7 水会打断建造。后果出现时只要解除暂停建造即可，只要一名矮人在取消前碰到了墙，它便会增量式地向完成推进、最终完成。取决于螺旋泵与矮人是否充足，你可能需要一次围住一个角或一侧，然后移动水泵重复。穿过不止一层含水层时，务必留够空间，在下层再建额外的水泵层与排水沟。
+</p><p>须考虑：
+</p>
+<ul><li>工作面积越小，你的矮人要排掉的水越少、建造完成越快。对单层土壤含水层，你只需开采五格（你的楼梯，以及正北、正南、正东、正西的墙）。单层石质含水层只需要挖沟一格。</li>
+<li>机械<a href="Power.html" title="Power">动力</a>可能派上用场，但矮人动力完全够用且便携得多。</li>
+<li>沟有时可代替墙，使含水层在一层产出的水立刻落下、被下一层含水层吸收。</li>
+<li>此法可能要花一阵工夫。</li></ul>
+<h4><span class="mw-headline" id="Specific_pump_methods_in_detail">具体水泵法详解</span></h4>
+<p>QuantumMenace 的<a href="Double-slit_method.html" title="Double-slit method">双缝法</a>仅用木头和矮人劳力便可刺穿任意深的含水层。摘自<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=79224.15">这篇论坛帖</a>。
+</p><p>`<a rel="nofollow" class="external free" href="http://www.bay12forums.com/smf/index.php?topic=79224.0#msg2058307">http://www.bay12forums.com/smf/index.php?topic=79224.0#msg2058307</a> 同一帖较早处，Hans Lemurson 提出了一种非常矮人风格的方法，同样能用几台水泵和机械刺穿任意深的含水层。
+</p><p>kingubu 在<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=143064.0">这篇论坛帖</a>中提出了一种使用<a href="Pump_stack.html" class="mw-redirect" title="Pump stack">pump stack</a> 的、无工作取消的方便方法，见 <a href="Pump-stack_method.html" title="Pump-stack method">Pump-stack_method</a>
+</p><p>Leonidas 发了一篇<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=169616.0">详细步骤</a>（配图丰富），以有限资源相对安全地穿过任何含水层。
+</p>
+<h3><span class="mw-headline" id="The_freezing_method">冷冻法</span></h3>
+<p>若你在严寒或极冷的景观中游玩，那里冬季下雪、地图上的水瞬间结冰，你可用<a href="Channel.html" title="Channel">挖沟</a>在地面挖一个 3×3 的洞，越挖越深，直至抵达含水层层级。一旦抵达潮湿岩石，用 up/down 楼梯隧道穿入，然后把楼梯挖沟挖掉，露出的水会结冰；<i>先</i>挖 up/down 楼梯再挖沟，可让格子安全蓄满 7/7 水再被冻住，这避免了矿工被封进冰里的危险，也避免了一处 <a href="Bug.html">bug</a>(?)：水深小于 7/7 时冻住的水不在其上方产出地板。3×3 洞中央的方格应是可隧穿的冰，好让你抵达下方岩石。
+</p><p>若你的要塞位于会变暖的区域，在洞内壁周围建墙，在冰融化后阻止水进入。要围住一条 1×1 楼梯建墙，需要一个 5×5 的洞，因为你得留一圈外层冰来封住含水层。
+</p><p>若含水层多层深，你需要从一个足够大的洞开始，既要算上封含水层的冰墙，又要为含水层的每层算上封冰墙的建成墙。水泵法可能更可取。
+</p><p>作为建第二堵墙封冰墙的替代，你可建一条通往洞穴的排水道，融化季到来时再建建成墙。
+</p>
+<h3><span id="The_magma/obsidian_method"></span><span class="mw-headline" id="The_magma.2Fobsidian_method">岩浆/黑曜石法</span></h3>
+<p>若你能供岩浆，你可自造黑曜石沉箱。通过挖沟进入含水层、再用岩浆填满这些沟，或挖楼梯、把岩浆灌下楼梯，可在作业区与<a href="Water.html" title="Water">含水</a>岩石或<a href="Soil.html" title="Soil">土壤</a>之间造一堵黑曜石墙。不过，最新版本对世界生成的改动使此法比从前更难，因为现在更难找到延伸至含水层层之上的岩浆喷口。
+</p>
+<h3><span class="mw-headline" id="The_drainage_method">排水法</span></h3>
+<p>在含水层初步打出一个洞后，你可能想再打一个更大的洞，例如在洞穴中种野草莓。或你可能只是想要一条额外的（天然石！）楼梯。一旦能从下方抵达，这比从上方挖容易得多，且另有好处：产出的竖井大小恰好如你所愿。
+</p><p>定位洞穴，从洞穴向上挖一条由 up/down 楼梯或 downward 楼梯组成的排水竖井通向含水层（downward 楼梯像栅格一样起作用，远比挖沟安全）。排水竖井完成后，用 up/down 楼梯把竖井向上穿透含水层，直至碰到干土。接着把竖井周围的墙挖空、建建成墙封住含水层。若墙改用 downward 楼梯挖空会更快：建成墙可建在楼梯上、水会直落穿过，建造便可始终启动、永不被中止。墙永远从最高层向下层建，这样矮人才不会被上方的水浇到。
+</p><p>此法可造任意大（及任意形状）的洞。那些从上方挖不切实际的大洞，用此技术非常容易。对那些含水层格与非含水层格混杂的 “layercake”（层饼）含水层挖笔直竖井，它也极其有用。
+</p><p>务必非常当心你填塞含水层墙的速度不够快时，帧率必定受损。
+</p>
+<h3><span class="mw-headline" id="The_modding_method">模组法</span></h3>
+<table class="metadata plainlinks ambox ambox-notice" style="border-left: 10px solid #50b076;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px; margin: 0 40px 0 20px;"><a href="https://dwarffortresswiki.org/index.php/File:Mod_icon.png" class="image"><span class="img-ph">🖼 Mod</span></a></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本页包含 <b><a href="https://dwarffortresswiki.org/index.php/Category:Mods" title="Category:Mods">mods（模组）</a></b>。其内容不属于正式发布的原版 DF。改动游戏文件有时会造成意料之外的结果，应始终谨慎小心地进行。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table>
+<p>通过编辑 <a href="../pages/Raws.html">raws</a>、从 inorganic_stone_layer.txt、inorganic_stone_mineral.txt 和 inorganic_stone_soil.txt 中所有相应条目移除 [AQUIFER] 标记，便可从世界中移除所有含水层。这可在创建新世界之前做，也可在之后做，倘若你找到一处特别合意的地点、仅因含水层存在而被毁。要修改已有世界，必须删除存档文件夹 raws 中的 [AQUIFER] 标记。
+</p>
+<h4><span class="mw-headline" id="With_DFHack">用 DFHack</span></h4>
+<p><a href="https://dwarffortresswiki.org/index.php/Utility:DFHack" title="Utility:DFHack">DFHack</a> 命令 <code>light-aquifers-only</code> 将所有重含水层改为轻含水层。若你宁愿完全不理含水层，DFHack 命令 <code>aquifer drain --all</code> 可在无需改 raws 的情况下，移除你当前出发地所有格子的含水层标记。
+</p>
+<h5><span id="With_DFHack&#39;s_gui/aquifer_command"></span><span class="mw-headline" id="With_DFHack.27s_gui.2Faquifer_command">用 DFHack 的 gui/aquifer 命令</span></h5>
+<p>DFHack 的 <a rel="nofollow" class="external text" href="https://docs.dfhack.org/en/latest/docs/tools/gui/aquifer.html">“gui/aquifer”</a> 命令让你可交互式地在特定格子上移除（或创建）含水层。若你想在地图上留重含水层、但不想折腾穿透它，这很有用。
+</p><p>要造一条无含水层的竖井，这样做：
+</p>
+<ol><li>点击 DFHack 标志、选择 gui/launcher，打开 gui/launcher</li>
+<li>运行 gui/aquifer</li>
+<li>画一个包含待排水区域的立方体（<i>例如 4x4x4</i>）</li></ol>
+<p>别担心命中 non-aquifer 格子：它们不应受该工具任何影响。
+</p>
+<h4><span id="Command-line_(Linux)"></span><span class="mw-headline" id="Command-line_.28Linux.29">命令行（Linux）</span></h4>
+<p>请注意，这也会阻止轻含水层！
+</p>
+<pre>cd df_linux/data/vanilla/vanilla_materials/
+sed -i 's/\[AQUIFER\]/(AQUIFER)/g' inorganic_stone_*.txt
+</pre>
+<p>并生成你的世界。若日后想恢复标记，可用命令：
+</p>
+<pre>sed -i 's/(AQUIFER)/[AQUIFER]/g' inorganic_stone_*.txt
+</pre>
+<h4><span id="Text_editor_(all_operating_systems)"></span><span class="mw-headline" id="Text_editor_.28all_operating_systems.29">文本编辑器（所有操作系统）</span></h4>
+<p>你可手动执行上面的命令行方法。
+</p><p>共有三个文件，都在 <code>“THE FOLDER <i>Dwarf Fortress</i> IS INSTALLED IN”\data\vanilla\vanilla_materials\objects</code> 里：
+</p>
+<ul><li>inorganic_stone_layer.txt</li>
+<li>inorganic_stone_mineral.txt</li>
+<li>inorganic_stone_soil.txt</li></ul>
+<p>用文本编辑器打开它们，用 “Find and Replace”（查找与替换）功能，把所有 <code>[AQUIFER]</code> 的实例替换为 <code>(AQUIFER)</code>。日后若想逆转，就把 <code>(AQUIFER)</code> 替换回 <code>[AQUIFER]</code>。
+</p>
+<h2><span class="mw-headline" id="Benefits_of_aquifers">含水层的好处</span></h2>
+<p>含水层可用于建造自给自足的要塞，在没有河流的地图上，对与水相关的大型工程（<a href="Megaprojects.html" class="mw-redirect" title="Megaprojects">megaprojects</a>）常不可或缺。
+</p><p><a href="Ocean.html" title="Ocean">海洋</a>生物群系之外的含水层也含淡水。由于含水层几乎总位于接近地表处，淡水含水层可轻松变成矮人无限、安全、不结冰的饮用水源。虽然这两角色也能由<a href="Caverns.html" class="mw-redirect" title="Caverns">洞穴</a>特征充当，但含水层让你无需让自己暴露于潜在<s>危险的</s>乐子洞穴生物，便可获得相同好处。
+</p>
+<h3><span id="A_benefit_of_heavy_aquifers?"></span><span class="mw-headline" id="A_benefit_of_heavy_aquifers.3F">重含水层的好处？</span></h3>
+<p>尽管恼人，重含水层能吸收无限量的水，所以它们可充当其上方任何东西的排水口。例如，在含水层的较低 Z 层挖一个坑，再经其上再一层所挖的沟连通到其上一层被穿透的含水层，会造出一个完全封在要塞内的、持续流动的紧凑安全水源/动力源。
+</p>
+<h2><span class="mw-headline" id="Technical_implementation_of_the_aquifer_type_split">含水层类型划分的技术实现</span></h2>
+<p>若 Drainage 对 20 取模等于 7，则该含水层为重含水层，其余所有含水层为轻含水层。
+</p>
+<h2><span class="mw-headline" id="Bugs">已知问题</span></h2>
+<ul><li>本地出发地图中 NW-SE 对角线以南/以西的含水层，不显示在出发界面上（但它们仍存在）。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=11358">11358</a></sup></span></li></ul>
+<h2><span class="mw-headline" id="External_links">外部链接</span></h2>
+<ul><li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=79224.15">QuantumMenace 的双缝法</a>，穿透任意深含水层——配图指南</li>
+<li><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=141600">舱口诡计</a>，配 ASCII 图描述。</li></ul>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:362px;"><a href="https://dwarffortresswiki.org/index.php/File:Aquifier_preview.png" class="image"><span class="img-ph">🖼 Aquifier_preview.png</span></a>  <div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Aquifier_preview.png" class="internal" title="Enlarge"></a></div>“这就是游戏内提示在警告我们的事！”<br /><small><i>Michael Behrens 拍摄</i></small></div></div></div></div>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background-color: #b0eac9;padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_world" title="Template:V50 world"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_world" class="new" title="Template talk:V50 world (page does not exist)"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_world"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+世界导航</div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #b0eac9;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">通用</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="World_generation.html" title="World generation">World generation</a> (<a href="Advanced_world_generation.html" title="Advanced world generation">Advanced</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="World_rejection.html" title="World rejection">Rejection</a>)<span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="World_activities.html" title="World activities">World activities</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Calendar.html" title="Calendar">Calendar</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #b0eac9;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">地图</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Climate.html" title="Climate">Climate</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Map_legend.html" title="Map legend">Map legend</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Region.html" title="Region">Region</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Surroundings.html" title="Surroundings">Surroundings</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #c3ead4;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Biome.html" title="Biome">生物群系</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Chasm.html" title="Chasm">Chasm</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Desert.html" title="Desert">Desert</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Forest.html" title="Forest">Forest</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Glacier.html" title="Glacier">Glacier</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Grassland.html" title="Grassland">Grassland</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Lake.html" title="Lake">Lake</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Mountain.html" title="Mountain">Mountain</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Murky_pool.html" title="Murky pool">Murky pool</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Ocean.html" title="Ocean">Ocean</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="River.html" title="River">River</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Savanna.html" title="Savanna">Savanna</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Shrubland.html" title="Shrubland">Shrubland</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Tundra.html" title="Tundra">Tundra</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Wetland.html" title="Wetland">Wetland</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #c3ead4;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">地貌特征</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a class="mw-selflink selflink">Aquifer</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Brook.html" title="Brook">Brook</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Deep_pit.html" title="Deep pit">Deep pit</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Island.html" title="Island">Island</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Magma_Pool.html" title="Magma pool">Magma pool</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Passage.html" title="Passage">Passage</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Road.html" title="Road">Road</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Tunnel.html" title="Tunnel">Tunnel</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Volcano.html" title="Volcano">Volcano</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Waterfall.html" title="Waterfall">Waterfall</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #c3ead4;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">地下</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Cavern.html" title="Cavern">Cavern</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Magma_sea.html" title="Magma sea">Magma sea</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Underworld.html" title="Underworld">Underworld</a><span style="font-weight: bold;">&#160;&#183;&#32;</span> <a href="Unusual_volcanic_wall.html" title="Unusual volcanic wall">Unusual volcanic wall</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background-color: #b0eac9;padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;"><a href="Civilization.html" title="Civilization">文明</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+定居点：<a href="Camp.html" title="Camp">Camp</a> · <a href="Castle.html" title="Castle">Castle</a> · <a href="Cave.html" title="Cave">Cave</a> · <a href="Dark_fortress.html" title="Dark fortress">Dark fortress</a> · <a href="Dark_pits.html" title="Dark pits">Dark pits</a> · <a href="Forest_retreat.html" title="Forest retreat">Forest retreat</a> · <a href="Fort.html" title="Fort">Fort</a> · <a href="Fortress.html" title="Fortress">Fortress</a> · <a href="Hamlet.html" title="Hamlet">Hamlet</a> · <a href="Hillocks.html" title="Hillocks">Hillocks</a> · <a href="Labyrinth.html" title="Labyrinth</a>">Labyrinth</a> · <a href="Lair.html" title="Lair">Lair</a> · <a href="Monastery.html" title="Monastery">Monastery</a> · <a href="Mountain_halls.html" title="Mountain halls">Mountain halls</a> · <a href="Ruin__page32314.html" title="Ruin">Ruins</a> · <a href="Shrine_(megabeast).html" title="Shrine">Shrine</a> · <a href="Tomb.html" title="Tomb">Tomb</a> · <a href="Tower_(necromancy).html" title="Tower">Tower</a> · <a href="Town.html" title="Town">Town</a> · <a href="Vault.html" title="Vault">Vault</a> · <a href="Structure.html" title="Structure">Structures</a><br>
+建筑：<a href="Counting_house.html" title="Counting house">Counting house</a> · <a href="Catacombs.html" title="Catacombs">Catacombs</a> · <a href="Dungeon.html" title="Dungeon">Dungeon</a> · <a href="Guildhall.html" title="Guildhall">Guildhall</a> · <a href="Keep.html" title="Keep">Keep</a> · <a href="Library.html" title="Library">Library</a> · <a href="Market.html" title="Market">Market</a> · <a href="Mead_hall.html" title="Mead hall">Mead hall</a> · <a href="Sewers.html" title="Sewers">Sewers</a> · <a href="Tavern.html" title="Tavern">Tavern</a> · <a href="Temple.html" title="Temple">Temple</a> · <a href="Tomb.html" title="Tomb">Tomb</a> · <a href="Tower_(structure).html" title="Tower">Tower</a> · <a href="Treasure_room.html" title="Treasure room">Treasure room</a> · <a href="Underworld_spire.html" title="Underworld spire">Underworld spire</a><br>
+<a href="Holding.html" title="Holding">Holding</a></div></td></tr></tbody></table>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

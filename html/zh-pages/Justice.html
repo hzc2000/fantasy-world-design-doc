@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Justice - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Justice" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Justice.html">英文原页</a></nav>
+<h1>Justice<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 325598（2026-12-03T14:16:46Z）· <a href="https://dwarffortresswiki.org/index.php/Justice" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Justice" title="DF2014:Justice"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Dwarf_justice.png</span>  <div class="thumbcaption">当你忘了男爵要求 3 支长笛时。<br /><i><a href="../pages/Art.html">Art</a> by MK01（艺术：MK01）</i></div></div></div>
+<p><b>司法（Justice）</b>系统负责惩罚罪犯。司法由一名<a href="Sheriff.html" title="Sheriff">治安官（sheriff）</a>或<a href="Captain_of_the_guard.html" title="Captain of the guard">守卫队长（captain of the guard）</a>执行，用于处理公民或<a href="Visitor.html" title="Visitor">访客</a>在要塞中犯下的罪行；例如，矮人违抗上司、砸坏家具、挑起斗殴等。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Screen"><span class="tocnumber">1</span> <span class="toctext">界面</span></a><ul><li class="toclevel-2 tocsection-2"><a href="#Open_cases_tab"><span class="tocnumber">1.1</span> <span class="toctext">未决案件标签页</span></a></li><li class="toclevel-2 tocsection-3"><a href="#Closed_cases_tab"><span class="tocnumber">1.2</span> <span class="toctext">已结案件标签页</span></a></li><li class="toclevel-2 tocsection-4"><a href="#Cold_cases_tab"><span class="tocnumber">1.3</span> <span class="toctext">积压旧案标签页</span></a></li><li class="toclevel-2 tocsection-5"><a href="#Fortress_guard_tab"><span class="tocnumber">1.4</span> <span class="toctext">要塞守卫标签页</span></a></li><li class="toclevel-2 tocsection-6"><a href="#Convicts_tab"><span class="tocnumber">1.5</span> <span class="toctext">罪犯标签页</span></a></li><li class="toclevel-2 tocsection-7"><a href="#Intelligence_tab"><span class="tocnumber">1.6</span> <span class="toctext">情报标签页</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-8"><a href="#Crimes"><span class="tocnumber">2</span> <span class="toctext">罪行</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Interrogation"><span class="tocnumber">3</span> <span class="toctext">审讯</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Punishments"><span class="tocnumber">4</span> <span class="toctext">惩罚</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#Cages_and_chains"><span class="tocnumber">5</span> <span class="toctext">笼子与锁链</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Happiness_management"><span class="tocnumber">6</span> <span class="toctext">幸福度管理</span></a></li>
+<li class="toclevel-1 tocsection-13"><a href="#Backlog"><span class="tocnumber">7</span> <span class="toctext">积案</span></a></li>
+<li class="toclevel-1 tocsection-14"><a href="#Exemption"><span class="tocnumber">8</span> <span class="toctext">豁免</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Screen">界面</span></h2>
+<p>要进入司法界面，点击 Justice（司法）菜单按钮或按 <span class="img-ph">🖼 Ui_j.png</span> <kbd>j</kbd>。
+</p>
+<h3><span class="mw-headline" id="Open_cases_tab">未决案件标签页</span></h3>
+<p>未决案件标签页左侧是从旧到新排列的未决案件列表。右侧提供所选案件的详情，包括受害方（如适用）、案件状态（<span style="color: #12FECF; background: #000000">Unsolved.（未决。）</span>）和报告罪行的见证人。有两个按钮，允许玩家<a href="#Interrogation">审讯（interrogate）</a>或<a href="#Punishments">定罪（convict）</a>某个生物。
+</p>
+<h3><span class="mw-headline" id="Closed_cases_tab">已结案件标签页</span></h3>
+<p>已结案件标签页与未决案件标签页类似，左侧是从旧到新排列的已结案件列表，右侧是详情。但它没有按钮，案件状态描述为 <span style="color: #E811FF; background: #000000">Convicted: <a href="../pages/Urist.html">Urist</a> McDidntMakeFlutes, <a href="../pages/Craftsdwarf.html">Craftsdwarf</a>.（已定罪：Urist McDidntMakeFlutes，工匠矮人。）</span>
+</p>
+<h3><span class="mw-headline" id="Cold_cases_tab">积压旧案标签页</span></h3>
+<p>积压旧案标签页与未决案件标签页相同，但只包括一年以前的案件。
+</p>
+<h3><span class="mw-headline" id="Fortress_guard_tab">要塞守卫标签页</span></h3>
+<p>要塞守卫标签页包含（如存在）<a href="Fortress_guard.html" title="Fortress guard">要塞守卫</a>的信息。顶部显示地牢中笼子与<a href="Restraint.html" title="Restraint">约束器（restraints）</a>总和<a href="Cage.html" title="Cage">笼子（cages）</a>数量，与要塞守卫要求的数量（约为人口的十分之一）之比。注意，<a href="Chain.html" title="Chain">锁链（chains）</a>包括绳子和链条。
+</p><p>标签页其余部分是<a href="Fortress_guard.html" title="Fortress guard">要塞守卫</a>成员列表，包括每个成员被指派的案件。
+</p>
+<h3><span class="mw-headline" id="Convicts_tab">罪犯标签页</span></h3>
+<p>罪犯标签页由左侧每个曾被定罪者的列表组成。右侧显示所选生物的待执行刑罚，以及他们曾被定罪的全部罪行。
+</p>
+<h3><span class="mw-headline" id="Intelligence_tab">情报标签页</span></h3>
+<p>情报标签页显示通过<a href="#Interrogation">审讯</a>收集到的关于敌对<a href="Intrigue.html" title="Intrigue">阴谋（plots）</a>的信息。
+</p>
+<h2><span class="mw-headline" id="Crimes">罪行</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Justice_screen.png</span>  <div class="thumbcaption">游戏内截图</div></div></div>
+<ul><li><b>Violation of Production <a href="../pages/Order.html">Order</a>（违反生产令）</b>——未能生产<a href="Noble.html" title="Noble">贵族</a><a href="Mandate.html" title="Mandate">下令（mandated）</a>的物品。</li>
+<li><b>Violation of <a href="../pages/Export.html">Export</a> Prohibition（违反禁运令）</b>——把<a href="Noble.html" title="Noble">贵族</a>禁止出口的物品卖给商队。</li>
+<li><b>Violation of <a href="../pages/Job.html">Job</a> Order（违反工作令）</b>——未能完成<a href="Mayor.html" title="Mayor">市长</a><a href="Mandate.html" title="Mandate">下令（mandated）</a>的<a href="Guild.html" title="Guild">行会</a>工作。</li>
+<li><b>Conspiracy to Slow <a href="Labor.html">Labor</a>（蓄意怠工阴谋）</b>——故意拖延工作来延缓要塞的生产流程（目前不会发生）</li>
+<li><b><a href="../pages/Murder.html">Murder</a>（谋杀）</b>——杀害同族矮人或驯服的<a href="Animal.html" title="Animal">动物</a>；或者被当场抓住从另一名矮人身上<a href="Vampire.html" title="Vampire">吸血（sucking blood）</a>。</li>
+<li><b>Disorderly Conduct（扰乱秩序）</b>——在<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气（tantrum）</a>时攻击另一名矮人。</li>
+<li><b><a href="../pages/Building.html">Building</a> destruction（毁坏建筑）</b>——在<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气（tantrum）</a>时摧毁一座<a href="Building.html" title="Building">建筑</a>。</li>
+<li><b>Vandalism（故意破坏）</b>——在<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气（tantrum）</a>时推倒<a href="Furniture.html" title="Furniture">家具</a>。</li>
+<li><b>Theft（盗窃）</b>——一名矮人偷走一件<a href="Artifact.html" class="mw-redirect" title="Artifact">神器</a>。</li>
+<li><b>Robbery（抢劫）</b>——<i>（具体行为未知）</i></li>
+<li><b>Blood-drinking（吸血）</b>——被抓住从另一名矮人身上吸血。未在用</li>
+<li><b>Embezzlement（挪用公款）</b>——<i>（具体行为未知）</i></li>
+<li><b>Attempted murder（未遂谋杀）</b>——<i>（具体行为未知）</i></li>
+<li><b>Kidnapping（绑架）</b>——<i>（具体行为未知）</i></li>
+<li><b>Attempted kidnapping（未遂绑架）</b>——<i>（具体行为未知）</i></li>
+<li><b>Attempted theft（未遂盗窃）</b>——<i>（具体行为未知）</i></li>
+<li><b>Treason（叛国）</b>——<i>（具体行为未知）</i></li>
+<li><b>Espionage（间谍行为）</b>——一名<a href="Agent.html" title="Agent">特工</a>作为较大阴谋的一部分（例如偷一件<a href="Artifact.html" class="mw-redirect" title="Artifact">神器</a>，或腐蚀一名<a href="Noble.html" title="Noble">贵族</a>），以<a href="Visitor.html" title="Visitor">访客</a>身份潜入你的要塞。</li>
+<li><b>Bribery（受贿）</b>——<i>（具体行为未知）</i></li></ul>
+<p>如果一名<a href="Vampire.html" title="Vampire">吸血鬼</a>被抓住吸食另一名矮人，即使受害者活了下来，也仍算谋杀。该吸血鬼通常会作假报告，试图嫁祸另一名矮人。见证人有时也会作假报告，试图陷害他们有<a href="Grudge.html" title="Grudge">积怨（grudges）</a>的矮人。
+</p><p>有些情况下，玩家必须定罪罪犯或嫌疑人，另一些情况下罪犯会在无玩家干预下被定罪。政令违规时，玩家通常不会被询问，而谋杀者必须由玩家定罪。几乎任何人都可以被指为谋杀嫌疑，包括驯服动物和早已死去的人。不过，尤其毫无道理的定罪会让民众感到<a href="Thought.html#Justice" title="Thought">冒犯（affronted）</a>。
+</p><p>“违反禁运令”发生在被禁物品卖给商人、且商人带着它离开地图时。这种情况下，罪犯不是批准交易的商人，而是把货物搬到贸易站的可怜搬运工。这可能发生在你已交易掉相关物品<b>之后</b>，贵族才决定禁止某项出口。是的，这挺扯的，但一种缓解办法是：除非已有生效政令，否则不进行贸易，并遵守政令。政令已存在时，商人抵达与离开之间贵族再发布新政令的风险会更低。如果你卖出的物品随后被禁，而商人还没离开，你也可以放下自尊，花钱把它买回来。
+</p><p>如果你的矮人开始<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气（tantrums）</a>，你会看到更严重的罪行：他们通过到处扔东西、砸家具、推倒门、殴打正试图收拾残局的同伴来发泄——有时不只是拳打，还可能用上他们携带的武器。突然之间，让那些<a href="Axeman.html" title="Axeman">斧头大王（axe lords）</a>开心，似乎优先级要高一点了，不是吗？
+</p><p>矮人和其他人也因其职位权力而受到各种诱惑，例如挪用公款或收受贿赂。如果他们的性格和价值观经受不住考验，最终可能屈从诱惑，持续进行腐败活动，从而成为执法部门和勒索者的目标。
+</p>
+<h2><span class="mw-headline" id="Interrogation">审讯</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Investigation.png</span>  <div class="thumbcaption">正在进行的罪案调查。请注意，你可能采访不了死者。</div></div></div>
+<p>矮人和友善访客也可以作为罪案嫌疑人被审讯：他们会被守卫队长押送到其办公室并接受讯问。若审讯成功（由队长的各种<a href="Social_skill.html" title="Social skill">社交技能</a>与目标的技能对抗决定），目标会供出他所知道的，无论是自己犯下的罪行，还是其加入某个密谋的或作恶组织及其成员关系，并可能供出该组织其他成员的名字；结果详见一份<a href="Report.html" class="mw-redirect" title="Report">报告</a>，且目标会列入司法菜单的 Actors（角色）标签页。
+审讯无辜矮人没有任何负面影响，所以若不确定罪犯是谁，你可以审讯整个要塞，除了损失工作时间外没有任何后果。
+</p><p>你可以（且大概应该）调查所有新来者（移民和访客），因为他们有些可能是来犯罪的（间谍、盗窃等），或使用假名、且对另一罪行有罪。要做到这一点，需要 Justice &gt; Open cases（司法 &gt; 未决案件）菜单中至少有一件未决案件。你可以点击“Interrogate”（审讯），然后滚动找到调查目标。这可能在未决案件标签页产生新报告的罪行，并会在情报标签页产生新数据。
+</p>
+<h2><span class="mw-headline" id="Punishments">惩罚</span></h2>
+<p>犯罪的矮人在指派了<a href="Sheriff.html" title="Sheriff">治安官（sheriff）</a>后可能受到惩罚。
+</p><p>按严重程度递增（至少矮人们这么认为）：
+</p>
+<ol><li>被<a href="Fortress_guard.html" title="Fortress guard">要塞守卫</a>殴打（比听起来更危险，见下）</li>
+<li>监禁一段时间。</li>
+<li>被<a href="Hammerer.html" title="Hammerer">行刑官（hammerer）</a>锤刑。</li></ol>
+<p>一项罪行、或一系列罪行的惩罚将由<a href="Sheriff.html" title="Sheriff">治安官（sheriff）</a>或<a href="Fortress_guard.html" title="Fortress guard">要塞守卫</a>成员执行。若罪行需要监禁，守卫会试图把犯人关进<a href="Jail.html" class="mw-redirect" title="Jail">监狱（jail）</a>；若没有可用监狱，守卫会把惩罚“降级”为殴打，罪犯会因刑罚减轻而产生开心想法，受害方（即被罪犯伤害的矮人，如存在）会因正义未得到伸张而产生不开心想法。若罪行需要锤击，行刑官会在执行刑罚前把犯人绑到约束器上；若没有可用司法约束器，惩罚会降级为殴打。所有惩罚都会给罪犯带来不开心想法（并给守卫/行刑官带来开心想法）。
+</p><p>注意，若希望矮人能在殴打中活下来，通常不宜把守卫训练到体能完美：
+头部拳击致死率非常高，可能是由于一个缺陷 <sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=2907">2907</a></sup>。因此，明智之举是确保任何被排程殴打的罪犯尽快戴上金属头盔（若你想让他们活）。哪怕没有头部打击，殴打也很容易导致骨折或内脏损伤，所以监禁是风险更小的选择。
+</p><p>惩罚按顺序执行：被判监禁<i>且</i>锤刑的罪犯，在监禁期服满之前不会被锤刑。
+</p><p>若罪犯是<a href="Visitor.html" title="Visitor">访客</a>，完全可能在惩罚执行前逃离你的要塞。
+</p><p>惩罚等级由文明的<a href="Ethics.html" class="mw-redirect" title="Ethics">伦理（ethics）</a>决定。
+</p>
+<ul><li>PUNISH_SERIOUS 将导致殴打或一个月监禁。</li>
+<li>PUNISH_CAPITAL 将导致八个月监禁或 50 次锤击。</li></ul>
+<p>任何 50 次或以上的锤击都算“处决（execution）”，并会威慑未来的<a href="Immigration.html" title="Immigration">移民</a>。
+</p>
+<h2><span class="mw-headline" id="Cages_and_chains">笼子与锁链</span></h2>
+<p>通过 <span class="img-ph">🖼 Ui_z.png</span> <kbd>z</kbd> <a href="../pages/Zones.html">Zones</a>（区域），选择 <a href="../pages/Dungeon.html">Dungeon</a>（地牢），然后高亮你未来地牢/监狱的区域，来指定一座新地牢。指定后， <span class="img-ph">🖼 Ui_j.png</span> <kbd>j</kbd> &gt; <a href="../pages/Fortress.html">Fortress</a> <a href="../pages/Guard.html">guard</a>（要塞守卫）界面会显示地牢中可用的牢房数量。
+</p><p>监狱可以用笼子或锁链建成，各有利弊。
+</p><p>锁链：
+</p>
+<ul><li>优点——犯人仍能走到相邻格子吃、喝、睡和欣赏家具，让他们保持开心</li>
+<li>缺点——<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气（tantrums）</a>的犯人可能挣断锁链并攻击附近任何人（包括为他们补充食物/饮品堆放的搬运工）</li></ul>
+<p>笼子：
+</p>
+<ul><li>优点——不开心的犯人无法伤害自己或他人</li>
+<li>缺点——犯人需要其他公民给他们食物和水，否则会死</li></ul>
+<h2><span class="mw-headline" id="Happiness_management">幸福度管理</span></h2>
+<p>一名矮人或其他生物若被草率地绑在阴湿地牢里，会产生若干不开心想法。大多数可以用心避免或抵消：
+</p><p>把食物和酒类堆放区紧挨着锁链放置，能产生开心想法，而不必等（如果）终于有人送水时喝水。别忘了所有文明矮人都喜欢用马克杯/高脚杯（<a href="../pages/Mug.html">mug</a>/<a href="../pages/Goblet.html">goblet</a>）。
+装饰你的监狱，多放些贵重雕刻和家具也有帮助。这包括锁链本身——犯人被镶<a href="Diamond.html" title="Diamond">钻石</a><a href="Decoration.html" title="Decoration">装饰（encrusted）</a>的<a href="Gold.html" title="Gold">金</a>锁链铐着，会比被无聊的<a href="Pig_Tail.html" title="Pig tail">pig tail</a>绳子绑着更开心。最后，床、桌子以及椅子都在锁链本身一格范围内时，负面想法接近于零。你甚至可以加一口漂亮的水井和一个肥皂堆放区，让矮人必要时能洗澡和喝水。整个监狱还能兼作神殿；许多矮人出狱时比进去前更开心，因为他们终于有时间祷告了。
+</p>
+<h2><span class="mw-headline" id="Backlog">积案</span></h2>
+<p>矮人司法没有诉讼时效，所以若你拖延任命“executive”（行政）贵族已有一阵，可能有长长的罪犯名单和待执行的未决刑罚等着。法律会迅速推进，把所有罪犯都锁链起来，链条占满后，再殴打其余仍自由的“罪犯”。因此，避免殴打只能靠先建约束器，且数量可能远超推荐值。
+</p>
+<h2><span class="mw-headline" id="Exemption">豁免</span></h2>
+<p>以下生物豁免于司法系统：
+</p>
+<ul><li>已死（<a href="../pages/Dead.html">Dead</a>）</li>
+<li><a href="Insane.html" class="mw-redirect" title="Insane">疯癫（Insane）</a></li>
+<li>处于<a href="Strange_mood.html" title="Strange mood">怪心情（strange mood）</a>中</li>
+<li><a href="Child.html" class="mw-redirect" title="Child">儿童（child）</a>或<a href="Baby.html" class="mw-redirect" title="Baby">婴儿（baby）</a></li>
+<li>非人形（动物豁免）</li>
+<li>持有带 <code><a href="Position_token.html#PUNISHMENT_EXEMPTION" title="Position token">[PUNISHMENT_EXEMPTION]</a></code> 的本地职位者</li></ul>
+<table style="border-collapse: collapse; background: #f0f0f0; border: 1px solid #aaa; border-left: 10px solid #666666; max-width:75%; margin-top: 24px; margin-bottom: -10px; margin-left:auto; margin-right:auto">
+<tbody><tr>
+<td style="padding: 0.5em 1em 0.5em 0.5em; text-align: center;"><span class="img-ph">🖼 D4Dwarf.png</span>
+</td>
+<td style="padding: 0.5em 0.5em; width: 100%;">本文或本节已被评为 <b><a href="../pages/D_for_dwarf.html">D for Dwarf</a></b>。它可能包含机智幽默、不那么机智的幽默、糟糕的幽默、圈内梗、流行文化引用，以及对 <a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf">Bay12 论坛</a>的引用。不要相信你读到的一切，若错过某些引用也不必担心。这无可避免。
+</td></tr></tbody></table>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Courtroom.png</span>  <div class="thumbcaption">一间典型的（并不真的）矮人法庭。</div></div></div>
+<p>在矮人司法系统中，矮人们被两名彼此独立却同样固执的贵族统治：负责调查罪行的治安官（<a href="../pages/Sheriff.html">sheriff</a>），和把违法者揍个半死的行刑官（hammerer）。这就是他们的故事。
+</p><p>“感谢<a href="Deity.html" title="Deity">诸神（gods）</a>，我只被判了长期监禁之后还有锤刑。我同伙被判了守卫殴打，可怜的混蛋一拳之后脑袋就被打成浆糊了。”——Urist Mc. Murderhobo。
+</p>
+<table class="wikitable floatright" style="text-align:center;">
+<tbody><tr>
+<td>其他<a href="Language.html" title="Language"><b>语言</b></a>中的“Justice”（司法）<span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table style="text-align:left;">
+<tbody><tr><th><b><a href="Dwarven_language.html" title="Dwarven language">Dwarven</a></b>:</th><td>imketh</td></tr>
+<tr><th><b><a href="Elven_language.html" title="Elven language">Elven</a></b>:</th><td>leÿa</td></tr>
+<tr><th><b><a href="Goblin_language.html" title="Goblin language">Goblin</a></b>:</th><td>aka</td></tr>
+<tr><th><b><a href="Human_language.html" title="Human language">Human</a></b>:</th><td>takru</td></tr></tbody></table>
+</td></tr></tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_menus" title="Template:V50 menus"><span title="View this template">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_menus" title="Template talk:V50 menus"><span title="Discuss this template">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_menus"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Menu.html" title="Menu">菜单标签页</a></div></th></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">生物 <span class="img-ph">🖼 Ui_u.png</span> <kbd>u</kbd></th><td><div style="padding: 0em 0.25em"><a href="Unit_list.html#Citizens_tab" title="Unit list">Citizens</a> • <a href="Unit_list.html#Pets_2FLivestock_tab" title="Unit list">Pets/Livestock</a> • <a href="Unit_list.html#Others_tab" title="Unit list">Others</a> • <a href="Unit_list.html#Dead_2FMissing_tab" title="Unit list">Dead/Missing</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">任务 <span class="img-ph">🖼 Ui_t.png</span> <kbd>t</kbd></th><td><div style="padding: 0em 0.25em"><a href="https://dwarffortresswiki.org/index.php/Tasks" class="new" title="Tasks (page does not exist)">Tasks</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">地点 <span class="img-ph">🖼 Ui_P.png</span> <kbd>P</kbd></th><td><div style="padding: 0em 0.25em"><a href="Zone.html" title="Zone">Zones</a> • <a href="Location.html" title="Location">Locations</a> • <a href="Stockpile.html" title="Stockpile">Stockpiles</a> • <a href="Workshop.html" title="Workshop">Workshops</a> • <a href="Farming.html" title="Farming">Farm plots</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">劳作 <span class="img-ph">🖼 Ui_y.png</span> <kbd>y</kbd></th><td><div style="padding: 0em 0.25em"><a href="Labor.html#Work_details" title="Labor">Work details</a> • <a href="Standing_orders.html" title="Standing orders">Standing orders</a> • <a href="Labor.html#Kitchen" title="Labor">Kitchen</a> • <a href="Labor.html#Stone_use" title="Labor">Stone use</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap;"><a href="Work_orders.html" title="Work orders">工作订单</a> <span class="img-ph">🖼 Ui_o.png</span> <kbd>o</kbd></th><td><div style="padding: 0em 0.25em"><a href="Work_orders.html" title="Work orders">Work orders</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">贵族与管理者 <span class="img-ph">🖼 Ui_n.png</span> <kbd>n</kbd></th><td><div style="padding: 0em 0.25em"><a href="Noble.html#Menu" title="Noble">Nobles and Administrators</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">物品 <span class="img-ph">🖼 Ui_O.png</span> <kbd>O</kbd></th><td><div style="padding: 0em 0.25em"><a href="Artifacts.html" class="mw-redirect" title="Artifacts">Artifacts</a> • <a href="Symbol_of_office.html#Symbols" title="Symbol of office">Symbols</a> • <a href="Symbol_of_office.html#Named_objects" title="Symbol of office">Named objects</a> • <a href="Book.html" title="Book">Written content</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">司法 <span class="img-ph">🖼 Ui_j.png</span> <kbd>j</kbd></th><td><div style="padding: 0em 0.25em"><a href="Justice.html#Open_cases_tab" title="Justice">Open cases</a> • <a href="Justice.html#Closed_cases_tab" title="Justice">Closed cases</a> • <a href="Justice.html#Cold_cases_tab" title="Justice">Cold cases</a> • <a href="Justice.html#Fortress_guard_tab" title="Justice">Fortress Guard</a> • <a href="Justice.html#Convicts_tab" title="Justice">Convicts</a> • <a href="Justice.html#Intelligence_tab" title="Justice">Intelligence</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">其他</th><td><div style="padding: 0em 0.25em"><a href="Civilization_and_World_Info.html" title="Civilization and World Info">Civilization and World Info</a> • <a href="Designations_menu.html" title="Designations menu">Designations menu</a> • <a href="Status.html" title="Status">Status</a> • <a href="Stocks.html" title="Stocks">Stocks</a> • <a href="Squad.html" title="Squad">Squads</a></div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building token - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Building_token" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Building_token.html">英文原页</a></nav>
+<h1>Building token<span class="badge">中文版</span></h1>
+<details class="toc"><summary>本页目录（1 节）</summary><ul><li style="margin-left:16px"><a href="#Item_Modifiers">物品修饰符</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Building_token">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p>Building tokens control the functionality of custom buildings.（Building tokens 控制 custom buildings（自定义建筑）的功能。）</p>
+<p>All custom buildings are defined as objects of type BUILDING_WORKSHOP or BUILDING_FURNACE; workshops show up in the Build &gt; Workshops (🖼 Ui b.png b 🖼 Ui bo.png o) menu, while furnaces show up in the Build &gt; Workshops &gt; Furnaces (🖼 Ui b.png b 🖼 Ui bo.png o 🖼 Ui bou.png u) menu.（所有 custom buildings 都定义为 BUILDING_WORKSHOP 或 BUILDING_FURNACE 类型的对象；workshops 出现在 Build &gt; Workshops（🖼 Ui b.png b 🖼 Ui bo.png o）菜单中，furnaces 出现在 Build &gt; Workshops &gt; Furnaces（🖼 Ui b.png b 🖼 Ui bo.png o 🖼 Ui bou.png u）菜单中。）</p>
+<p>You also must add any new custom buildings to the civilization that you want to use it.（你还必须把任何新的 custom buildings 加入你想要使用它的 civilization（文明）。）</p>
+<p>Additionally, furnaces must be designed by an mason before being constructed (and will gain quality accordingly), though they will always use the labor(s) specified in the building definition, rather than ones based on the materials being used.（此外，furnaces（熔炉）在被建造前必须由一名 mason（石匠）designed（设计）（并将 accordingly 获得 quality（品质）），尽管它们总是使用 building definition（建筑定义）中指定的 labor(s)（劳务），而非基于所用 materials（材料）的劳务。）</p>
+<table class="wt"><tr><td>🖼 Dwarf.png Urist asks...（Urist 问……）Is there a WYSIWYG editor for ASCII buildings?（ASCII 建筑有 WYSIWYG 编辑器吗？）Custom Workshop Workshop is a standalone program designed for this purpose. There is also a Building ASCII Visualizer web app included in DFTools. Special character IDs can be found on the Character table.（Custom Workshop Workshop 是为此目的设计的独立程序。DFTools 中还包含一个 Building ASCII Visualizer web app。特殊字符 ID 见 Character table。）</td></tr></table>
+<table class="wt"><tr><th>Token（标记）</th><th>Arguments（参数）</th><th>描述（Description）</th></tr>
+<tr><td><code>NAME</code></td><td>name（名字）</td><td>The name of the custom building.（自定义建筑的名字。）</td></tr>
+<tr><td><code>NAME_COLOR</code></td><td>fg:bg:bright</td><td>The color of the building's name when querying it. Seemingly ignored for furnaces, which are hardcoded to 4:0:1.（查询建筑名时的颜色。对 furnaces 似乎 ignored（被忽略），它们 hardcoded（硬编码）为 4:0:1。）</td></tr>
+<tr><td><code>DIM</code></td><td>width:height</td><td>The size of the custom building, in number of tiles. Defaults to 3:3. Maximum possible size is 31x31.（自定义建筑的尺寸，以瓦片数为单位。Defaults to 3:3（默认 3:3）。Maximum possible size（最大可能尺寸）为 31x31。）</td></tr>
+<tr><td><code>WORK_LOCATION</code></td><td>x:y</td><td>The tile (1:1 for upper-left) in which dwarves will stand when they are performing tasks. Defaults to 3:3 (bottom-right).（矮人们执行任务时会站在的 tile（格子）（1:1 为左上角）。Defaults to 3:3（默认 3:3，右下角）。）</td></tr>
+<tr><td><code>BUILD_LABOR</code></td><td>labor token（劳务标记）</td><td>The labor required to construct the custom building. If multiple BUILD_LABOR tokens are specified, then any of the indicated labors can be used to construct the building; if none are specified, then no labors are required.（建造自定义建筑所需的 labor（劳务）。若指定多个 BUILD_LABOR tokens，则 indicated labors（所指劳务）中任一都可用于建造；若 none are specified（未指定任何），则无需劳务。）</td></tr>
+<tr><td><code>BUILD_KEY</code></td><td>key bind（快捷键绑定）</td><td>The shortcut key used in the Build menu for selecting the custom building. For example: "CUSTOM_SHIFT_S"（Build menu（建造菜单）中选中自定义建筑的快捷键。例如："CUSTOM_SHIFT_S"）</td></tr>
+<tr><td><code>BLOCK</code></td><td>row tiles...（行瓦片……）</td><td>Specifies whether or not each workshop tile blocks movement. The first parameter is the row (1 = top), and each subsequent parameter is a 0 (nonblocking) or 1 (blocking) for each column, left to right.（指定每个 workshop tile（工坊瓦片）是否阻挡移动。第一个参数是 row（行）（1 = top，顶部），其余参数是每 column（列）（从左到右）的 0（nonblocking 不阻挡）或 1（blocking 阻挡）。）</td></tr>
+<tr><td><code>TILE</code></td><td>stage row tiles...（阶段行瓦片……）</td><td>Specifies the characters used to represent the custom building. The first parameter is the building stage, varying from 0 (awaiting construction) to N (completed) where N is between 1 and 3, the 2nd parameter is the row number, and each subsequent parameter is a character number (or literal character enclosed in 'quotes').（指定表示该自定义建筑的 characters（字符）。第一个参数是 building stage（建筑阶段），0（awaiting construction 等待建造）到 N（completed 完成），其中 N 在 1 与 3 之间，第二个参数是 row number（行号），其余参数是 character number（字符编号）（或 enclosed in 'quotes'（单引号括起）的 literal character（字面字符））。）</td></tr>
+<tr><td><code>COLOR</code></td><td>stage row colors...（阶段行颜色……）</td><td>Specifies the colors in which the custom building's tiles will be displayed. The first parameter is the building stage, the 2nd parameter is the row number, and subsequent parameters are either sets of 3 numbers (foreground:background:brightness), or the token "MAT" to use the color of the primary building material, for each tile in the row. MAT may not be available on BUILDING_FURNACEs. [Verify] However a color settings of 4:0:1 will translate into MAT for furnaces instead.（指定自定义建筑瓦片显示的颜色。第一个参数是 building stage，第二个参数是 row number，其余参数或是 3 numbers 的 sets（foreground:background:brightness 三元组），或是 token "MAT" 以使用 primary building material（主建筑材料）的颜色，对应该行每个瓦片。MAT 在 BUILDING_FURNACEs 上可能不可用。[Verify] 然而颜色设置 4:0:1 对 furnaces 将 translate into MAT（转译为 MAT）。）</td></tr>
+<tr><td><code>BUILD_ITEM</code></td><td>quantity item token material token（数量 物品标记 材料标记）</td><td>Specifies one of the objects necessary to construct the custom building. Each BUILD_ITEM can be followed by zero or more modifiers.（指定建造自定义建筑所必需的 objects（物体）之一。每个 BUILD_ITEM 后可跟零个或多个 modifiers（修饰符）。）</td></tr>
+<tr><td><code>NEEDS_MAGMA</code></td><td></td><td>Specifies that one of the building's tiles (other than the WORK_LOCATION) must be hanging over magma in order for the building to function. Buildings with this token also ignore the [FUEL] token in their reactions.（指定建筑的一个 tile（除 WORK_LOCATION 外）must be hanging over magma（必须悬在岩浆上方）建筑才能工作。带此标记的建筑也忽略其反应中的 [FUEL] token。）</td></tr>
+<tr><td><code>TOOLTIP</code></td><td>tooltip（提示文本）</td><td>Adds a tooltip for the building.（为建筑添加一个 tooltip（提示框）。）</td></tr></table>
+<h2 id="Item_Modifiers">物品修饰符</h2>
+<p>Building items have many of the same modifiers as reagents in custom reactions.（Building items（建筑物品）有许多与 custom reactions（自定义反应）中 reagents（试剂）相同的 modifiers（修饰符）。）</p>
+<table class="wt"><tr><th>标记（Token）</th><th>含义（Meaning）</th></tr>
+<tr><td><code>[ANY_BONE_MATERIAL]</code></td><td>Item material must have the [BONE] token.（物品材料必须有 [BONE] 标记。）</td></tr>
+<tr><td><code>[ANY_HORN_MATERIAL]</code></td><td>Item material must have the [HORN] token.（物品材料必须有 [HORN] 标记。）</td></tr>
+<tr><td><code>[ANY_LEATHER_MATERIAL]</code></td><td>Item material must have the [LEATHER] token.（物品材料必须有 [LEATHER] 标记。）</td></tr>
+<tr><td><code>[ANY_PEARL_MATERIAL]</code></td><td>Item material must have the [PEARL] token.（物品材料必须有 [PEARL] 标记。）</td></tr>
+<tr><td><code>[ANY_PLANT_MATERIAL]</code></td><td>Item material must be subordinate to a PLANT object.（物品材料必须是某个 PLANT 对象的 subordinate（从属）。）</td></tr>
+<tr><td><code>[ANY_SHELL_MATERIAL]</code></td><td>Item material must have the [SHELL] token.（物品材料必须有 [SHELL] 标记。）</td></tr>
+<tr><td><code>[ANY_SILK_MATERIAL]</code></td><td>Item material must have the [SILK] token.（物品材料必须有 [SILK] 标记。）</td></tr>
+<tr><td><code>[ANY_SOAP_MATERIAL]</code></td><td>Item material must have the [SOAP] token.（物品材料必须有 [SOAP] 标记。）</td></tr>
+<tr><td><code>[ANY_STRAND_TISSUE]</code></td><td>Item is made of a tissue having [TISSUE_SHAPE:STRANDS], intended for matching hair and wool. Must be used with [USE_BODY_COMPONENT].（物品由具有 [TISSUE_SHAPE:STRANDS] 的 tissue（组织）制成，intended for matching hair and wool（用于匹配毛发与羊毛）。必须与 [USE_BODY_COMPONENT] 一起使用。）</td></tr>
+<tr><td><code>[ANY_TOOTH_MATERIAL]</code></td><td>Item material must have the [TOOTH] token.（物品材料必须有 [TOOTH] 标记。）</td></tr>
+<tr><td><code>[ANY_YARN_MATERIAL]</code></td><td>Item material must have the [YARN] token.（物品材料必须有 [YARN] 标记。）</td></tr>
+<tr><td><code>[BUILDMAT]</code></td><td>Item must be a general building material - BAR, BLOCKS, BOULDER, or WOOD.（物品必须是通用建筑材料——BAR、BLOCKS、BOULDER 或 WOOD。）</td></tr>
+<tr><td><code>[CAN_USE_ARTIFACT]</code></td><td>Item can be an Artifact.（物品可以是 Artifact（神器）。）</td></tr>
+<tr><td><code>[CONTAINS_LYE]</code></td><td>Item must be a BARREL or TOOL which contains at least one item of type LIQUID_MISC made of LYE.（物品必须是 BARREL 或 TOOL，且含有至少一件 LYE（碱液）制成的 LIQUID_MISC 类型物品。）</td></tr>
+<tr><td><code>[EMPTY]</code></td><td>If the item is a container, it must be empty.（若物品是容器，它必须为空。）</td></tr>
+<tr><td><code>[FIRE_BUILD_SAFE]</code></td><td>Item material must be stable at temperatures below 11000. Only works with items of type BAR, BLOCKS, BOULDER, WOOD, and ANVIL - all others are considered unsafe.（物品材料必须在 11000 以下温度稳定。仅对 BAR、BLOCKS、BOULDER、WOOD 与 ANVIL 类型物品有效——其它都 considered unsafe（被视为不安全）。）</td></tr>
+<tr><td><code>[GLASS_MATERIAL]</code></td><td>Item material must have the [IS_GLASS] token. All 3 types of glass have this token hardcoded.（物品材料必须有 [IS_GLASS] 标记。3 种 glass 都有此标记 hardcoded（硬编码）。）</td></tr>
+<tr><td><code>[GROWN_NOT_CRAFTED]</code></td><td>Item must be a GROWN wooden item, such as a "grown wooden sword" from an Elven caravan.（物品必须是 GROWN 木制品，如精灵商队的 "grown wooden sword"（生长木剑）。）</td></tr>
+<tr><td><code>[HAS_MATERIAL_REACTION_PRODUCT:X]</code></td><td>Item's material has a [MATERIAL_REACTION_PRODUCT] token with the appropriate ID.（物品的材料有一个带相应 ID 的 [MATERIAL_REACTION_PRODUCT] 标记。）</td></tr>
+<tr><td><code>[HAS_TOOL_USE:X]</code></td><td>Item must be a tool with the specific TOOL_USE value. The item type must be TOOL:NONE for this to make any sense.（物品必须是具有特定 TOOL_USE 值的工具。物品类型必须是 TOOL:NONE 才有意义。）</td></tr>
+<tr><td><code>[MAGMA_BUILD_SAFE]</code></td><td>Item material must be stable at temperatures below 12000. Only works with items of type BAR, BLOCKS, BOULDER, WOOD, and ANVIL - all others are considered unsafe.（物品材料必须在 12000 以下温度稳定。仅对 BAR、BLOCKS、BOULDER、WOOD 与 ANVIL 类型物品有效——其它都被视为不安全。）</td></tr>
+<tr><td><code>[METAL_ORE:X]</code></td><td>Item material must be an ore of the specified metal.（物品材料必须是指定金属的 ore（矿石）。）</td></tr>
+<tr><td><code>[MIN_DIMENSION:X]</code></td><td>Item's dimension must be at least this large. The item type must be BAR, POWDER_MISC, LIQUID_MISC, DRINK, THREAD, or CLOTH for this to work.（物品 dimension（尺寸）必须至少这么大。物品类型必须是 BAR、POWDER_MISC、LIQUID_MISC、DRINK、THREAD 或 CLOTH 才有效。）</td></tr>
+<tr><td><code>[NO_EDGE_ALLOWED]</code></td><td>Item must not have an edge, so must be blunt. Sharp stones (produced using knapping) and most types of weapon/ammo can not be used with this token.（物品不能有 edge（刃口），所以必须 blunt（钝器）。Sharp stones（锋利石器）（经 knapping 打制产生）与大多数 weapon/ammo（武器/弹药）不能用此标记。）</td></tr>
+<tr><td><code>[NOT_CONTAIN_BARREL_ITEM]</code></td><td>If the item is a container, it must not contain lye or milk. Not necessary if specifying [EMPTY].（若物品是容器，它不能含有 lye 或 milk。若指定了 [EMPTY] 则无必要。）</td></tr>
+<tr><td><code>[NOT_ENGRAVED]</code></td><td>Item can not be engraved. For example, a memorial slab can not be engraved.（物品不能 be engraved（被雕刻）。例如 memorial slab（纪念碑）不能被雕刻。）</td></tr>
+<tr><td><code>[NOT_WEB]</code></td><td>Item must be collected (to distinguish silk thread from webs). Only makes sense for items of type THREAD.（物品必须被 collected（收集）（以区分丝线与蛛网）。仅对 THREAD 类型物品有意义。）</td></tr>
+<tr><td><code>[POTASHABLE]</code> (Deprecated)</td><td>Alias for [CONTAINS_LYE].（[CONTAINS_LYE] 的别名。）</td></tr>
+<tr><td><code>[REACTION_CLASS:X]</code></td><td>Item's material has a [REACTION_CLASS] token with the appropriate ID.（物品的材料有一个带相应 ID 的 [REACTION_CLASS] 标记。）</td></tr>
+<tr><td><code>[UNROTTEN]</code></td><td>Item must not be rotten, mainly for organic materials.（物品不能腐烂，主要针对 organic materials（有机材料）。）</td></tr>
+<tr><td><code>[USE_BODY_COMPONENT]</code></td><td>Item must be a body part (CORPSE or CORPSEPIECE).（物品必须是身体部位（CORPSE 或 CORPSEPIECE）。）</td></tr>
+<tr><td><code>[WEB_ONLY]</code></td><td>Item must be undisturbed (to distinguish silk thread from webs). Only makes sense for items of type THREAD.（物品必须 undisturbed（未被扰动）（以区分丝线与蛛网）。仅对 THREAD 类型物品有意义。）</td></tr>
+<tr><td><code>[WORTHLESS_STONE_ONLY]</code></td><td>Item material must be non-economic.（物品材料必须 non-economic（非经济石材）。）</td></tr></table>
+<p><b>模组标记（Modding Tokens）</b> Audio · Biome · Graphics · Tile page · Interaction · Mod info · Plant · Speech · Sphere · Syndrome · World | 身体标记（Body tokens）：Body · Body detail plan · Bodygloss · Tissue | 生物标记（Creature tokens）：Creature · Creature mannerism · Personality facet · Creature variation · Procedural graphics layer | 描述标记（Descriptor tokens）：Descriptor color · Color · Descriptor pattern · Descriptor shape | 实体标记（Entity tokens）：Entity · Ethic · Language · Value · Position (Variable positions) | 工作标记（Job tokens）：Building · Labor · Reaction · Skill · Unit type | 物品标记（Item tokens）：Item type · Item definition · Ammo · Armor · Instrument · Tool · Trap component · Weapon | 材料标记（Material tokens）：Material type · Material definition · Inorganic material definition | Lua：Scripting · Examples · Functions | v · t · e</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machines - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Machines" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Machines.html">英文原页</a></nav>
+<h1>Machines<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 240029（2019-03-15T08:51:59Z）· <a href="https://dwarffortresswiki.org/index.php/Machines" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（5 节）</summary><ul><li style="margin-left:0px"><a href="#Nuts_and_bolts_-_the_basics">1 螺丝与螺母——基础</a></li><li style="margin-left:16px"><a href="#Power_generators">1.1 动力发电机</a></li><li style="margin-left:16px"><a href="#Uses_for_power">1.2 动力的用途</a></li><li style="margin-left:16px"><a href="#Power_conduits">1.3 动力传导</a></li><li style="margin-left:0px"><a href="#Construction">2 建造</a></li><li style="margin-left:0px"><a href="#Machinery_overview">3 机械总览</a></li><li style="margin-left:16px"><a href="#Your_friend.2C_the_mechanism">3.1 你的朋友——机械装置</a></li><li style="margin-left:16px"><a href="#Triggers">3.2 触发器</a></li><li style="margin-left:16px"><a href="#Machine_power">3.3 机械动力</a></li><li style="margin-left:0px"><a href="#Building.2Fconnection_limitations">4 建造/连接限制</a></li><li style="margin-left:16px"><a href="#Unusual_windmill_behavior_examples">4.1 风车异常行为示例</a></li><li style="margin-left:0px"><a href="#See_also">5 参见</a></li></ul></details>
+<main>
+<p>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Announce_migrant_icon.png</span>——本文从 <a href="https://dwarffortresswiki.org/index.php/DF2014:Machine_component">DF2014:Machine component</a> 迁移，可能与当前版本（v53.17）不准。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration">此页</a>。</p>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Machine_component">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><figure>🖼 <span class="fname">File:Gears_icon.png</span></figure><b>机械（Machines）</b>是《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》中的高级概念，但尽管它们可以无限复杂，没有哪个基本部件很复杂。有几种不同的<b>机械部件（<a href="../pages/Machine_components.html">machine components</a>）</b>，都可从建筑菜单的 <span class="kbd">M</span>achine Components（机械部件）界面获得（按 <kbd>Shift-m</kbd>）。按机械部件子菜单列出的顺序，它们是：</p>
+<ul><li><a href="Screw_pump.html">螺旋泵（Screw pump）</a></li>
+<li><a href="Water_wheel.html">水车（Water wheel）</a></li>
+<li><a href="Windmill.html">风车（Windmill）</a></li>
+<li><a href="Gear_assembly.html">齿轮组（Gear assembly）</a></li>
+<li><a href="Axle.html">水平与竖直轴（Horizontal and Vertical axle）</a></li>
+<li><a href="Roller.html">滚轮（Rollers）</a></li></ul>
+<p>大多数机械还有另一个重要部件：拉杆（levers）。但严格说，拉杆不是“机械部件”，而且许多“常开”机械设计并不需要它们。（但快速关闭机械以备“万一”，往往是好计划。）</p>
+<p>机械运转需要某种动力（<a href="../pages/Power.html">power</a>）来源（风、水或矮人）。动力可通过轴（axles）与齿轮组（<a href="../pages/Gear_assemblies.html">gear assemblies</a>）组成的系统，传到需要它的机械部件上。</p>
+<p>机械主要用于抽水（<a href="../pages/Water.html">water</a>）或岩浆（<a href="Magma.html">magma</a>），或运行矿车铁路系统（rail systems）。一些复杂的陷阱设计（<a href="Trap.html">trap</a> designs）会用到机械部件。你<i>不</i>需要如此复杂的机械来操作可收缩桥（<a href="../pages/Bridges.html">bridges</a>）、吊桥（drawbridges）、链接的门（linked <a href="../pages/Doors.html">doors</a>）、舱口盖（hatches）或水闸（floodgates），也不需要操作简单的单图块陷阱（<a href="../pages/Traps.html">traps</a>），更不需要手动操作水泵（pumps）。</p>
+<h2 id="Nuts_and_bolts_-_the_basics">1 螺丝与螺母——基础（Nuts and <a href="../pages/Bolts.html">bolts</a> - the basics）</h2>
+<h3 id="Power_generators">1.1 动力发电机（Power generators）</h3>
+<p>风车（<kbd>m</kbd>）与水车（<kbd>w</kbd>）是提供（有限）动力的机械部件。发电机可以用轴或齿轮组串联起来，在同一动力传导中合并其动力。此外，水车可以并排相邻摆放而互相连接，从而无需额外材料即可完成联动。</p>
+<h3 id="Uses_for_power">1.2 动力的用途（Uses for power）</h3>
+<p>目前，螺旋泵（<kbd>s</kbd>）和滚轮（<kbd>r</kbd>）是仅有的为达成目的而消耗动力的机械部件。磨石（<a href="../pages/Millstone.html">millstone</a>）也需要动力才能运转，尽管它被归类为作坊（<a href="../pages/Workshop.html">workshop</a>）而非机械部件。</p>
+<p>螺旋泵也可由矮人劳动代替机械动力来操作。磨石同样有无动力替代品：手磨（<a href="../pages/Quern.html">quern</a>）。</p>
+<h3 id="Power_conduits">1.3 动力传导（Power conduits）</h3>
+<p>齿轮组（<kbd>g</kbd>）用于把多个机械部件链接在一起。此外，齿轮组可链接到拉杆和压力板，进而用来从任何链接物品处脱开变速箱（gearbox）。例如，螺旋泵可用此方式开关。</p>
+<p>轴（Axles）用于长距离传输动力。水平轴（<kbd>h</kbd>）在同一 <a href="../pages/Z.html">Z</a> 层（<a href="../pages/Z-level.html">z-level</a>）内传输动力，竖直轴（<kbd>v</kbd>）则跨 Z 层传输。</p>
+<h2 id="Construction">2 建造（<a href="../pages/Construction.html">Construction</a>）</h2>
+<p>机械部件有两种可建造的基本状态：“stable foundation”（稳定地基）或“hanging”（悬挂）。按 <kbd>q</kbd> 查看已建造的机械时可见此状态。</p>
+<p>“stable foundation”的机械名副其实：部件建在坚实地面上，因而有坚实基座可依靠。“hanging”部件不建在坚实地面上，而是建在现有机械或部件旁或其上。它的唯一支撑来自相邻部件。此法可串联，使机械仅有一个部件在坚实地面上，其余都悬在空中。</p>
+<p>可能的优点包括防入侵敌人破坏（如果他们够不到机械部件，就毁不掉它们）。但风险也高：如果坚实地面上的部件被毁，其余部件将坍塌。</p>
+<p>拉杆可钩接到动力传导（又称“power <a href="../pages/Train.html">train</a>”动力列）中的齿轮组上，使拉杆拉下时，通过该齿轮组的动力“断开”。若齿轮以此方式断开且正支撑着悬挂的机械部件，那些悬挂部件将自动解构成基本部件，因为它们不再有支撑。与任何被解构的建筑一样，它们可以重建。</p>
+<h2 id="Machinery_overview">3 机械总览（<a href="../pages/Machinery.html">Machinery</a> overview）</h2>
+<p><i>这是关于不同机械部件如何工作、如何协同工作的总览，并介绍各自的基础知识。它们都有更详细的说明——理解基础后，请查阅<b>主条目</b>作更完整讨论——这些链接将以<b>粗体</b>列出。</i></p>
+<p><b>机械（Machinery）</b>在《<a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a>》中不只是机械部件本身。它是各种系统：触发器（拉杆或压力板）控制着风车与水车；风车水车提供动力给齿轮组和轴；齿轮组和轴传输动力；水泵和磨石使用动力。让我们把桥（bridges）也加进来，因为它们会移动，迟早会进入讨论。没有哪个部件很复杂，但组合起来可以复杂到难以想象。用 DF 机械做不到一切，但有创意就能接近。</p>
+<h3 id="Your_friend.2C_the_mechanism">3.1 你的朋友——机械装置（Your <a href="../pages/Friend.html">friend</a>, the <a href="../pages/Mechanism.html">mechanism</a>）</h3>
+<p>最基础的部件是机械装置（mechanism），它也是让你建造落石陷阱（stonefall traps）的同一种东西——它还能变成拉杆（<a href="Lever.html">lever</a>）、压力板（<a href="../pages/Pressure_Plate.html">pressure plate</a>）或齿轮组（<a href="../pages/Gear_assembly.html">gear assembly</a>）——以及所有其它各种简单单图块陷阱。机械装置用机械师（<a href="../pages/Mechanic.html">mechanic</a>）劳动、在机械师作坊（<a href="../pages/Mechanic&#x27;s_Workshop.html">mechanic's workshop</a>）以石料（<a href="../pages/Stone.html">stone</a>）制得，或在熔炉（<a href="../pages/Forge.html">forge</a>）以武器级金属制得。机制的“品質”（<a href="../pages/Quality.html">quality</a>）在建造 DF 机械时看不出差别，所以任何机制都与其它一样好用*，包括极罕见但可能的神器机制。</p>
+<p><i>（* 例外是岩浆（magma），要求岩浆安全（<a href="../pages/Magma_safe.html">magma safe</a>）机制——那是另一话题，但基本就这些。）</i></p>
+<p>主条目：<b><a href="Mechanism.html">Mechanism（机械装置）</a></b>、<a href="Trap.html">Trap（陷阱）</a></p>
+<h3 id="Triggers">3.2 触发器（Triggers）</h3>
+<p>机制装置最简单的机械用途是触发器，通常是拉杆。拉杆和压力板都是“触发器”——它们触发别的东西发生。那个“别的东西”由你在“链接”（<a href="../pages/Link.html">link</a>）二者时决定——触发器与要被激活的对象。</p>
+<h4 id="Levers">3.2.1 拉杆（Levers）</h4>
+<p>机制装置用 Build → Traps/Levers（建造 → 陷阱/拉杆，<kbd>b</kbd>、<kbd>Shift-t</kbd> 等）安置为拉杆。</p>
+<p>主条目：<b><a href="Lever.html">Lever（拉杆）</a></b></p>
+<h4 id="Pressure_plates">3.2.2 压力板（<a href="../pages/Pressure_plates.html">Pressure plates</a>）</h4>
+<p>压力板像拉杆一样工作，但基于被踩踏，或流体达到一定深度。触发过程（及其问题）相同，但安置压力板时你有一些可指定的变量——是否由友军/敌军触发、触发者体型大小（最小与最大），或流体深度（1/7、2/7、7/7 等）。</p>
+<p>压力板同样经 Build → Traps/Levers 安置。</p>
+<p>主条目：<b><a href="Pressure_Plate.html">Pressure plate（压力板）</a></b></p>
+<h4 id="Connection_and_activation">3.2.3 连接与激活（Connection and activation）</h4>
+<p>若你只是把拉杆连到某物上，那么矮人拉下拉杆即可激活该物。若是压力板，则被踩或流体达到指定深度即可——就这么简单。</p>
+<p>附在支撑物（<a href="../pages/Support.html">support</a>）上时，支撑物坍塌（并带倒它所支撑的一切，~若~那确实是与它相连的最后一件东西！）。附在笼子（<a href="Cage.html">cage</a>）或链条（<a href="../pages/Chain.html">chain</a>）上时，它会放出其中乘员。两者都是一次性的。</p>
+<p>连到屏障——门、舱口、水闸或桥——时，它成为这些东西的唯一激活手段。矮人无法打开或关闭已链接的门/舱口（且无拉杆无法开关水闸或桥）。</p>
+<p>主条目：<b><a href="Door.html">Door（门）</a></b>、<b><a href="Hatch.html">Hatch（舱口）</a></b>、<b><a href="Floodgate.html">Floodgate（水闸）</a></b></p>
+<h4 id="On.2Foff.2C_open.2Fclose">3.2.4 开/关、开/闭（On/off, open/close）</h4>
+<p>注意，触发器不会只是让屏障“切换”（toggle）——它并不<i>总是</i>“一拉就开、一拉就关”。拉杆必须处于正确的“相位”（phase）（左或右）才能开或关，若屏障相位不对，什么都不会发生。这意味着你不能链接一扇门、打开它、再链接另一扇并让它们互为相反状态（一个开一个关）——它们几乎立刻就会重新“同相”，一起开、一起关。*然而齿轮组<i>可以</i>保持相反状态，前提是第二个齿轮组在第一个脱开时被建造并链接。</p>
+<p>完整列表见<b><a href="Trigger.html">此处</a></b>。</p>
+<p><i>（* 但有办法实现——完整讨论读主条目。）</i></p>
+<h4 id="Activation_lag_time">3.2.5 激活延迟时间（Activation <a href="../pages/Lag.html">lag</a> <a href="../pages/Time.html">time</a>）</h4>
+<p>还要注意，几种屏障“立即”（immediately）响应，另几种则有延迟（详情见<b>同一列表</b>）。若有延迟且你快速开/关触发器，它将相位错位，在等第一个命令时错过第二个命令。还有，如果门、舱口或水闸在收到“关闭”信号的瞬间被撑开，它就关不上，同样会相位错位。此时拉杆须拉两次：一次恢复同相，一次按你想要的方式激活。矮人或其它生物通过时会把上述每种结构撑开而阻止关闭，门与水闸还会因其图块上躺着的物品而被堵住。</p>
+<h3 id="Machine_power">3.3 机械动力（<a href="../pages/Machine.html">Machine</a> power）</h3>
+<p>你可以手动运行水泵（<a href="../pages/Pump.html">pump</a>）（或用手磨代替磨石研磨（<a href="../pages/Milling.html">milling</a>）），但有两种动力系统可用来驱动水泵和磨石：<b>风车（windmills）</b>和<b>水车（<a href="Water.html">water</a> wheels）</b>。两者都是建筑——你像建作坊一样建造它们。有些限制与注意事项——建错（无支撑）它们会坍塌。</p>
+<h4 id="Windmills">3.3.1 风车（Windmills）</h4>
+<p>风车提供 0、20 或 40 动力——这取决于你地图上的“风”，要么有要么没有——它在整张地图和时间内恒定，你在建第一座风车前不知道。<kbd>q</kbd> 会显示地图上该风车的动力。动力从底部经齿轮或轴输出。或者你也可直接建在要被驱动的物品上方——也可行（但那就没办法关掉它了——见下）。</p>
+<p>主条目：<b><a href="Windmill.html">Windmill（风车）</a></b></p>
+<h4 id="Water_wheels">3.3.2 水车（Water wheels）</h4>
+<p>水车若下方有“流动”（<a href="Flow.html">flow</a>）（比如来自河流）则提供 100 动力（但水车本身消耗 10，包括第一台被动力驱动的，所以净计 90）。你也可以在自己挖的渠道里造人工流动（如果你偏好）。排几台，你想要的动力就有了。动力从侧面输出。</p>
+<p>（注意——太多流水会拖慢你的帧率。小心别贪多。）</p>
+<p>主条目：<b><a href="Water_wheel.html">Water wheel（水车）</a></b>、<b><a href="Power.html">Power（动力）</a></b></p>
+<h4 id="Power_connection_-_gears_.26_axles">3.3.3 动力连接——齿轮与轴（Power connection - gears &amp; axles）</h4>
+<p>连接很简单，尤其如果你玩过 tinkertoys（小机械玩具拼装）。若你在动力源旁紧挨着建水泵或磨石，并排触碰，它们自动连接。（在另一件上方、跨楼层“建”，则复杂——见条目。）若动力源与目的地之间有距离（水平或竖直），就用轴与齿轮组。轴就是原木——1 根原木水平直线可达 3 个图块（不过 3 根原木可延伸到 10 个图块），竖直则 1 个图块，并且可互相直接连接。安置的齿轮组（更多机制装置）可让你改变轴线的方向，水平或竖直皆可。</p>
+<p>主条目：<b><a href="Axle.html">Axle（轴）</a></b>、<b><a href="Gear_assembly.html">Gear assembly（齿轮组）</a></b></p>
+<h4 id="Power_consumption">3.3.4 动力消耗（Power consumption）</h4>
+<p>水泵和磨坊各消耗 10 动力（水车亦然，无论动力与否）。齿轮组每个 5 动力，轴每图块 1。所以你可有一座产 40 动力的风车，4 个轴过去、一个齿轮、3 个轴上行、又一个齿轮、再加一个水泵和磨坊紧邻那齿轮——那是 4+5+3+5+(10+10) = 37——没问题。若想要更多动力，就需要另一座风车或水车，并接入电网。</p>
+<p>水车、风车、水泵、磨坊、轴和齿轮用 <kbd>q</kbd> 查看时都会显示它们拥有的动力和该组合所需的动力。若无动力，说明你做错了什么。</p>
+<h4 id="Turning_powered_machinery_on.2Foff">3.3.5 开关动力机械（Turning powered machinery on/off）</h4>
+<p>你也可以把触发器链接到齿轮组，使之在动力列中脱开该齿轮——这就是开关接在动力上的水泵的方法，也是制造流体陷阱的方法：当目标处于期望位置时自动“开启”。</p>
+<p>注意：若驱动水泵，先建齿轮与拉杆并<b>先</b>链接它们，然后在连接动力前拉下拉杆使齿轮脱开——否则，你选中的流体会欢快地涌入你的要塞，直到你找到关闭刚刚建好东西的方法。）</p>
+<p>另外注意，脱开风车正下方的齿轮会使风车坍塌；若脱开的齿轮组是水车的唯一支撑，同样会坍塌。“脱开”的齿轮必须位于动力列的更后位置，或者水车必须从另一侧得到支撑，比如由一根轴支撑。</p>
+<p>若在水泵或磨石上方建齿轮组，也可行，但中间的地板必须<b>先</b>挖掉（channeled）。</p>
+<p>主条目：<b><a href="Gear_assembly.html">Gear assembly（齿轮组）</a></b></p>
+<p>那些算“相邻”的物品还有些怪癖——有时地板会挡路，有时不会，取决于建筑——细节读每种机械的条目。</p>
+<p>这些都不难建造或连接，动手做是最好的学习方式。稍微计划一下，预期第一次达不到100%最优，你第二次就能做对。</p>
+<ul><li><b>按“负载”（Load）切换</b></li></ul>
+<p>由于所有相连机械在动力消耗高于动力供应时会瞬间关机或无法启动工作，你也可以靠让系统“超载”（overtaxing）来关掉机械。比如把 20 动力的风车直接建在它驱动的两个水泵上方，在一个水泵上接一个齿轮，使其啮合时把“负载”增至 25，再靠切换那个齿轮来开关水泵。此方案有些风险，因为部件被毁或解构而降低负载时，机械可能自发激活。</p>
+<p>由于此法会关掉连接同一动力源的所有机械，只有在动力基础设施高度分散时才真正可行——你应让小股机械由各自直连的风车供动。当从大型中央装置（e.g. 大片水车阵）取电时，唯一实用的选项，就是按前一段所述方式启用和切断连接。</p>
+<h4 id="Weather">3.3.6 天气（<a href="../pages/Weather.html">Weather</a>）</h4>
+<p>正如你可能预期，浸在水（water）中的机械若水结冰（freezes）就会停摆。也许不那么显然，建在天然冰地板（比如冰冻池塘表面）上的机械也会结冰。这类部件的信息界面会写“Frozen Here”，而连接的部件会写“Frozen Elsewhere”。</p>
+<h2 id="Building.2Fconnection_limitations">4 建造/连接限制（<a href="../pages/Building.html">Building</a>/connection limitations）</h2>
+<p><b>机械</b>（包括轴、齿轮组和螺旋泵）与其它建筑不同。它可在两种状态之一建造：</p>
+<ul><li><b>Stable Foundation（稳定地基）</b>——机械建在地板上，天然或建造的皆可。</li>
+<li><b>Hanging（悬挂）</b>——机械建时附在另一件机械上，通常在齿轮组（为向下或水平传递动力）或水泵上方。除螺旋泵外（需额外支撑要求——见下），无需额外支撑。支撑机械只需已被指定（designated）即可建造悬挂机械——不必已完工，但动力连接完成前可能需完工（视设计）。若支撑机械被取消、禁用或移除，悬挂机械将坍塌为基础材料。</li></ul>
+<ul><li><b>风车（Windmills）</b>只能连到其中心图块正下方的机械，或相邻的风车。</li>
+<li>建在地板上的风车有时会透过地板传动力，但似乎取决于建造顺序——为最大可靠性，把地板挖掉（<a href="Channel.html">channel</a> out）。</li>
+<li><b>水车（Water wheels）</b>只能连到其中心图块任一侧的机械。</li>
+<li><b>螺旋泵（Screw pumps）</b>可从任何图块、任何方向连到机械。（然而，螺旋泵的可行走图块下方必须有地板，所以不能在可行走图块正下方连接。）</li>
+<li><b>齿轮组（Gear assemblies）</b>向所有方向连接。</li>
+<li>被拉杆断开的齿轮组不支撑机械。任何机械不能悬在其上，已悬挂其上的都会散架。在下文 #2 中，断开齿轮组会拆掉风车，并在重新连接前阻止再建一座。</li>
+<li><b>水平轴（Horizontal axles）</b>连到任一端，或齿轮组或机械。</li>
+<li><b>竖直轴（Vertical axles）</b>连到正上正下，或齿轮组或机械。</li></ul>
+<h3 id="Unusual_windmill_behavior_examples">4.1 风车异常行为示例（Unusual <a href="../pages/Windmill.html">windmill</a> behavior examples）</h3>
+<p>在下面的图示中，棕色是风车及其所站的地板，黑色是另一层的地板，星号是齿轮组。风车只向其中心点正下方的图块提供动力。</p>
+<ul><li>#1 若齿轮组在风车完工前安装则不工作。若齿轮组后来安装<b>或</b>被脱开又重新啮合（e.g. 由拉杆），它从风车得到动力。不断开的地板总是给风车提供支撑，并意味着入侵者无法利用风车-机械连接进入要塞。</li>
+<li>#2 只要矮人能抵达建筑工地就工作——风车旁邻近任一图块皆可。这与 1) 相同，但它是“悬挂”的，风车由齿轮组支撑。你无法在不使风车解构的情况下“脱开”此齿轮，且会飞或会爬的攻击者可利用那空格图块进入你的机械。</li></ul>
+<p><b>侧视图（Side view）</b>图例：棕色 - = 为风车及其地板，* 为齿轮组，1 与 2 为示例编号。ASCII 图如下（原样保留符号）：</p>
+<pre>- = -   - = -
+  *       *
+  1       2</pre>
+<p>（图例译文：横线与等号为风车与地板，星号为齿轮组；原图两组并排，左组编号 1，右组编号 2。）</p>
+<h2 id="See_also">5 参见（See also）</h2>
+<ul><li><a href="Trigger.html">Trigger（触发器）</a></li>
+<li><a href="Repeater.html">Repeater（中继器）</a></li>
+<li><a href="Computing.html">Computing（计算）</a></li>
+<li><a href="Trap_design.html">Trap design（陷阱设计）</a></li></ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

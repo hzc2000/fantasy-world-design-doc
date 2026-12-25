@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Density - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Density" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Density.html">英文原页</a></nav>
+<h1>Density<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325917（2026-12-22T21:10:48Z）· <a href="https://dwarffortresswiki.org/index.php/Density" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p><b><a href="Material.html">Material</a> properties（材料性质）导航</b>：Defined 已定义：<a href="Value.html">Value</a>（价值）· <a href="Color.html">Color</a>（颜色）· Density（密度）· <a href="../pages/Strain_at_yield.html">Strain at yield</a>（屈服应变）· <a href="Temperature.html">Temperature</a> <a href="../pages/Values.html">values</a>（温度值）；Derived 导出：<a href="Magma.html">Magma</a> safety（耐岩浆性）· <a href="Fire.html">Fire</a> safety（防火性）；Fluids 流体：<a href="Depth.html">Depth</a>（深度）· <a href="Flow.html">Flow</a>（流动）· <a href="../pages/Pressure.html">Pressure</a>（压力）。</p>
+<p>Density 是 material property（材料性质），连同 volume（体积），决定由该材料制成的物体的 <a href="../pages/Weight.html">weight</a>/<a href="../pages/Mass.html">mass</a>（重量／质量）。</p>
+<p>Density 影响 weight（重量），进而影响矮人搬运事物的难易。Density 影响武器攻击的 momentum（动量），但影响有限；600 密度物体的动量是 infinite density（无限密度）物体的 80%，而所有普通金属密度都显著大于此，故决定哪种武器更强时你通常可忽略它。Density 还影响 <a href="../pages/Fall.html">fall</a> <a href="../pages/Damage.html">damage</a>（坠落伤害）。DF 以向你射地面（shooting the <a href="../pages/Ground.html">ground</a> at you）模拟坠落，所以 denser <a href="../pages/Floors.html">floors</a>（更密地板）造成更多伤害。</p>
+<p>Density 在《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》中的单位是 kg/m<sup>3</sup> *。（* 例如现实中纯金密度为 19.32 grams/cm<sup>3</sup>，计算得 19,320 kg/m<sup>3</sup>，与 DF 金的密度数值相同（见下表）。）</p>
+<h2><span class="mw-headline" id="Density_of_some_materials">若干材料密度（Density of some <a href="../pages/Materials.html">materials</a>）</span></h2>
+<p>请注意，并非所有形态的物品大小相同，因此实际应用时（如 <a href="Door.html">door</a> prize 奖品门）考虑实际重量时不可相比。石块（包括 <a href="../pages/RAW.html">raw</a> <a href="Ore.html">ore</a> 原矿）尺寸为 100,000 cm<sup>3</sup>，原木（<a href="../pages/Log.html">log</a> of <a href="Wood.html">wood</a>）为 50,000 cm<sup>3</sup>，而金属条（或石木块）尺寸只有 6,000 cm<sup>3</sup>，石对金属之差约 ~16.67:1，木对金属约 ~8.33:1。</p>
+<p>请注意，截至 v.50，'density' 不再是钝击（及他类）伤害的首要因素。Heavier <a href="../pages/Weapons.html">weapons</a>（更重武器）(often*)（常）挥得更慢，产生'momentum'（动量）（mass×velocity 质量×速度），这现在是判定伤害的很大因素。(* depends on the <a href="Creature.html">creature</a> swinging the <a href="Weapon.html">weapon</a> 的 <a href="../pages/Strength.html">strength</a>（依挥武生物的力量）and other factors, including a coded hard "<a href="Cap.html">cap</a>" on that momentum.（以及其他因素，包括对该动量的 coded hard "cap"（硬上限）。见下文 Density vs. weapon momentum 子节。））</p>
+<table class="wikitable">
+<tbody><tr><th>名称（<a href="../pages/Name.html">Name</a>）</th><th>类型（Type）</th><th>密度（Density）</th><th>注（<a href="../pages/Notes.html">Notes</a>）</th></tr>
+<tr><td><a href="../pages/Feather_tree.html">Feather tree</a></td><td>Wood</td><td>100</td><td>Least <a href="../pages/Dense.html">dense</a> wood, found only in <a href="../pages/Good.html">good</a> <a href="../pages/Biomes.html">biomes</a>（最不密的木材，仅在善良生态群系-found）</td></tr>
+<tr><td><a href="Papaya.html">Papaya</a></td><td>Wood</td><td>130</td><td>Second least dense wood, found only in <a href="../pages/Tropical.html">tropical</a> biomes（次不密木材，仅热带生态群系-found）</td></tr>
+<tr><td><a href="Candlenut.html">Candlenut</a></td><td>Wood</td><td>140</td><td>Third least dense wood, found only in tropical biomes</td></tr>
+<tr><td><a href="Adamantine.html">Adamantine</a></td><td><a href="Metal.html">Metal</a></td><td>200</td><td>Least dense metal, <a href="../pages/Light.html">light</a> enough that it has much lower momentum* in weapon attacks than others (<a href="About.html">about</a> 57% for a normal <a href="Dwarf.html">dwarf</a>)（最不密金属，轻到 weapons attacks 中动量远低（普通矮人约 57%））</td></tr>
+<tr><td><a href="../pages/Raw_adamantine.html">Raw adamantine</a></td><td><a href="Stone.html">Stone</a></td><td>200</td><td>Least dense stone（最不密石头）</td></tr>
+<tr><td><a href="../pages/Kapok.html">Kapok</a></td><td>Wood</td><td>260</td><td>Fourth least dense wood, found only in tropical biomes</td></tr>
+<tr><td><a href="Willow.html">Willow</a></td><td>Wood</td><td>390</td><td>Fifth least dense wood, found near <a href="Water.html">water</a>, most widespread of "light" wood（第五不密木材，近水-found，最广布的"light"轻木）</td></tr>
+<tr><td><a href="Bone.html">Bone</a></td><td>Organics</td><td>500</td><td></td></tr>
+<tr><td><a href="Leather.html">Leather</a></td><td>Organics</td><td>500</td><td></td></tr>
+<tr><td><a href="Silk.html">Silk</a></td><td>Organics</td><td>500</td><td></td></tr>
+<tr><td><a href="../pages/Yarn.html">Yarn</a></td><td>Organics</td><td>500</td><td></td></tr>
+<tr><td><a href="../pages/Tunnel_tube.html">Tunnel tube</a></td><td>Wood</td><td>500</td><td>Least dense <a href="../pages/Underground.html">underground</a> wood, found only in <a href="../pages/Caverns.html">caverns</a>（最不密地下木材，仅洞穴-found）</td></tr>
+<tr><td>"typical" wood</td><td>Wood</td><td>600</td><td>There are nearly about twenty varieties of wood at 600+/-20, about twenty (unlisted here) that weigh less, and about twenty (unlisted here) that weigh more. See Wood for a full list and discussion.（约二十种木材在 600±20，约二十种（此处未列）更轻，约二十种（此处未列）更重。完整清单讨论见 Wood 条目。）</td></tr>
+<tr><td><a href="../pages/Persimmon.html">Persimmon</a></td><td>Wood</td><td>835</td><td>Densest wood found in <a href="../pages/Temperate.html">temperate</a> biomes（温带生态群系-found 最密木材）</td></tr>
+<tr><td><a href="Olive.html">Olive</a></td><td>Wood</td><td>990</td><td>Densest "normal" wood, found only in tropical biomes（最密"normal"木材，仅热带生态群系-found）</td></tr>
+<tr><td><a href="../pages/Divine_metal.html">Divine metal</a></td><td>Metal</td><td>1000</td><td>Second least dense metal, about 86.6% momentum on attacks*（次不密金属，攻击动量约 86.6%*）</td></tr>
+<tr><td><a href="../pages/Glumprong.html">Glumprong</a></td><td>Wood</td><td>1200</td><td>Densest above-ground wood (by far), found only in <a href="../pages/Evil.html">evil</a> biomes（最密地上木材（遥遥领先），仅邪恶生态群系-found）</td></tr>
+<tr><td><a href="../pages/Blood_thorn.html">Blood thorn</a></td><td>Wood</td><td>1250</td><td>Densest wood, underground, found only in caverns（最密木材，地下，仅洞穴-found）</td></tr>
+<tr><td><a href="../pages/Lignite.html">Lignite</a></td><td>Stone</td><td>1250</td><td></td></tr>
+<tr><td><a href="Jet.html">Jet</a></td><td>Stone</td><td>1320</td><td>Least dense non-economic stone（最不密非经济石）</td></tr>
+<tr><td><a href="Earthenware.html">Earthenware</a></td><td><a href="Ceramic.html">Ceramic</a></td><td>1360</td><td></td></tr>
+<tr><td><a href="Plant.html">Plant</a> <a href="Cloth.html">cloth</a></td><td>Organics</td><td>1520</td><td></td></tr>
+<tr><td><a href="../pages/Stoneware.html">Stoneware</a></td><td>Ceramic</td><td>2000</td><td></td></tr>
+<tr><td><a href="Saltpeter.html">Saltpeter</a></td><td>Stone</td><td>2105</td><td></td></tr>
+<tr><td><a href="../pages/Petrified_wood.html">Petrified wood</a></td><td>Stone</td><td>2200</td><td>Least dense "<a href="../pages/Magma-safe.html">magma-safe</a>" stone（最不密"magma-safe"石）</td></tr>
+<tr><td><a href="Gypsum.html">Gypsum</a> relatives</td><td>Stone</td><td>2300</td><td></td></tr>
+<tr><td>Gypsum</td><td>Stone</td><td>2320</td><td></td></tr>
+<tr><td><a href="../pages/Porcelain.html">Porcelain</a></td><td>Ceramic</td><td>2403</td><td></td></tr>
+<tr><td><a href="Glass.html">Glass</a></td><td><a href="Gem.html">Gem</a></td><td>2600</td><td></td></tr>
+<tr><td>(<a href="../pages/General.html">General</a>) stone</td><td>Stone</td><td>2670</td><td></td></tr>
+<tr><td>Ordinary gem</td><td>Gem</td><td>2670</td><td></td></tr>
+<tr><td><a href="Aluminum.html">Aluminum</a></td><td>Metal</td><td>2700</td><td>Least dense "normal" metal（最不密"normal"金属）</td></tr>
+<tr><td><a href="Limestone.html">Limestone</a></td><td>Stone</td><td>2710</td><td></td></tr>
+<tr><td><a href="Marble.html">Marble</a></td><td>Stone</td><td>2780</td><td></td></tr>
+<tr><td><a href="Calcite.html">Calcite</a></td><td>Stone</td><td>2930</td><td></td></tr>
+<tr><td><a href="../pages/Diamond.html">Diamond</a> (any)</td><td>Gem</td><td>3520</td><td></td></tr>
+<tr><td><a href="Cobaltite.html">Cobaltite</a></td><td>Stone</td><td>6295</td><td></td></tr>
+<tr><td><a href="Zinc.html">Zinc</a></td><td>Metal</td><td>7135</td><td></td></tr>
+<tr><td><a href="../pages/Tin.html">Tin</a></td><td>Metal</td><td>7280</td><td></td></tr>
+<tr><td><a href="../pages/Lay_Pewter.html">Lay pewter</a></td><td>Metal</td><td>7280</td><td></td></tr>
+<tr><td><a href="Galena.html">Galena</a></td><td>Stone</td><td>7500</td><td>Ore of <a href="Lead.html">lead</a>（铅矿）</td></tr>
+<tr><td><a href="Pitchblende.html">Pitchblende</a></td><td>Stone</td><td>7600</td><td>Most dense "magma-safe" non-economic stone, excepting <a href="Slade.html">Slade</a>（除 Slade 外最密"magma-safe"非经济石）</td></tr>
+<tr><td><a href="Iron.html">Iron</a></td><td>Metal</td><td>7850</td><td>standard <a href="../pages/Weapons-grade.html">weapons-grade</a> metal, 98.125% max momentum*（标准武器级金属，最大动量 98.125%*）</td></tr>
+<tr><td><a href="Steel.html">Steel</a></td><td>Metal</td><td>7850</td><td>standard weapons-grade metal, 98.125% max momentum*</td></tr>
+<tr><td><a href="Cinnabar.html">Cinnabar</a></td><td>Stone</td><td>8100</td><td>Densest non-economic stone, excepting Slade</td></tr>
+<tr><td><a href="Bronze.html">Bronze</a></td><td>Metal</td><td>8250</td><td>standard weapons-grade metal, 98.2% max momentum*</td></tr>
+<tr><td><a href="Nickel.html">Nickel</a></td><td>Metal</td><td>8800</td><td></td></tr>
+<tr><td><a href="Copper.html">Copper</a></td><td>Metal</td><td>8930</td><td>standard weapons-grade metal, 98.35% max momentum*</td></tr>
+<tr><td><a href="Silver.html">Silver</a></td><td>Metal</td><td>10490</td><td>standard weapons-grade metal, 98.59% max momentum*</td></tr>
+<tr><td>Lead</td><td>Metal</td><td>11340</td><td></td></tr>
+<tr><td><a href="Gold.html">Gold</a></td><td>Metal</td><td>19320</td><td></td></tr>
+<tr><td><a href="Platinum.html">Platinum</a></td><td>Metal</td><td>21400</td><td>Densest metal, 99.3% max momentum*（最密金属，最大动量 99.3%*）</td></tr>
+<tr><td><a href="../pages/Native_platinum.html">Native platinum</a></td><td>Stone</td><td>21400</td><td>Densest <a href="Economic_stone.html">economic stone</a> (and ore)（最密经济石（亦为矿））</td></tr>
+<tr><td>Slade</td><td>Stone</td><td>200,000</td><td>Densest stone, cannot normally be mined.（最密石头，通常 cannot normally be mined 不可开采。）</td></tr></tbody></table>
+<p>(* re "momentum" in determining damage for a weapon or collision, see next sub-section)（* 关于武器或碰撞伤害判定中的动量，见下一小节。）</p>
+<h2><span class="mw-headline" id="Density_vs._weapon_momentum">密度与武器动量（Density vs. weapon momentum）</span></h2>
+<p>In <a href="../pages/Previous_versions.html">previous versions</a>, the denser the material the heavier a weapon was, and the more damage that weapon would do in <a href="Combat.html">combat</a>, especially <a href="../pages/Blunt.html">blunt</a> weapons - simple. However, that difference has been largely limited in the current combat system by determining "momentum", which is {weight x velocity}. Heavier weapons tend to be swung less quickly, so the old "heavier = more" <a href="../pages/Rule.html">rule</a> is no longer that simple. There are many variables, significantly including <a href="../pages/Size.html">size</a> and strength of the combatant, but "momentum" is now the go-to value for determining "best" metal for blunt attacks.</p>
+<p>（译：旧版本中，材料越密武器越重，在战斗中造成的伤害越多，尤其钝器——简单。然而当前战斗系统 largely limited（大致限制）了那差异，by determining "momentum"（以判定动量），which is {weight x velocity}（即重量×速度）。Heavier weapons tend to be swung less quickly（更重武器倾向挥得更慢），所以 old "heavier = more" rule（旧“越重越强”规则）is no longer that simple（不再那么简单）。There are many variables, significantly including size and strength of the combatant（变量很多，显著包括战斗者的 size 与 strength（体型与力量）），but "momentum" is now the go-to value for determining "best" metal for blunt attacks.（但 momentum 现在是判定钝击"best（最佳）"金属的 go-to value（首选值）。））</p>
+<p>And with a variation for maximum (based on strength/etc) momentum of between 98.125 (iron/steel) to 98.59 (silver), that's a difference of &lt;.005, less than half of one percent. And steel <a href="../pages/Remains.html">remains</a> the "hardest" of the standard <a href="../pages/Metals.html">metals</a>, which, while a small factor, is enough to offset the weight. Even platinum, the old, rare moody holy grail of blunt weaponry, is now capped at a max 99.3%, only a 1.2% increase over steel. Meanwhile, the significant increased weight of such weapons does <a href="../pages/Count.html">count</a> directly toward tiring a combatant, making "heavier" weapons even less attractive for all but the strongest, most indefatigable <a href="../pages/Dwarves.html">dwarves</a>.</p>
+<p>（译：And with a variation for maximum (based on strength/etc) momentum of between 98.125 (iron/steel) to 98.59 (silver)（以最大（基于力量等）动量 98.125（铁/钢）至 98.59（银）之 variation（变化）计），that's a difference of &lt;.005, less than half of one percent.（差 &lt;.005，不足百分之零点五。）And steel remains the "hardest" of the standard metals, which, while a small factor, is enough to offset the weight.（而 steel 仍是标准金属中"hardest"（最硬）的，while a small factor（虽小因素），is enough to offset the weight（足以抵消重量）。）Even platinum, the old, rare moody holy grail of blunt weaponry, is now capped at a max 99.3%, only a 1.2% increase over steel.（Even platinum（连铂亦然），the old, rare moody holy grail of blunt weaponry（旧的稀有 moody 圣杯钝器）, is now capped at a max 99.3%（今封顶最大 99.3%），only a 1.2% increase over steel（仅比钢增 1.2%）。）Meanwhile, the significant increased weight of such weapons does count directly toward tiring a combatant, making "heavier" weapons even less attractive for all but the strongest, most indefatigable dwarves.（Meanwhile（同时），the significant increased weight of such weapons does count directly toward tiring a combatant（这类武器显著增加的重量直接计入使战斗者 <a href="../pages/Tired.html">tired</a> 疲劳），making "heavier" weapons even less attractive for all but the strongest, most indefatigable dwarves.（使"heavier"武器对除最强壮、最不知疲倦矮人外更没吸引力。））</p>
+<p>Bottom line, against un armored opponents (i.e. most <a href="../pages/Animals.html">animals</a>, <a href="Kobold.html">kobold</a> <a href="../pages/Thieves.html">thieves</a>, simple <a href="../pages/Undead.html">undead</a>, etc.), any metal <a href="../pages/Bludgeoning.html">bludgeoning</a> weapon is overkill and will merrily <a href="../pages/Break.html">break</a> <a href="../pages/Bones.html">bones</a> and crush <a href="../pages/Skulls.html">skulls</a> with ease. Against armored targets, all metals now work about the same. You can safely <a href="../pages/Save.html">save</a> your steel (and even iron and bronze) and use whatever metal(<a href="../pages/%s.html">s</a>) you have in surplus, and you're not hurting your hammer-/mace-dwarves by any amount that anyone would <a href="../pages/Notice.html">notice</a> in game play; and weaker warriors don't have to lug around silver weapons, fatiguing themselves half-way through an encounter.</p>
+<p>（译：Bottom line（归根结底），against un armored opponents (i.e. most animals, kobold thieves, simple undead, etc.)（对付无甲对手（即大多数动物、kobold thieves（狗头人窃贼）、simple undead（简单亡灵）等）），any metal bludgeoning weapon is overkill and will merrily break bones and crush skulls with ease.（任何金属钝击武器都 overkill（过剩），会 merrily break bones and crush skulls with ease（轻松愉快地折骨碎颅）。）Against armored targets, all metals now work about the same.（对付 armored targets（有甲目标），所有金属现在 work about the same（效果大致相同）。）You can safely save your steel (and even iron and bronze) and use whatever metal(s) you have in surplus, and you're not hurting your hammer-/mace-dwarves by any amount that anyone would notice in game play; and weaker warriors don't have to lug around silver weapons, fatiguing themselves half-way through an encounter.（你可 safely save your steel（安全省下你的钢）（and even iron and bronze）（连铁与青铜亦然）and use whatever metal(s) you have in surplus（用手头 surplus（剩余）的任何金属），and you're not hurting your hammer-/mace-dwarves by any amount that anyone would notice in game play（且不会 hurt 你的 hammer-/mace-dwarves 以任何在游玩中可察觉的量）；and weaker warriors don't have to lug around silver weapons, fatiguing themselves half-way through an encounter.（较弱战士亦不必 lug around silver weapons（拖着银武器），fatiguing themselves half-way through an encounter（在遭遇中途自疲）。））</p>
+<p><a href="../pages/Note.html">Note</a> that it's been reported that these "maximums" are not capped in weapons <a href="../pages/Traps.html">traps</a> which, presumably, have no variable "strength", and so heavier weapon materials, certainly for blunt but also for <a href="../pages/Slashing.html">slashing</a>/<a href="../pages/Piercing.html">piercing</a> attacks, do perform better (accounting for the superior metal rule for the latter).</p>
+<p>（译：请注意，据报告，这些"maximums（最大值）"not capped in weapons traps（在武器陷阱中未封顶），which, presumably, have no variable "strength"（presumably（大概）没有 variable strength（可变力量）），and so heavier weapon materials, certainly for blunt but also for slashing/piercing attacks, do perform better (accounting for the superior metal rule for the latter).（所以更重武器材料，certainly for blunt（钝器必如此）but also for slashing/piercing attacks（刃/刺攻击亦然），do perform better（表现更好）（accounting for the superior metal rule for the latter）（后者 accounts for superior metal rule（优金属规则））。））</p>
+<p>See also <a href="Material_science.html">Material science</a>#<a href="Attack.html">Attack</a> Momentum for more technical details（更多技术细节见 Material <a href="../pages/‼SCIENCE‼.html">science</a>#Attack Momentum）。</p>
+<h2><span class="mw-headline" id="See_also_5">另见（See also）</span></h2>
+<p><a href="Size.html" title="Size">Size（体型）</a> · <a href="Weight.html" title="Weight">Weight（重量）</a></p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

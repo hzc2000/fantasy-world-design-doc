@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security design - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Security_design" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Security_design.html">英文原页</a></nav>
+<h1>Security design<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 315910（2026-05-04T16:14:41Z）· <a href="https://dwarffortresswiki.org/index.php/Security_design" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><table>
+<tbody><tr>
+<td><span class="img-ph">🖼 Announce migrant icon.png</span>
+</td>
+<td>注意：入侵者现在会跳跃攀爬、建桥筑梯、挖穿天然墙，并用冲锤毁建筑。他们还会最终学到陷阱位置并利用此避开你的陷阱。实施这些策略前先熟悉这些机制。拿不准时，用防御工事替代坑道大概是好的第一步。
+</td></tr></tbody></table>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Security_design" title="DF2014:Security design"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p>入侵者现在会跳跃攀爬、建桥筑梯、挖穿天然墙，并用冲锤毁建筑。他们还会最终学到陷阱位置并利用此避开你的陷阱。实施这些策略前先熟悉这些机制。拿不准时，用防御工事替代坑道大概是好的第一步。
+</p>
+<pre>Standard key（标准图例）:
+symbol tile（符号地块） - Open space（开放空间）
++ - Constructed floor, or top of wall section from lower level（建造地板，或下层墙段顶）
+0 - Isolated wall section（孤立墙段）
+╔╦═╗
+╠╬═╣ - Connected wall（连通墙）
+║║ ║
+╚╩═╝
+╬ - Fortifications（防御工事）
+X - Up/down stairs（上下楼梯）
+&lt; - Up stair（上楼梯）
+&gt; - Down stair（下楼梯）
+▲ - Up ramp/slope（上坡道/斜坡）
+▼ - Down ramp/slope（下坡道/斜坡）
+. - natural ground（天然地面）
+☺ - dwarf（矮人）</pre>
+<h2><span class="mw-headline" id="General_suggestions">总则建议</span></h2>
+<p>总则设计包括可“plug in”（插入式）到任何典型要塞某部分的建议，和/或可改作多用途。最基本层面，中央楼梯上一座缩回桥可将地表与要塞隔离。真正 labor-intensive（劳动密集）一端，你可把想利用的荒野区域用墙完全围起，或置于壕沟后，唯一出入从基地内部。敌对生物，哪怕如埋伏者般“invisible”（隐形），从地图边缘出发、横穿地图（除偶尔使生物在地图内部生成的 bug 外）。
+</p>
+<h3><span class="mw-headline" id="Surface_isolation">表面隔离</span></h3>
+<p>拉杆一拉可将要塞与地表隔离的桥是非常有效的 preliminary defense（初步防御），加入更大更耗资源的防御时仍作后备计划。若你在山坡侧挖入口，可用升起桥；若从地表直下挖，可用中央楼梯井上方缩回桥。缩回桥优势是非致命于矮人与动物（拉杆误拉时），但建造稍复杂。
+</p>
+<h3><span class="mw-headline" id="Meeting_area_as_defense">集合区作防御</span></h3>
+<p>尤其游戏极早期，你可用集合区把动物与闲矮人吸引到某区域。这通常是相当差的防御，但对窃贼等微小威胁作报警系统、防讨厌的 kea（凯亚鹦鹉）扰储存区不坏，至少在你有更好的（不会难）之前。之后移除该区，否则它吸引闲矮人与儿童。请注意，在你指定其它之前，你厢车（wagon）所在即默认集合区，哪怕已拆。
+</p>
+<h3><span class="mw-headline" id="Guard_Animals">守卫动物</span></h3>
+<p>窃贼与埋伏都在被某物侦测到前隐形——矮人、商队、野生生物、家养动物，任何皆可。一旦发生（哪怕是地图远边一只野地耗鼠触发），游戏会暂停并给出相应公告，迫使你注意情况——这很好。因此常见做法是用动物作报警系统，约束或放牧它们于入口。
+</p><p>此类动物好位置有些考虑。若你有 1 或 2 格宽大厅，一只动物足够。若走廊 3 格宽，单只放牧动物放中间仍足够，或你可约束两只，一置大厅一侧。
+</p><p>任一布置都造出防未公告入侵的 thief-proof barrier（防贼屏障），因无位置组合可使隐形敌人不撞动物溜过。商队可无problem 地越过约束器与牧场及其内生物（然而请注意，若生物挡住其预期位置，厢车不会出现在地图边缘）。守卫动物也能看见下方一 z 层的隐藏敌人，前提中间无地板，所以空间紧时也可把他们放在入口上方。
+</p><p>除非你乐于定期失去这些动物，你应试保他们活着。
+</p><p>记住，除巨兽外任何东西都不足与装甲对手匹敌。<sup>[待核实]</sup> 看你的驯灰熊或短吻鳄把窃贼撕碎有 amusement value（娱乐价值），看哥布林钉头锤手把它们打飞遍地图、破烂垂死则 less（较少）。
+</p><p>狩猎动物观察（ sight range 视野范围）优于其普通或战争对应者。
+</p>
+<h3><span class="mw-headline" id="Basic_entryway">基本入口</span></h3>
+<p>更基础设计之一，是壕沟环绕的加固墙。壕沟应至少三格宽挖沟，防任何东西跳入要塞。每侧再多挖一格，防生物从壕沟爬出。你可灌满壕沟，不过实际降低其效能。下一步，在壕沟内侧建墙（至少离边一格）。在墙顶加一层防御工事，吓阻攀爬者并让你的神射手（marksdwarves）能向外敌人开火。
+</p>
+<h3><span class="mw-headline" id="Defending_the_edge">守卫边缘</span></h3>
+<p>你不被允许在离地图边缘五格内建墙……但此规则漏洞比美国联邦所得税代码还多。在更 versatile（多用途）攻击者出现前，不清楚有效游玩在哪结束、exploit（漏洞利用）在哪开始。（注：涉及 harpies（鹰身女妖）与 skeletal giant eagles（骷髅巨鹰）的损害，我们不负责）
+</p><p>在软土练好挖掘工，第一批移民到达时你便能用壕沟环绕大半地图。对塌方要非常非常当心，尤其陡坡对角地形——请注意下坡道不支撑相邻地板格，且无格子是被对角支撑的。
+</p><p>偶尔生物因 bug 有在地图内侧出现的怪习惯。别处可能需要额外防御。[注：曾在 6x7 地图上，马匹和其它动物也被发现出现在出发单位（48 格）左侧与上方，位于地图右下角的 5x5 无门围栏内或顶部。堵所有漏洞……]
+</p>
+<h4><span class="mw-headline" id="Design_considerations">设计考量</span></h4>
+<ul><li>壕沟应设计成只能从两侧 falling（跌落）进入。如墙，或把壕沟挖深 2 个 z 层。</li>
+<li>壕沟应保持干燥，因为迟早你会 temptation（忍不住）派人去边缘摸哥布林装备或猎害兽，接着就知道你的 Legendary Weaponsmith（传奇武器匠）甩开一切冶炼者，把时间花在把皮绳运去储存区时，撞上并决定跃入壕沟在浅水下屏息直至溺亡。（如常，其溺亡消息是你听到的第一件事）</li>
+<li>壕沟实际无需紧挨地图边缘，除非保存宝贵地表地形（如多石地图上的树）。受困矿工向外挖更可自由得救，把壕沟放在从边缘第六格或更里可进一步以水闸、墙、门修改。任何开挖都会永久把挖出格改为“Light Above Ground”（地上明亮），哪怕后来建地板封闭空间，这些特征在近边地块仍受限。</li>
+<li>因移民可能出现在野兽附近或被哥布林紧追，在更短段把最后一格围起来是好的。每一段或两段由一座独立拉杆桥服务。这可由下列完成：天然屏障。地图边缘多为连续坡道，但偶尔在不平地表、河道旁等出现断口。地板。在地图边缘坡道上建一格地板使坡道不可用。你可建吊桥抵边缘并升起。这完全阻挡几乎每种生物通过。</li>
+<li>你可用一些功夫用 Obsidian casting（黑曜石浇筑）围墙至地图边缘。</li>
+<li>你可用 DFHack 命令 gui/design 强行下建筑订单。</li></ul>
+<h3><span class="mw-headline" id="Simple_5x5_Archers_Tower">简单 5x5 射手塔</span></h3>
+<p>专门建塔驻射手，可能远离主要防御。这让你在敌人抵达大门前开火。碉堡（pillbox）可附墙建，或独立，使唯一出入从下方隧道。这些隧道可横贯地图，若无常规交通预期只需 1 格大。墙建至第二或三层再在其上雕防御工事，使你的矮人可向外开火。额外有用，在塔内或附近建军营、射箭靶、食物储存区、井和/或餐厅。加门或舱口锁他们在内。
+</p><p>放置多座塔时，请知弩（crossbows）射程 20 格，所以依你要不要重叠火力（及强度/精度），塔边相距约 15 至 38 格是推荐的。弩在 DF 中实际射程会被额外高度降低，所以你所需只是高 1 层，防敌方射手利用你的防御工事，你便稳了。（再向外挖防御壕沟也会行，把潜在敌方射手移得更远，但也把非导弹目标移得同样远。）
+</p>
+<h4><span class="mw-headline" id="Siege_engine_turrets">攻城器械炮塔</span></h4>
+<p>若够大，在碉堡内建攻城器械。仅需一格防御工事即可隔墙开火。把塔定位在入侵者常聚集处开火。
+</p><p>你要保证敌人不近身位置吓到平民操作员。挖壕沟、有间隔山谷，或建一些次级防御工事让敌人远离。与墙不同，同 z 层防御工事在任何射程都不挡攻城器械导弹。不幸地，若敌人能走到它们跟前，防御工事会保护敌人免于你的射箭火力（但不免攻城器械火力。）
+</p>
+<h3><span class="mw-headline" id="Control_Room">控制室</span></h3>
+<p>备一间（大？）房（或几间上下叠）装所有防御相关拉杆，居于闲矮人中央——在你的集合区与贵族住所附近，一或多间大厅或楼梯通往它以便快速进入。把一根拉杆连到所有门舱口作紧急第一根拉动，响应者会把自己锁在内为你行事，保证他们之后无事可做只能待在那里拉拉杆。然而，这在你选的矮人决定危机中途去 break（休息）、打盹或发狂怒时会 backfire（适得其反）。
+</p><p>给至少一扇门备第二根拉杆以便紧急进入，也可能是好主意。还有可能为长围城加酒食储存区或一口井。
+</p>
+<h3><span class="mw-headline" id="AI_abuse">AI 滥用</span></h3>
+<p>利用游戏人工智能与寻路本身就是一篇文章。试在攻击中留一扇门 un-forbidden（未禁止）状态。坏家伙接近门时，禁之，敌人会 wandering off（走开）。再解锁，他们转身又朝门去。你可由此让敌人在一组陷阱上来回 march，或诱他们深入复杂陷阱。若你觉得 adventurous（爱冒险），这可经压力板全自动。（哪怕你对真实主义是 stickler（较真者），你也可把此法正当化为让 Urist McRedshirt 挑衅入侵者进入 hall-o-fun（乐趣大厅）之法。）
+</p>
+<h3><span class="mw-headline" id="Bait_animal">诱饵动物</span></h3>
+<p>在墙外但在你的神射手和/或攻城器械射程内约束或放牧一只祭品动物，可诱敌人攻击它，同时你将其切倒。务必放置一些墙（或雕像，见下）图案，使敌方射手不能简单从安全距离射该生物。
+</p><p>在动物周围加一圈防御工事帮它防导弹火，会让近战 troops（部队）远离，但会邀请射手 adjacent（紧邻）到防御工事——并在你墙与弩之下。若你留任何路径，近战部队会试遵循它到动物——用此事实 creative（有创意）地布置。
+</p><ul><li>动物周围布陷阱杀或捉接近的哥布林。</li>
+<li>把它们放在拐角或 U 弯后面，使射手不能从远处向它们开火。</li>
+<li>别让它们作“first line of defense”（第一防线）；把它们放更深入口、陷阱之后。</li>
+<li>把它们放在内侧，使飞行生物必须降至其层攻击它们。</li>
+<li>用窗户保护你的守卫动物（但请注意，若入侵者不被迫紧邻你的动物移动，有些可能不被侦测到）。</li>
+<li>考虑在极端入口用压力板封更深大厅并保你的守卫动物安全。窃贼不会触发它们，但动物能应付那些——埋伏会触发，你不想他们抵达你的守卫动物。</li></ul>
+<p>环动物陷阱杀或捉接近哥布林。
+</p>
+<h3><span class="mw-headline" id="Entrance_designs">入口设计</span></h3>
+<h4><span class="mw-headline" id="Airlock_defenses_buffer_zone">气闸防御/缓冲区</span></h4>
+<p>建两堵墙，各有一座吊桥。在其间缓冲区建贸易站。外桥开、内桥关。商人出现时，在墙上布弩守卫其进近。商人全安全入内后，关闭外桥。缓冲区再无敌人时，打开内桥让你的平民开始装仓库。
+</p><p>气闸模式哪怕不在此放仓库也有用。每次放几名围攻者进来，压碎他们。重置陷阱，士兵休整，重复。
+</p>
+<h4><span class="mw-headline" id="Siege_Engines">攻城器械</span></h4>
+<p>攻城器械极为有效。尽管弩炮（bolt throwers）尚未在此列出，其高射速与灵活性使它们成为 deadly weapons of war（致命战争武器）。
+</p><p>让攻城器械（帮）守卫要塞的一种方法是：
+</p><p>一台弩炮 vs 3 宽走廊
+</p><p>用此设计你可（理论上）以一记 well timed volley（时机精准齐射）瘫痪一支军队。走廊可比所示长得多，因弩炮射程远超 100 格。开挖区域必不可少，因平民（攻城操作员被视为“civilians”平民）会在敌人距他们约 20-24 格时逃跑，无论通往威胁的实际路径如何。
+</p><p>三台（或更多！）弩炮可置入“battery”（炮台）若重叠——每走廊格宽一台，每弩炮瞄准其所在行格。
+</p><p>务必用防御工事防矮人走到弩炮前送死。需要时（且你有富余 man dwarfpower（人力）），可在其后放投石车（catapults），因它们可安全越过前方工人开火。尽管不如弩炮有效，那多一点火力——总不是坏事。
+</p><p>为增 flavor（风味），在 3 宽走廊长边挖一或多格装缩回桥。入侵者攻击时，缩回桥，迫使他们走仅 1 格宽的路径。
+</p><p>在走廊任一侧再加沟道，可日后回收流弹。务必加锁门，防攻城操作员在战斗中走到敌方射手之下。
+</p>
+<h4><span class="mw-headline" id="Flooded_entrance">水淹入口</span></h4>
+<p>用一间作入口，旁一间满水腔室，加些机械，你可随心淹或排入口。
+</p><p>基本前提需两个拉杆、两个螺杆泵和两个齿轮组件。所需动力量与把动力送到螺杆泵所需额外部件数依距离/布置而变。一泵从腔室 1 抽水倒入腔室 2。另一泵设为反向。每泵旁置一齿轮组件连到主动力系统。每齿轮连一根拉杆。于是开关一拨，你可用水或岩浆淹没入口，易捷防御非两栖或岩浆栖居生物，视情形。
+</p>
+<div class="thumb tright"><div class="thumbinner" style="width:402px;"><span class="img-ph">🖸 Entflood.jpg</span>  <div class="thumbcaption">水淹入口设计实况。</div></div></div>
+<p>上图展示设计实况。绿色泵当前开，红泵已通过灰标轴（grey marked axle）断开。黄 X 只标记轴下有一条沟。
+</p><p>另一替代用重力而非螺杆泵（但只在你有火山或地表河、地下入口腔室、易达洞穴层时行），是在火山或地表河与入口腔室间挖一条装水闸或类似阀的隧道。另一条装恰当阀机制的隧道让你可把腔室排到洞穴层。格栅也可融入排水系统，防珍贵哥布林装备（goblinite）或类似残骸流失。
+</p>
+<h4><span class="mw-headline" id="The_Reverse_Battlement_design">“逆垛口”设计</span></h4>
+<pre>Level Z+0 (ground):
+Level Z+1 (bridge):</pre>
+<p>请注意此图中，要塞内部在西方，敌军从东方来。桥上、防御工事旁的神射手比哥布林（或其它攻击者）高一层，后者将从桥下穿过向西冲。他们越过桥时被埋伏等待的神射手从背后（高一层）标靶。这让神射手一次面对的敌人少得多，至少开按如此，任何危险的敌方射手会留近桥，希望在你神射手集中火力之下。
+</p><p>若你感觉特别 nasty（恶毒），把隧道深入山体做长，并加一座弩炮电池（ballista battery）（见上）。
+</p><p>（给这些站点加最佳品质箭矢弹药储存区，长围城/战斗时加快装填。甚至加小型便利食物与酒类储存区也不稀奇。有些设计者把射箭靶场出入放这些站点旁，以便更快部署。）
+</p>
+<h4><span class="mw-headline" id="Twisty_maze">曲折迷宫</span></h4>
+<p>由优质军队巡逻的转折与盲点迷宫可以是非常 formidable（强大）防御。宽得可过厢车，但无任何远程武器清晰射击。导弹武器有最短射程，所以若目标比那射程更近，他们会改冲近战——并遇上近战技能好得多的矮人。此缺点是你要一直混战，但只要你至少有 10 名矮人以一 coherant mass（连贯整体）迎接哥布林，应能胜。
+</p><p>曲折迷宫变体包括：
+</p><p>此特定设计与大量射手、攻城器械和其它远程武器配合良好。有墙迷宫近战占优，开阔迷宫远程攻击者占优。
+</p><p>3 格宽道是给商人的，所以若你贸易站位于此套装置之前，把它缩减为 1 格道以更慢入侵者。
+</p>
+<h4><span class="mw-headline" id="Forced_Detour">强迫绕道</span></h4>
+<h4><span class="mw-headline" id="Bridge_Use">桥的使用</span></h4>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖸 Defense 3bridges.png</span>  <div class="thumbcaption">三桥防御示例。</div></div></div>
+<p>应付任何体量邪恶力量的桥建造战术示例。（见图）。
+</p><p>桥的 clever triggering（巧妙触发）让你可把敌军拆成小块，困于庭院中陷阱与周围防御工事箭雨交叉火力之下。
+</p>
+<h3><span class="mw-headline" id="Pulling_it_all_together">整合</span></h3>
+<p>用弩炮、神射手、桥梁、陷阱与守卫动物合用，会带来几项额外考量：
+</p>
+<ul><li>把桥1封全基地。桥2迫使所有人走死亡的长曲绕多陷阱/重防路径。桥3封要塞内部。</li>
+<li>把神射手与弩炮彼此相对放时要当心，不走运的弩炮箭可能伤对面神射手。</li>
+<li>弩炮由矮人平民操作。因此把弩炮紧放在友邻使用路径旁，会使你的 BallistaDwarfs（弩炮矮人）在你想他们开火时跑掉。</li>
+<li>在陷阱走廊入口加楼梯回去，可让矮人访问掉落战利品；也迫使任何闪避出边缘者走完全程再来。</li>
+<li>走廊满布陷阱也高度推荐。在地图高交通区随机扔武器陷阱不是坏主意。陷阱便宜有效， liberally（大胆地）用之。</li>
+<li>战争动物便于捉窃贼。它们也作诱饵。别把它们放敌方射手易达处，并让它们远离必然箭雨射程。</li>
+<li>桥梁（对非建筑破坏者还有门）可用来控制敌人移动。</li></ul>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+

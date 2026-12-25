@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluid logic - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Fluid_logic" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Fluid_logic.html">英文原页</a></nav>
+<h1>Fluid logic<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 301646（2024-05-28T15:17:24Z）· <a href="https://dwarffortresswiki.org/index.php/Fluid_logic" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_migrant_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文从 <a href="https://dwarffortresswiki.org/index.php/DF2014:Fluid_logic" title="DF2014:Fluid logic">DF2014:Fluid logic</a> 迁移而来，对 DF 当前版本（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">本页</a>。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="padding:.2em; border:1px solid #f00; border-radius: 2px; background:#ffccaa;text-decoration:none; color:#ff0000">!!UNKNOWN!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Fluid_logic" title="DF2014:Fluid logic"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<table class="vertical-navbox nowraplinks" cellspacing="5" cellpadding="0" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><td class="" style="padding-top:0.4em;line-height:1.2em;">属于以下系列：</td></tr><tr><th class="" style="padding:0.2em 0.4em 0.2em;padding-top:0;font-size:145%;line-height:1.2em;"><a href="Computing.html" title="Computing">计算</a>（Computing）</th></tr><tr><td class="" style="padding:0.2em 0 0.4em;"><div class="center"><div class="floatnone"><span class="img-ph">🖼 7x191.PNG</span></div></div></td></tr><tr>
+<td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<b><a href="https://dwarffortresswiki.org/index.php/Category:Logic" title="Category:Logic">逻辑</a></b>（<a href="../pages/Logic.html">Logic</a>）： <a href="Animal_logic.html" title="Animal logic">Animal</a>（动物） • <a href="Creature_logic.html" title="Creature logic">Creature</a>（生物） • <a class="mw-selflink selflink">Fluid</a>（流体） • <a href="Mechanical_Logic.html" title="Mechanical logic">Mechanical</a>（机械） • <a href="Minecart_logic.html" title="Minecart logic">Minecart</a>（矿车）</td>
+</tr><tr>
+<td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;">
+<b><a href="https://dwarffortresswiki.org/index.php/Category:Computing" title="Category:Computing">组件</a></b>（Components）： <a href="Adder_(Computing).html" title="Adder (Computing)">Adder</a>（加法器） • <a href="Memory_(computing).html" title="Memory (computing)">Memory</a>（存储器） • <a href="Repeater.html" title="Repeater">Repeater</a>（重复器）</td>
+</tr><tr><td style="text-align:right;font-size:115%;"><div class="noprint plainlinks hlist navbar mini" style="text-transform:uppercase; font-size:80%;"><div><span class="nv-view"><a href="https://dwarffortresswiki.org/index.php/Template:V50_computing" title="Template:V50 computing"><span title="View this template" style="">v</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-talk"><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_computing" class="new" title="Template talk:V50 computing (page does not exist)"><span title="Discuss this template" style="">t</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-edit"><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_computing"><span title="Edit this template" style="">e</span></a></span></div></div></td></tr>
+</tbody></table>
+<p><b>流体逻辑</b>（Fluid logic）是一种<a href="Computing.html" title="Computing">计算</a>形式，使用（通常为）<a href="Water.html" title="Water">水</a>流体、由各种手段控制，来触发<a href="Pressure_Plate.html" title="Pressure plate">压力板</a>，希望达成某种理想结果。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Infinite_Flow_Gates"><span class="tocnumber">1</span> <span class="toctext">无限流门</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Fluid_Preserving_Gates"><span class="tocnumber">2</span> <span class="toctext">保流体门</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#CMOS_Transmission_Gate_and_Inverter_Logic"><span class="tocnumber">3</span> <span class="toctext">CMOS 传输门与反相器逻辑</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Advanced_Complementary_fluid_logic_Gates"><span class="tocnumber">4</span> <span class="toctext">高级互补流体逻辑门</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Basic_Design"><span class="tocnumber">4.1</span> <span class="toctext">基本设计</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Examples"><span class="tocnumber">4.2</span> <span class="toctext">示例</span></a>
+<ul>
+<li class="toclevel-3 tocsection-7"><a href="#NOT"><span class="tocnumber">4.2.1</span> <span class="toctext">NOT（非门）</span></a></li>
+<li class="toclevel-3 tocsection-8"><a href="#AND"><span class="tocnumber">4.2.2</span> <span class="toctext">AND（与门）</span></a></li>
+<li class="toclevel-3 tocsection-9"><a href="#OR"><span class="tocnumber">4.2.3</span> <span class="toctext">OR（或门）</span></a></li>
+<li class="toclevel-3 tocsection-10"><a href="#XOR"><span class="tocnumber">4.2.4</span> <span class="toctext">XOR（异或门）</span></a></li>
+</ul></li>
+<li class="toclevel-2 tocsection-11"><a href="#Advantages_And_Disadvantages"><span class="tocnumber">4.3</span> <span class="toctext">优缺点</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-12"><a href="#Speed_Improvements"><span class="tocnumber">5</span> <span class="toctext">速度改进</span></a></li>
+<li class="toclevel-1 tocsection-13"><a href="#Edge_Detector"><span class="tocnumber">6</span> <span class="toctext">边沿检测器</span></a></li>
+<li class="toclevel-1 tocsection-14"><a href="#Memory_Cells"><span class="tocnumber">7</span> <span class="toctext">存储单元</span></a>
+<ul>
+<li class="toclevel-2 tocsection-15"><a href="#S.2FR_Latch"><span class="tocnumber">7.1</span> <span class="toctext">S/R 锁存器</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#D-Latch"><span class="tocnumber">7.2</span> <span class="toctext">D 锁存器</span></a></li>
+<li class="toclevel-2 tocsection-17"><a href="#Toggle_Flipflop"><span class="tocnumber">7.3</span> <span class="toctext">翻转触发器</span></a></li>
+</ul></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Infinite_Flow_Gates">无限流门</span></h2>
+<p>这些逻辑门制作起来相对简单、便宜，但运作需要无限量的<a href="Flow.html" title="Flow">流动</a>（<a href="../pages/Flow.html">flow</a>）和无限排水。你可以构建电路系统防止水流失，但关闭的建筑如<a href="Floodgate.html" title="Floodgate">水闸</a>（floodgates）总是会毁掉水，所以总得用某种方法补水。下面的例子使用升起的<a href="Bridge.html" title="Bridge">吊桥</a>（<a href="../pages/Bridges.html">bridges</a>）和水闸，因为它们对开/关信号的反应延迟同为 100 步。吊桥在收到开信号时堵住通道，起反相输入作用，而水闸在该情况下打开。门中的沟槽代表排水渠。
+</p><p>这里有两种版本的门。<br clear="all" />
+</p>
+<div style="position:relative; float:none;">
+<p><b>AND</b>（与门）
+</p>
+<pre>█████
+≈XX^·
+█████</pre>
+</div>
+<p>AND 门的制作很简单：把两扇水闸<i>串联</i>排成一行，每扇连到一个输入触发器：<span style="color: #A00; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">X</span><span style="color: #0A0; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">X</span>。当两扇水闸都收到开信号，它们会打开，让左侧的水通过。水闸背后的<a href="Pressure_Plate.html" title="Pressure plate">压力板</a>必须构造为对 4-7 水产生反应。
+</p>
+<ul><li>若你用两座 1x1 升起吊桥，你得到的将是 NOR 运算。</li>
+<li>输出也可以用 0-3 压力板反相。</li>
+<li>你可以加更多水闸，在合取中处理两个以上的信号。</li>
+<li>你可以同时使用 0-3 与 4-7 两块压力板，同时得到结果及其反相。</li>
+<li>你可用单扇水闸和一块 0-3 压力板得到 NOT 门。</li>
+<li>你也可单用一座 1x1 升起吊桥和一块 4-7 压力板得到 NOT 门。</li></ul>
+<div style="position:relative; float:none;">
+<p><b>OR</b>（或门）
+</p>
+<pre>████
+≈X██
+≈█^·
+≈X██
+████</pre>
+</div>
+<p>OR 门的制作很简单：把两扇水闸<i>并联</i>，每扇连到一个输入触发器：<span style="color: #A00; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">X</span><span style="color: #0A0; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">X</span>。当一扇水闸收到开信号，它会打开，让左侧的水通过。水闸背后的压力板必须构造为对 4-7 水产生反应。
+</p>
+<ul><li>若你用两座 1x1 升起吊桥，你得到的将是 NAND 运算。</li>
+<li>输出也可以用 0-3 压力板反相。</li>
+<li>你可以加更多水闸，在合取中处理两个以上的信号。</li>
+<li>你可以同时使用 0-3 与 4-7 两块压力板，同时得到结果及其反相。</li></ul>
+<div style="position:relative; float:none;">
+<p><b>XOR</b>（异或门）
+</p>
+<pre>█████
+≈X╬██
+≈██^·
+≈╬X██
+█████</pre>
+</div>
+<p>XOR 门由 1x1 升起吊桥和水闸组装而成。红色吊桥和水闸 <span style="color: #A00; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">X</span><span style="color: #A00; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">╬</span> 连到同一输入，绿色吊桥和水闸 <span style="color: #0A0; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">X</span><span style="color: #0A0; background: #444; font-size: 135%; font-family: 'Courier New', monospace; font-weight:bold; padding: 0; line-height: 1;">╬</span> 都连到另一输入。当一个输入发出开信号，吊桥会升起/关闭，相应的门会被打开。仅当某条通道上的水闸和吊桥都打开时——这发生在恰好一个输入信号为开时——水会向右流。吊桥背后的压力板必须构造为对 4-7 水产生反应。
+</p>
+<ul><li>若你交换两个输入中一个的吊桥和水闸，你得到的将是 XNOR 运算。</li>
+<li>输出也可以用 0-3 压力板反相。</li>
+<li>你可以同时使用 0-3 与 4-7 两块压力板，同时得到结果及其反相</li>
+<li>处理更多输入信号是可能的，但需要指数级增长数量的吊桥、水闸和机关。把输出连到另一 XOR 门更简单。</li></ul>
+<p><br />
+如前所述，你可以只加更多水闸、吊桥乃至压力板，扩展你的门以处理更多输入信号、一次执行更复杂的运算。你可按需组合水闸和吊桥。把它们排成一行会把它们连成 AND。每加一条带水闸和吊桥的新平行通道，它与每条其他通道之间就起 OR 作用。比如 XOR 门无非就是组合逻辑：A XOR B = (A AND NOT B) OR (NOT A AND B)。
+但有时用更多但更简单的门更省事。
+</p>
+<h2><span class="mw-headline" id="Fluid_Preserving_Gates">保流体门</span></h2>
+<p>目前还没有完整的保流体流体逻辑门概念。每个用门中水闸或同类组件的设计，都必须应对流体被毁的问题。处理办法之一是使用<a href="Hatch_Cover.html" title="Hatch cover">舱盖</a>（hatches）。<a href="Evaporation.html" class="mw-redirect" title="Evaporation">蒸发</a>（<a href="../pages/Evaporation.html">Evaporation</a>）是另一个已知问题。
+</p>
+<h2><span class="mw-headline" id="CMOS_Transmission_Gate_and_Inverter_Logic">CMOS 传输门与反相器逻辑</span></h2>
+<p>也许最接近用水代替电的，是用无限水源代替所有 +V、用无限排水代替所有地线来实现传输门逻辑。简单水闸行为像标准传输门，而吊桥是反相门。然而，与其他形式的流体逻辑不同，但与现实世界电路一样，需要一个专用反相器，必须连到 +V 和地线。
+</p>
+<h2><span class="mw-headline" id="Advanced_Complementary_fluid_logic_Gates">高级互补流体逻辑门</span></h2>
+<p>这类逻辑利用升起吊桥和水闸切换时的不同行为，最小化耗水量并免去排水需要。每输入通常使用两座建筑，一座总开着、另一座关闭，确保运作时只有很少的水流动，且只在状态变化时流动。因此，这类流体逻辑在概念上与真实 CMOS 电路非常相似，后者用类似范式限制功耗。
+</p>
+<h3><span class="mw-headline" id="Basic_Design">基本设计</span></h3>
+<p>假设我们想求逻辑表达式 <i>f</i>。它可以是简单的 <b>AND</b> 或 <b>OR</b> 门，或任何更复杂的东西。按照以下方案：
+</p>
+<pre>≈≈≈
+╗A╔
+║^║
+║B║
+╚═╝</pre>
+<p>这里，<code>A</code> 是一组水闸和/或吊桥，当且仅当 <i>f</i> 求值为真时让水流过，<code>B</code> 相同，但当 <i>f</i> 求值为假时让水流过，<code>^</code> 是设定为在足够水位时激活的压力板。值得注意的是，不需要排水渠。
+</p>
+<h3><span class="mw-headline" id="Examples">示例</span></h3>
+<p>在下面的例子中，<code>X</code> 是水闸，<code>╬</code> 是吊桥。红色者连到输入 A，绿色者连到输入 B。
+</p>
+<h4><span class="mw-headline" id="NOT">NOT</span></h4>
+<pre>≈≈≈
+╗╬╔
+║^║
+║X║
+╚═╝</pre>
+<p>压力板必须在 5-7 水位时激活。输入关闭时，吊桥落下、水闸关闭。水可以流到压力板上、把方格完全填满，打开输出。
+</p><p>输入开启时，吊桥升起、切断来水，水闸打开，压力板方格上的水向现在打开的两格扩散。压力板上的水深降至 3-4，不足以保持压力板激活，它会关闭。
+</p><p>把水虹吸进排水渠是不必要的：水向打开的方格扩散，足以可靠地产生可测量的不同液位。此 doctrine（学说）下所有二进制逻辑门都成立。
+</p>
+<h4><span class="mw-headline" id="AND">AND</span></h4>
+<pre>≈≈≈≈
+╗X╔═
+║X╚╗
+║^╬║
+║╬╔╝
+╚═╝</pre>
+<h4><span class="mw-headline" id="OR">OR</span></h4>
+<pre>≈≈≈≈
+╗╬╔═
+║╬╚╗
+║^X║
+║X╔╝
+╚═╝</pre>
+<p>对于 AND 门，压力板应响应 6-7 或 7-7 水。由于 OR 门实际上是输出反相的 NOR 门，压力板必须响应“低”水位，推荐 0-5。
+</p><p><br />
+</p>
+<h4><span class="mw-headline" id="XOR">XOR</span></h4>
+<p>这不像前面的那样直接。<i>真值</i>表达式如下：(A <b>and not</b> B) <b>or</b> (<b>not</b> A <b>and</b> B)。<i>假值</i>表达式：(A <b>and</b> B) <b>or</b> (<b>not</b> A <b>and not</b> B)。
+</p><p>所以这些门看起来像这样：
+</p>
+<pre>≈≈≈≈
+╗XX╔
+║╬╬║
+║^█║
+║XX║
+╚══╝</pre>
+<p>如果两个输入值相同（都开或都关），两扇关闭的水闸或升起的吊桥会形成一堵不透的墙，挡住水流入。压力板“后方”的第二排水闸确保当门因“开”信号升起吊桥而停用时，仍有打开的空间让水扩散并降低液位。任一开/关组合的一个开一个关输入，都会打开一条让水进入的直接通道。压力板必须设为响应 7/7 流体，任何更低值都可能导致误报。
+</p>
+<h3><span class="mw-headline" id="Advantages_And_Disadvantages">优缺点</span></h3>
+<p>此设计的基本优点是比无限流门用水少得多。只要提供足够液深，一条河流就足以供应哪怕更复杂的系统。不需要排水渠。
+</p><p>缺点是构造需要更多资源、更仔细规划，因为水闸倾向于堵住路径。所呈现的无排水门依赖精确的流体深度，要求所有流入逻辑流体都处于满 7/7 深度。这可能需要建造水库或 pumping system（泵送系统）来补偿流动不规则性，或克服无压力流体本身的迟缓。当你决定用<a href="Magma.html" title="Magma">岩浆/熔岩</a>（magma/<a href="../pages/Lava.html">lava</a>）作流体时尤其如此。
+</p>
+<h2><span class="mw-headline" id="Speed_Improvements">速度改进</span></h2>
+<p>影响这些门速度的主要因素是水闸和吊桥的延迟、以及压力板的关断延迟。这些无法消除，不过尽可能用门和舱盖替代建筑的设计可减小延迟。
+</p><p>另一因素是水的流速。它可以改进。首先，水应从多 <a href="../pages/Z-level.html">z-level</a> 水库流入（越高越好）。这样水流入会快得多。在无限流门中，你可以用上楼梯替代压力板，在其上方一个 z-level 做一个 2x1 房间。一格放下楼梯，另一格放压力板。现在水流出也会更快，或者至少压力板会更早关断。为在停用时减小延迟，假设流入充足，压力板可设为只在满 7 单位水时触发。这会稍增加耗水量，但仍相对较低。
+</p>
+<h2><span class="mw-headline" id="Edge_Detector">边沿检测器</span></h2>
+<p>在某些情况下，在状态<i>转变</i>时触发逻辑、而非基于稳态，是有益的——例如把拉杆扳到“开”触发一个短暂事件，把拉杆扳到“关”触发另一个事件（或可能是同一事件）。
+</p>
+<pre>Z+0
+≈╠═══╗█
+≈X█╬█║█
+≈╚═╦═╣█
+≈╬≈X█║█
+≈╔═╩═╝█
+Z=-1
+███╔══╗
+███║^#║
+███╠══╣
+███║^#║
+███╚══╝</pre>
+<p>两块压力板都应在深度 2-6 时触发。把下方的压力板连到希望在<i>正</i>转变时激活的机器上（例如踩上压力板，或拉下拉杆），上方的压力板连到希望在<i>负</i>转变时激活的机器上（例如踩下压力板，或再次拉下拉杆），然后把触发器本身（拉杆或压力板）连到两扇水闸和两座升起吊桥。
+</p><p>每次输入触发器切换时，相应的压力板会激活，直到水流完，然后约 100 步后停用。
+</p><p>边沿检测器可用高级互补流体逻辑非常省空间地实现（只要两块压力板连到单一装置）。输入进水闸和吊桥，压力板分别工作在 0-5 和 6-7。
+</p>
+<pre> 
+≈╔═══╗
+≈X^^╬║
+≈╚═══╝</pre>
+<h2><span class="mw-headline" id="Memory_Cells">存储单元</span></h2>
+<p>流体逻辑提供了相对小巧、只需很少机关的<a href="Memory_(computing).html" title="Memory (computing)">存储</a>（<a href="../pages/Memory.html">memory</a>）单元选项。它们通常相当原始，需额外机器才能做更复杂的存储操作，但仅仅“持有”一位信息时，紧凑性上很难被击败。
+</p>
+<h4><span id="S/R_Latch"></span><span class="mw-headline" id="S.2FR_Latch"><a href="../pages/%s.html">S</a>/R 锁存器</span></h4>
+<pre>█████
+≈┼^┼█
+█████</pre>
+<p>设计出自 <a href="https://dwarffortresswiki.org/index.php/User:Hussell/SetResetLatch" title="User:Hussell/SetResetLatch">Hussell</a>。
+</p><p>“置位/复位”（set/reset）锁存器收到“置位”信号时激活——打开门 <code>┼</code>，放进水、触发对 5-7 液位产生反应的压力板——并在置位信号再次关闭后仍保持激活。它只在收到明确的“复位”信号时停用——打开压力板背后的门 <code>┼</code>，让水从压力板上扩散开，降低液深至激活阈值以下。复位信号继续活动，一旦已复位，不会再改变该单元状态。
+</p><p>与真实世界的置位/复位锁存器通常一样，双输入不应同时为“开”。
+</p>
+<h4><span class="mw-headline" id="D-Latch">D 锁存器</span></h4>
+<pre>≈≈≈
+╗┼╔
+║┼║
+║^║
+╚═╝</pre>
+<p>此单元“测试”控制门 <code>┼</code> 的 “Data”（数据，故称 D）输入状态，压力板（设为对 5-7 液体触发）会在“使能”（enable）输入打开门 <code>┼</code> 时采取该输入的状态：如果数据输入为开，水可从源头流到压力板、把单元填满。如果数据输入为关，水会从压力板扩散到门的方格，降低压力板上的液深。
+</p><p>此单元在数据与使能输入都开时变为“开”，但只在使能输入从关切到<i>开</i>的那一刻数据输入为关时才变为“关”，使其成为锁存器（使能时对数据变化反应）与触发器（只在使能由关变开瞬间对数据状态反应）的混合体。虽然这显然是该设计的弱点，但它非常紧凑简单，只需区区四个机关把门连到输入。
+</p>
+<h4><span class="mw-headline" id="Toggle_Flipflop">翻转触发器</span></h4>
+<pre>≈≈≈
+╗╬╔
+║┼║
+║^║
+╚═╝</pre>
+<p>这是一个每当其 “control”（控制）输入由关变开时就变为相反状态的单元。门 <code>┼</code> 由控制输入激活，门与吊桥 <code>╬</code> 都连到压力板（对 5-7 水触发）。
+</p><p>操作并不直观，因此分解说明，从单元处于“关”状态开始：
+</p><p>压力板上水为 4 或更少，吊桥落下。当 “clock/control”（时钟/控制）开启时，门打开，水冲上压力板。压力板触发，向吊桥和门都发出“开”信号。门信号被忽略，因为门已开。吊桥收到“升起”信号，以 100 步延迟反应。吊桥升起或门关闭（控制再次关时）都不影响压力板状态，它保持“开”。
+</p><p>压力板上水为 5 或更多（通常 7），吊桥升起。时钟开启时，水从压力板扩散到门的方格。压力板上水位降至激活阈值以下。经过正常压力板复位延迟 99 步后，门和吊桥收到“关”信号。门立即关闭，吊桥 100 步后落下。该单元为“关”状态，直到时钟再次开启。
+</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+

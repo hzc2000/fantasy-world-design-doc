@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freezing - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Freezing" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Freezing.html">英文原页</a></nav>
+<h1>Freezing<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 316990（2026-06-30T03:05:39Z）· <a href="https://dwarffortresswiki.org/index.php/Freezing" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Freezing" title="DF2014:Freezing"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<div class="floatright"><span class="img-ph">🖸 300px-Freezing_preview.png</span></div>
+<p>Dwarf Fortress 中的水若温度低于 10000 °U 且地块为“Above Ground”（地上），会结冰成冰；“Subterranean”（地下）地块通常保持一致温度 10015 °U，然而冰川内部哪怕“Subterranean”地块也可冷到结冰。
+</p><p>水量 1/7 至 3/7 结冰成冰地板。4/7 或更大水量结冰成冰墙。任何冰墙融化时产出 7/7 水，或可开采得 1 块冰巨砾（boulder）。
+</p><p>若在水有限且季节性结冰地点出发，此事可能有用，如收集春融水。你可把湖扩至原尺寸 175%（若 7/7 满）使其降至 4/7，让它结冰再解冻，然后把扩展排到更深蓄水池。若原湖中水保持 7/7，此过程每年可重复。
+</p>
+<h2><span class="mw-headline" id="Water_level_effects">水位影响</span></h2>
+<p>1/7 至 3/7 水结冰成冰地板，4/7 以上结冰成冰墙，冰墙融化产 7/7 水或开采得 1 冰巨砾。</p>
+<h2><span class="mw-headline" id="Creature_effects">生物影响</span></h2>
+<p>水格上结冰墙的生物会立即被杀。矮人死讯为“&lt;dwarf name&gt; has been encased in ice”（&lt;矮人名称&gt;已被封在冰中）。须融化或开采冰墙才能取尸体或其物品。
+</p><p>生物（包括矮人与牲畜）暴露于低于 9901 °U 温度（见 [COLDDAM_POINT]）时，会受伤害，最终死去，衣物与护甲不防此，尽管可减缓过程。
+</p>
+<h2><span class="mw-headline" id="Building_effects">建筑影响</span></h2>
+<p>在结冰格上或格内建造大多无问题（见下），放在冰上或冰中的地板会经融冻保持在原处。
+</p><p>地板舱口（floor hatches）若被冰墙覆盖会拆解。舱口及关联机关在过程中幸存，但冰融后会被冲走。
+</p><p>放在结冰水上的地板格栅（floor grates）春季会被“uninstalled”（卸装）。
+</p>
+<h2><span class="mw-headline" id="Melting">融化</span></h2>
+<p>冰可在季节自然循环中温度上升时融化。有些生物群落可能全年结冻，另一些可能从不结冻。冰也可因近岩浆而融化。冰格上方或下方有岩浆移动，或同 z 层 2 格内有岩浆，可能使冰融化（或从一开始阻止水结冰）；见岩浆性质。
+</p>
+<h2><span class="mw-headline" id="Climate">气候</span></h2>
+<p>结冰气候最冷，其水通常在永冻层（permafrost）中。选在此出发 pose（带来）有趣挑战，并提供大量 fun（乐趣）机会。
+</p><p>结冰气候带来的首要挑战之一，是缺乏任何方便饮用水形态。与树木一道，水可能是最难获得的资源。挖穿冰留下的冰块不能融成饮水。有数种方法处理结冰区。一法是 penetrate（穿透）到洞穴层，那里可能有液态水。另一是出发地带火山，利用其周围天然黑曜石造耐岩浆水闸与机关有效融冰。尽管冰可被岩浆或其它热源融化，它可用来造永不融化的建筑、工坊与构造。地下水不会结冰，但用它的井绝不能曾暴露于天；仅在其上建屋顶不够。
+</p>
+<h2><span class="mw-headline" id="Cautions">注意</span></h2>
+<p>开挖冰与岩浆时，监督你的矿工，确保他们不被冷却岩浆或结冰冰封住。
+</p>
+<table class="wikitable floatright">
+<tbody><tr>
+<td>其它<b><a href="Language.html" title="Language">语言</a></b>中的“Freezing” <span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table>
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">矮人语</a></b>：
+</th>
+<td>gishdist
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">精灵语</a></b>：
+</th>
+<td>thetifì
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">哥布林语</a></b>：
+</th>
+<td>gam
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">人类语</a></b>：
+</th>
+<td>opoc
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

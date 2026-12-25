@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Audio" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Audio.html">英文原页</a></nav>
+<h1>Audio<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 324803（2026-11-10T00:01:08Z）· <a href="https://dwarffortresswiki.org/index.php/Audio" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Audio" title="DF2014:Audio"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><span class="img-ph">🖼 Audio preview.png</span></p>
+<p><i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 包含在游戏各处播放的音乐曲目，包括主菜单主题。有些音频似乎由事件触发，另一些在满足某些条件时随机播放。这些似乎包括一些天气声、荒野环境音、建筑声、河流等。</p>
+<p>据 <a href="../pages/Tarn.html">Tarn</a> 说，每首曲目都有不同设置：洞穴开启依赖的、只在第二年后播放的、第一年的曲目。Strike the Earth 在你第一次出发时播放，然后之后与其他曲目混排。等等；对此有 <a href="../pages/RAW.html">raw</a> 格式，你可按喜好修改。[1]</p>
+<p>游戏具有随玩家视角的区域、生物群系与层而动态变化的环境声。在 GUI 中选某些选项、点击按钮也会发出相应匹配的声音。采矿时，可听见采矿声，任何被挖的格子都会发出与所挖材料匹配的声音，包括发现的矿石与宝石。v53.17 游戏还会在某些事件发生时播放声音，如围攻开始或发现兽化人（<a href="../pages/Werebeast.html">werebeast</a>）。</p>
+<p>Game Audio 设置可在 <a href="../pages/Settings.html">settings</a> <a href="Menu.html">menu</a>（设置菜单）调整。</p>
+<h2><span class="mw-headline" id="Modding">模组（<a href="Modding.html">Modding</a>）</span></h2>
+<p><i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 使用的全部声音与音乐文件都以 .ogg 格式存放在 &lt;Dwarf Fortress&gt;/data/<a href="../pages/Sound.html">sound</a>/ 子文件夹中。你可用不同的文件替换现有 ogg 文件。这必须手动进行、游戏实际不支持。你也可用 &lt;Dwarf Fortress&gt;\data\vanilla\vanilla_music\ 中 raw 文件里的可用 <a href="../pages/Music.html">music</a> <a href="../pages/Tokens.html">tokens</a> 与 sound tokens，改某些音乐提示的播放定义。你可用 sound 文件夹中的 <a href="../pages/Raws.html">raws</a> 添加新音乐与声音 v0.50.09，格式如下：</p>
+<h2><span class="mw-headline" id="Identifiers">标识符（Identifiers）</span></h2>
+<p>为让游戏 consistently（一致地）读取音频文件，必须给它们一个 identifier（标识符）。标识符可为任意字符串，就像任何其他 raw 对象一样。</p>
+<p>Identifier <a href="../pages/Files.html">files</a> 存放在 <a href="../pages/Mod.html">mod</a> 的 sound/ 目录中（不是存播放逻辑的 <a href="../pages/Objects.html">objects</a>/ 目录），其名称必须以 sound_file_ 或 music_file_ 开头。</p>
+<p>其第一行必须是文件名，后跟分别的 [OBJECT:SOUND_FILE] 或 [OBJECT:MUSIC_FILE]。</p>
+<pre>sound_file_example
+[OBJECT:SOUND_FILE]
+[SOUND_FILE:&lt;identifier&gt;]
+    [FILE:file name]</pre>
+<pre>music_file_example
+[OBJECT:MUSIC_FILE]
+[MUSIC_FILE:&lt;identifier&gt;]
+    [FILE:file name]
+    [AUTHOR:author name]
+    [LOOPS] optional
+    [TITLE:piece title]</pre>
+<table class="wikitable"><tbody><tr><th><a href="Token.html">Token</a></th><th>Arguments（参数）</th><th>Extra Information（附加信息）</th></tr>
+<tr><td><code>FILE</code></td><td><a href="../pages/Path.html">path</a> to audio</td><td>（必需）通常存为 sound/...ogg。</td></tr>
+<tr><td><code>AUTHOR</code></td><td>string</td><td>（仅音乐）暂停菜单显示为歌曲作者。</td></tr>
+<tr><td><code>LOOPS</code></td><td></td><td>（仅音乐）若设置，应持续播放直到被打断。[<a href="../pages/Verify.html">Verify</a>]</td></tr>
+<tr><td><code>TITLE</code></td><td>string</td><td>（仅音乐）暂停菜单显示为曲目标题。</td></tr></tbody></table>
+<p>全部 vanilla sound tokens 见 objects/sound_standard.txt。所有 sound definition raws 必须以 sound_ 开头，后跟告诉游戏该文件含声音定义的 [OBJECT:<a href="../pages/Sound_token.html">SOUND] token</a>。</p>
+<pre> [SOUND:&lt;identifier&gt;]
+    [FILE:&lt;file identifier&gt;]
+    [ANNOUNCEMENT:&lt;announcement&gt;]
+    ...
+    [ANNOUNCEMENT:&lt;announcement n&gt;]</pre>
+<table class="wikitable"><tbody><tr><th>Token</th><th>Arguments</th><th>Extra Information</th></tr>
+<tr><td><code>FILE</code></td><td>sound <a href="../pages/File.html">file</a></td><td>（必需）文件标识符可为 vanilla raws 中各种硬编码声音、或自定义 [SOUND_FILE] 对象。</td></tr>
+<tr><td><code>ANNOUNCEMENT</code></td><td><a href="Announcement.html">announcement</a>(<a href="../pages/%s.html">s</a>)</td><td>触发条件，列表中可用多个 announcement。</td></tr>
+<tr><td><code>SAVAGE_AREA</code></td><td></td><td>在野蛮区域随机播放。</td></tr></tbody></table>
+<p>全部 vanilla music tokens 见 objects/music_standard.txt。所有 music <a href="../pages/Logic.html">logic</a> raws 必须以 music_ 开头，后跟告诉游戏该文件含音乐定义的 [OBJECT:<a href="../pages/Music_token.html">MUSIC] token</a>。</p>
+<pre> [MUSIC:TRACK_02]
+	[FILE:EXPANSIVE_CAVERN]
+		[CARD:EXPANSIVE_CAVERN_CARD_1] for the shuffled deck of short bits
+		[CARD:EXPANSIVE_CAVERN_CARD_2]
+		[CARD:EXPANSIVE_CAVERN_CARD_3]
+		[CARD:EXPANSIVE_CAVERN_CARD_4]
+	[EVENT:FIRST_CAVERN_OPENED]
+	[CONTEXT:CAVERNS_OPENED]
+	[FREQUENCY:UNCOMMON]</pre>
+<table class="wikitable"><tbody><tr><th>Token</th><th>Arguments</th><th>Extra Information</th></tr>
+<tr><td><code>FILE</code></td><td>music file</td><td>（必需）可为原声带各种硬编码文件、或自定义 [MUSIC_FILE] 对象。</td></tr>
+<tr><td><code>CARD</code></td><td>music file(s)</td><td>基本未探索，列为 “shuffled deck of short bits”（洗牌短片组）。似乎仅在当前无歌播放时播放？正式歌曲开始前，游戏会随机顺序播放其中几首。</td></tr>
+<tr><td><code>CONTEXT</code></td><td>context(s)</td><td>若满足任一 context，此歌可随机播放。</td></tr>
+<tr><td><code>EVENT</code></td><td>event(s)</td><td>所选事件发生时，此歌自动播放并覆盖当前歌。若多首匹配该事件，随机播放一首。</td></tr>
+<tr><td><code>FREQUENCY</code></td><td>UNCOMMON or RARE</td><td>设为 'UNCOMMON' 使频率为其他候选的一半，设为 'RARE' 使之为其他候选的 1/5。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Sound_effects">音效</span></h2>
+<ul><li>环境音与音乐片段（ambiences and music snippets）</li></ul>
+<h2><span class="mw-headline" id="Music_tracks">音乐曲目</span></h2>
+<h3><span class="mw-headline" id="Contexts">Contexts（情境）</span></h3>
+<table class="wikitable"><tbody><tr><th>Token</th><th>Extra Information</th></tr>
+<tr><td><code>ANY</code></td><td>可随时播放，包括菜单中。</td></tr>
+<tr><td><code>MAIN</code></td><td>游戏模式为 <a href="../pages/Fortress_mode.html">Fortress Mode</a>（要塞模式）。</td></tr>
+<tr><td><code>FIRST_YEAR</code></td><td>你操控的要塞不足一年。</td></tr>
+<tr><td><code>SECOND_YEAR_PLUS</code></td><td>你的要塞存在超过一年。</td></tr>
+<tr><td><code>CAVERNS_OPENED</code></td><td>你的要塞可进入洞穴（<a href="../pages/Caverns.html">caverns</a>）。</td></tr>
+<tr><td><code>SPRING</code></td><td>当前季节为春季。似乎也在 <a href="../pages/Legends_mode.html">Legends mode</a>（传奇模式）与主菜单播放。</td></tr>
+<tr><td><code>SUMMER</code></td><td>当前季节为夏季。似乎也在 Legends mode 与主菜单播放。</td></tr>
+<tr><td><code>AUTUMN</code></td><td>当前季节为秋季。似乎也在 Legends mode 与主菜单播放。</td></tr>
+<tr><td><code>WINTER</code></td><td>当前季节为冬季。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Events">Events（事件）</span></h3>
+<table class="wikitable"><tbody><tr><th>Token</th><th>Extra Information</th></tr>
+<tr><td><code>JUST_EMBARKED</code></td><td>建立新要塞时播放。</td></tr>
+<tr><td><code>SIEGE</code></td><td>围攻被公告时。</td></tr>
+<tr><td><code>FIRST_CAVERN_OPENED</code></td><td>发现新洞穴层。[Verify]</td></tr>
+<tr><td><code>MEGABEAST_ATTACK</code></td><td><a href="../pages/Megabeast.html">megabeast</a>（巨兽）抵达被公告时播放。未知是否也与 semi-megabeasts（半巨兽）或 <a href="../pages/Titans.html">titans</a>（泰坦）相关。</td></tr>
+<tr><td><code>FORGOTTEN_BEAST_ATTACK</code></td><td><a href="Forgotten_beast.html">forgotten beast</a>（遗忘兽）抵达被公告时播放。</td></tr>
+<tr><td><code>DEATH_SPIRAL</code></td><td>短时间发生多起公民死亡。</td></tr>
+<tr><td><code>TAVERN_MUSIC_PRESENT</code></td><td>许多单位聚集表演或观看音乐形式。</td></tr>
+<tr><td><code>TAVERN_DANCE_PRESENT</code></td><td>许多单位聚集表演或观看舞蹈。</td></tr>
+<tr><td><code>LOST_FORT</code></td><td>结束游戏：要塞刚被放弃或退役、或你的冒险者死了。</td></tr>
+<tr><td><code>FORT_LEVEL</code> v51.01-beta28</td><td>可能与达到 Fortress#Nomenclature 更高等级有关。[Verify]</td></tr>
+<tr><td><code>FIRST_GHOST</code> v51.01-beta28</td><td>第一次有 <a href="Ghost.html">ghost</a>（幽灵）攻击时。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="See_Also">另见</span></h2>
+<ul><li>Example sound mod by Putnam（Putnam 的示例声音模组）</li></ul>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #d0e1d0;"><div style="font-size: 114%; margin: 0 6em;"><a href="Modding.html" title="Modding">模组导航</a></div></th></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">Audio（音频）</th><td>Audio · <a href="Biome.html">Biome</a> · <a href="../pages/Graphics.html">Graphics</a> · <a href="../pages/Tile.html">Tile</a> page · <a href="../pages/Interaction.html">Interaction</a> · Mod info · <a href="Plant.html">Plant</a> · <a href="../pages/Speech.html">Speech</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">Raw 对象</th><td><a href="../pages/Body.html">Body</a> · Body detail plan · <a href="../pages/Bodygloss.html">Bodygloss</a> · Tissue · <a href="Creature.html">Creature</a> · Creature <a href="../pages/Mannerism.html">mannerism</a> · <a href="Personality_facet.html">Personality facet</a> · Creature variation · <a href="../pages/Procedural_graphics_layer.html">Procedural graphics layer</a> · <a href="../pages/Descriptor_color.html">Descriptor color</a> · <a href="Color.html">Color</a> · Descriptor pattern · Descriptor <a href="../pages/Shape.html">shape</a> · <a href="../pages/Entity.html">Entity</a> · <a href="Ethic.html">Ethic</a> · <a href="Language.html">Language</a> · <a href="../pages/Value.html">Value</a> · Position · <a href="../pages/Building.html">Building</a> · <a href="Labor.html">Labor</a> · <a href="Reaction.html">Reaction</a> · <a href="Skill.html">Skill</a> · Unit type · <a href="../pages/Item.html">Item</a> type · Item definition · <a href="../pages/Ammo.html">Ammo</a> · <a href="Armor.html">Armor</a> · <a href="Instrument.html">Instrument</a> · <a href="../pages/Tool.html">Tool</a> · <a href="../pages/Trap_component.html">Trap component</a> · <a href="Weapon.html">Weapon</a> · <a href="Material.html">Material</a> type · Material definition · Inorganic material definition · Scripting · Examples · Functions</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

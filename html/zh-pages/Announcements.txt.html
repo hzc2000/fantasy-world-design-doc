@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announcements.txt - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Announcements.txt" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Announcements.txt.html">英文原页</a></nav>
+<h1>Announcements.txt<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 317872（2026-07-10T09:33:04Z）· <a href="https://dwarffortresswiki.org/index.php/Announcements.txt" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<p>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Giant_mosquito_sprite.png</span>——此功能有一个或多个未修复的 <b><a href="../pages/Bugs.html">bugs</a>（错误）</b>，详情见下文 Bugs 节。🖼 <span class="fname">File:Folder.svg</span> prefs / 🖼 <span class="fname">File:Text-x-generic.svg</span> announcements.txt（文件框，原样）</p>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Announcements.txt">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><b>Announcements.txt</b> 决定公告如何以及是否出现，可在游戏的 <a href="Settings.html">settings（设置）</a> 相应标签页调整<sup>v50.10</sup>；那些设置存于 <code>announcements.txt</code> 文件，默认在 <code>data/init/announcements.txt</code>，当前设置在 <code>prefs/announcements.txt</code>；<code>prefs</code> <a href="Game_folders_and_files.html">文件夹</a>位置取决于 <a href="Settings.html#Portable_mode">portable mode 设置</a>（那里也可以有 <code>data</code> 文件夹，但若你在那里放 <code>data/init/announcements.txt</code> 它不会被读取）。这些调整主要用于改变公告是否暂停游戏、或是否重定中心视图。</p>
+<details class="toc"><summary>本页目录（3 节）</summary><ul><li style="margin-left:0px"><a href="#Syntax">1 语法</a></li><li style="margin-left:16px"><a href="#Available_options">1.1 可用选项</a></li><li style="margin-left:0px"><a href="#_List_of_announcements">2 公告列表</a></li><li style="margin-left:0px"><a href="#Bugs">3 错误</a></li></ul></details>
+<h2 id="Syntax">1 语法（Syntax）</h2>
+<pre>[EVENT_LABEL:option:option...]</pre>
+<h3 id="Available_options">1.1 可用选项（Available <a href="../pages/Options.html">options</a>）</h3>
+<table class="wt"><tr><th>设置（<a href="../pages/Settings.html">Settings</a>）选项</th><th>announcements.txt :options</th><th>描述（Description）</th><th>备注（<a href="../pages/Notes.html">Notes</a>）</th></tr>
+<tr><td>Popup（弹窗）</td><td><code>BOX</code> 或 <code>DO_MEGA</code></td><td>在屏幕中央出现一个框，需点击 Okay 按钮关闭。多个框同时显示时，按钮显示 More 并显示下一框。</td><td>常与改变游戏的公告（如 game-changing <a href="../pages/Announcements.html">announcements</a>）一起用。</td></tr>
+<tr><td>Pause（暂停）</td><td><code>P</code> 或 <code>PAUSE</code></td><td>公告发生时暂停游戏。</td><td>—</td></tr>
+<tr><td>Recenter（重定中心）</td><td><code>R</code> 或 <code>RECENTER</code></td><td>公告发生时把游戏视图重定中心到公告位置。</td><td>常用于出生、商队抵达和伏击。不推荐不用 <code>pause</code> 选项使用此项，因为屏幕会无预警重定中心。</td></tr>
+<tr><td>Adv</td><td><code>A_D</code> 或 <code>A_DISPLAY</code></td><td>使公告在 <a href="Adventure_mode.html">冒险模式</a> 中显示在屏幕底部（并可在 <kbd>a</kbd>nnouncements list（公告列表）中查看）。</td><td>—</td></tr>
+<tr><td><a href="../pages/Fort.html">Fort</a></td><td><code>D_D</code> 或 <code>D_DISPLAY</code></td><td>使公告在<a href="Fortress_mode.html">要塞模式</a>中出现在屏幕左侧某类别下。</td><td>次要公告的默认项，包括职业变化、天气、工作取消、采矿敲出新矿物。<a href="../pages/Fortress_mode.html">Fortress mode</a> 中启用/禁用 Adv 对公告体验无影响。</td></tr>
+<tr><td><a href="../pages/Report.html">Report</a>（报告）</td><td><code>UCR</code> 或 <code>UNIT_COMBAT_REPORT</code></td><td>使公告出现在所有<a href="Reports.html">报告</a>中。若无活跃报告则新建一份。</td><td>常用于记录战斗细节。</td></tr>
+<tr><td>Report (Active)（报告，仅活跃）</td><td><code>UCR_A</code> 或 <code>UNIT_COMBAT_REPORT_ALL_ACTIVE</code></td><td>几乎与 <code>UNIT_COMBAT_REPORT</code> 相同，但若无活跃报告则不新建。</td><td>'Report (Active)/UCR_A' 与 'Report/UCR' 同时启用 vs 只启用 'Report/UCR'，两者没有区别。用 Report (Active)/UCR_A 处理那些想进战斗报告、但太啰嗦不总生成战斗报告的事（如 <a href="../pages/Urist.html">Urist</a> Falls down），但别忘禁用 'Report/UCR'，否则得不到好处。</td></tr>
+<tr><td><a href="../pages/Alert.html">Alert</a>（警报）</td><td><code>ALERT</code></td><td>使公告在要塞模式中出现在屏幕左侧警报按钮下。</td><td>—</td></tr></table>
+<h2 id="_List_of_announcements">2 公告列表（List of announcements）</h2>
+<p>说明：Settings <a href="../pages/Name.html">Name</a> 译中文；EVENT_LABEL、示例原文（游戏内英文消息）、数值保留英文。描述/备注列为空者记“—”，有内容者译中文。</p>
+<table class="wt"><tr><th>设置名称（Settings Name）</th><th>announcements.txt EVENT_LABEL</th><th>示例（Example，原文保留）</th><th>描述/备注（Description/Notes）</th></tr>
+<tr><td>到达高峰</td><td><code>REACHED_PEAK</code></td><td>—</td><td>见日历（See <a href="Calendar.html">calendar</a>）</td></tr>
+<tr><td>时代更迭</td><td><code>ERA_CHANGE</code></td><td>The <a href="../pages/World.html">world</a> has passed into The <a href="../pages/Dwarven.html">Dwarven</a> <a href="Age.html">Age</a>.</td><td>—</td></tr>
+<tr><td>终局事件 1</td><td><code>ENDGAME_EVENT_1</code></td><td>—</td><td><a href="../pages/HFS.html">HFS</a> 的发现</td></tr>
+<tr><td>终局事件 1B</td><td><code>ENDGAME_EVENT_1B</code></td><td>—</td><td>—</td></tr>
+<tr><td>终局事件 2</td><td><code>ENDGAME_EVENT_2</code></td><td>—</td><td>—</td></tr>
+<tr><td>发现地貌</td><td><code>FEATURE_DISCOVERY</code></td><td>You have discovered an expansive <a href="Cavern.html">cavern</a> deep <a href="../pages/Underground.html">underground</a>.</td><td>发现洞穴及其各种地貌</td></tr>
+<tr><td>赞美矿工</td><td><code>STRUCK_DEEP_METAL</code></td><td><a href="../pages/Raw_adamantine.html">Raw adamantine</a>! Praise the miners!</td><td>敲出精金</td></tr>
+<tr><td>敲出矿物</td><td><code>STRUCK_MINERAL</code></td><td>You have struck <a href="../pages/Mica.html">mica</a>!</td><td>采矿时敲到矿物</td></tr>
+<tr><td>敲出经济矿物</td><td><code>STRUCK_ECONOMIC_MINERAL</code></td><td>You have struck <a href="../pages/Hematite.html">hematite</a>!</td><td>—</td></tr>
+<tr><td>武器扭转</td><td><code>COMBAT_TWIST_WEAPON</code></td><td>—</td><td>用于战斗，多见于冒险模式（也在竞技场）</td></tr>
+<tr><td>丢落物品</td><td><code>COMBAT_LET_ITEM_DROP</code></td><td>—</td><td>—</td></tr>
+<tr><td>冲锋</td><td><code>COMBAT_START_CHARGE</code></td><td>The <a href="../pages/Swordsdwarf.html">Swordsdwarf</a> charges at The <a href="../pages/Wolf.html">Wolf</a>!</td><td>—</td></tr>
+<tr><td>出其不意</td><td><code>COMBAT_SURPRISE_CHARGE</code></td><td>The Wolf looks suprised by the ferocity of The Swordsdwarf's onslaught!</td><td>—</td></tr>
+<tr><td>跳闪（投射）</td><td><code>COMBAT_JUMP_DODGE_PROJ</code></td><td>The Wolf jumps away from the <a href="../pages/Flying.html">flying</a> +<a href="../pages/Bronze.html">bronze</a> <a href="../pages/Bolt.html">bolt</a>+!</td><td>—</td></tr>
+<tr><td>跳闪（打击）</td><td><code>COMBAT_JUMP_DODGE_STRIKE</code></td><td>—</td><td>—</td></tr>
+<tr><td>闪避</td><td><code>COMBAT_DODGE</code></td><td>—</td><td>—</td></tr>
+<tr><td>反击</td><td><code>COMBAT_COUNTERSTRIKE</code></td><td>—</td><td>—</td></tr>
+<tr><td>格挡</td><td><code>COMBAT_BLOCK</code></td><td>—</td><td>—</td></tr>
+<tr><td>招架</td><td><code>COMBAT_PARRY</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冲锋）碰撞</td><td><code>COMBAT_CHARGE_COLLISION</code></td><td>The Swordsdwarf collides with The Wolf!</td><td>—</td></tr>
+<tr><td>（冲锋）（守）翻滚</td><td><code>COMBAT_CHARGE_DEFENDER_TUMBLES</code></td><td>The Wolf is knocked over and tumbles backwards!</td><td>—</td></tr>
+<tr><td>（冲锋）（守）被撞倒</td><td><code>COMBAT_CHARGE_DEFENDER_KNOCKED_OVER</code></td><td>The Wolf is knocked over!</td><td>—</td></tr>
+<tr><td>（冲锋）（攻）翻滚</td><td><code>COMBAT_CHARGE_ATTACKER_TUMBLES</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冲锋）（攻）被撞倒</td><td><code>COMBAT_CHARGE_ATTACKER_BOUNCE_BACK</code></td><td>The Swordsdwarf bounces backwards!</td><td>—</td></tr>
+<tr><td>（冲锋）纠缠</td><td><code>COMBAT_CHARGE_TANGLE_TOGETHER</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冲锋）纠缠/翻滚</td><td><code>COMBAT_CHARGE_TANGLE_TUMBLE</code></td><td>They tangle together and tumble forward!</td><td>—</td></tr>
+<tr><td>（冲锋）擦身而过</td><td><code>COMBAT_CHARGE_RUSH_BY</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冲锋）勉强停下</td><td><code>COMBAT_CHARGE_MANAGE_STOP</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冲锋）撞障碍</td><td><code>COMBAT_CHARGE_OBSTACLE_SLAM</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）关节锁</td><td><code>COMBAT_WRESTLE_LOCK</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）锁喉</td><td><code>COMBAT_WRESTLE_CHOKEHOLD</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）摔倒</td><td><code>COMBAT_WRESTLE_TAKEDOWN</code></td><td>The Swordsdwarf takes The Wolf down by the neck with The Swordsdwarf's right lower arm!</td><td>—</td></tr>
+<tr><td>（摔跤）投掷</td><td><code>COMBAT_WRESTLE_THROW</code></td><td>The Swordsdwarf throws The Wolf by the neck with The Swordsdwarf's right lower arm!</td><td>—</td></tr>
+<tr><td>（摔跤）解开锁</td><td><code>COMBAT_WRESTLE_RELEASE_LOCK</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）解开锁喉</td><td><code>COMBAT_WRESTLE_RELEASE_CHOKE</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）松开握持</td><td><code>COMBAT_WRESTLE_RELEASE_GRIP</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）挣扎</td><td><code>COMBAT_WRESTLE_STRUGGLE</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）锁住</td><td><code>COMBAT_WRESTLE_RELEASE_LATCH</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）勒晕</td><td><code>COMBAT_WRESTLE_STRANGLE_KO</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）调整握持</td><td><code>COMBAT_WRESTLE_ADJUST_GRIP</code></td><td>—</td><td>—</td></tr>
+<tr><td>（摔跤）撕下部位</td><td><code>COMBAT_GRAB_TEAR</code></td><td>—</td><td>—</td></tr>
+<tr><td>（战斗）打击</td><td><code>COMBAT_STRIKE_DETAILS</code></td><td>—</td><td>—</td></tr>
+<tr><td>（战斗）伤口</td><td><code>COMBAT_STRIKE_DETAILS_2</code></td><td>—</td><td>—</td></tr>
+<tr><td>（战斗）狂怒</td><td><code>COMBAT_EVENT_ENRAGED</code></td><td>The Wolf has become <a href="../pages/Enraged.html">enraged</a>!</td><td>—</td></tr>
+<tr><td>（战斗）攻击卡住</td><td><code>COMBAT_EVENT_STUCKIN</code></td><td>The *<a href="Bronze.html">bronze</a> <a href="../pages/Spear.html">spear</a>* has lodged firmly in the <a href="../pages/Wound.html">wound</a>!</td><td>—</td></tr>
+<tr><td>（战斗）天然攻击锁住</td><td><code>COMBAT_EVENT_LATCH_BP</code></td><td>—</td><td>—</td></tr>
+<tr><td>（战斗）攻击锁住</td><td><code>COMBAT_EVENT_LATCH_GENERAL</code></td><td>The Wolf latches on firmly!</td><td>—</td></tr>
+<tr><td>（战斗）推动击飞</td><td><code>COMBAT_EVENT_PROPELLED_AWAY</code></td><td>The Wolf is propelled away by the <a href="../pages/Force.html">force</a> of the blow!</td><td>—</td></tr>
+<tr><td>（战斗）击晕</td><td><code>COMBAT_EVENT_KNOCKED_OUT</code></td><td>The Wolf has been knocked <a href="../pages/Unconscious.html">unconscious</a>!</td><td>—</td></tr>
+<tr><td>（战斗）眩晕</td><td><code>COMBAT_EVENT_STUNNED</code></td><td>The Wolf has been stunned!</td><td>—</td></tr>
+<tr><td>（战斗）喘不过气</td><td><code>COMBAT_EVENT_WINDED</code></td><td>The Wolf is having trouble breathing!</td><td>—</td></tr>
+<tr><td>（战斗）恶心</td><td><code>COMBAT_EVENT_NAUSEATED</code></td><td>The Wolf looks sick!</td><td>—</td></tr>
+[COOKED_MASTERPIECE:A_D:D_D]
+[MANDATE_ENDS:A_D:D_D]
+[SLOWDOWN_ENDS:A_D:D_D]
+[FAREWELL_HELPER:A_D:D_D]
+[ELECTION_RESULTS:A_D:D_D]
+[SITE_PRESENT:A_D:D_D]
+[CONSTRUCTION_SUSPENDED:A_D:D_D]
+[LINKAGE_SUSPENDED:A_D:D_D]
+[QUOTA_FILLED:A_D:D_D]
+[JOB_OVERWRITTEN:A_D:D_D]
+[NOTHING_TO_CATCH_IN_WATER:A_D:D_D]
+[DEMAND_FORGOTTEN:A_D:D_D]
+[NEW_DEMAND:A_D:D_D]
+[NEW_MANDATE:A_D:D_D]
+[PRICES_ALTERED:A_D:D_D]
+[NAMED_RESIDENT_CREATURE:A_D:D_D]
+[SOMEBODY_GROWS_UP:A_D:D_D]
+[GUILD_REQUEST_TAKEN:A_D:D_D]
+[GUILD_WAGES_CHANGED:A_D:D_D]
+[NEW_WORK_MANDATE:A_D:D_D]
+[CITIZEN_BECOMES_SOLDIER:A_D:D_D]
+[CITIZEN_BECOMES_NONSOLDIER:A_D:D_D]
+[PARTY_ORGANIZED:A_D:D_D]
+[POSSESSED_TANTRUM:A_D:D_D]
+[BUILDING_TOPPLED_BY_GHOST:A_D:D_D]
+[MASTERFUL_IMPROVEMENT:A_D:D_D]
+[MASTERPIECE_ENGRAVING:A_D:D_D]
+[<a href="../pages/Marriage.html">MARRIAGE</a>:A_D:D_D]
+[NO_MARRIAGE_CELEBRATION:A_D:D_D]
+[CURIOUS_GUZZLER:A_D:D_D]
+[WEATHER_BECOMES_CLEAR:A_D:D_D]
+[WEATHER_BECOMES_SNOW:A_D:D_D]
+[WEATHER_BECOMES_RAIN:A_D:D_D]
+[SEASON_WET:A_D:D_D]
+[SEASON_DRY:A_D:D_D]
+[SEASON_SPRING:A_D:D_D]
+[SEASON_SUMMER:A_D:D_D]
+[SEASON_AUTUMN:A_D:D_D]
+[SEASON_WINTER:A_D:D_D]
+[GUEST_ARRIVAL:A_D:D_D]
+[CANNOT_SPEAK:A_D:D_D]
+[RESEARCH_BREAKTHROUGH:A_D:D_D]
+[SERVICE_ORDER_DELIVERY:A_D]
+[PERFORMANCE_START_FAILURE:A_D]
+[BEGIN_ACTIVITY:A_D]
+[MIDDLE_OF_ACTIVITY:A_D]
+[ACTIVITY_SECTION_CHANGE:A_D]
+[CONCLUDE_ACTIVITY:A_D]
+[LEARNED_WRITTEN_CONTENT:A_D]
+[LEARNED_ART_FORM:A_D]
+[PERFORMER_UPDATE:A_D]
+[BUILDING_DESTROYED_OR_TOPPLED:A_D:D_D]
+[DEITY_CURSE:A_D:D_D:<a href="../pages/Box.html">BOX</a>]
+[COMPOSITION_COMPLETE:A_D]
+[COMPOSITION_FAILED:A_D]
+[NEW_APPRENTICESHIP:A_D:D_D]
+[PETITION_IGNORED:A_D:D_D]
+[CANNOT_CHOP_TREE:A_D:D_D]
+[CHOP_TREE:A_D:D_D]
+[CANNOT_CONSTRUCT:A_D:D_D]
+[RUMOR_SPREAD:A_D:D_D]
+[SERVICE_ORDER_RUMOR_RECEIVED:A_D:D_D]
+[RETURNING_RUMOR_RECEIVED:A_D:D_D]
+[NEW_HOLDING:A_D:D_D:<a href="Box.html">BOX</a>]
+[NEW_MARKET_LINK:A_D:D_D:BOX]
+[EMERGENCY_TACTICAL_CONTROL:A_D:D_D:BOX]
+[AGREEMENT_SATISFIED:A_D:D_D]
+[AGREEMENT_WARNING:A_D:D_D]
+[AGREEMENT_ABANDONED:A_D:D_D]
+[NEW_GUILD:A_D:D_D]
+[CRIME_WITNESS_HANDOFF:A_D:D_D:BOX]
+[CRIME_WITNESS_STOLEN:A_D:D_D:BOX]
+[CRIME_WITNESS_ITEM_MOVED:A_D:D_D:BOX]
+[CRIME_WITNESS_ITEM_MISSING:A_D:D_D:BOX]
+[<a href="../pages/Mount.html">MOUNT</a>:A_D:UCR]
+[CANNOT_MOUNT:A_D]
+[FAILED_MOUNT:A_D:UCR]
+[DISMOUNT:A_D:UCR]
+[FAILED_DISMOUNT:A_D:UCR]
+[DIPLOMAT_LEFT_UNHAPPY:A_D:D_D]
+[EMBARK_MESSAGE:BOX]
+[FIRST_CARAVAN_ARRIVAL:BOX]
+[MONARCH_ARRIVAL:A_D:D_D:BOX]
+[HASTY_MONARCH:A_D:D_D:BOX]
+[SATISFIED_MONARCH:A_D:D_D:BOX]
+[<a href="../pages/Mountainhome.html">MOUNTAINHOME</a>:A_D:D_D:BOX]
+[FOOD_WARNING:A_D:D_D:ALERT]
+</pre>
+<p><a href="../pages/Files.html">Files</a>（文件）导航：Settings（设置）files：<a href="../pages/Colors.txt.html">colors.txt</a> · <a href="../pages/Init.txt.html">init.txt</a> · <a href="../pages/Interface.txt.html">interface.txt</a>；Gameplay settings（游戏设置）：announcements.txt · d_init.txt；<a href="../pages/Log.html">Log</a> files（日志文件）：<a href="../pages/Errorlog.txt.html">errorlog.txt</a> · <a href="../pages/Gamelog.txt.html">gamelog.txt</a> · map_rejection_log.txt；Other（其它）：<a href="../pages/Arena.txt.html">arena.txt</a> · embark_profiles.txt · world_gen.txt。See also（参见）：<a href="../pages/Language.html">Language</a> files, Full <a href="../pages/RAW.html">raw</a> pages。</p>
+[STRANGE_RAIN_SNOW:A_D:D_D]
+[STRANGE_CLOUD:A_D:D_D]
+[SIMPLE_ANIMAL_ACTION:A_D]
+[FLOUNDER_IN_LIQUID:A_D]
+[TRAINING_DOWN_TO_SEMI_WILD:A_D:D_D]
+[TRAINING_FULL_REVERSION:A_D:D_D]
+[ANIMAL_TRAINING_KNOWLEDGE:A_D:D_D]
+[SKIP_ON_LIQUID:A_D:UCR_A]
+[DODGE_FLYING_OBJECT:A_D:UCR_A]
+[REGULAR_CONVERSATION:A_D]
+[CONFLICT_CONVERSATION:A_D:UCR_A]
+[FLAME_HIT:A_D:UCR]
+[EMBRACE:A_D]
+[BANDIT_EMPTY_CONTAINER:A_D]
+[BANDIT_GRAB_ITEM:A_D]
+[COMBAT_EVENT_ATTACK_INTERRUPTED:A_D:UCR]
+[COMBAT_WRESTLE_CATCH_ATTACK:A_D:UCR]
+[FAIL_TO_GRAB_SURFACE:A_D:UCR_A]
+[LOSE_HOLD_OF_SURFACE:A_D:UCR_A]
+[TRAVEL_COMPLAINT:A_D:D_D:BOX]
+[LOSE_EMOTION:A_D:UCR_A]
+[REORGANIZE_POSSESSIONS:A_D]
+[PUSH_ITEM:A_D:UCR_A]
+[DRAW_ITEM:A_D]
+[STRAP_ITEM:A_D]
+[GAIN_SITE_CONTROL:A_D:D_D:BOX]
+[FORT_POSITION_SUCCESSION:A_D:D_D:BOX]
+[STRESSED_CITIZEN:A_D:D_D]
+[CITIZEN_LOST_TO_STRESS:A_D:D_D]
+[CITIZEN_TANTRUM:A_D:D_D]
+[MOVED_OUT_OF_RANGE:A_D:D_D]
+[CANNOT_JUMP:A_D:D_D]
+[NO_TRACKS:A_D:D_D]
+[ALREADY_SEARCHED_AREA:A_D:D_D]
+[SEARCH_FOUND_SOMETHING:A_D:D_D]
+[SEARCH_FOUND_NOTHING:A_D:D_D]
+[NOTHING_TO_INTERACT:A_D:D_D]
+[NOTHING_TO_EXAMINE:A_D:D_D]
+[YOU_YIELDED:A_D:D_D]
+[YOU_UNYIELDED:A_D:D_D]
+[YOU_STRAP_ITEM:A_D:D_D]
+[YOU_DRAW_ITEM:A_D:D_D]
+[NO_GRASP_TO_DRAW_ITEM:A_D:D_D]
+[NO_ITEM_TO_STRAP:A_D:D_D]
+[NO_INV_TO_REMOVE:A_D:D_D]
+[NO_INV_TO_WEAR:A_D:D_D]
+[NO_INV_TO_EAT:A_D:D_D]
+[NO_INV_TO_CONTAIN:A_D:D_D]
+[NO_INV_TO_DROP:A_D:D_D]
+[NOTHING_TO_PICK_UP:A_D:D_D]
+[NO_INV_TO_THROW:A_D:D_D]
+[NO_INV_TO_FIRE:A_D:D_D]
+[CURRENT_SMELL:A_D:D_D]
+[CURRENT_WEATHER:A_D:D_D]
+[CURRENT_TEMPERATURE:A_D:D_D]
+[CURRENT_DATE:A_D:D_D]
+[NO_GRASP_FOR_PICKUP:A_D:D_D]
+[CANNOT_CLIMB:A_D:D_D]
+[CANNOT_STAND:A_D:D_D]
+[MUST_UNRETRACT_FIRST:A_D:D_D]
+[CANNOT_REST:A_D:D_D]
+[CANNOT_MAKE_CAMPFIRE:A_D:D_D]
+[MADE_CAMPFIRE:A_D:D_D]
+[CANNOT_SET_FIRE:A_D:D_D]
+[SET_FIRE:A_D:D_D]
+[DAWN_BREAKS:A_D:D_D]
+[NOON:A_D:D_D]
+[NIGHTFALL:A_D:D_D]
+[NO_INV_INTERACTION:A_D:D_D]
+[EMPTY_CONTAINER:A_D:D_D]
+[TAKE_OUT_OF_CONTAINER:A_D:D_D]
+[NO_CONTAINER_FOR_ITEM:A_D:D_D]
+[PUT_INTO_CONTAINER:A_D:D_D]
+[EAT_ITEM:A_D]
+[DRINK_ITEM:A_D]
+[CONSUME_FAILURE:A_D]
+[DROP_ITEM:A_D]
+[PICK_UP_ITEM:A_D]
+[YOU_BUILDING_INTERACTION:A_D:D_D]
+[YOU_ITEM_INTERACTION:A_D:D_D]
+[YOU_TEMPERATURE_EFFECTS:A_D:D_D]
+[RESOLVE_SHARED_ITEMS:A_D:UCR]
+[COUGH_BLOOD:A_D:D_D]
+[VOMIT_BLOOD:A_D:D_D]
+[POWER_LEARNED:A_D:D_D]
+[YOU_FEED_ON_SUCKEE:A_D:D_D]
+[PROFESSION_CHANGES:A_D:D_D]
+[RECRUIT_PROMOTED:A_D:D_D]
+[SOLDIER_BECOMES_MASTER:A_D:D_D]
+[MERCHANTS_UNLOADING:A_D:D_D]
+[MERCHANTS_NEED_DEPOT:A_D:D_D:ALERT]
+[MERCHANT_WAGONS_BYPASSED:A_D:D_D:ALERT]
+[MERCHANTS_LEAVING_SOON:A_D:D_D]
+[MERCHANTS_EMBARKED:A_D:D_D]
+[PET_LOSES_DEAD_OWNER:A_D:D_D]
+[PET_ADOPTS_OWNER:A_D:D_D]
+[VERMIN_BITE:A_D:D_D]
+[UNABLE_TO_COMPLETE_BUILDING:A_D:D_D]
+[JOBS_REMOVED_FROM_UNPOWERED_BUILDING:A_D:D_D]
+[CITIZEN_SNATCHED:A_D:D_D]
+[VERMIN_DISTURBED:A_D:D_D]
+[LAND_GAINS_STATUS:A_D:D_D]
+[LAND_ELEVATED_STATUS:A_D:D_D]
+[MASTERPIECE_CRAFTED:A_D:D_D]
+[ARTWORK_DEFACED:A_D:D_D]
+[ANIMAL_TRAINED:A_D:D_D]
+[DYED_MASTERPIECE:A_D:D_D]
+<pre>[REACHED_PEAK:A_D:D_D:BOX]
+[ERA_CHANGE:A_D:D_D:BOX]
+[ENDGAME_EVENT_1:A_D:D_D:BOX]
+[ENDGAME_EVENT_1B:A_D:D_D:BOX]
+[ENDGAME_EVENT_2:A_D:D_D:BOX]
+[FEATURE_DISCOVERY:A_D:D_D:BOX]
+[STRUCK_DEEP_METAL:A_D:D_D:BOX]
+[STRUCK_MINERAL:A_D:D_D]
+[STRUCK_ECONOMIC_MINERAL:A_D:D_D]
+[COMBAT_TWIST_WEAPON:A_D:UCR]
+[COMBAT_LET_ITEM_DROP:A_D:UCR]
+[COMBAT_START_CHARGE:A_D:UCR]
+[COMBAT_SURPRISE_CHARGE:A_D:UCR]
+[COMBAT_JUMP_DODGE_PROJ:A_D:UCR]
+[COMBAT_JUMP_DODGE_STRIKE:A_D:UCR]
+[COMBAT_DODGE:A_D:UCR]
+[COMBAT_COUNTERSTRIKE:A_D:UCR]
+[COMBAT_BLOCK:A_D:UCR]
+[COMBAT_PARRY:A_D:UCR]
+[COMBAT_CHARGE_COLLISION:A_D:UCR]
+[COMBAT_CHARGE_DEFENDER_TUMBLES:A_D:UCR]
+[COMBAT_CHARGE_DEFENDER_KNOCKED_OVER:A_D:UCR]
+[COMBAT_CHARGE_ATTACKER_TUMBLES:A_D:UCR]
+[COMBAT_CHARGE_ATTACKER_BOUNCE_BACK:A_D:UCR]
+[COMBAT_CHARGE_TANGLE_TOGETHER:A_D:UCR]
+[COMBAT_CHARGE_TANGLE_TUMBLE:A_D:UCR]
+[COMBAT_CHARGE_RUSH_BY:A_D:UCR]
+[COMBAT_CHARGE_MANAGE_STOP:A_D:UCR]
+[COMBAT_CHARGE_OBSTACLE_SLAM:A_D:UCR]
+[COMBAT_WRESTLE_LOCK:A_D:UCR]
+[COMBAT_WRESTLE_CHOKEHOLD:A_D:UCR]
+[COMBAT_WRESTLE_TAKEDOWN:A_D:UCR]
+[COMBAT_WRESTLE_THROW:A_D:UCR]
+[COMBAT_WRESTLE_RELEASE_LOCK:A_D:UCR]
+[COMBAT_WRESTLE_RELEASE_CHOKE:A_D:UCR]
+[COMBAT_WRESTLE_RELEASE_GRIP:A_D:UCR]
+[COMBAT_WRESTLE_STRUGGLE:A_D:UCR]
+[COMBAT_WRESTLE_RELEASE_LATCH:A_D:UCR]
+[COMBAT_WRESTLE_STRANGLE_KO:A_D:UCR]
+[COMBAT_WRESTLE_ADJUST_GRIP:A_D:UCR]
+[COMBAT_GRAB_TEAR:A_D:UCR]
+[COMBAT_STRIKE_DETAILS:A_D:UCR]
+[COMBAT_STRIKE_DETAILS_2:A_D:UCR]
+[COMBAT_EVENT_ENRAGED:A_D:UCR]
+[COMBAT_EVENT_STUCKIN:A_D:UCR]
+[COMBAT_EVENT_LATCH_BP:A_D:UCR]
+[COMBAT_EVENT_LATCH_GENERAL:A_D:UCR]
+[COMBAT_EVENT_PROPELLED_AWAY:A_D:UCR]
+[COMBAT_EVENT_KNOCKED_OUT:A_D:UCR]
+[COMBAT_EVENT_STUNNED:A_D:UCR]
+[COMBAT_EVENT_WINDED:A_D:UCR]
+[COMBAT_EVENT_NAUSEATED:A_D:UCR]
+[MIGRANT_ARRIVAL_NAMED:A_D:D_D]
+[MIGRANT_ARRIVAL:A_D:D_D]
+[DIG_CANCEL_WARM:A_D:D_D]
+[DIG_CANCEL_DAMP:A_D:D_D]
+[BEAST_AMBUSH:A_D:D_D:ALERT]
+[AMBUSH_DEFENDER:A_D:D_D:ALERT]
+[AMBUSH_RESIDENT:A_D:D_D:ALERT]
+[AMBUSH_HERO:A_D:D_D:BOX:ALERT]
+[AMBUSH_THIEF:A_D:D_D:ALERT]
+[AMBUSH_THIEF_SUPPORT_SKULKING:A_D:D_D:ALERT]
+[AMBUSH_THIEF_SUPPORT_NATURE:A_D:D_D:ALERT]
+[AMBUSH_THIEF_SUPPORT:A_D:D_D:ALERT]
+[AMBUSH_MISCHIEVOUS:A_D:D_D:ALERT]
+[AMBUSH_SNATCHER:A_D:D_D:ALERT]
+[AMBUSH_SNATCHER_SUPPORT:A_D:D_D:ALERT]
+[AMBUSH_AMBUSHER_NATURE:A_D:D_D:ALERT]
+[AMBUSH_AMBUSHER:A_D:D_D:ALERT]
+[AMBUSH_INJURED:A_D:D_D:ALERT]
+[AMBUSH_OTHER:A_D:D_D:ALERT]
+[AMBUSH_INCAPACITATED:A_D:D_D:ALERT]
+[CARAVAN_ARRIVAL:A_D:D_D:ALERT]
+[NOBLE_ARRIVAL:A_D:D_D]
+[D_MIGRANTS_ARRIVAL:A_D:D_D]
+[D_MIGRANT_ARRIVAL:A_D:D_D]
+[D_MIGRANT_ARRIVAL_DISCOURAGED:A_D:D_D]
+[D_NO_MIGRANT_ARRIVAL:A_D:D_D]
+[ANIMAL_TRAP_CATCH:A_D:D_D]
+[ANIMAL_TRAP_ROBBED:A_D:D_D]
+[MISCHIEF_LEVER:A_D:D_D]
+[MISCHIEF_PLATE:A_D:D_D]
+[MISCHIEF_CAGE:A_D:D_D]
+[MISCHIEF_CHAIN:A_D:D_D]
+[DIPLOMAT_ARRIVAL:A_D:D_D]
+[LIAISON_ARRIVAL:A_D:D_D]
+[TRADE_DIPLOMAT_ARRIVAL:A_D:D_D]
+[CAVE_COLLAPSE:A_D:D_D:ALERT]
+[BIRTH_CITIZEN:A_D:D_D]
+[BIRTH_ANIMAL:A_D:D_D]
+[BIRTH_WILD_ANIMAL:A_D:D_D]
+[STRANGE_MOOD:A_D:D_D]
+[MADE_ARTIFACT:A_D:D_D:BOX]
+[NAMED_ARTIFACT:A_D:D_D:BOX]
+[ITEM_ATTACHMENT:A_D:D_D]
+[VERMIN_CAGE_ESCAPE:A_D:D_D]
+[TRIGGER_WEB:A_D:D_D]
+[MOOD_BUILDING_CLAIMED:A_D:D_D]
+[ARTIFACT_BEGUN:A_D:D_D]
+[MEGABEAST_ARRIVAL:A_D:D_D:BOX]
+[WEREBEAST_ARRIVAL:A_D:D_D:BOX]
+[BERSERK_CITIZEN:A_D:D_D]
+[MAGMA_DEFACES_ENGRAVING:A_D:D_D]
+[ENGRAVING_MELTS:A_D:D_D]
+[MASTERPIECE_CONSTRUCTION:A_D:D_D]
+[MASTER_ARCHITECTURE_LOST:A_D:D_D]
+[MASTER_CONSTRUCTION_LOST:A_D:D_D]
+[ADV_AWAKEN:A_D:D_D]
+[ADV_SLEEP_INTERRUPTED:A_D:D_D]
+[ADV_REACTION_PRODUCTS:A_D:D_D]
+[CANCEL_JOB:A_D:D_D]
+[ADV_CREATURE_DEATH:A_D:D_D:UCR_A]
+[CITIZEN_DEATH:A_D:D_D:UCR_A:ALERT]
+[PET_DEATH:A_D:D_D:UCR_A]
+[FALL_OVER:A_D:UCR_A]
+[CAUGHT_IN_FLAMES:A_D:UCR_A]
+[CAUGHT_IN_WEB:A_D:UCR_A]
+[UNIT_PROJECTILE_SLAM_BLOW_APART:A_D:UCR_A]
+[UNIT_PROJECTILE_SLAM:A_D:UCR_A]
+[UNIT_PROJECTILE_SLAM_INTO_UNIT:A_D:UCR_A]
+[VOMIT:A_D:UCR_A]
+[LOSE_HOLD_OF_ITEM:A_D:UCR_A]
+[REGAIN_CONSCIOUSNESS:A_D:UCR_A]
+[FREE_FROM_WEB:A_D:UCR_A]
+[PARALYZED:A_D:UCR_A]
+[OVERCOME_PARALYSIS:A_D:UCR_A]
+[NOT_STUNNED:A_D:UCR_A]
+[EXHAUSTION:A_D:UCR_A]
+[PAIN_KO:A_D:UCR_A]
+[BREAK_GRIP:A_D:UCR_A]
+[NO_BREAK_GRIP:A_D:UCR_A]
+[BLOCK_FIRE:A_D:UCR_A]
+[BREATHE_FIRE:A_D:UCR_A]
+[SHOOT_WEB:A_D:UCR_A]
+[PULL_OUT_DROP:A_D:UCR_A]
+[STAND_UP:A_D:UCR_A]
+[MARTIAL_TRANCE:A_D:D_D]
+[MAT_BREATH:A_D:UCR_A]
+[NIGHT_ATTACK_STARTS:A_D:D_D:BOX]
+[NIGHT_ATTACK_ENDS:A_D:D_D:BOX]
+[NIGHT_ATTACK_TRAVEL:A_D:D_D]
+[GHOST_ATTACK:A_D:D_D:UCR_A]
+[TRAVEL_SITE_DISCOVERY:A_D:D_D:BOX]
+[TRAVEL_SITE_BUMP:A_D:D_D]
+[ADVENTURE_INTRO:BOX]
+[CREATURE_SOUND:A_D]
+[MECHANISM_SOUND:A_D]
+[CREATURE_STEALS_OBJECT:A_D:D_D]
+[FOUND_TRAP:A_D:D_D]
+[BODY_TRANSFORMATION:A_D:D_D]
+[INTERACTION_ACTOR:A_D:UCR]
+[INTERACTION_TARGET:A_D:UCR]
+[UNDEAD_ATTACK:A_D:D_D:BOX]
+[CITIZEN_MISSING:A_D:D_D:UCR_A:ALERT]
+[PET_MISSING:A_D:D_D:UCR_A]
+<tr><td>目击物品交接</td><td><code>CRIME_WITNESS_HANDOFF</code></td><td>—</td><td>—</td></tr>
+<tr><td>目击物品被盗</td><td><code>CRIME_WITNESS_STOLEN</code></td><td>—</td><td>—</td></tr>
+<tr><td>目击物品被移动</td><td><code>CRIME_WITNESS_ITEM_MOVED</code></td><td>—</td><td>—</td></tr>
+<tr><td>目击物品消失</td><td><code>CRIME_WITNESS_ITEM_MISSING</code></td><td>—</td><td>—</td></tr>
+<tr><td>骑乘</td><td><code>MOUNT</code></td><td>—</td><td>—</td></tr>
+<tr><td>无法骑乘</td><td><code>CANNOT_MOUNT</code></td><td>—</td><td>—</td></tr>
+<tr><td>骑乘失败</td><td><code>FAILED_MOUNT</code></td><td>—</td><td>—</td></tr>
+<tr><td>下马</td><td><code>DISMOUNT</code></td><td>—</td><td>—</td></tr>
+<tr><td>下马失败</td><td><code>FAILED_DISMOUNT</code></td><td>—</td><td>—</td></tr>
+<tr><td>外交官不悦离去</td><td><code>DIPLOMAT_LEFT_UNHAPPY</code></td><td>—</td><td>—</td></tr>
+<tr><td>出发</td><td><code>EMBARK_MESSAGE</code></td><td>—</td><td>—</td></tr>
+<tr><td>首支商队</td><td><code>FIRST_CARAVAN_ARRIVAL</code></td><td>—</td><td>—</td></tr>
+<tr><td>君主抵达</td><td><code>MONARCH_ARRIVAL</code></td><td>—</td><td>—</td></tr>
+<tr><td>君主提前抵达</td><td><code>HASTY_MONARCH</code></td><td>—</td><td>—</td></tr>
+<tr><td>满意的君主</td><td><code>SATISFIED_MONARCH</code></td><td>The queen Fikod Rîsennikot is satisfied with their position here. Everything is properly royal, properly furnished. And yet? A true Mountainhome must have a true throne! And a true ruler requires seven symbols, symbols not of this world. Mere steel will not suffice. Deeper. We must dig deeper.</td><td>—</td></tr>
+<tr><td>成为山家园</td><td><code>MOUNTAINHOME</code></td><td>—</td><td>你已获得 mountainhome（山地家园）、新矮人首都的地位</td></tr>
+<tr><td>无食物警告</td><td><code>FOOD_WARNING</code></td><td>—</td><td>—</td></tr></table>
+<h2 id="Bugs">3 错误（Bugs）</h2>
+<p>从 DF/prefs/announcements.txt 移除某个 :option，若该选项在 DF/data/<a href="../pages/Init.html">init</a>/announcements.txt 中启用，则不会禁用它；变通方法是同时从 DF/prefs/announcements.txt 和 DF/data/init/announcements.txt 移除该选项。<a href="../pages/Bug.html">Bug</a>:13034 [<a href="../pages/Verify.html">Verify</a>]</p>
+<h3><a href="../pages/Raws.html">Raws</a>（默认文件）</h3>
+<p>选项说明（保留英文代码）：BOX or DO_MEGA: 公告以框出现并暂停游戏；P or PAUSE: 公告使游戏暂停；R or RECENTER: 公告使游戏重定中心（如可能）；A_D or A_DISPLAY: 公告显示在主冒险公告日志（及屏幕上）；D_D or D_DISPLAY: 公告显示在矮人公告警报中；UCR or UNIT_COMBAT_REPORT: 公告关联单位战斗/狩猎/实战演练报告；UCR_A or UNIT_COMBAT_REPORT_ALL_ACTIVE: 公告关联任何活跃的单位战斗/狩猎/实战演练报告，无报告则不新建；ALERT: 公告使警报按钮亮起。以下为默认 announcements.txt 全部 [<a href="../pages/Announcement.html">ANNOUNCEMENT</a>:...] 行原样（<pre> 内不译）：</p>
+<tr><td>湿季</td><td><code>SEASON_WET</code></td><td>—</td><td>—</td></tr>
+<tr><td>干季</td><td><code>SEASON_DRY</code></td><td>—</td><td>—</td></tr>
+<tr><td>春季</td><td><code>SEASON_SPRING</code></td><td><a href="../pages/Spring.html">Spring</a> has arrived!</td><td>季节变化</td></tr>
+<tr><td>夏季</td><td><code>SEASON_SUMMER</code></td><td>It is now <a href="../pages/Summer.html">summer</a>.</td><td>—</td></tr>
+<tr><td>秋季</td><td><code>SEASON_AUTUMN</code></td><td><a href="../pages/Autumn.html">Autumn</a> has come.</td><td>—</td></tr>
+<tr><td>冬季</td><td><code>SEASON_WINTER</code></td><td><a href="../pages/Winter.html">Winter</a> is here.</td><td>—</td></tr>
+<tr><td>访客抵达</td><td><code>GUEST_ARRIVAL</code></td><td>Vusdom Ilerane, <a href="../pages/Human.html">Human</a> <a href="../pages/Spearman.html">Spearman</a> is visiting.</td><td>访客抵达，以及任务归来的小队</td></tr>
+<tr><td>无法说话</td><td><code>CANNOT_SPEAK</code></td><td>A <a href="../pages/Troglodyte.html">troglodyte</a> cannot speak.</td><td>扮演不会说话的生物的冒险模式时</td></tr>
+<tr><td>研究突破</td><td><code>RESEARCH_BREAKTHROUGH</code></td><td>—</td><td>—</td></tr>
+<tr><td>订单送达</td><td><code>SERVICE_ORDER_DELIVERY</code></td><td>—</td><td>—</td></tr>
+<tr><td>无法表演</td><td><code>PERFORMANCE_START_FAILURE</code></td><td>—</td><td>—</td></tr>
+<tr><td>活动开始</td><td><code>BEGIN_ACTIVITY</code></td><td>—</td><td>—</td></tr>
+<tr><td>活动进行中</td><td><code>MIDDLE_OF_ACTIVITY</code></td><td>—</td><td>—</td></tr>
+<tr><td>活动段落变更</td><td><code>ACTIVITY_SECTION_CHANGE</code></td><td>—</td><td>—</td></tr>
+<tr><td>活动结束</td><td><code>CONCLUDE_ACTIVITY</code></td><td>—</td><td>—</td></tr>
+<tr><td>学到书面内容</td><td><code>LEARNED_WRITTEN_CONTENT</code></td><td>—</td><td>—</td></tr>
+<tr><td>学到艺术形式</td><td><code>LEARNED_ART_FORM</code></td><td>—</td><td>—</td></tr>
+<tr><td>表演质量</td><td><code>PERFORMER_UPDATE</code></td><td>—</td><td>—</td></tr>
+<tr><td>建筑被毁/推倒</td><td><code>BUILDING_DESTROYED_OR_TOPPLED</code></td><td>—</td><td>生物毁坏了建筑</td></tr>
+<tr><td>被神祇诅咒</td><td><code>DEITY_CURSE</code></td><td>—</td><td>被神祇诅咒</td></tr>
+<tr><td>作品完成</td><td><code>COMPOSITION_COMPLETE</code></td><td>—</td><td>—</td></tr>
+<tr><td>作品失败</td><td><code>COMPOSITION_FAILED</code></td><td>—</td><td>—</td></tr>
+<tr><td>新学徒制</td><td><code>NEW_APPRENTICESHIP</code></td><td>—</td><td>—</td></tr>
+<tr><td>请愿被忽略</td><td><code>PETITION_IGNORED</code></td><td>The <a href="../pages/Petition.html">petition</a> of Vusdom Ilerane, <a href="Human.html">Human</a> Spearman has been ignored.</td><td>—</td></tr>
+<tr><td>无法砍树</td><td><code>CANNOT_CHOP_TREE</code></td><td>You cannot fell <a href="../pages/Trees.html">trees</a> in the <a href="../pages/Arena.html">arena</a>.</td><td>—</td></tr>
+<tr><td>砍树</td><td><code>CHOP_TREE</code></td><td>—</td><td>冒险模式砍树</td></tr>
+<tr><td>此处无法建造</td><td><code>CANNOT_CONSTRUCT</code></td><td>You cannot <a href="../pages/Construct.html">construct</a> at this <a href="../pages/Site.html">site</a>.</td><td>—</td></tr>
+<tr><td>公民散布谣言</td><td><code>RUMOR_SPREAD</code></td><td>—</td><td>—</td></tr>
+<tr><td>访客分享谣言</td><td><code>SERVICE_ORDER_RUMOR_RECEIVED</code></td><td>—</td><td>—</td></tr>
+<tr><td>归来士兵带来谣言</td><td><code>RETURNING_RUMOR_RECEIVED</code></td><td>—</td><td>—</td></tr>
+<tr><td>附近新建据点</td><td><code>NEW_HOLDING</code></td><td>—</td><td>—</td></tr>
+<tr><td>附近地点经济链接</td><td><code>NEW_MARKET_LINK</code></td><td>—</td><td>—</td></tr>
+<tr><td>授予紧急战术控制</td><td><code>EMERGENCY_TACTICAL_CONTROL</code></td><td>—</td><td>—</td></tr>
+<tr><td>协议满足</td><td><code>AGREEMENT_SATISFIED</code></td><td>—</td><td>—</td></tr>
+<tr><td>祭司职位需被承认</td><td><code>AGREEMENT_WARNING</code></td><td>—</td><td>—</td></tr>
+<tr><td>协议放弃</td><td><code>AGREEMENT_ABANDONED</code></td><td>—</td><td>—</td></tr>
+<tr><td>行会成立</td><td><code>NEW_GUILD</code></td><td>—</td><td>—</td></tr>
+<tr><td>放缓结束</td><td><code>SLOWDOWN_ENDS</code></td><td>—</td><td>—</td></tr>
+<tr><td>外交官告辞</td><td><code>FAREWELL_HELPER</code></td><td>—</td><td>—</td></tr>
+<tr><td>选举</td><td><code>ELECTION_RESULTS</code></td><td>—</td><td>—</td></tr>
+<tr><td>地点已存在</td><td><code>SITE_PRESENT</code></td><td>—</td><td>你要 <a href="Embark.html">embark</a> 去的地方已有一个地点</td></tr>
+<tr><td>建造暂停</td><td><code>CONSTRUCTION_SUSPENDED</code></td><td>—</td><td>建筑建造被暂停</td></tr>
+<tr><td>机械链接暂停</td><td><code>LINKAGE_SUSPENDED</code></td><td>—</td><td>—</td></tr>
+<tr><td>工单完成</td><td><code>QUOTA_FILLED</code></td><td>—</td><td>工单完成</td></tr>
+<tr><td>工作被覆写</td><td><code>JOB_OVERWRITTEN</code></td><td>—</td><td>—</td></tr>
+<tr><td>无鱼可捕</td><td><code>NOTHING_TO_CATCH_IN_WATER</code></td><td>There is nothing to catch in the <a href="../pages/River.html">river</a>.</td><td>—</td></tr>
+<tr><td>要求被忘</td><td><code>DEMAND_FORGOTTEN</code></td><td>—</td><td>—</td></tr>
+<tr><td>新要求</td><td><code>NEW_DEMAND</code></td><td>—</td><td>—</td></tr>
+<tr><td>新指令</td><td><code>NEW_MANDATE</code></td><td>Medtob Aludineth, <a href="../pages/Mayor.html">mayor</a> has imposed a <a href="../pages/Ban.html">ban</a> on certain exports.</td><td>—</td></tr>
+<tr><td>价格变更</td><td><code>PRICES_ALTERED</code></td><td>—</td><td>—</td></tr>
+<tr><td>本地居民生物被命名</td><td><code>NAMED_RESIDENT_CREATURE</code></td><td>—</td><td>—</td></tr>
+<tr><td>有人长大成人</td><td><code>SOMEBODY_GROWS_UP</code></td><td>—</td><td>有人长大了</td></tr>
+<tr><td>行会请求被接</td><td><code>GUILD_REQUEST_TAKEN</code></td><td>—</td><td>—</td></tr>
+<tr><td>行会工资变更</td><td><code>GUILD_WAGES_CHANGED</code></td><td>—</td><td>—</td></tr>
+<tr><td>新工作指令</td><td><code>NEW_WORK_MANDATE</code></td><td>—</td><td>—</td></tr>
+<tr><td>公民成为士兵</td><td><code>CITIZEN_BECOMES_SOLDIER</code></td><td>—</td><td>矮人assume <a href="../pages/Soldier.html">soldier</a> role时显示，为常设命令或直接命令</td></tr>
+<tr><td>公民成为平民</td><td><code>CITIZEN_BECOMES_NONSOLDIER</code></td><td>—</td><td>士兵无在役军事命令、回归平民生活时显示</td></tr>
+<tr><td>派对组织</td><td><code>PARTY_ORGANIZED</code></td><td>—</td><td>—</td></tr>
+<tr><td>发脾气（鬼附身）</td><td><code>POSSESSED_TANTRUM</code></td><td>—</td><td>被鬼附身的矮人在发脾气</td></tr>
+<tr><td>建筑被鬼推倒</td><td><code>BUILDING_TOPPLED_BY_GHOST</code></td><td>—</td><td>建筑被鬼推倒</td></tr>
+<tr><td>大师级改进</td><td><code>MASTERFUL_IMPROVEMENT</code></td><td>—</td><td>物品被大师级装饰</td></tr>
+<tr><td>大师级雕刻</td><td><code>MASTERPIECE_ENGRAVING</code></td><td>—</td><td>大师级雕刻完成</td></tr>
+<tr><td>婚礼</td><td><code>MARRIAGE</code></td><td>—</td><td>—</td></tr>
+<tr><td>无婚礼庆祝</td><td><code>NO_MARRIAGE_CELEBRATION</code></td><td>—</td><td>—</td></tr>
+<tr><td>野兽贪饮</td><td><code>CURIOUS_GUZZLER</code></td><td>—</td><td>动物喝了仓库里的酒</td></tr>
+<tr><td>天气转晴</td><td><code>WEATHER_BECOMES_CLEAR</code></td><td>The <a href="../pages/Weather.html">weather</a> has cleared.</td><td>—</td></tr>
+<tr><td>下雪</td><td><code>WEATHER_BECOMES_SNOW</code></td><td>A <a href="../pages/Snow.html">snow</a> storm has come.</td><td>—</td></tr>
+<tr><td>下雨</td><td><code>WEATHER_BECOMES_RAIN</code></td><td>It has started raining.</td><td>—</td></tr>
+<tr><td>你与建筑互动</td><td><code>YOU_BUILDING_INTERACTION</code></td><td>—</td><td>冒险模式与建筑互动</td></tr>
+<tr><td>你与物品互动</td><td><code>YOU_ITEM_INTERACTION</code></td><td>—</td><td>冒险模式与物品互动</td></tr>
+<tr><td>你感到热/冷</td><td><code>YOU_TEMPERATURE_EFFECTS</code></td><td>You are <a href="../pages/Melting.html">melting</a>!</td><td>—</td></tr>
+<tr><td>（战斗）物品归属解决</td><td><code>RESOLVE_SHARED_ITEMS</code></td><td>—</td><td>—</td></tr>
+<tr><td>咳血</td><td><code>COUGH_BLOOD</code></td><td>—</td><td>咳血</td></tr>
+<tr><td>吐血</td><td><code>VOMIT_BLOOD</code></td><td>—</td><td>吐血</td></tr>
+<tr><td>学会力量</td><td><code>POWER_LEARNED</code></td><td>—</td><td>学到新力量</td></tr>
+<tr><td>你以受害者为食</td><td><code>YOU_FEED_ON_SUCKEE</code></td><td>—</td><td>吸血</td></tr>
+<tr><td>职业变化</td><td><code>PROFESSION_CHANGES</code></td><td>—</td><td>职业改变</td></tr>
+<tr><td>新兵技能提升</td><td><code>RECRUIT_PROMOTED</code></td><td>—</td><td>—</td></tr>
+<tr><td>士兵成为大师</td><td><code>SOLDIER_BECOMES_MASTER</code></td><td>—</td><td>士兵精通武器技能</td></tr>
+<tr><td>商人卸货</td><td><code>MERCHANTS_UNLOADING</code></td><td>The <a href="../pages/Merchants.html">merchants</a> from Sarvesh Langgud have arrived and are unloading their <a href="../pages/Goods.html">goods</a>.</td><td>—</td></tr>
+<tr><td>商人需要仓库</td><td><code>MERCHANTS_NEED_DEPOT</code></td><td>The merchants <a href="../pages/Need.html">need</a> a <a href="../pages/Trade_Depot.html">trade depot</a> to unload their goods.</td><td>—</td></tr>
+<tr><td>马车绕行不可达地点</td><td><code>MERCHANT_WAGONS_BYPASSED</code></td><td>—</td><td>商人的马车已绕过该地点</td></tr>
+<tr><td>商人即将离开</td><td><code>MERCHANTS_LEAVING_SOON</code></td><td>The merchants from Sarvesh Langgud will be leaving soon.</td><td>—</td></tr>
+<tr><td>商人离去</td><td><code>MERCHANTS_EMBARKED</code></td><td>The merchants from Sarvesh Langgud have embarked on their journey.</td><td>—</td></tr>
+<tr><td>宠物失去死主人</td><td><code>PET_LOSES_DEAD_OWNER</code></td><td>—</td><td>—</td></tr>
+<tr><td>宠物收养主人</td><td><code>PET_ADOPTS_OWNER</code></td><td>—</td><td>—</td></tr>
+<tr><td>害虫咬伤</td><td><code>VERMIN_BITE</code></td><td>The <a href="../pages/Stray.html">Stray</a> <a href="../pages/Cow.html">Cow</a> (<a href="../pages/Tame.html">Tame</a>) has been stung by a <a href="../pages/Honey_bee.html">honey bee</a>!</td><td>害虫咬/蜇生物</td></tr>
+<tr><td>无法完成建筑</td><td><code>UNABLE_TO_COMPLETE_BUILDING</code></td><td>The <a href="../pages/Dwarves.html">dwarves</a> <a href="../pages/Were.html">were</a> unable to complete the <a href="../pages/Wall.html">Wall</a>.</td><td>—</td></tr>
+<tr><td>无动力建筑工作移除</td><td><code>JOBS_REMOVED_FROM_UNPOWERED_BUILDING</code></td><td>—</td><td>—</td></tr>
+<tr><td>公民被掳</td><td><code>CITIZEN_SNATCHED</code></td><td>A kidnapper has made off with the Dwarven <a href="../pages/Child.html">child</a> Ustuth Therlethendok!</td><td>—</td></tr>
+<tr><td>害虫被惊动</td><td><code>VERMIN_DISTURBED</code></td><td>—</td><td>—</td></tr>
+<tr><td>土地获得状态</td><td><code>LAND_GAINS_STATUS</code></td><td>—</td><td>—</td></tr>
+<tr><td>土地状态提升</td><td><code>LAND_ELEVATED_STATUS</code></td><td>—</td><td>—</td></tr>
+<tr><td>大师作完成</td><td><code>MASTERPIECE_CRAFTED</code></td><td>Fikod Razulban has created a <a href="../pages/Masterpiece.html">masterpiece</a> ☼Juwog Minedscratch's <a href="Forgotten_beast.html">forgotten beast</a> <a href="../pages/Silk.html">silk</a> <a href="../pages/Cloth.html">cloth</a>☼</td><td>—</td></tr>
+<tr><td>大师作被毁</td><td><code>ARTWORK_DEFACED</code></td><td>A foolish builder defaced a Edëm Stinzas!</td><td>大师作被毁</td></tr>
+<tr><td>动物被训练</td><td><code>ANIMAL_TRAINED</code></td><td>An <a href="../pages/Animal.html">animal</a> has become a Stray <a href="../pages/War_dog.html">war Dog</a>.</td><td>—</td></tr>
+<tr><td>大师级染色</td><td><code>DYED_MASTERPIECE</code></td><td>—</td><td>物品被大师级染色</td></tr>
+<tr><td>大师级食物</td><td><code>COOKED_MASTERPIECE</code></td><td>Atír Sigunzlir has cooked a masterful <a href="../pages/Meal.html">meal</a>!</td><td>烹调大师级餐食</td></tr>
+<tr><td>指令结束</td><td><code>MANDATE_ENDS</code></td><td>Medtob Aludineth, mayor has ended a <a href="../pages/Mandate.html">mandate</a>.</td><td>贵族结束指令</td></tr>
+<tr><td>你屈服</td><td><code>YOU_YIELDED</code></td><td>You assume a submissive posture.</td><td>冒险模式屈服</td></tr>
+<tr><td>你不再屈服</td><td><code>YOU_UNYIELDED</code></td><td>You no longer assume a submissive posture.</td><td>—</td></tr>
+<tr><td>你绑系物品</td><td><code>YOU_STRAP_ITEM</code></td><td>You strap the <a href="../pages/Steel.html">steel</a> <a href="../pages/Short_sword.html">short sword</a> to your Upper <a href="../pages/Body.html">body</a>.</td><td>—</td></tr>
+<tr><td>你拔出</td><td><code>YOU_DRAW_ITEM</code></td><td>You draw the <a href="Steel.html">steel</a> short <a href="../pages/Sword.html">sword</a> with your Right hand.</td><td>—</td></tr>
+<tr><td>无手拔出</td><td><code>NO_GRASP_TO_DRAW_ITEM</code></td><td>You do not have a free grasp for the steel short sword.</td><td>—</td></tr>
+<tr><td>无物可绑</td><td><code>NO_ITEM_TO_STRAP</code></td><td>You have nothing left to draw or put away.</td><td>—</td></tr>
+<tr><td>无物可移除</td><td><code>NO_INV_TO_REMOVE</code></td><td>You have nothing left to <a href="../pages/Remove.html">remove</a>.</td><td>—</td></tr>
+<tr><td>无物可穿</td><td><code>NO_INV_TO_WEAR</code></td><td>You have nothing left to <a href="../pages/Wear.html">wear</a>.</td><td>—</td></tr>
+<tr><td>无物可吃</td><td><code>NO_INV_TO_EAT</code></td><td>You have nothing left to <a href="../pages/Eat.html">eat</a> or <a href="../pages/Drink.html">drink</a>.</td><td>—</td></tr>
+<tr><td>无物可装</td><td><code>NO_INV_TO_CONTAIN</code></td><td>You have nothing to put <a href="../pages/Inside.html">inside</a> a <a href="../pages/Container.html">container</a>.</td><td>—</td></tr>
+<tr><td>无物可丢</td><td><code>NO_INV_TO_DROP</code></td><td>You have nothing left to drop.</td><td>—</td></tr>
+<tr><td>无物可拾</td><td><code>NOTHING_TO_PICK_UP</code></td><td>There is nothing to <a href="../pages/Pick.html">pick</a> up here.</td><td>—</td></tr>
+<tr><td>无物可投</td><td><code>NO_INV_TO_THROW</code></td><td>You have nothing left to <a href="../pages/Throw.html">throw</a>.</td><td>—</td></tr>
+<tr><td>无物可射</td><td><code>NO_INV_TO_FIRE</code></td><td>You have nothing left to <a href="Fire.html">fire</a>.</td><td>—</td></tr>
+<tr><td>查看气味</td><td><code>CURRENT_SMELL</code></td><td>—</td><td>冒险模式嗅闻</td></tr>
+<tr><td>查看天气</td><td><code>CURRENT_WEATHER</code></td><td>The <a href="../pages/Sky.html">sky</a> is clear above you.</td><td>冒险模式查天气</td></tr>
+<tr><td>查看温度</td><td><code>CURRENT_TEMPERATURE</code></td><td>—</td><td>冒险模式查温度</td></tr>
+<tr><td>查看日期</td><td><code>CURRENT_DATE</code></td><td>It is the 14th of <a href="Granite.html">Granite</a>, 250.</td><td>冒险模式查时间</td></tr>
+<tr><td>无手拾起</td><td><code>NO_GRASP_FOR_PICKUP</code></td><td>You do not have a free grasp.</td><td>—</td></tr>
+<tr><td>无法攀爬</td><td><code>CANNOT_CLIMB</code></td><td>—</td><td>你无法攀爬</td></tr>
+<tr><td>无法站立</td><td><code>CANNOT_STAND</code></td><td>—</td><td>你无法站起来</td></tr>
+<tr><td>须先展开</td><td><code>MUST_UNRETRACT_FIRST</code></td><td>You must unroll.</td><td>—</td></tr>
+<tr><td>无法休息</td><td><code>CANNOT_REST</code></td><td>—</td><td>—</td></tr>
+<tr><td>无法生营火</td><td><code>CANNOT_MAKE_CAMPFIRE</code></td><td>—</td><td>—</td></tr>
+<tr><td>生了营火</td><td><code>MADE_CAMPFIRE</code></td><td>—</td><td>你生起营火</td></tr>
+<tr><td>无法点火</td><td><code>CANNOT_SET_FIRE</code></td><td>—</td><td>—</td></tr>
+<tr><td>点火</td><td><code>SET_FIRE</code></td><td>—</td><td>你点起火</td></tr>
+<tr><td>黎明破晓</td><td><code>DAWN_BREAKS</code></td><td>The dawn is breaking.</td><td>一天中时间变化</td></tr>
+<tr><td>正午</td><td><code>NOON</code></td><td>—</td><td>—</td></tr>
+<tr><td>夜幕降临</td><td><code>NIGHTFALL</code></td><td>The night is falling.</td><td>—</td></tr>
+<tr><td>物品无可作</td><td><code>NO_INV_INTERACTION</code></td><td>—</td><td>—</td></tr>
+<tr><td>清空容器</td><td><code>EMPTY_CONTAINER</code></td><td>You empty your <a href="Giant_moon_snail.html">giant moon snail</a> <a href="../pages/Leather.html">leather</a> <a href="../pages/Backpack.html">backpack</a>.</td><td>冒险模式清空容器</td></tr>
+<tr><td>从容器取出</td><td><code>TAKE_OUT_OF_CONTAINER</code></td><td>—</td><td>冒险模式从容器取物</td></tr>
+<tr><td>无容器放物</td><td><code>NO_CONTAINER_FOR_ITEM</code></td><td>You don't have a suitable container.</td><td>—</td></tr>
+<tr><td>放入容器</td><td><code>PUT_INTO_CONTAINER</code></td><td>—</td><td>—</td></tr>
+<tr><td>吃</td><td><code>EAT_ITEM</code></td><td>—</td><td>你吃下物品</td></tr>
+<tr><td>喝</td><td><code>DRINK_ITEM</code></td><td>—</td><td>你喝下物品</td></tr>
+<tr><td>吃喝失败</td><td><code>CONSUME_FAILURE</code></td><td>—</td><td>你舔舐物品</td></tr>
+<tr><td>丢下</td><td><code>DROP_ITEM</code></td><td>—</td><td>你丢下物品</td></tr>
+<tr><td>拾起</td><td><code>PICK_UP_ITEM</code></td><td>—</td><td>你拾起物品</td></tr>
+<tr><td>半野化</td><td><code>TRAINING_DOWN_TO_SEMI_WILD</code></td><td>The Stray <a href="../pages/War.html">war</a> <a href="../pages/Cave_dragon.html">Cave Dragon</a> (Semi-Wild) has forgotten its <a href="../pages/Training.html">training</a>!</td><td>已训练动物 revert to a semi-wild state（退回半野状态）（要塞模式）。若动物未 properly <a href="../pages/Trained.html">trained</a>（正确训练），将变野并可能攻击矮人。</td></tr>
+<tr><td>完全野化</td><td><code>TRAINING_FULL_REVERSION</code></td><td>The war <a href="../pages/Cave.html">Cave</a> <a href="Dragon.html">Dragon</a> has reverted to a wild state!</td><td>动物退回野生状态（紧随前一条公告）</td></tr>
+<tr><td>获得知识</td><td><code>ANIMAL_TRAINING_KNOWLEDGE</code></td><td>The dwarves of the <a href="../pages/Monastery.html">Monastery</a> of <a href="../pages/Tin.html">Tin</a> are now quite knowledgable cave dragon trainers.</td><td>见 <a href="Animal_trainer.html">Animal trainer</a></td></tr>
+<tr><td>在液体上跳跃</td><td><code>SKIP_ON_LIQUID</code></td><td>—</td><td>—</td></tr>
+<tr><td>闪避飞行物</td><td><code>DODGE_FLYING_OBJECT</code></td><td>—</td><td>闪避射来的箭</td></tr>
+<tr><td>交谈</td><td><code>REGULAR_CONVERSATION</code></td><td>Caspa Linkon, Human <a href="../pages/Swordsman.html">Swordsman</a>: I must <a href="../pages/Pray.html">pray</a> to Uspram Boldyell the Contest of Stability. I'm uneasy.</td><td>—</td></tr>
+<tr><td>交谈（冲突）</td><td><code>CONFLICT_CONVERSATION</code></td><td>Caspa Linkon, Human Swordsman: This is my fight too. I will take revenge!</td><td>—</td></tr>
+<tr><td>被火球击中</td><td><code>FLAME_HIT</code></td><td>—</td><td>—</td></tr>
+<tr><td>拥抱</td><td><code>EMBRACE</code></td><td>—</td><td>—</td></tr>
+<tr><td>强盗清空容器</td><td><code>BANDIT_EMPTY_CONTAINER</code></td><td>—</td><td>—</td></tr>
+<tr><td>强盗抢物</td><td><code>BANDIT_GRAB_ITEM</code></td><td>—</td><td>—</td></tr>
+<tr><td>攻击被打断</td><td><code>COMBAT_EVENT_ATTACK_INTERRUPTED</code></td><td>The Wolf's <a href="../pages/Attack.html">attack</a> is interrupted!</td><td>摔跤打断对手攻击</td></tr>
+<tr><td>攻击被接住</td><td><code>COMBAT_WRESTLE_CATCH_ATTACK</code></td><td>—</td><td>—</td></tr>
+<tr><td>抓握失败</td><td><code>FAIL_TO_GRAB_SURFACE</code></td><td>—</td><td>未能抓住图块</td></tr>
+<tr><td>失去表面握持</td><td><code>LOSE_HOLD_OF_SURFACE</code></td><td>—</td><td>攀爬时失去表面握持</td></tr>
+<tr><td>旅行抱怨</td><td><code>TRAVEL_COMPLAINT</code></td><td>—</td><td>—</td></tr>
+<tr><td>不再被情绪淹没</td><td><code>LOSE_EMOTION</code></td><td>—</td><td>—</td></tr>
+<tr><td>重整财物</td><td><code>REORGANIZE_POSSESSIONS</code></td><td>The Human <a href="../pages/Pikeman.html">Pikeman</a> reorganizes his possessions.</td><td>—</td></tr>
+<tr><td>推物品</td><td><code>PUSH_ITEM</code></td><td>—</td><td>—</td></tr>
+<tr><td>拔出物品</td><td><code>DRAW_ITEM</code></td><td>—</td><td>—</td></tr>
+<tr><td>绑系物品</td><td><code>STRAP_ITEM</code></td><td>—</td><td>—</td></tr>
+<tr><td>获得地点控制</td><td><code>GAIN_SITE_CONTROL</code></td><td>You are now in control of Tanfield, ruling The Ignition of Churches from The Holy Saturninity.</td><td>—</td></tr>
+<tr><td>继任职位</td><td><code>FORT_POSITION_SUCCESSION</code></td><td>—</td><td>—</td></tr>
+<tr><td>公民被压力淹没</td><td><code>STRESSED_CITIZEN</code></td><td>Lòr Eralamug, <a href="../pages/Weaponsmith.html">Weaponsmith</a> is stumbling obliviously!</td><td>—</td></tr>
+<tr><td>公民因压力失常</td><td><code>CITIZEN_LOST_TO_STRESS</code></td><td>Lòr Eralamug, Weaponsmith has gone <a href="../pages/Stark_raving_mad.html">stark raving mad</a>!</td><td>—</td></tr>
+<tr><td>发脾气</td><td><code>CITIZEN_TANTRUM</code></td><td>Lòr Eralamug, Weaponsmith is <a href="../pages/Throwing.html">throwing</a> a <a href="../pages/Tantrum.html">tantrum</a>!</td><td>—</td></tr>
+<tr><td>敌人移出射程</td><td><code>MOVED_OUT_OF_RANGE</code></td><td>The Wolf has moved out of range!</td><td>被攻击生物移出射程</td></tr>
+<tr><td>无法跳跃</td><td><code>CANNOT_JUMP</code></td><td>You cannot <a href="../pages/Jump.html">jump</a> while prone.</td><td>—</td></tr>
+<tr><td>无踪迹</td><td><code>NO_TRACKS</code></td><td>—</td><td>—</td></tr>
+<tr><td>已搜索过</td><td><code>ALREADY_SEARCHED_AREA</code></td><td>You've already searched this area recently.</td><td>—</td></tr>
+<tr><td>搜索有所获</td><td><code>SEARCH_FOUND_SOMETHING</code></td><td>—</td><td>—</td></tr>
+<tr><td>搜索无所获</td><td><code>SEARCH_FOUND_NOTHING</code></td><td>Your intense search turns up nothing.</td><td>—</td></tr>
+<tr><td>无物可互动</td><td><code>NOTHING_TO_INTERACT</code></td><td>You have nothing with which to interact.</td><td>—</td></tr>
+<tr><td>无物可检查</td><td><code>NOTHING_TO_EXAMINE</code></td><td>You have nothing to examine.</td><td>—</td></tr>
+<tr><td>（冒险）夜间生物攻击</td><td><code>NIGHT_ATTACK_STARTS</code></td><td>You are surrounded by incessant cackling.</td><td><a href="../pages/Bogeyman.html">Bogeyman</a>（夜魔）攻击</td></tr>
+<tr><td>（冒险）咯咯笑声消退</td><td><code>NIGHT_ATTACK_ENDS</code></td><td>The cackling fades away.</td><td>—</td></tr>
+<tr><td>夜间攻击途中</td><td><code>NIGHT_ATTACK_TRAVEL</code></td><td>You are <a href="../pages/Still.html">still</a> surrounded by cackling.</td><td>—</td></tr>
+<tr><td>幽灵攻击</td><td><code>GHOST_ATTACK</code></td><td>Lòr Eralamug, Ghostly Weaponsmith has arisen and is haunting the <a href="../pages/Fortress.html">fortress</a>!</td><td>—</td></tr>
+<tr><td>发现地点</td><td><code>TRAVEL_SITE_DISCOVERY</code></td><td>You have discovered a <a href="../pages/Lair.html">lair</a>.</td><td>—</td></tr>
+<tr><td>无法穿过地点</td><td><code>TRAVEL_SITE_BUMP</code></td><td>You cannot travel through the Lair.</td><td>—</td></tr>
+<tr><td>开场</td><td><code>ADVENTURE_INTRO</code></td><td>You've finally got your <a href="../pages/Equipment.html">equipment</a> together, such as it is. Now it's <a href="../pages/Time.html">time</a> for action and <a href="../pages/Adventure.html">adventure</a>! In the <a href="../pages/Rush.html">rush</a> of excitement, you've forgotten where you're going to go. Perhaps some of your <a href="../pages/Friends.html">friends</a> might have ideas.</td><td>开始冒险模式</td></tr>
+<tr><td>生物叫声</td><td><code>CREATURE_SOUND</code></td><td>The <a href="../pages/Capybara.html">capybara</a> barks.</td><td>—</td></tr>
+<tr><td>机械声</td><td><code>MECHANISM_SOUND</code></td><td>—</td><td>—</td></tr>
+<tr><td>生物偷物</td><td><code>CREATURE_STEALS_OBJECT</code></td><td>A <a href="../pages/Gray_langur.html">gray langur</a> has stolen a -<a href="../pages/Giant_Bat.html">giant bat</a> <a href="../pages/Bone.html">bone</a> amulet-!</td><td>—</td></tr>
+<tr><td>发现陷阱</td><td><code>FOUND_TRAP</code></td><td>—</td><td>冒险模式中发现陷阱</td></tr>
+<tr><td>变形</td><td><code>BODY_TRANSFORMATION</code></td><td>Iden Ustuthod, <a href="Fisherdwarf.html">Fisherdwarf</a> has transformed into a wereskink!</td><td>—</td></tr>
+<tr><td>互动（使用者）</td><td><code>INTERACTION_ACTOR</code></td><td>—</td><td>见 <a href="../pages/Interaction_token.html">Interaction token</a>#VERB</td></tr>
+<tr><td>互动（目标）</td><td><code>INTERACTION_TARGET</code></td><td>—</td><td>见 <a href="../pages/Interaction.html">Interaction</a> <a href="Token.html">token</a>#TARGET_VERB</td></tr>
+<tr><td>亡灵攻击</td><td><code>UNDEAD_ATTACK</code></td><td>The <a href="../pages/Dead.html">dead</a> walk. <a href="../pages/Hide.html">Hide</a> while you still can!</td><td>亡灵大军抵达</td></tr>
+<tr><td>公民失踪</td><td><code>CITIZEN_MISSING</code></td><td>Lòr Eralamug, Weaponsmith has been missing for a week.</td><td>—</td></tr>
+<tr><td>宠物失踪</td><td><code>PET_MISSING</code></td><td>—</td><td>宠物失踪</td></tr>
+<tr><td>怪异天气</td><td><code>STRANGE_RAIN_SNOW</code></td><td>It is raining <a href="../pages/Rotten.html">rotten</a> sludge!</td><td>不寻常天气出现</td></tr>
+<tr><td>邪恶云团</td><td><code>STRANGE_CLOUD</code></td><td>A <a href="../pages/Cloud.html">cloud</a> of haunting fog has drifted nearby!</td><td>—</td></tr>
+<tr><td>动物动作</td><td><code>SIMPLE_ANIMAL_ACTION</code></td><td>—</td><td>—</td></tr>
+<tr><td>在液体中扑腾</td><td><code>FLOUNDER_IN_LIQUID</code></td><td>You <a href="../pages/Flounder.html">flounder</a> in the <a href="../pages/Water.html">water</a>!</td><td>—</td></tr>
+<tr><td>物品被赐名</td><td><code>NAMED_ARTIFACT</code></td><td>Urdim Arbanerib, <a href="../pages/Mace.html">Mace</a> Lord has bestowed the name Ostar Kinem upon a <a href="../pages/Iron.html">iron</a> <a href="../pages/Buckler.html">buckler</a>!</td><td>士兵给装备命名</td></tr>
+<tr><td>依恋物品</td><td><code>ITEM_ATTACHMENT</code></td><td>Kirkrost Inethnosig, mayor has grown attached to a steel <a href="../pages/Crossbow.html">crossbow</a>!</td><td>—</td></tr>
+<tr><td>害虫逃出笼子</td><td><code>VERMIN_CAGE_ESCAPE</code></td><td>—</td><td>害虫从笼子/动物陷阱逃出</td></tr>
+<tr><td>缠住隐藏网</td><td><code>TRIGGER_WEB</code></td><td>—</td><td>—</td></tr>
+<tr><td>（怪心情）认领建筑</td><td><code>MOOD_BUILDING_CLAIMED</code></td><td>Zon Urabasub, <a href="../pages/Metalcrafter.html">Metalcrafter</a> has claimed a <a href="../pages/Metalsmith&#x27;s_forge.html">Metalsmith's Forge</a>.</td><td>怪心情矮人认领作坊</td></tr>
+<tr><td>神器开始建造</td><td><code>ARTIFACT_BEGUN</code></td><td>Zon Urabasub, Metalcrafter has begun a <a href="../pages/Mysterious_construction.html">mysterious construction</a>!</td><td>矮人开始建造神器</td></tr>
+<tr><td>巨兽</td><td><code>MEGABEAST_ARRIVAL</code></td><td>The Forgotten Beast Smespu has come! An enormous hairy ceratopsoid. It has an enormous <a href="../pages/Shell.html">shell</a> and it is slavering. Its <a href="../pages/Sea.html">sea</a> green <a href="../pages/Hair.html">hair</a> is patchy. Beware its deadly dust!</td><td>巨兽抵达</td></tr>
+<tr><td>兽化者</td><td><code>WEREBEAST_ARRIVAL</code></td><td>The Werepanda Onget Râlukerib has come! A large <a href="../pages/Panda.html">panda</a> twisted into <a href="../pages/Humanoid.html">humanoid</a> form. It is crazed for <a href="../pages/Blood.html">blood</a> and flesh. Its eyes glow spring green. Its sepia hair is long and straight. Now you will know why you fear the night.</td><td>兽化者抵达</td></tr>
+<tr><td>狂暴</td><td><code>BERSERK_CITIZEN</code></td><td>Lòr Eralamug, Weaponsmith has gone <a href="../pages/Berserk.html">berserk</a>!</td><td>公民狂暴</td></tr>
+<tr><td>岩浆毁坏雕刻</td><td><code>MAGMA_DEFACES_ENGRAVING</code></td><td>—</td><td>雕刻在岩浆中融化</td></tr>
+<tr><td>雕刻融化</td><td><code>ENGRAVING_MELTS</code></td><td>—</td><td>—</td></tr>
+<tr><td>大师作完成</td><td><code>MASTERPIECE_CONSTRUCTION</code></td><td>—</td><td>—</td></tr>
+<tr><td>大师建筑丢失</td><td><code>MASTER_ARCHITECTURE_LOST</code></td><td>—</td><td>大师级建筑被毁</td></tr>
+<tr><td>大师建造丢失</td><td><code>MASTER_CONSTRUCTION_LOST</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冒险）醒来</td><td><code>ADV_AWAKEN</code></td><td>—</td><td>与冒险模式有关</td></tr>
+<tr><td>（冒险）睡眠中断</td><td><code>ADV_SLEEP_INTERRUPTED</code></td><td>—</td><td>—</td></tr>
+<tr><td>（冒险）制作物品</td><td><code>ADV_REACTION_PRODUCTS</code></td><td>—</td><td>—</td></tr>
+<tr><td>工作取消</td><td><code>CANCEL_JOB</code></td><td>Sibrek ùshrireshon, <a href="../pages/Mechanic.html">Mechanic</a> cancels Load <a href="Cage_trap.html">Cage Trap</a>: <a href="../pages/Needs.html">Needs</a> empty <a href="Cage.html">cage</a>.</td><td>—</td></tr>
+<tr><td>（冒险）死亡</td><td><code>ADV_CREATURE_DEATH</code></td><td>The Wolf has been <a href="../pages/Struck_down.html">struck down</a>.</td><td>—</td></tr>
+<tr><td>公民死亡</td><td><code>CITIZEN_DEATH</code></td><td>Lòr Eralamug, Weaponsmith has been found dead.</td><td>要塞模式公民死亡</td></tr>
+<tr><td>宠物死亡</td><td><code>PET_DEATH</code></td><td>The Stray <a href="../pages/Boar.html">Boar</a> (Tame) has been slaughtered.</td><td>宠物死亡，主人产生负面想法；屠宰工宰未收养牲口时也用</td></tr>
+<tr><td>摔倒</td><td><code>FALL_OVER</code></td><td>The Wolf falls over.</td><td>—</td></tr>
+<tr><td>陷入火焰</td><td><code>CAUGHT_IN_FLAMES</code></td><td>The Swordsdwarf is caught in a burst of forgotten beast flames!</td><td>生物陷于毒气/蒸气或洞塌粉尘时也用</td></tr>
+<tr><td>陷入蛛网</td><td><code>CAUGHT_IN_WEB</code></td><td>The Wolf is caught up in a <a href="../pages/Web.html">web</a>!</td><td>—</td></tr>
+<tr><td>撞障碍（炸碎）</td><td><code>UNIT_PROJECTILE_SLAM_BLOW_APART</code></td><td>The Wolf slams into an obstacle and blows apart!</td><td>—</td></tr>
+<tr><td>撞障碍</td><td><code>UNIT_PROJECTILE_SLAM</code></td><td>The Wolf slams into an obstacle!</td><td>—</td></tr>
+<tr><td>撞到单位</td><td><code>UNIT_PROJECTILE_SLAM_INTO_UNIT</code></td><td>The Wolf slams into the Wolf!</td><td>—</td></tr>
+<tr><td>呕吐</td><td><code>VOMIT</code></td><td>The Wolf vomits.</td><td>—</td></tr>
+<tr><td>失去物品握持</td><td><code>LOSE_HOLD_OF_ITEM</code></td><td>The <a href="Goblin.html">Goblin</a> <a href="../pages/Bowman.html">Bowman</a> loses the hold of the (<a href="../pages/Bismuth_Bronze.html">bismuth bronze</a> <a href="../pages/Bow.html">bow</a>).</td><td>—</td></tr>
+<tr><td>恢复意识</td><td><code>REGAIN_CONSCIOUSNESS</code></td><td>The Wolf regains consciousness.</td><td>—</td></tr>
+<tr><td>挣脱蛛网</td><td><code>FREE_FROM_WEB</code></td><td>The Wolf is partially free from the web.</td><td>—</td></tr>
+<tr><td>麻痹</td><td><code>PARALYZED</code></td><td>The Wolf is completely paralyzed!</td><td>—</td></tr>
+<tr><td>克服麻痹</td><td><code>OVERCOME_PARALYSIS</code></td><td>—</td><td>生物不再麻痹</td></tr>
+<tr><td>不再眩晕</td><td><code>NOT_STUNNED</code></td><td>The Wolf is no longer stunned.</td><td>生物不再眩晕</td></tr>
+<tr><td>精疲力竭</td><td><code>EXHAUSTION</code></td><td>—</td><td>精疲力竭</td></tr>
+<tr><td>屈服于疼痛</td><td><code>PAIN_KO</code></td><td>The Wolf gives in to <a href="../pages/Pain.html">pain</a>.</td><td>—</td></tr>
+<tr><td>（摔跤）挣脱握持</td><td><code>BREAK_GRIP</code></td><td>The Swordsdwarf breaks the grip of the Wolf's <a href="../pages/Teeth.html">teeth</a> on the Swordsdwarf's left upper arm.</td><td>—</td></tr>
+<tr><td>（摔跤）无法挣脱</td><td><code>NO_BREAK_GRIP</code></td><td>The Swordsdwarf struggles in vain against the grip of the Wolf's teeth on the Swordsdwarf's left upper arm.</td><td>—</td></tr>
+<tr><td>格挡火焰</td><td><code>BLOCK_FIRE</code></td><td>—</td><td>格挡火焰攻击</td></tr>
+<tr><td>喷火</td><td><code>BREATHE_FIRE</code></td><td>The <a href="../pages/Fire_Imp.html">Fire Imp</a> breathes fire!</td><td>生物喷火</td></tr>
+<tr><td>射网</td><td><code>SHOOT_WEB</code></td><td>The <a href="Giant_cave_spider.html">Giant Cave Spider</a> shoots out thick strands of webbing!</td><td>—</td></tr>
+<tr><td>拔出并丢下物品</td><td><code>PULL_OUT_DROP</code></td><td>—</td><td>—</td></tr>
+<tr><td>站起来</td><td><code>STAND_UP</code></td><td>The Wolf stands up.</td><td>—</td></tr>
+<tr><td>武道入迷</td><td><code>MARTIAL_TRANCE</code></td><td>Mörul Bardumoslan, <a href="../pages/Hammerdwarf.html">Hammerdwarf</a> has entered a <a href="../pages/Martial_trance.html">martial trance</a>!</td><td>—</td></tr>
+<tr><td>呼吸攻击</td><td><code>MAT_BREATH</code></td><td>The Forgotten Beast breathes a cloud of Mirgur Sealhorse the Infinite Shadows's forgotten beast <a href="../pages/Extract.html">extract</a>!</td><td>—</td></tr>
+<tr><td>具名移民抵达</td><td><code>MIGRANT_ARRIVAL_NAMED</code></td><td>—</td><td>—</td></tr>
+<tr><td>移民抵达</td><td><code>MIGRANT_ARRIVAL</code></td><td>—</td><td>移民的抵达</td></tr>
+<tr><td>挖掘取消（热）</td><td><code>DIG_CANCEL_WARM</code></td><td><a href="../pages/Digging.html">Digging</a> <a href="../pages/Designation.html">designation</a> cancelled: <a href="../pages/Warm_stone.html">warm stone</a> located.</td><td>因潜在危险石头取消采矿任务；可在 v53.12 常设命令中禁用</td></tr>
+<tr><td>挖掘取消（湿）</td><td><code>DIG_CANCEL_DAMP</code></td><td>Digging designation cancelled: <a href="../pages/Damp_stone.html">damp stone</a> located.</td><td>—</td></tr>
+<tr><td>普通野兽</td><td><code>BEAST_AMBUSH</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击守卫</td><td><code>AMBUSH_DEFENDER</code></td><td>—</td><td>发现伏击</td></tr>
+<tr><td>伏击（居民）</td><td><code>AMBUSH_RESIDENT</code></td><td>—</td><td>—</td></tr>
+<tr><td>窃贼（反派）</td><td><code>AMBUSH_HERO</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（窃贼）</td><td><code>AMBUSH_THIEF</code></td><td><a href="../pages/Thief.html">Thief</a>! Protect the hoard from skulking <a href="../pages/Filth.html">filth</a>!</td><td>—</td></tr>
+<tr><td>伏击（窃贼，潜行中）</td><td><code>AMBUSH_THIEF_SUPPORT_SKULKING</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（窃贼，自然相关）</td><td><code>AMBUSH_THIEF_SUPPORT_NATURE</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（窃贼，其它）</td><td><code>AMBUSH_THIEF_SUPPORT</code></td><td>—</td><td>—</td></tr>
+<tr><td>贪婪小妖精</td><td><code>AMBUSH_MISCHIEVOUS</code></td><td>A <a href="Gremlin.html">gremlin</a>! Drive it away!</td><td>—</td></tr>
+<tr><td>掳婴者</td><td><code>AMBUSH_SNATCHER</code></td><td><a href="../pages/Snatcher.html">Snatcher</a>! Protect the <a href="Children.html">children</a>!</td><td>—</td></tr>
+<tr><td>伏击（掳婴者）</td><td><code>AMBUSH_SNATCHER_SUPPORT</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（自然相关）</td><td><code>AMBUSH_AMBUSHER_NATURE</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击</td><td><code>AMBUSH_AMBUSHER</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（受伤生物）</td><td><code>AMBUSH_INJURED</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（未受伤生物）</td><td><code>AMBUSH_OTHER</code></td><td>—</td><td>—</td></tr>
+<tr><td>伏击（失能生物）</td><td><code>AMBUSH_INCAPACITATED</code></td><td>—</td><td>—</td></tr>
+<tr><td>商队</td><td><code>CARAVAN_ARRIVAL</code></td><td>A <a href="../pages/Caravan.html">caravan</a> from Sarvesh Langgud has arrived.</td><td>商队抵达</td></tr>
+<tr><td>贵族</td><td><code>NOBLE_ARRIVAL</code></td><td>—</td><td>贵族抵达</td></tr>
+<tr><td>移民们</td><td><code>D_MIGRANTS_ARRIVAL</code></td><td>Some <a href="../pages/Migrants.html">migrants</a> have arrived.</td><td>移民潮抵达</td></tr>
+<tr><td>移民（一名）</td><td><code>D_MIGRANT_ARRIVAL</code></td><td>A <a href="../pages/Migrant.html">migrant</a> has arrived.</td><td>—</td></tr>
+<tr><td>移民们（有危险）</td><td><code>D_MIGRANT_ARRIVAL_DISCOURAGED</code></td><td>Some migrants have arrived, despite the danger.</td><td>—</td></tr>
+<tr><td>无移民</td><td><code>D_NO_MIGRANT_ARRIVAL</code></td><td>The fortress attracted no migrants this <a href="../pages/Season.html">season</a>.</td><td>要塞模式中移民未出现</td></tr>
+<tr><td>动物被捕获</td><td><code>ANIMAL_TRAP_CATCH</code></td><td>—</td><td>害虫被动物陷阱捕获</td></tr>
+<tr><td>动物陷阱被盗</td><td><code>ANIMAL_TRAP_ROBBED</code></td><td>—</td><td>未捕获到害虫</td></tr>
+<tr><td>贪婪小妖精拉杆</td><td><code>MISCHIEF_LEVER</code></td><td>—</td><td>某顽皮生物造成的乐子</td></tr>
+<tr><td>贪婪小妖精触发压板</td><td><code>MISCHIEF_PLATE</code></td><td>—</td><td>—</td></tr>
+<tr><td>贪婪小妖精开笼</td><td><code>MISCHIEF_CAGE</code></td><td>Something has emptied in a cage!</td><td>—</td></tr>
+<tr><td>贪婪小妖精解链</td><td><code>MISCHIEF_CHAIN</code></td><td>—</td><td>—</td></tr>
+<tr><td>外交官</td><td><code>DIPLOMAT_ARRIVAL</code></td><td>—</td><td>外交官抵达</td></tr>
+<tr><td>联络官</td><td><code>LIAISON_ARRIVAL</code></td><td>The <a href="../pages/Outpost_Liaison.html">outpost liaison</a> Tun Unnostobul from Sarvesh Langgud has arrived.</td><td>前哨联络官抵达</td></tr>
+<tr><td>贸易外交官</td><td><code>TRADE_DIPLOMAT_ARRIVAL</code></td><td>—</td><td>—</td></tr>
+<tr><td>洞穴塌方</td><td><code>CAVE_COLLAPSE</code></td><td>A section of the cavern has collapsed!</td><td>—</td></tr>
+<tr><td>公民出生</td><td><code>BIRTH_CITIZEN</code></td><td>Fath Ikudä<a href="../pages/%s.html">s</a>, <a href="../pages/Miner.html">Miner</a> has given birth to a girl.</td><td>—</td></tr>
+<tr><td>动物出生</td><td><code>BIRTH_ANIMAL</code></td><td>Stray <a href="../pages/Dog.html">Dog</a> (Tame) has given birth to puppies.</td><td>—</td></tr>
+<tr><td>野生动物生产</td><td><code>BIRTH_WILD_ANIMAL</code></td><td>—</td><td>—</td></tr>
+<tr><td>怪心情</td><td><code>STRANGE_MOOD</code></td><td>Zon Urabasub, Metalcrafter is taken by a <a href="../pages/Fey_Mood.html">fey mood</a>! Logem Stinthdkithn, <a href="../pages/Bowyer.html">Bowyer</a> has been <a href="../pages/Possessed.html">possessed</a>!</td><td>—</td></tr>
+<tr><td>神器完成</td><td><code>MADE_ARTIFACT</code></td><td>Zon Urabasub, Metalcrafter has created Lonsust Stato, a <a href="../pages/Platinum.html">platinum</a> <a href="../pages/Amulet.html">amulet</a>!</td><td>—</td></tr>
+</main>
+</body></html>

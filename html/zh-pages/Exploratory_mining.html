@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploratory mining - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Exploratory_mining" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Exploratory_mining.html">英文原页</a></nav>
+<h1>Exploratory mining<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 302863（2024-08-13T12:10:46Z）· <a href="https://dwarffortresswiki.org/index.php/Exploratory_mining" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Exploratory_mining" title="DF2014:Exploratory mining"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<dl><dd><i>本文介绍挖穿岩层时探索岩层；如果你想找探索已发现<a href="Caverns.html" class="mw-redirect" title="Caverns">洞穴</a>的技巧，查 <a href="Caverns.html#Methods_of_Exploration" class="mw-redirect" title="Caverns">Caverns#Methods of Exploration</a>（洞穴·探索方法）</i></dd></dl>
+<p>等你玩够了<a href="Losing.html" title="Losing">乐趣</a>、有了一座能运转的基本要塞后，就需要往下挖，寻找矿石、宝石、水等。<b>勘探采矿</b>（Exploratory <a href="Mining.html">mining</a>）试图以最少的挖掘、借助聪明的挖掘图案，看到尽可能多的东西。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Goals"><span class="tocnumber">1</span> <span class="toctext">目标</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Dangers"><span class="tocnumber">2</span> <span class="toctext">危险</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Strategies"><span class="tocnumber">3</span> <span class="toctext">策略</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Exploratory_Patterns"><span class="tocnumber">4</span> <span class="toctext">勘探图案</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Hollow"><span class="tocnumber">4.1</span> <span class="toctext">掏空（Hollow）</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Rows"><span class="tocnumber">4.2</span> <span class="toctext">行列（Rows）</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Ladder_Rows"><span class="tocnumber">4.3</span> <span class="toctext">梯形行列（Ladder Rows）</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Diagonal_every_5"><span class="tocnumber">4.4</span> <span class="toctext">每 5 格斜线</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Mine_shafts.2C_grid_of_every_3_tiles"><span class="tocnumber">4.5</span> <span class="toctext">矿井，每 3 格一处网格</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Diagonal_ramps"><span class="tocnumber">4.6</span> <span class="toctext">斜坡对角</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#3.C3.973_blocks"><span class="tocnumber">4.7</span> <span class="toctext">3×3 方块</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#7.C3.977_blocks"><span class="tocnumber">4.8</span> <span class="toctext">7×7 方块</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#15.C3.9715_blocks"><span class="tocnumber">4.9</span> <span class="toctext">15×15 方块</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Mine_Shafts_on_a_6-.2C_9-.2C_12-.2C_or_15-grid"><span class="tocnumber">4.10</span> <span class="toctext">6、9、12 或 15 格网格矿井</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-15"><a href="#Mountain_Top_Removal_Excavation"><span class="tocnumber">5</span> <span class="toctext">削山式开挖</span></a></li>
+<li class="toclevel-1 tocsection-16"><a href="#Cavern_Discovery"><span class="tocnumber">6</span> <span class="toctext">发现洞穴</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Goals">目标</span></h2>
+<p>勘探采矿的首要目标是找到石层中躺着的东西，无论是<a href="Ore.html" title="Ore">矿石</a>、<a href="Gems.html" class="mw-redirect" title="Gems">宝石</a>和其他<a href="Stone.html#Other_Stone" title="Stone">有用石料</a>等原材料，还是<a href="Caverns.html" class="mw-redirect" title="Caverns">洞穴</a>和<a href="Magma.html" title="Magma">岩浆</a>等特殊地貌。勘探采矿的次要目标是增加可见地下方格的数量，这是<a href="Strange_mood.html" title="Strange mood">怪心情</a>资格上限之一。
+尽管矿物相当常见，减少了大量勘探采矿的必要，你仍可能想寻找稀有宝石，其中一些以小簇、甚至单格簇出现。
+另有人想尽快、尽可能容易地进入<a href="Caverns.html" class="mw-redirect" title="Caverns">洞穴</a>，例如获得地下<a href="Water.html" title="Water">水</a>，或建立地下<a href="Tree_farming.html" title="Tree farming">树场</a>。
+</p><p>无论哪种，用一种好的勘探采矿方法，都能确保你尽可能快地找到想要的东西，且不遗漏任何东西。
+</p>
+<h2><span class="mw-headline" id="Dangers">危险</span></h2>
+<p>潜在危险包括：
+</p>
+<ul><li>栖居地下区域的敌对生物</li>
+<li>大片液体（<a href="Water.html" title="Water">水</a>、<a href="Magma.html" title="Magma">岩浆</a>）</li>
+<li><a href="Hidden_fun_stuff.html" class="mw-redirect" title="Hidden Fun Stuff">乐趣</a>（<a href="../pages/Fun.html">Fun</a>）</li>
+<li>寻路与物品数量导致的 <a href="FPS.html" class="mw-redirect" title="FPS">FPS</a>（帧率）死亡</li></ul>
+<h2><span class="mw-headline" id="Strategies">策略</span></h2>
+<p>开始时所有有意思的东西都在你下方——直挖下去可能是找到兴趣点最快（虽不是最安全）的方法。
+</p><p>想*安全*探索深处的人，可能希望每隔一阵就造一层，把楼梯打断，以便建立屏障（如门或杠杆控制的水闸），或驻扎军事小队应付任何发现的敌人。
+</p><p>也建议把你的勘探矿井与要塞本体隔离开，以便矿井能被封起来、从寻路计算中移除。
+</p>
+<h2><span class="mw-headline" id="Exploratory_Patterns">勘探图案</span></h2>
+<p>图案由一个单元方格表示。这个单元方格被重复遍布想要开挖的区域，形成所需图案。每种图案都结合上述因素分析。请注意，单层图案可通过用开渠（<a href="Channel.html">channel</a>）或斜坡（<a href="../pages/Ramp.html">ramp</a>）指定替代采矿指定，来增强探索一个额外 <a href="../pages/Z-level.html">z-level</a> 的能力；这样做实际上使效率翻倍。用 “down <a href="../pages/Stairs.html">stairs</a>”（下楼梯）指定则能揭示被开采每格正下方的一块额外方格。
+</p>
+<h3><span class="mw-headline" id="Hollow">掏空（Hollow）</span></h3>
+<p>所有方格都被挖空。
+</p>
+<ul><li><i>劳力</i>：100% 的方格被挖空。</li>
+<li><i>目标</i>：任意大小。只要它存在于该层，就会被找到。</li>
+<li><i>可见度</i>：<b>100%</b> 的方格可见，不言自明。</li>
+<li><i>可再利用性</i>：接近零，除非用于大量储存。任何非大厅设计都需要重建。</li>
+<li><i>结论</i>：指定很易，但矿工倾向于做事有点混乱。掏空浪费劳力如无明天，但把开采整合进了勘探采矿过程。仅在你有大量闲暇劳力时，或需要大量石料且不介意把掏空区域重建得宜居时才使用。一些研究表明，大型开放区域对寻路计算的成本特别高。</li></ul>
+<ul><li><i>增强</i>：用 “down stairs” 指定掏空，下一整层会显露但不被触动。如此你可规划布局，最好地利用矿石和矿簇建造高价值房间。</li></ul>
+<h3><span class="mw-headline" id="Rows">行列（Rows）</span></h3>
+<table>
+<tbody><tr>
+<td>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-row-pattern-horizontal.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-row-pattern-horizontal.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：水平行列图案</div></div></div>
+</td>
+<td>
+<ul><li><i>劳力</i>：每 3 格挖 1 格（约 33%）的方格被挖空。</li>
+<li><i>目标</i>：任意大小。小至单个方格的矿簇都会显露。</li>
+<li><i>可见度</i>：<b>100%</b>。</li>
+<li><i>可再利用性</i>：很低。长走廊不太有用，只能扩成又长又宽的走廊，但若合理用墙，可做成许多 3×3 房间。</li>
+<li><i>结论</i>：指定容易，单个矿工会专注于一条隧道一直挖到头或去<a href="Break.html" class="mw-redirect" title="Break">休息</a>。此方法达到与掏空相同的可见度，却只用三分之一的劳力。寻找单格宝石的理想方法。额外好处是，比 3×3 设计更高效。</li></ul>
+<p>建议把较大的 “<a href="../pages/Tunnel.html">tunnel</a>”（隧道）图案按 “3” 的倍数来挖，以便日后以最小力气完整揭示。<br style="clear:both;" />
+</p>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Ladder_Rows">梯形行列（<a href="../pages/Ladder.html">Ladder</a> Rows）</span></h3>
+<div style="float: left; overflow: none; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-row-pattern-ladder.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-row-pattern-ladder.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：梯形行列图案</div></div></div>
+</div>
+<ul><li><i>劳力</i>：25% 的方格被挖空（每 4 格 1 格）。</li>
+<li><i>目标</i>：任意大小。小至单个方格的矿簇都会显露。</li>
+<li><i>可见度</i>：<b>100%</b>。</li>
+<li><i>可再利用性</i>：中等。交替走廊可挖成任意长度的 5 格宽房间……如果额外的门不是问题。</li>
+<li><i>结论</i>：指定起来稍繁琐，但再利用性与效率的提高使其成为有吸引力的替代方案。</li>
+<li><i>注</i>：<a href="https://dwarffortresswiki.org/index.php/Utility:DFHack" title="Utility:DFHack">dfhack</a> 命令 'digexp ladder' 会自动应用此图案。<br style="clear:both;" /></li></ul>
+<h3><span class="mw-headline" id="Diagonal_every_5">每 5 格斜线</span></h3>
+<div style="float: left; overflow: none; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-row-pattern-diagonal-every-5.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-row-pattern-diagonal-every-5.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：每 5 格一条斜行</div></div></div>
+</div>
+<ul><li><i>劳力</i>：20% 的方格被挖空（每 5 格 1 格）。</li>
+<li><i>目标</i>：任意大小。小至单个方格的矿簇都会显露。</li>
+<li><i>可见度</i>：<b>100%</b>。</li>
+<li><i>可再利用性</i>：稍加想象，就能建出不错的 3×3 房间</li>
+<li><i>结论</i>：此方法是可见度 100% 的最高效单层图案。它不用其他层在地点之间移动，但手动指定比较烦人。</li>
+<li><i>注</i>：<a href="https://dwarffortresswiki.org/index.php/Utility:DFHack" title="Utility:DFHack">dfhack</a> 命令 'digexp diag5' 会自动应用此图案。</li></ul>
+<p>一种变体可每 10 或 20 格放斜线，为日后若需要提高可见度再填满打下基础。
+</p>
+<div style="clear: left"></div>
+<h3><span id="Mine_shafts,_grid_of_every_3_tiles"></span><span class="mw-headline" id="Mine_shafts.2C_grid_of_every_3_tiles">矿井，每 3 格一处网格</span></h3>
+<div style="float: left; overflow: none; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Mineshafts-3x3.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Mineshafts-3x3.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：每 3 格一口矿井</div></div></div>
+</div>
+<ul><li><i>劳力</i>：11.1% 的方格被挖空（1/9）。</li>
+<li><i>目标</i>：任意大小。小至单个方格的矿簇都会显露。</li>
+<li><i>可见度</i>：<b>100%</b>。</li>
+<li><i>可再利用性</i>：易做成各种大小的方形房间，楼梯可移除充作门口，或直接雕成房间一部分。</li>
+<li><i>结论</i>：你需要先清一层的一部分才能让矿井上下开工（用其他方法覆盖该区域），但一次只挖一口井时，此方法逐格看是可见度 100% 中最高效的，再利用价值也大。不过实际上，如果同时挖不止一口井，上下挖会让矿工在矿井之间跳来跳去，浪费时间。</li></ul>
+<dl><dd>指定它需要很多按键，不过你可指定整个待挖区域宽高的每第三行、然后用 <span class="img-ph">🖼 Ui_x.png</span><kbd>x</kbd> 移除除每第三列之外所有列的指定，省一些力气。</dd></dl>
+<p>关于用矿井优化挖掘时间的讨论，见 <a href="Mineshaft_stitching.html" title="Mineshaft stitching">mineshaft stitching</a>（矿井缝合）。
+</p>
+<h3><span class="mw-headline" id="Diagonal_ramps">斜坡对角</span></h3>
+<p>如图所示的图案是垂直每 7 格一个上斜坡，或水平每 1/14 格一个，不过这可转 90 度。下斜坡显示为空白，但只在下一层被指定为上斜坡。此图案还可用开渠指定替代斜坡，向下方向开挖。（在尝试这个之前，请<i>务必</i>搞懂<a href="Ramp.html" title="Ramp">斜坡</a>如何运作！）
+</p>
+<div style="float: left; overflow: none; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-mineshaft-pattern-diagonal-ramps.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-mineshaft-pattern-diagonal-ramps.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：斜坡对角图案，一方向每 14 格、另一方向每 7 格</div></div></div>
+</div>
+<ul><li><i>劳力</i>：7.1% 的方格被指定开挖（1/14），但 14.3% 被挖空（1/7）。</li>
+<li><i>目标</i>：任意大小。小至单个方格的矿簇都会显露。</li>
+<li><i>可见度</i>：<b>100%</b>。</li>
+<li><i>可再利用性</i>：中等。在至少移除一个上斜坡或给一个下斜坡铺地板之前，无法做成 3×3 空间。<a href="Ramp.html" title="Ramp">斜坡</a>在很多方面不如楼梯方便（例如，挖掉斜坡周围错误的格会使它不可用）。</li>
+<li><i>结论</i>：结合了斜向与垂直挖掘的优点，以及斜坡与开渠一次挖两格的益处。是所有方法中最高效的，但指定困难、多少有些不便（尤其在地图边缘周围）。缝合起来别扭。<br style="clear:both;" /></li></ul>
+<h3><span id="3×3_blocks"></span><span class="mw-headline" id="3.C3.973_blocks">3×3 方块</span></h3>
+<div style="float: left; overflow: auto; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-block-pattern-3x3.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-block-pattern-3x3.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：3×3 方块图案</div></div></div>
+</div>
+<ul><li><i>劳力</i>：7/16（约 44%）的方格被挖空。</li>
+<li><i>目标</i>：矿脉与矿簇（单格除外）</li>
+<li><i>可见度</i>：15/16（约 94%）的方格可见。</li>
+<li><i>可再利用性</i>：搞笑地低，但若把每间房居中于十字路口，可转为连通的 3×3 至 5×5 房间网格。可能最适合作为后续 7×7 方块图案的针对性跟进。</li>
+<li><i>结论</i>：高劳力方法，仅次于掏空一整片区域。相对低效地找矿簇和矿脉。指定容易，但耗大量采矿时间。</li></ul>
+<div style="clear: left"></div>
+<h3><span id="7×7_blocks"></span><span class="mw-headline" id="7.C3.977_blocks">7×7 方块</span></h3>
+<div style="float: left; overflow: auto; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-block-pattern-7x7.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-block-pattern-7x7.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：7×7 方块图案</div></div></div>
+</div>
+<ul><li><i>劳力</i>：15/64（约 23%）的方格被挖空。</li>
+<li><i>目标</i>：矿脉及更大者，因为每个单元方格留下的大块 5×5 空间容易藏住小矿簇。小矿簇大概只有一半时间能找到。</li>
+<li><i>可见度</i>：39/64（约 61%）的方格可见。</li>
+<li><i>可再利用性</i>：中等。7×7 方块易转成 5×5 房间，适合单独房间、储存或工坊。或者，若把每间房居中于十字路口，可转成连通的 7×7 房间网格；或类似地转成 3×3 房间网格，适合工坊等。挖穿大方块即可轻松转成更彻底的 3×3 方块图案（原文作 patten，疑为 pattern 拼写）。</li>
+<li><i>结论</i>：这是个低劳力、找矿脉极佳的方法。低劳力成本让你处于可投入更多、若需要时获得更好覆盖的位置。</li></ul>
+<p>如果你认为日后可能想用上面的“rows”方法达成 100% 可见度，此法可基于 6、9 或 12 的间距。更宽的间距开始有连矿脉都错过的风险。<br style="clear:both;" />
+</p>
+<h3><span id="15×15_blocks"></span><span class="mw-headline" id="15.C3.9715_blocks">15×15 方块</span></h3>
+<div style="float: left; overflow: none; padding-right: 2em;">
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Exploratory-mining-block-pattern-15x15.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Exploratory-mining-block-pattern-15x15.png" class="internal" title="Enlarge"></a></div>勘探采矿示例：15x15 方块图案</div></div></div>
+</div>
+<ul><li><i>劳力</i>：31/256（约 12%）的方格被挖空。</li>
+<li><i>目标</i>：大矿簇保证能找到，除非运气特别差，否则也应找到所有矿脉，但不保证。矿脉很少会藏在留下的大块 13×13 空间。每个单元方格留下的大块 13×13 空间能轻易藏住相当多的东西。</li>
+<li><i>可见度</i>：87/256（34%）的方格可见。</li>
+<li><i>可再利用性</i>：高。一块 15×15 的实心岩石块在室内设计方面极其多用。易转成 7×7 方块设计，进一步转成 3×3 方块设计。</li>
+<li><i>结论</i>：劳力不足时此法更可取。它可轻松容纳要塞的部分，或充当更彻底搜索的前身。12×12 或 18×18 版本也是有效选项，优缺点显而易见。<br style="clear:both;" /></li></ul>
+<h3><span id="Mine_Shafts_on_a_6-,_9-,_12-,_or_15-grid"></span><span class="mw-headline" id="Mine_Shafts_on_a_6-.2C_9-.2C_12-.2C_or_15-grid">6、9、12 或 15 格网格矿井</span></h3>
+<ul class="gallery mw-gallery-traditional">
+<li class="gallerybox" style="width: 155px"><div style="width: 155px"><div class="thumb" style="width: 150px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Exploratory-mining-mineshafts-6x6.png</span></div></div><div class="gallerytext"><p>勘探采矿示例：每 6 格一口矿井</p></div></div></li>
+<li class="gallerybox" style="width: 155px"><div style="width: 155px"><div class="thumb" style="width: 150px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Exploratory-mining-mineshafts-9x9.png</span></div></div><div class="gallerytext"><p>勘探采矿示例：每 9 格一口矿井</p></div></div></li>
+<li class="gallerybox" style="width: 155px"><div style="width: 155px"><div class="thumb" style="width: 150px;"><div style="margin:15px auto;"><span class="img-ph">🖼 Exploratory-mining-mineshafts-12x12.png</span></div></div><div class="gallerytext"><p>勘探采矿示例：每 12 格一口矿井</p></div></div></li>
+<li class="gallerybox" style="width: 155px"><div style="width: 155px"><div class="thumb" style="width: 150px;"><div style="margin:17.5px auto;"><span class="img-ph">🖼 Exploratory-mining-mineshafts-15x15.png</span></div></div><div class="gallerytext"><p>勘探采矿示例：每 15 格一口矿井</p></div></div></li>
+</ul>
+<ul><li><i>劳力</i>：6 格网格不到 3%（1/36），15 格网格不到 0.5%（1/225）。</li>
+<li><i>目标</i>：大矿簇及以上（如上）以及地下特征。</li>
+<li><i>可见度</i>：6 格网格 25%，15 格网格 4%。</li>
+<li><i>可再利用性</i>：高。任何区域通常都需要一套上下楼梯（或不止一套），这些就是它们的起点。</li>
+<li><i>结论</i>：找<a href="Caverns.html" class="mw-redirect" title="Caverns">洞穴</a>、摸清各种岩层，或只是想以很小力气碰运气时，用此方法。15 格以上的网格可能开始连大矿簇这样的大特征都错过，但可用于识别石层，日后总能以更密网格的矿井填回去。</li></ul>
+<p>任何网格图案，都可先用一个（更）宽的版本起步、定位特定石层/区域，然后在第一次没走运时，之后在你想要的地方以更密的图案填满。如果你打算日后用 3 格网格图案（达成 100% 方格显露），就用 “3” 的倍数作网格间隔创建你的网格。如果你只找矿脉、特征，或不在乎，就随你，日后见机行事。<br style="clear:both;" />
+</p>
+<h2><span class="mw-headline" id="Mountain_Top_Removal_Excavation">削山式开挖</span></h2>
+<p>当要塞足够大，几乎每个矮人都闲着，你有大把镐，就想把整座山挖光（<a href="Elf.html" title="Elf">环保嬉皮士</a>可以去 <a href="../pages/HFS.html">HFS</a>！）时，完全开挖可能合时宜。坍塌风险或矮人被困的风险，使简单指定整座山 Channel 不可行，但以最小玩家投入挖完整座山是做得到的。
+</p>
+<ul><li>在每个 z-level 上，对要开挖的整个区域指定上下两用楼梯。把最底层指定为上楼梯，在其上方一个 z-level 留一格不指定。</li>
+<li>让矮人去挖。</li>
+<li>如果有墙连在开挖区域最外侧边缘，把边缘楼梯全指定 Channel 移除它们（矮人会从邻近楼梯挖它们）。</li>
+<li>把最低 z-level 指定为 <a href="../pages/Remove.html">Remove</a> Up Stairs（移除上楼梯）。留一个以防坍塌！</li>
+<li>在未挖的那格下方建一个支撑（记得第 #1 步吗？）。所有人撤出上方楼梯后，移除最后一个上楼梯。</li>
+<li>连一根远处的拉杆，让所有<s>自杀的白痴</s>矮人撤远，拉动它。</li></ul>
+<p>长时间等待之后，整块楼梯会坍塌，留下整个区域被安全挖空。拉杆现在可以移除，整座山的宝贝都能收集了。
+</p><p>请注意，开采方格暴露在阳光下后，不再计入<a href="Strange_mood.html" title="Strange mood">怪心情</a>的上限。
+</p>
+<h2><span class="mw-headline" id="Cavern_Discovery">发现洞穴</span></h2>
+<p>每个 48×48 出发方格都有自己的一片洞穴地板，这片地板最容易通过在出发方格中间往下挖来发现。在出发地拐角对角进 24 格挖一口竖井，对每个拐角重复。2×2 地点会被这四口井完全覆盖，3×3 地点则需要再加五口井（即总共九口）来探索每个出发方格。
+</p><p>默认世界生成会产生大小混合的洞穴空间，这些空间可能开放、或充满岩柱。小空间可能被 1×1 矿井完全错过，充满岩石的空间则可能让你的矿工巧妙地穿针引线般绕过石针。
+</p>
+<hr />
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

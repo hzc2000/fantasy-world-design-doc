@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kobold - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Kobold" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Kobold.html">英文原页</a></nav>
+<h1>Kobold<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 320768（2026-10-03T11:54:23Z）· <a href="https://dwarffortresswiki.org/index.php/Kobold" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（10 节）</summary><ul><li style="margin-left:0px"><a href="#Description">1 描述</a></li><li style="margin-left:0px"><a href="#Ethics">2 伦理</a></li><li style="margin-left:0px"><a href="#Gameplay">3 玩法</a></li><li style="margin-left:16px"><a href="#Detailed_behavior">3.1 详细行为</a></li><li style="margin-left:0px"><a href="#Community_outlook">4 社区看法</a></li><li style="margin-left:0px"><a href="#Playing_as_kobolds">5 以狗头人游玩</a></li><li style="margin-left:16px"><a href="#Adventure_mode">5.1 冒险模式</a></li><li style="margin-left:16px"><a href="#Fortress_mode">5.2 要塞模式</a></li><li style="margin-left:32px"><a href="#Mods">5.2.1 Mod</a></li><li style="margin-left:0px"><a href="#See_Also">6 参见</a></li></ul></details>
+<main>
+<div class="infobox"><dl>
+<dt>Kobold（狗头人）</dt>
+<dd>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Kobold_sprite.png</span>（精灵图，Toggle 可切换 <a href="../pages/Classic.html">classic</a> 版 <code>k</code>）</dd>
+<dd><a href="../pages/Urist.html">Urist</a> <a href="../pages/Likes.html">likes</a> <a href="../pages/Kobolds.html">kobolds</a> for their mischief.（Urist 因其恶作剧而喜欢狗头人。）</dd>
+<dt>Portrait（肖像）</dt><dd>🖼 <span class="fname">File:Kobold_portrait_anim.gif</span></dd>
+<dt><a href="Biome.html">Biome</a>（生态群系）</dt><dd>Any <a href="../pages/Location.html">location</a>（任意地点）</dd>
+<dt><a href="../pages/Attributes.html">Attributes</a>（属性）</dt>
+<dd><a href="../pages/Trapavoid.html">Trapavoid</a>（避陷阱）· <a href="../pages/Learns.html">Learns</a>（会学习）· Egglaying（产蛋）· <a href="../pages/Humanoid.html">Humanoid</a>（类人）</dd>
+<dd><b>Cannot be tamed（不可驯服）</b></dd>
+<dt><a href="../pages/Size.html">Size</a>（体型）</dt>
+<dd>Birth（出生）：1,000 cm<sup>3</sup>；Mid（中）：5,000 cm<sup>3</sup>；Max（最大）：20,000 cm<sup>3</sup></dd>
+<dt><a href="Age.html">Age</a>（年龄）</dt>
+<dd><a href="../pages/Child.html">Child</a> at（幼年于）：1；Adult at（成年于）：18；Max age（最大寿命）：150-170</dd>
+<dt>Cannot be butchered（不可屠宰）</dt>
+<dd><a href="http://en.wikipedia.org/wiki/Kobold">Wikipedia article（维基百科条目）</a></dd>
+</dl></div>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Kobold">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><i>A small, squat humanoid with large pointy ears and yellow glowing eyes.（一种矮小敦实、长着大尖耳和黄色发光眼睛的类人生物。）</i></p>
+<p><figure>🖼 <span class="fname">File:Kobold_KQ.png</span><br>A kobold drawn by <a href="../pages/Toady_One.html">Toady One</a>, from the game <i>Kobold <a href="../pages/Quest.html">Quest</a></i>. This was considered their <i>DF</i> look before the <a href="../pages/Premium.html">Premium</a> update.（一只由 Toady One 绘制的狗头人，来自游戏 <i>Kobold Quest</i>。这被视为 Premium 更新前它们在 <i>DF</i> 中的样子。）</figure></p>
+<p><figure>🖼 <span class="fname">File:Kobolds_preview.jpg</span><br>Slightly DnD-based kobolds.（略带 DnD 风格的狗头人。）</figure></p>
+<p><b>Kobolds（狗头人）</b>是擅长 included（潜行偷窃）的 stealthy thieving（潜行偷窃）的小型生物（<a href="../pages/Creatures.html">creatures</a>）。在要塞模式（<a href="../pages/Fortress_mode.html">fortress mode</a>）中，它们是 antagonistic races（敌对种族）之一，试图 infiltrate your <a href="../pages/Fortress.html">fortress</a>（渗透你的要塞）并 steal <a href="../pages/Valuable.html">valuable</a> <a href="../pages/Items.html">items</a>（偷走贵重物品），一旦被发现就逃跑。其威胁程度可能因玩家选择 <a href="Embark.html">embark</a>（出发）地点不同而异。</p>
+<p>与求助于 gruesome violence（残酷暴力）及其它 heinous acts（卑劣行径）的哥布林（<a href="../pages/Goblins.html">goblins</a>）形成直接对比，狗头人的本性是 <a href="../pages/Stealth.html">stealth</a> and thievery（潜行与偷窃），而不是立刻求助于暴力——它们只在被 cornered（逼入死角）或 provoked（激怒）时才战斗。</p>
+<p>一些矮人喜欢狗头人的 mischief（恶作剧）。</p>
+<h2 id="Description">1 描述（Description）</h2>
+<p>Kobolds are officially described as "small mammaloreptilian humanoids with pointy ears and yellow eyes with a penchant for trickery and mischief, context-based sublanguage, poisonous <a href="../pages/Critter.html">critter</a> collection, <a href="../pages/Traps.html">traps</a> and kleptomaniacal hoarding" [1]. They are also egg-layers, giving birth by laying 1-2 eggs at a <a href="../pages/Time.html">time</a>.（狗头人官方描述为“small mammaloreptilian humanoids with pointy ears and yellow eyes（长尖耳、黄眼睛的小型哺乳爬行动物类人生物），with a penchant for trickery and mischief（偏好诡计与恶作剧），context-based sublanguage（情境性子语言），poisonous critter collection（收集有毒小生物），traps and kleptomaniacal hoarding（陷阱与盗物癖囤积）”[1]。They are also egg-layers, giving birth by laying 1-2 eggs at a time.（它们也是产蛋动物，一次产 1-2 枚蛋出生。））</p>
+<p>Toady One has explained the game's kobolds <a href="../pages/Were.html">were</a> primarily inspired by <i>Dungeons &amp; <a href="../pages/Dragons.html">Dragons</a></i>, with varying, typically reptilian, kobold imagery, though DF's own kobolds were originally described as more akin to tiny brown-skinned goblins. With the release of v50 of the game, their sprites now incorporate a distinct rounded snout on their face, a change from the flat face of the initial <i>Kobold Quest</i> sketch. Graphically, kobolds can appear with different shades of brown <a href="../pages/Skin.html">skin</a>, as <a href="../pages/Well.html">well</a> as having ears that point up, down, or anywhere in between.（Toady One 已解释游戏中的狗头人 mainly inspired by <i>Dungeons &amp; Dragons</i>（主要受《龙与地下城》启发），with varying, typically reptilian, kobold imagery（狗头人意象各异、通常为爬行类），though DF's own kobolds were originally described as more akin to tiny brown-skinned goblins（不过 DF 自己的狗头人最初被描述为更像 tiny brown-skinned goblins（微小的棕皮哥布林））。With the release of v50 of the game（随着游戏 v50 发布），their sprites now incorporate a distinct rounded snout on their face（其精灵图现在脸上有显眼的 rounded snout（圆口鼻）），a change from the flat face of the initial <i>Kobold Quest</i> sketch（较最初 <i>Kobold Quest</i> 草图中 flat face（扁平脸）有所改变）。Graphically（图形上），kobolds can appear with different shades of brown skin（狗头人可呈现不同深浅的棕色皮肤），as well as having ears that point up, down, or anywhere in between（as well as having ears that point up, down, or anywhere in between（以及耳朵朝上、朝下、或介于其间任何方向））。）</p>
+<p>Kobolds speak in unintelligible <a href="../pages/Utterances.html">utterances</a>, being completely unable to communicate with anyone but each other.（狗头人以 unintelligible utterances（难以理解的话语）交谈，completely unable to communicate with anyone but each other（完全无法与彼此之外任何人交流）。）</p>
+<h2 id="Ethics">2 伦理（<a href="../pages/Ethics.html">Ethics</a>）</h2>
+<p>The ethics of kobolds can be considered the most primitive, besides those of goblins (which are basically non-existent). Generally, kobold morals are based on a tribal system of loyalty, with some exceptions such as an opposition to the devouring, <a href="../pages/Butchering.html">butchering</a> or consuming of intelligent beings, <a href="../pages/Slavery.html">slavery</a>, possession of trophies and to most forms of torture (except torture for sport). The moral <a href="../pages/Focus.html">focus</a> on loyalty makes treason unthinkable among kobolds. Kobolds do not <a href="../pages/Offer.html">offer</a> much in the form of punishment for crimes: assault is considered a personal matter, while a kobold found to have killed one of their own is forced into <a href="../pages/Exile.html">exile</a>.（狗头人的 ethics（伦理）可considered the most primitive（被视为最原始），besides those of goblins (which are basically non-existent)（除哥布林的伦理（基本上不存在）外）。Generally（一般而言），kobold morals are based on a tribal system of loyalty（狗头人道德基于部落式的忠诚系统），with some exceptions such as an opposition to the devouring, butchering or consuming of intelligent beings, slavery, possession of trophies and to most forms of torture (except torture for sport)（有一些例外，如反对 devouring, butchering or consuming of intelligent beings（吞食、屠宰或食用智慧生物）、slavery（奴役）、possession of trophies（持有战利品）和 most forms of torture（大多数形式的折磨）（except torture for sport（以运动为目的的折磨除外））。）The moral focus on loyalty makes treason unthinkable among kobolds.（Moral focus on loyalty（对忠诚的道德聚焦）makes treason unthinkable among kobolds（使 treason（叛国）在狗头人中 unthinkable（不可想象）。））Kobolds do not offer much in the form of punishment for crimes: assault is considered a personal matter, while a kobold found to have killed one of their own is forced into exile.（Kobolds do not offer much in the form of punishment for crimes（狗头人在惩罚罪行方面没什么花样）：assault is considered a personal matter（袭击被视为 personal matter（私人事务）），while a kobold found to have killed one of their own is forced into exile（while a kobold found to have killed one of their own is forced into exile（而若发现某狗头人 killed one of their own（杀了同族），将被 forced into exile（流放）。））</p>
+<p>Kobolds consider cunning to be incredibly important, and also <a href="../pages/Value.html">value</a> nature, cooperation and perseverance. They do not, however, understand the concept of <a href="../pages/Music.html">music</a>, have very little <a href="../pages/Empathy.html">empathy</a> and are forgetful, probably due to <a href="../pages/Death.html">death</a> being commonplace in kobold society, so it is unwise to remember or care <a href="../pages/About.html">about</a> loved ones for too long.（Kobolds consider cunning to be incredibly important（狗头人认为 cunning（狡猾）incredibly important（极其重要）），and also <a href="Value.html">value</a> nature, cooperation and perseverance.（and also value nature, cooperation and perseverance.（也重视 nature（自然）、cooperation（合作）与 perseverance（毅力）。））They do not, however, understand the concept of music, have very little empathy and are forgetful, probably due to <a href="Death.html">death</a> being commonplace in kobold society, so it is unwise to remember or care <a href="About.html">about</a> loved ones for too long.（They do not, however, understand the concept of music（然而，他们不理解 music（音乐）的概念），have very little empathy and are forgetful（empathy（共情）very little（很少）且 forgetful（健忘）），probably due to death being commonplace in kobold society（probably due to death being commonplace in kobold society（大概因为死亡在狗头人社会中 commonplace（司空见惯））），so it is unwise to remember or care about loved ones for too long.（so it is unwise to remember or care about loved ones for too long.（所以不应 remember or care about loved ones for too long（长时间记住或挂念所爱之人）。））</p>
+<h2 id="Gameplay">3 玩法（Gameplay）</h2>
+<p>Kobolds are represented by a <a href="../pages/Dark.html">dark</a> yellow "k" (on ASCII) in gameplay. They congregate in small groups and live in <a href="../pages/Caves.html">caves</a> (though less often, in <a href="../pages/Outdoor.html">outdoor</a> camps), surrounded by traps and guarded by any poisonous <a href="../pages/Animals.html">animals</a> at their disposal. Despite playing an <a href="../pages/Evil.html">evil</a> role in the game, they do not <a href="../pages/Need.html">need</a> to spawn in evil <a href="../pages/Biomes.html">biomes</a> <a href="../pages/Like.html">like</a> goblins - they can appear in any morally aligned biome. Kobolds start harassing a player's fortress as early as they can, and will always attempt to stealthily sneak into a fortress over using violent brute <a href="../pages/Force.html">force</a>. Because of their stealthy nature, they appear invisible to players unless they are right next to a <a href="Dwarf.html">dwarf</a>, or the dwarf has a high enough <a href="../pages/Observer.html">observer</a> <a href="Skill.html">skill</a>, the higher said skill is, the farther away they can be spotted. Being reptilian, they can lay eggs.（Kobolds are represented by a dark yellow "k" (on ASCII) in gameplay.（游戏中狗头人以 dark yellow "k"（深黄色“k”）（ASCII 模式下）表示。））They congregate in small groups and live in caves (though less often, in outdoor camps), surrounded by traps and guarded by any poisonous animals at their disposal.（They congregate in small groups and live in caves (though less often, in outdoor camps)（他们以小群聚居，住在 caves（洞穴）中（though less often（尽管较少），in outdoor camps（在户外营地））），surrounded by traps and guarded by any poisonous animals at their disposal.（surrounded by traps and guarded by any poisonous animals at their disposal.（周围布满 traps（陷阱），并由其可用的任何 poisonous animals（有毒动物）guarded（守卫）。））Despite playing an evil role in the game, they do not need to spawn in evil biomes like goblins - they can appear in any morally aligned biome.（Despite playing an evil role in the game（尽管游戏中是邪恶角色），they do not need to spawn in evil biomes like goblins - they can appear in any morally aligned biome.（they do not need to spawn in evil biomes like goblins（不像哥布林那样需要在 evil biomes（邪恶生态群系）生成）- they can appear in any morally aligned biome.（- 他们可出现在任何 morally aligned biome（道德立场生态群系）。）））Kobolds start harassing a player's fortress as early as they can, and will always attempt to stealthily sneak into a fortress over using violent brute force.（Kobolds start harassing a player's fortress as early as they can（狗头人尽可能早地开始 harassing a player's fortress（骚扰玩家要塞）），and will always attempt to stealthily sneak into a fortress over using violent brute force.（且总是 attempt to stealthily sneak into a fortress over using violent brute force（选择潜行溜进要塞，而非用暴力蛮力）。））Because of their stealthy nature, they appear invisible to players unless they are right next to a dwarf, or the dwarf has a high enough observer skill, the higher said skill is, the farther away they can be spotted.（Because of their stealthy nature, they appear invisible to players unless they are right next to a dwarf, or the dwarf has a high enough observer skill, the higher said skill is, the farther away they can be spotted.（Because of their stealthy nature（因其潜行本性），they appear invisible to players unless they are right next to a dwarf（除非紧挨矮人，否则对玩家 appear invisible（看不见）），or the dwarf has a high enough observer skill, the higher said skill is, the farther away they can be spotted.（or the dwarf has a high enough observer skill（或矮人 observer skill（观察技能）高得足够），the higher said skill is, the farther away they can be spotted.（the higher said skill is（该技能越高），the farther away they can be spotted.（越远就能发现他们）。）））Being reptilian, they can lay eggs.（Being reptilian, they can lay eggs.（Being reptilian（身为爬行动物），they can lay eggs.（他们能产蛋）。））</p>
+	[WORLD_CONSTRUCTION:<a href="../pages/Tunnel.html">TUNNEL</a>]
+	[<a href="Ethic.html">ETHIC</a>:ATTACK_ENTITY_MEMBER:PERSONAL_MATTER]
+	[ETHIC:KILL_NEUTRAL:PERSONAL_MATTER]
+	[ETHIC:KILL_ENEMY:PERSONAL_MATTER]
+	[ETHIC:KILL_ANIMAL:PERSONAL_MATTER]
+	[ETHIC:KILL_PLANT:PERSONAL_MATTER]
+	[ETHIC:TORTURE_AS_EXAMPLE:PERSONAL_MATTER]
+	[ETHIC:TORTURE_FOR_INFORMATION:PERSONAL_MATTER]
+	[ETHIC:TORTURE_FOR_FUN:ACCEPTABLE]
+	[ETHIC:TORTURE_ANIMALS:ACCEPTABLE]
+	[ETHIC:TREASON:UNTHINKABLE]
+	[ETHIC:OATH_BREAKING:PERSONAL_MATTER]
+	[ETHIC:LYING:PERSONAL_MATTER]
+	[ETHIC:VANDALISM:PERSONAL_MATTER]
+	[ETHIC:TRESPASSING:PERSONAL_MATTER]
+	[ETHIC:THEFT:PERSONAL_MATTER]
+	[ETHIC:ASSAULT:PERSONAL_MATTER]
+	[ETHIC:SLAVERY:UNTHINKABLE]
+	[ETHIC:EAT_SAPIENT_OTHER:UNTHINKABLE]
+	[ETHIC:EAT_SAPIENT_KILL:UNTHINKABLE]
+	[ETHIC:MAKE_TROPHY_SAME_RACE:UNTHINKABLE]
+	[ETHIC:MAKE_TROPHY_SAPIENT:UNTHINKABLE]
+	[ETHIC:MAKE_TROPHY_ANIMAL:UNTHINKABLE]
+	[VALUE:LAW:0]
+	[VALUE:LOYALTY:0]
+	[VALUE:FAMILY:0]
+	[VALUE:FRIENDSHIP:0]
+	[VALUE:<a href="../pages/Power.html">POWER</a>:0]
+	[VALUE:TRUTH:0]
+	[VALUE:CUNNING:50]
+	[VALUE:ELOQUENCE:0]
+	[VALUE:FAIRNESS:0]
+	[VALUE:DECORUM:0]
+	[VALUE:TRADITION:0]
+	[VALUE:ARTWORK:0]
+	[VALUE:COOPERATION:30]
+	[VALUE:INDEPENDENCE:0]
+	[VALUE:STOICISM:0]
+	[VALUE:<a href="../pages/Knowledge.html">KNOWLEDGE</a>:0]
+	[VALUE:INTROSPECTION:0]
+	[VALUE:SELF_CONTROL:0]
+	[VALUE:TRANQUILITY:0]
+	[VALUE:HARMONY:0]
+	[VALUE:MERRIMENT:0]
+	[VALUE:CRAFTSMANSHIP:0]
+	[VALUE:MARTIAL_PROWESS:0]
+	[VALUE:SKILL:0]
+	[VALUE:HARD_WORK:0]
+	[VALUE:SACRIFICE:0]
+	[VALUE:COMPETITION:0]
+	[VALUE:PERSEVERANCE:5]
+	[VALUE:LEISURE_TIME:0]
+	[VALUE:COMMERCE:0]
+	[VALUE:ROMANCE:0]
+	[VALUE:NATURE:15]
+	[VALUE:PEACE:0]
+	[BANDITRY:10]
+	[LOCAL_BANDITRY]
+	[STONE_SHAPE:OVAL_CABOCHON]
+	[GEM_SHAPE:OVAL_CABOCHON]
+	[GENERATE_PERCUSSION_INSTRUMENTS]
+	[NO_ARTIFACT_CLAIMS]
+</pre>
+<p><b>Creatures（生物）导航</b>：Races（种族）：Dwarf · <a href="Elf.html">Elf</a> · <a href="Goblin.html">Goblin</a> · <a href="../pages/Human.html">Human</a> · Kobold；地下部落类人：<a href="../pages/Amphibian_man.html">Amphibian man</a> · <a href="../pages/Antman.html">Antman</a> · <a href="../pages/Bat_man.html">Bat man</a> · <a href="../pages/Cave_fish_man.html">Cave fish man</a> · <a href="../pages/Cave_swallow_man.html">Cave swallow man</a> · <a href="../pages/Olm_man.html">Olm man</a> · <a href="../pages/Reptile_man.html">Reptile man</a> · <a href="../pages/Rodent_man.html">Rodent man</a> · <a href="../pages/Serpent_man.html">Serpent man</a>；Birds（鸟类）、<a href="../pages/Bugs.html">Bugs</a>（昆虫）、Reptiles（爬行类）、Domestic（家畜）：<a href="../pages/Alpaca.html">Alpaca</a> · <a href="../pages/Blue_peafowl.html">Blue peafowl</a> · <a href="../pages/Cat.html">Cat</a> · <a href="../pages/Cavy.html">Cavy</a> · <a href="../pages/Chicken.html">Chicken</a> · <a href="../pages/Cow.html">Cow</a> · <a href="../pages/Dog.html">Dog</a> · <a href="../pages/Donkey.html">Donkey</a> · <a href="../pages/Duck.html">Duck</a> · <a href="../pages/Goat.html">Goat</a> · <a href="../pages/Goose.html">Goose</a> · <a href="../pages/Guineafowl.html">Guineafowl</a> · <a href="../pages/Horse.html">Horse</a> · <a href="../pages/Llama.html">Llama</a> · <a href="../pages/Mule.html">Mule</a> · <a href="../pages/Pig.html">Pig</a> · <a href="../pages/Rabbit.html">Rabbit</a> · <a href="../pages/Reindeer.html">Reindeer</a> · <a href="../pages/Sheep.html">Sheep</a> · <a href="../pages/Turkey.html">Turkey</a> · <a href="../pages/Water_buffalo.html">Water buffalo</a> · <a href="../pages/Yak.html">Yak</a>；<a href="../pages/Mountain.html">Mountain</a>（山地）、<a href="../pages/Ocean.html">Ocean</a>（海洋）、Freshwater（淡水）、<a href="../pages/Savanna.html">Savanna</a>/<a href="Forest.html">Forest</a>（草原与森林）、<a href="../pages/Tropical.html">Tropical</a>（热带）、<a href="../pages/Arctic.html">Arctic</a>（北极）、<a href="../pages/Subterranean.html">Subterranean</a>（地下）：<a href="../pages/Amethyst_man.html">Amethyst man</a> · <a href="../pages/Blind_cave_bear.html">Blind cave bear</a> · <a href="../pages/Cave_dragon.html">Cave dragon</a> 等；Small mammals（小哺乳类）、Reptiles、Miscellaneous（杂项）、Fantasy（奇幻）、<a href="../pages/Extinct.html">Extinct</a>（灭绝）、<a href="../pages/Night_creatures.html">Night creatures</a>（夜间生物）、Semi-megabeasts（半巨兽）、<a href="../pages/Megabeasts.html">Megabeasts</a>（巨兽）、<a href="../pages/Hidden_fun_stuff.html">Hidden Fun Stuff</a>（隐藏趣味）、Nonexistent（不存在）各类别条目名保留英文，链接同原页同名文件。</p>
+	[SET_BP_GROUP:BY_CATEGORY:<a href="../pages/Eye.html">EYE</a>]
+		[BP_APPEARANCE_MODIFIER:CLOSE_SET:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:eyes:PLURAL]
+		[BP_APPEARANCE_MODIFIER:DEEP_SET:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:eyes:PLURAL]
+		[BP_APPEARANCE_MODIFIER:ROUND_VS_NARROW:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:eyes:PLURAL]
+	[SET_BP_GROUP:BY_CATEGORY:LIP]
+		[BP_APPEARANCE_MODIFIER:THICKNESS:50:70:90:100:110:130:200]
+			[APP_MOD_NOUN:lips:PLURAL]
+			[APP_MOD_DESC_RANGE:55:70:90:110:150:190]
+	[SET_BP_GROUP:BY_CATEGORY:NOSE]
+		[BP_APPEARANCE_MODIFIER:BROADNESS:25:70:90:100:110:130:200]
+			[APP_MOD_DESC_RANGE:30:60:90:110:150:190]
+		[BP_APPEARANCE_MODIFIER:LENGTH:25:70:90:100:110:130:200]
+			[APP_MOD_DESC_RANGE:30:60:90:110:150:190]
+		[BP_APPEARANCE_MODIFIER:UPTURNED:0:70:90:100:110:130:200]
+		[BP_APPEARANCE_MODIFIER:CONVEX:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:nose <a href="Bridge.html">bridge</a>:SINGULAR]
+	[SET_BP_GROUP:BY_CATEGORY:EAR]
+		[BP_APPEARANCE_MODIFIER:SPLAYED_OUT:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:ears:PLURAL]
+		[BP_APPEARANCE_MODIFIER:HANGING_LOBES:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:ears:PLURAL]
+		[BP_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110]
+			[APP_MOD_IMPORTANCE:700]
+			[APP_MOD_NOUN:ears:PLURAL]
+			[APP_MOD_DESC_RANGE:91:94:98:102:106:109]
+		[BP_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]
+			[APP_MOD_IMPORTANCE:700]
+			[APP_MOD_NOUN:ears:PLURAL]
+			[APP_MOD_DESC_RANGE:91:94:98:102:106:109]
+	[SET_BP_GROUP:BY_CATEGORY:<a href="../pages/Tooth.html">TOOTH</a>]
+		[BP_APPEARANCE_MODIFIER:GAPS:0:70:90:100:110:130:200]
+			[APP_MOD_NOUN:<a href="../pages/Teeth.html">teeth</a>:PLURAL]
+		[BP_APPEARANCE_MODIFIER:LENGTH:100:100:100:100:100:100:100] for <a href="../pages/Vampires.html">vampires</a>
+			[APP_MOD_IMPORTANCE:1000]
+			[APP_MOD_NOUN:teeth:PLURAL]
+			[APP_MOD_DESC_RANGE:30:60:90:110:150:190]
+	[SET_BP_GROUP:BY_CATEGORY:<a href="../pages/Skull.html">SKULL</a>]
+		[BP_APPEARANCE_MODIFIER:HIGH_CHEEKBONES:0:70:90:100:110:130:200]
+		[BP_APPEARANCE_MODIFIER:BROAD_CHIN:0:70:90:100:110:130:200]
+		[BP_APPEARANCE_MODIFIER:JUTTING_CHIN:0:70:90:100:110:130:200]
+		[BP_APPEARANCE_MODIFIER:SQUARE_CHIN:0:70:90:100:110:130:200]
+	[SET_BP_GROUP:BY_CATEGORY:THROAT]
+		[BP_APPEARANCE_MODIFIER:DEEP_VOICE:0:70:90:100:110:130:200]
+		[BP_APPEARANCE_MODIFIER:RASPY_VOICE:0:70:90:100:110:130:200]
+	[SET_BP_GROUP:BY_CATEGORY:<a href="../pages/Head.html">HEAD</a>]
+		[BP_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110]
+			[APP_MOD_IMPORTANCE:700]
+			[APP_MOD_DESC_RANGE:91:94:98:102:106:109]
+		[BP_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]
+			[APP_MOD_IMPORTANCE:700]
+			[APP_MOD_DESC_RANGE:91:94:98:102:106:109]
+	[MAXAGE:150:170]
+	[<a href="../pages/Attack.html">ATTACK</a>:PUNCH:BODYPART:BY_TYPE:GRASP]
+		[ATTACK_SKILL:GRASP_STRIKE]
+		[ATTACK_VERB:punch:punches]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:3:3]
+		[ATTACK_FLAG_WITH]
+		[ATTACK_PRIORITY:MAIN]
+	[<a href="Attack.html">ATTACK</a>:KICK:BODYPART:BY_TYPE:STANCE]
+		[ATTACK_SKILL:STANCE_STRIKE]
+		[ATTACK_VERB:kick:kicks]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:4:4]
+		[ATTACK_FLAG_WITH]
+		[ATTACK_PRIORITY:SECOND]
+		[ATTACK_FLAG_BAD_MULTIATTACK]
+	[ATTACK:SCRATCH:CHILD_TISSUE_LAYER_GROUP:BY_TYPE:GRASP:BY_CATEGORY:FINGER:<a href="../pages/Nail.html">NAIL</a>]
+		[ATTACK_SKILL:GRASP_STRIKE]
+		[ATTACK_VERB:scratch:scratches]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PENETRATION_PERC:100]
+		[ATTACK_FLAG_EDGE]
+		[ATTACK_PREPARE_AND_RECOVER:3:3]
+		[ATTACK_PRIORITY:SECOND]
+	[ATTACK:BITE:CHILD_BODYPART_GROUP:BY_CATEGORY:HEAD:BY_CATEGORY:TOOTH]
+		[ATTACK_SKILL:BITE]
+		[ATTACK_VERB:bite:bites]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PENETRATION_PERC:100]
+		[ATTACK_FLAG_EDGE]
+		[ATTACK_PREPARE_AND_RECOVER:3:3]
+		[ATTACK_PRIORITY:SECOND]
+		[ATTACK_FLAG_CANLATCH]
+	[<a href="../pages/Baby.html">BABY</a>:1]
+	[CHILD:18]
+	[EQUIPS]
+	[NOCTURNAL]
+	[SMELL_TRIGGER:25]
+	[LOW_LIGHT_VISION:10000]
+	[HOMEOTHERM:10067]
+	[APPLY_CREATURE_VARIATION:STANDARD_BIPED_GAITS:900:691:482:251:1900:2900] 35 kph
+	[APPLY_CREATURE_VARIATION:STANDARD_CLIMBING_GAITS:3512:2634:1756:878:4900:6900] 10 kph
+	[APPLY_CREATURE_VARIATION:STANDARD_SWIMMING_GAITS:5341:4723:4112:1254:6433:7900] 7 kph
+	[APPLY_CREATURE_VARIATION:STANDARD_CRAWLING_GAITS:2990:2257:1525:731:4300:6100] 12 kph
+	[SWIMS_LEARNED]
+	[MANNERISM_FINGERS:finger:fingers]
+	[MANNERISM_NOSE:nose]
+	[MANNERISM_EAR:ear]
+	[MANNERISM_HEAD:head]
+	[MANNERISM_EYES:eyes]
+	[MANNERISM_MOUTH:mouth]
+	[MANNERISM_HAIR:<a href="../pages/Hair.html">hair</a>]
+	[MANNERISM_KNUCKLES:knuckles]
+	[MANNERISM_LIPS:lips]
+	[MANNERISM_CHEEK:cheek]
+	[MANNERISM_NAILS:nails]
+	[MANNERISM_FEET:feet]
+	[MANNERISM_ARMS:arms]
+	[MANNERISM_HANDS:hands]
+	[MANNERISM_TONGUE:tongue]
+	[MANNERISM_LEG:leg]
+	[MANNERISM_WALK]
+	[MANNERISM_SIT]
+	[MANNERISM_BREATH]
+	[MANNERISM_POSTURE]
+	[MANNERISM_STRETCH]
+	[MANNERISM_EYELIDS]
+	[<a href="../pages/Caste.html">CASTE</a>:<a href="../pages/Female.html">FEMALE</a>]
+		[FEMALE]
+		[LAYS_EGGS]
+			[EGG_MATERIAL:LOCAL_CREATURE_MAT:EGGSHELL:SOLID]
+			[EGG_MATERIAL:LOCAL_CREATURE_MAT:EGG_WHITE:<a href="../pages/Liquid.html">LIQUID</a>]
+			[EGG_MATERIAL:LOCAL_CREATURE_MAT:EGG_YOLK:LIQUID]
+			[EGG_SIZE:1100]
+			[CLUTCH_SIZE:1:2]
+	[CASTE:<a href="../pages/Male.html">MALE</a>]
+		[MALE]
+		undescended, not geldable
+	[SELECT_CASTE:ALL]
+		[SET_TL_GROUP:BY_CATEGORY:ALL:SKIN]
+			[TL_COLOR_MODIFIER:BROWN:1:DARK_BROWN:1:LIGHT_BROWN:1:PALE_BROWN:1]
+				[TLCM_NOUN:skin:SINGULAR]
+			[TISSUE_LAYER_APPEARANCE_MODIFIER:WRINKLY:0:0:0:0:0:0:0]
+				[APP_MOD_RATE:1:YEARLY:0:100:60:0:NO_END]
+				[APP_MOD_NOUN:skin:SINGULAR]
+				[APP_MOD_DESC_RANGE:0:0:0:1:25:50]
+		[SET_TL_GROUP:BY_CATEGORY:EYE:EYE]
+			[TL_COLOR_MODIFIER:PUPIL_EYE_YELLOW:1]
+				[TLCM_NOUN:eyes:PLURAL]
+</pre>
+<h3><a href="../pages/Entity.html">Entity</a> (<a href="Civilization.html">civilization</a>) <a href="../pages/Raws.html">raws</a>（实体/文明 Raws）</h3>
+<pre>[ENTITY:SKULKING]
+	[CREATURE:KOBOLD]
+	[WEAPON:ITEM_WEAPON_SWORD_SHORT]
+	[WEAPON:ITEM_WEAPON_SPEAR]
+	[WEAPON:ITEM_WEAPON_BOW]
+		[AMMO:ITEM_AMMO_ARROWS]
+	[WEAPON:ITEM_WEAPON_DAGGER_LARGE]
+	[ARMOR:ITEM_ARMOR_TUNIC:COMMON]
+	[PANTS:ITEM_PANTS_LOINCLOTH:COMMON]
+	[CLOTHING]
+	[SUBTERRANEAN_CLOTHING]
+	[ANIMAL]
+		[ANIMAL_CLASS:POISONOUS]
+		[ANIMAL_FORBIDDEN_CLASS:MAMMAL]
+		[ANIMAL_NEVER_MOUNT]
+		[ANIMAL_NEVER_WAGON_PULLER]
+		[ANIMAL_NEVER_PACK_ANIMAL]
+		[ANIMAL_ALWAYS_PET]
+		[ANIMAL_ALWAYS_SIEGE]
+	[USE_ANIMAL_PRODUCTS]
+	[FRIENDLY_COLOR:6:0:0]
+	[DEFAULT_SITE_TYPE:CAVE]
+	[LIKES_SITE:CAVE]
+	[TOLERATES_SITE:CAVE]
+	[START_BIOME:MOUNTAIN]
+	[START_BIOME:NOT_FREEZING]
+	[BIOME_SUPPORT:ANY_WETLAND:3]
+	[BIOME_SUPPORT:ANY_DESERT:1]
+	[BIOME_SUPPORT:ANY_FOREST:2]
+	[BIOME_SUPPORT:ANY_LAKE:2]
+	[BIOME_SUPPORT:MOUNTAIN:3]
+	[BIOME_SUPPORT:ANY_GRASSLAND:1]
+	[BIOME_SUPPORT:ANY_SAVANNA:1]
+	[BIOME_SUPPORT:ANY_SHRUBLAND:1]
+	[BIOME_SUPPORT:ANY_RIVER:1]
+	[PROGRESS_TRIGGER_POPULATION:1]
+	[PROGRESS_TRIGGER_PRODUCTION:1]
+	[PROGRESS_TRIGGER_TRADE:1]
+	[PROGRESS_TRIGGER_POP_SIEGE:3]
+	[PROGRESS_TRIGGER_PROD_SIEGE:0]
+	[PROGRESS_TRIGGER_TRADE_SIEGE:0]
+	[ACTIVE_SEASON:SPRING]
+	[ACTIVE_SEASON:SUMMER]
+	[ACTIVE_SEASON:AUTUMN]
+	[ACTIVE_SEASON:WINTER]
+	[AMBUSHER]
+	[ITEM_THIEF]
+	[SKULKING]
+	[METAL_PREF] -- metal weapons of their own for now
+	[STONE_PREF]
+	[MAX_STARTING_CIV_NUMBER:100]
+	[MAX_POP_NUMBER:2000]
+	[MAX_SITE_POP_NUMBER:120]
+	[PERMITTED_JOB:MINER]
+	[PERMITTED_JOB:HUNTER]
+	[PERMITTED_JOB:TRAPPER]
+	[PERMITTED_JOB:ANIMAL_DISSECTOR]
+	[PERMITTED_JOB:STONECRAFTER]
+	[PERMITTED_JOB:BONE_CARVER]
+	[PERMITTED_JOB:FURNACE_OPERATOR] -- gives them metal from ore for the time being
+<pre>[CREATURE:KOBOLD]
+	[DESCRIPTION:A small, squat humanoid with large pointy ears and yellow glowing eyes.]
+	[NAME:kobold:kobolds:kobold]
+	[CASTE_NAME:kobold:kobolds:kobold]
+	[CREATURE_TILE:'k'][COLOR:6:0:0]
+	[GLOWTILE:'"'][GLOWCOLOR:6:0:1]
+	[LOCKPICKER][TRAPAVOID][FLEEQUICK]
+	[CAN_LEARN]
+	[UTTERANCES]
+	[BONECARN]
+	[CANOPENDOORS]
+	[PREFSTRING:mischief]
+	[PERSONALITY:ANXIETY_PROPENSITY:50:75:100]
+	[PERSONALITY:TRUST:0:25:50]
+	[PERSONALITY:ACTIVITY_LEVEL:50:75:100]
+	[PERSONALITY:GREED:50:75:100]
+	[BODY:HUMANOID_NECK:2EYES:2EARS:NOSE:2LUNGS:HEART:GUTS:ORGANS:HUMANOID_JOINTS:THROAT:NECK:SPINE:BRAIN:SKULL:5FINGERS:3TOES:MOUTH:TONGUE:FACIAL_FEATURES:TEETH:RIBCAGE]
+	[BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+	[BODY_DETAIL_PLAN:STANDARD_TISSUES]
+	[BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN:FAT:MUSCLE:BONE:CARTILAGE]
+	[USE_MATERIAL_TEMPLATE:NAIL:NAIL_TEMPLATE]
+	[USE_TISSUE_TEMPLATE:NAIL:NAIL_TEMPLATE]
+	[TISSUE_LAYER:BY_CATEGORY:FINGER:NAIL:FRONT]
+	[TISSUE_LAYER:BY_CATEGORY:TOE:NAIL:FRONT]
+	[BODY_DETAIL_PLAN:LEATHERY_EGG_MATERIALS]
+	[SELECT_TISSUE_LAYER:HEART:BY_CATEGORY:HEART]
+	 [PLUS_TISSUE_LAYER:SKIN:BY_CATEGORY:THROAT]
+		[TL_MAJOR_ARTERIES]
+	[BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_RIBCAGE_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_RELSIZES]
+	[USE_MATERIAL_TEMPLATE:SINEW:SINEW_TEMPLATE]
+	[TENDONS:LOCAL_CREATURE_MAT:SINEW:200]
+	[LIGAMENTS:LOCAL_CREATURE_MAT:SINEW:200]
+	[HAS_NERVES]
+	[USE_MATERIAL_TEMPLATE:BLOOD:BLOOD_TEMPLATE]
+	[BLOOD:LOCAL_CREATURE_MAT:BLOOD:LIQUID]
+	[CREATURE_CLASS:GENERAL_POISON]
+	[GETS_WOUND_INFECTIONS]
+	[GETS_INFECTIONS_FROM_ROT]
+	[USE_MATERIAL_TEMPLATE:PUS:PUS_TEMPLATE]
+	[PUS:LOCAL_CREATURE_MAT:PUS:LIQUID]
+	[USE_MATERIAL_TEMPLATE:SWEAT:SWEAT_TEMPLATE]
+	[USE_MATERIAL_TEMPLATE:TEARS:TEARS_TEMPLATE]
+	[USE_MATERIAL_TEMPLATE:SPIT:SPIT_TEMPLATE]
+	[SECRETION:LOCAL_CREATURE_MAT:SWEAT:LIQUID:BY_CATEGORY:ALL:SKIN:EXERTION]
+	[SECRETION:LOCAL_CREATURE_MAT:TEARS:LIQUID:BY_CATEGORY:EYE:ALL:EXTREME_EMOTION]
+	[CAN_DO_INTERACTION:PET_ANIMAL]
+		[CDI:ADV_NAME:Pet animal]
+		[CDI:USAGE_HINT:GREETING]
+		[CDI:BP_REQUIRED:BY_TYPE:GRASP]
+		[CDI:VERB:pet:pets:pets]
+		[CDI:TARGET:A:SELF_ONLY]
+		[CDI:TARGET:B:TOUCHABLE]
+		[CDI:TARGET_RANGE:B:1]
+		[CDI:MAX_TARGET_NUMBER:B:1]
+		[CDI:WAIT_PERIOD:20]
+	[CAN_DO_INTERACTION:MATERIAL_EMISSION]
+		[CDI:TOKEN:SPIT]
+		[CDI:ADV_NAME:Spit]
+		[CDI:USAGE_HINT:NEGATIVE_SOCIAL_RESPONSE]
+		[CDI:USAGE_HINT:TORMENT]
+		[CDI:BP_REQUIRED:BY_CATEGORY:MOUTH]
+		[CDI:MATERIAL:LOCAL_CREATURE_MAT:SPIT:LIQUID_GLOB]
+		[CDI:VERB:spit:spits:NA]
+		[CDI:TARGET:C:LINE_OF_SIGHT]
+		[CDI:TARGET_RANGE:C:15]
+		[CDI:MAX_TARGET_NUMBER:C:1]
+		[CDI:WAIT_PERIOD:30]
+	[PHYS_ATT_RANGE:STRENGTH:450:950:1150:1250:1350:1550:2250]               +
+	[PHYS_ATT_RANGE:AGILITY:700:1200:1400:1500:1600:1800:2500]               ++
+	[PHYS_ATT_RANGE:TOUGHNESS:450:950:1150:1250:1350:1550:2250]              +
+	[PHYS_ATT_RANGE:RECUPERATION:450:950:1150:1250:1350:1550:2250]           +
+	[PHYS_ATT_RANGE:DISEASE_RESISTANCE:450:950:1150:1250:1350:1550:2250]     +
+	[MENT_ATT_RANGE:ANALYTICAL_ABILITY:150:600:800:900:1000:1100:1500]       -
+	[MENT_ATT_RANGE:FOCUS:150:600:800:900:1000:1100:1500]                    -
+	[MENT_ATT_RANGE:CREATIVITY:150:600:800:900:1000:1100:1500]               -
+	[MENT_ATT_RANGE:INTUITION:150:600:800:900:1000:1100:1500]                -
+	[MENT_ATT_RANGE:PATIENCE:450:950:1150:1250:1350:1550:2250]               +
+	[MENT_ATT_RANGE:MEMORY:0:100:200:300:400:450:500]                        ---
+	[MENT_ATT_RANGE:LINGUISTIC_ABILITY:0:0:0:0:0:0:0]                        unattainable
+		[MENT_ATT_RATES:LINGUISTIC_ABILITY:NONE:NONE:NONE:NONE]
+	[MENT_ATT_RANGE:MUSICALITY:0:0:0:0:0:0:0]                                unattainable
+		[MENT_ATT_RATES:MUSICALITY:NONE:NONE:NONE:NONE]
+	[MENT_ATT_RANGE:EMPATHY:0:100:200:300:400:450:500]                       ---
+	[BODY_SIZE:0:0:1000]
+	[BODY_SIZE:1:168:5000]
+	[BODY_SIZE:12:0:20000]
+	[BODY_APPEARANCE_MODIFIER:HEIGHT:75:95:98:100:102:105:125]
+		[APP_MOD_IMPORTANCE:500]
+	[BODY_APPEARANCE_MODIFIER:BROADNESS:75:95:98:100:102:105:125]
+		[APP_MOD_IMPORTANCE:500]
+<h2 id="Community_outlook">4 社区看法（Community outlook）</h2>
+<p>与其它种族不同，关于狗头人的玩家刻板印象有两大类：一类把它们看作不过是（半智能的）害虫，存在只为惹人烦，因此竭尽全力去抓杀狗头人窃贼。另一类——可以说更为突出——的刻板印象则把狗头人当作小巧可爱的生物，在偷你小玩意时以一种令人怜爱的方式犯傻，因此博得大量同情。它们通常被称为“cutebold”（可爱狗头人）（DF 社区可能是这个词的创造者），被描绘为小巧的、耷拉着耳朵的狗人或蜥蜴人模样，而非其 canon（正典）的“更小的棕哥布林”形象，喜欢蹭鼻子表示 affection（亲昵），智力约等于真正的狗或蜥蜴。Cutebolds 通常被当作极其天真、幼稚、软弱无能的生物，这当它们与粗粝、坚韧而有趣的矮人互动时，会带来有趣的意味。它们到底属于“太可爱杀不下手”还是“可爱得刚刚好、非常想杀”，完全是另一回事。</p>
+<h2 id="Playing_as_kobolds">5 以狗头人游玩（Playing as kobolds）</h2>
+<p>🖼 <span class="fname">File:Mod_icon.png</span>——This page includes <b>mods</b>. The content is not part of normal DF as released. Changing game files can sometimes cause unexpected results, and should always be done with care and caution.（本页包含<b>mods</b>。内容不是正式发布版 DF 的一部分。更改游戏文件有时会造成意外结果，应始终小心谨慎地进行。）</p>
+<p>狗头人是五大主要种族中唯一不可玩的种族。然而，通过 mod，狗头人也可以在要塞模式和冒险模式中游玩。</p>
+<h3 id="Adventure_mode">5.1 冒险模式（Adventure mode）</h3>
+<p>让狗头人能作为冒险者游玩有两种方法：</p>
+<ul><li>在 <tt>entity_default.txt</tt> 中的 <tt>[ENTITY:SKULKING]</tt> 加入 <code>[ALL_MAIN_POPS_CONTROLLABLE]</code>，狗头人冒险者就能从狗头人站点出发。此法还有副作用：允许任何 <code>[LOCAL_POPS_CONTROLLABLE]</code> 生物加入狗头人文明，也允许 <code>[OUTSIDER_CONTROLLABLE]</code> 生物从狗头人站点出发。</li>
+<li>在 <tt>creature_standard.txt</tt> 中的 <tt>[CREATURE:KOBOLD]</tt> 加入前一条中的标签，狗头人冒险者就能以 outsider（局外人）的身份从任何站点出发游玩。</li></ul>
+<p>狗头人只会以 <code>[UTTERANCES]</code>（发声）说话，这意味着无人能理解他们。因此，他们对包括其它狗头人在内的所有人都敌对。（<b>若你想改变这一行为，你必须移除那个标签。</b>）</p>
+<p>狗头人是游戏中可玩物种中最弱的，原因是体型小（比最小的兽人还小）、永久性的攻击性问题、且没有优点能抵消缺点。</p>
+<h3 id="Fortress_mode">5.2 要塞模式（Fortress mode）</h3>
+<p>若在 <tt>entity_default.txt</tt> 的 <tt>[ENTITY:SKULKING]</tt> 中加入 <code>[SITE_CONTROLLABLE]</code>，狗头人就可成为要塞模式中可玩的种族。他们不能以镐或斧开局，也不能带开辟“要塞”所需的大多数技能（采矿除外）。虽然他们可以以开小规模金属采矿业所需材料开局，以建造这些工具，但那些被视为外来武器，因而无法建造。你的狗头人公民还会被游戏视为宠物和/或牲口，他们的 labor preferences（劳动偏好）无法更改，因为缺少 <code>[CAN_SPEAK]</code>。他们可以以矛、短剑、弓和大刀开局，但由于缺少任何已定义的职位（包括民兵职位），无法组建军事小队。让这一族可玩需要对游戏文件进行中等程度编辑，以下是最低限度要求：</p>
+<ul><li><a href="Position_token.html">职位令牌</a>（Position tokens），如 expedition leader（远征领袖）的等价职位，或任何能 appoint militia commanders（任命民兵指挥官）与其它实用职位的职位。</li>
+<li><a href="Pick.html">镐</a>（Picks）与<a href="Axe.html">斧</a>（axes）不仅要加入该实体的可用物品列表，还要降低其挥舞所需最低尺寸。或者可加入更小版本（石斧因是工具而非武器，不起作用 [Bug 9738]）。</li>
+<li>狗头人<i>必须</i>使用 <tt>[CAN_SPEAK]</tt>，否则他们将被算作无法 proper 控制的宠物（除非你有 dfhack labors 或 Dwarf Therapist）。此项仍可与 <code>[UTTERANCES]</code> 并用。</li>
+<li>狗头人商队（因而更多移民）不会抵达，除非加入驮兽或马车拉兽，既可通过 <tt>[COMMON_DOMESTIC_*]</tt> 实体令牌，也可通过 <code>[ANIMAL]</code> 条目。<small><sup>v0.44.01</sup></small></li>
+<li>强烈建议交换矮人与狗头人的 progress triggers（进度触发器），以免你在第一个秋季面临矮人围攻的小概率风险。</li></ul>
+<h4 id="Mods">5.2.1 Mod</h4>
+<p>Kobold Camp 的多个例子存在，一般源自或受 <a href="http://dffd.bay12games.com/file.php?id=1975">本版本</a> 或其后继者影响。Masterwork 也包含后者的（已过时）版本。原作最接近原版狗头人体验，而其它两个把狗头人限制为只用木制武器、只在土壤中挖掘。</p>
+<p>还有 <a href="https://dwarffortresswiki.org/index.php/User:Valos/Kobold_Kamp">Kobold Kamp</a>，以带一些扩展的石器时代风味定居，并保持活跃更新。Steam 发布不久后，<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2902807802">另一个狗头人 mod</a> 在 Steam 工坊发布，带自定义精灵图。</p>
+<h2 id="See_Also">6 参见（See Also）</h2>
+<ul><li><a href="Kobold_language.html">Kobold language（狗头人语）</a></li>
+<li><a href="Cave.html">Cave（洞穴）</a></li></ul>
+<h3><a href="Kobold_raw.html">Raws（原始文件）</a></h3>
+<p>Kobolds will attack in self-defense, or when simply caught when sneaking around or cornered. They are very small and weak, and because of this, cannot wield large weapons, often using daggers and rudimentary armor to protect themselves. Dwarves easily overpower kobolds in battle, but this doesn't stop kobolds from posing a threat, as their stealth and ambush tactics can still provide trouble for dwarves, as well as traveling traders. The stealthy nature of kobolds also allows them to easily slip by traps or get through most doors (even if locked). The more successful thieving sessions kobolds have with a particular fortress, the larger the next group of kobolds will appear the next time around.（Kobolds will attack in self-defense, or when simply caught when sneaking around or cornered.（Kobolds will attack in self-defense（狗头人会自卫攻击），or when simply caught when sneaking around or cornered.（or when simply caught when sneaking around or cornered（或在潜行或被逼入死角时 simply caught（被当场抓住）时）。））They are very small and weak, and because of this, cannot wield large weapons, often using daggers and rudimentary armor to protect themselves.（They are very small and weak, and because of this, cannot wield large weapons, often using daggers and rudimentary armor to protect themselves.（They are very small and weak（它们非常小而弱），and because of this, cannot wield large weapons（cannot wield large weapons（不能挥舞大型武器）），often using daggers and rudimentary armor to protect themselves.（often using daggers and rudimentary armor to protect themselves.（常使用 daggers（匕首）和 rudimentary armor（简陋护甲）保护自己）。））Dwarves easily overpower kobolds in battle, but this doesn't stop kobolds from posing a threat, as their stealth and ambush tactics can still provide trouble for dwarves, as well as traveling traders.（Dwarves easily overpower kobolds in battle, but this doesn't stop kobolds from posing a threat, as their stealth and ambush tactics can still provide trouble for dwarves, as well as traveling traders.（Dwarves easily overpower kobolds in battle（矮人在战斗中 easily overpower kobolds（轻松压倒狗头人）），but this doesn't stop kobolds from posing a threat（but this doesn't stop kobolds from posing a threat（但这并不妨碍狗头人 posing a threat（构成威胁））），as their stealth and ambush tactics can still provide trouble for dwarves, as well as traveling traders.（as their stealth and ambush tactics can still provide trouble for dwarves, as well as traveling traders.（as their stealth and ambush tactics（因其潜行与伏击战术）can still provide trouble for dwarves, as well as traveling traders.（can still provide trouble for dwarves, as well as traveling traders.（仍可给矮人及旅行商人 trouble（惹麻烦）。））））The stealthy nature of kobolds also allows them to easily slip by traps or get through most doors (even if locked).（The stealthy nature of kobolds also allows them to easily slip by traps or get through most doors (even if locked).（狗头人的潜行本性 also allows them to easily slip by traps or get through most doors (even if locked).（也让他们 easily slip by traps（轻松绕过陷阱），or get through most doors (even if locked)（或穿过 most doors（大多数门）（even if locked（哪怕锁着））。）））The more successful thieving sessions kobolds have with a particular fortress, the larger the next group of kobolds will appear the next time around.（The more successful thieving sessions kobolds have with a particular fortress, the larger the next group of kobolds will appear the next time around.（The more successful thieving sessions kobolds have with a particular fortress（狗头人在某要塞的 successful thieving sessions（成功偷窃次数）越多），the larger the next group of kobolds will appear the next time around.（the larger the next group of kobolds will appear the next time around.（下次狗头人群就越 large（大）。）））</p>
+<p>In fortress mode, messengers can be sent to a kobold settlement to make an alliance or war with them. Since kobolds cannot communicate, complex negotiations cannot be made with them, disabling such options on the world screen.（In fortress mode（要塞模式中），messengers can be sent to a kobold settlement to make an alliance or war with them.（messengers（信使）can be sent to a kobold settlement to make an alliance or war with them.（可被派往狗头人聚落，与之 make an alliance or war（结盟或开战）。））Since kobolds cannot communicate, complex negotiations cannot be made with them, disabling such options on the world screen.（Since kobolds cannot communicate, complex negotiations cannot be made with them, disabling such options on the world screen.（既然狗头人 cannot communicate（无法交流），complex negotiations cannot be made with them（无法与之复杂谈判），disabling such options on the world screen（世界界面上这些选项 disabled（禁用））。））</p>
+<h3 id="Detailed_behavior">3.1 详细行为（Detailed behavior）</h3>
+<p>Kobolds arrive at your fortress in sneak mode, preventing you from seeing them. Spotting a sneaking creature is based on how high the spying creature's observer skill is; the higher it is, the farther away the sneaking creature will be spotted, but if a kobold is passing next to a dwarf or animal it will be revealed, too. They can swim in from rivers, <s>go boldly through</s> sprint straight through locked doors, and are unaffected by traps. If the kobolds are successful in multiple thieving attempts, they will grow <s>ko</s>bolder and send squads of armed kobolds to raid and pillage your apparently-defenseless fort. Kobolds are observed to have access to <b>all</b> metals, including steel (seemingly, a fallback triggered due to them not being given access to any metals at all). This doesn't seem to manifest itself in fortress mode, however, and they are almost always seen with only copper equipment.（Kobolds arrive at your fortress in sneak mode, preventing you from seeing them.（Kobolds arrive at your fortress in sneak mode（狗头人以 sneak mode（潜行模式）抵达要塞），preventing you from seeing them.（preventing you from seeing them（使你看不见他们）。））Spotting a sneaking creature is based on how high the spying creature's observer skill is; the higher it is, the farther away the sneaking creature will be spotted, but if a kobold is passing next to a dwarf or animal it will be revealed, too.（Spotting a sneaking creature is based on how high the spying creature's observer skill is（发现潜行生物取决于 spotted 生物的 observer skill 高低）；the higher it is, the farther away the sneaking creature will be spotted（the higher it is（越高），the farther away the sneaking creature will be spotted（潜行生物越远就能被发现）），but if a kobold is passing next to a dwarf or animal it will be revealed, too.（but if a kobold is passing next to a dwarf or animal it will be revealed, too.（但若狗头人经过矮人或动物旁，它也会 be revealed（暴露）。）））They can swim in from rivers, <s>go boldly through</s> sprint straight through locked doors, and are unaffected by traps.（They can swim in from rivers, <s>go boldly through</s> sprint straight through locked doors, and are unaffected by traps.（They can swim in from rivers（他们能从 rivers（河流）游进来），<s>go boldly through</s> sprint straight through locked doors（<s>go boldly through</s> 直穿 locked doors（锁着的门）（sprint straight through（直线冲过））），and are unaffected by traps.（and are unaffected by traps.（且 unaffected by traps（不受陷阱影响）。）））If the kobolds are successful in multiple thieving attempts, they will grow <s>ko</s>bolder and send squads of armed kobolds to raid and pillage your apparently-defenseless fort.（If the kobolds are successful in multiple thieving attempts, they will grow <s>ko</s>bolder and send squads of armed kobolds to raid and pillage your apparently-defenseless fort.（If the kobolds are successful in multiple thieving attempts（若狗头人在多次偷窃中 successful（成功）），they will grow <s>ko</s>bolder and send squads of armed kobolds to raid and pillage your apparently-defenseless fort.（they will grow <s>ko</s>bolder（他们将变得大胆（原文双关 ko→bolder）），and send squads of armed kobolds to raid and pillage your apparently-defenseless fort.（并 send squads of armed kobolds to raid and pillage your apparently-defenseless fort.（派出持械狗头人小队 raid and pillage（袭击掠夺）你 apparently-defenseless（看似无防）的要塞）。）））Kobolds are observed to have access to <b>all</b> metals, including steel (seemingly, a fallback triggered due to them not being given access to any metals at all).（Kobolds are observed to have access to <b>all</b> metals, including steel (seemingly, a fallback triggered due to them not being given access to any metals at all).（据观察狗头人 have access to <b>all</b> metals（可得<b>所有</b>金属），including steel（包括 steel（钢），seemingly, a fallback triggered due to them not being given access to any metals at all（seemingly 是因它们根本未被授予任何金属通道而 triggered 的 fallback（回退）。）））This doesn't seem to manifest itself in fortress mode, however, and they are almost always seen with only copper equipment.（This doesn't seem to manifest itself in fortress mode, however, and they are almost always seen with only copper equipment.（This doesn't seem to manifest itself in fortress mode, however（然而此事在要塞模式中 doesn't seem to manifest itself（似乎不显现）），and they are almost always seen with only copper equipment.（and they are almost always seen with only copper equipment.（他们 almost always 只见 copper equipment（铜装备）。）））</p>
+<p>Kobolds are commonly known to congregate primarily inside caves in small to medium-sized groups. The site layouts are a little more involved than the up-down natural caves, spreading out over a few z-levels with some traps, guard posts, living chambers, animals, eggs and stolen objects. Kobolds use a specific entity animal definition to keep as pets any creatures in the surrounding environment that are in the poisonous class which do not have the mammal class - in practice, this leads to scary pit rooms filled with giant cave spiders and rattlesnakes. Kobolds always store items they have stolen in a trophy room.（Kobolds are commonly known to congregate primarily inside caves in small to medium-sized groups.（Kobolds are commonly known to congregate primarily inside caves in small to medium-sized groups.（狗头人 commonly known to congregate primarily inside caves（通常主要聚居洞穴内），in small to medium-sized groups.（in small to medium-sized groups.（小至中型群体）。）））The site layouts are a little more involved than the up-down natural caves, spreading out over a few z-levels with some traps, guard posts, living chambers, animals, eggs and stolen objects.（The site layouts are a little more involved than the up-down natural caves, spreading out over a few z-levels with some traps, guard posts, living chambers, animals, eggs and stolen objects.（The site layouts are a little more involved than the up-down natural caves（站点布局比 up-down natural caves（上下直通天然洞穴）a little more involved（稍复杂）），spreading out over a few z-levels with some traps, guard posts, living chambers, animals, eggs and stolen objects.（spreading out over a few z-levels（横跨数层 z-level 展开），with some traps, guard posts, living chambers, animals, eggs and stolen objects.（有些 traps（陷阱）、guard posts（守卫哨）、living chambers（起居室）、animals（动物）、eggs（蛋）和 stolen objects（赃物）。）））Kobolds use a specific entity animal definition to keep as pets any creatures in the surrounding environment that are in the poisonous class which do not have the mammal class - in practice, this leads to scary pit rooms filled with giant cave spiders and rattlesnakes.（Kobolds use a specific entity animal definition to keep as pets any creatures in the surrounding environment that are in the poisonous class which do not have the mammal class - in practice, this leads to scary pit rooms filled with giant cave spiders and rattlesnakes.（Kobolds use a specific entity animal definition（狗头人用特定的 entity animal definition（实体动物定义）），to keep as pets any creatures in the surrounding environment that are in the poisonous class which do not have the mammal class（把周围环境中属于 poisonous class（有毒类）且不具 mammal class（哺乳类）的任何生物 keep as pets（当宠物养））- in practice, this leads to scary pit rooms filled with giant cave spiders and rattlesnakes.（- in practice（实际上），this leads to scary pit rooms filled with giant cave spiders and rattlesnakes.（这导致 scary pit rooms（恐怖坑房）filled with giant cave spiders and rattlesnakes（塞满巨型洞穴蜘蛛与响尾蛇）。）））Kobolds always store items they have stolen in a trophy room.（Kobolds always store items they have stolen in a trophy room.（狗头人 always store items they have stolen in a trophy room.（总是把 stolen items（赃物）存放在 trophy room（战利品房））。））</p>
+<p>However, they may also camp outdoors, (Example: http://www.bay12forums.com/smf/index.php?topic=74802.0) living exactly as they do in caves, in a large group with piles of random jewelry and gems all around them. Assuming you can get past the kobolds, this wealth is all for the taking. It has been reported that it is possible to embark within these encampments, resulting in remarkably quick fun. Amusingly, they can and will attack kobold thieves that wander onto the map, which instantly triggers a loyalty cascade amongst every member of the camp, sparking a brutal and bloody civil war in which both sides try their level best to kill the other, often with their bare hands. Interestingly enough, one of the sides on the loyalty cascade will appear as hostile to your dwarves, while the other will appear as friendly. If the friendly kobolds win this civil war of sorts, you will be able to wander into their camp and take all their stuff, or, if you are feeling particularly generous, build a little something for them. Sadly, this above-ground camp will almost certainly be exterminated by the first goblin siege.（However（然而），they may also camp outdoors, (Example: http://www.bay12forums.com/smf/index.php?topic=74802.0)（他们也可能 camp outdoors（在户外扎营），（例如：http://www.bay12forums.com/smf/index.php?topic=74802.0）），living exactly as they do in caves, in a large group with piles of random jewelry and gems all around them.（living exactly as they do in caves（生活方式 exactly as they do in caves（与洞穴中完全一样）），in a large group with piles of random jewelry and gems all around them.（in a large group（大群居），with piles of random jewelry and gems all around them.（周围 piles of random jewelry and gems（一堆堆随机首饰与宝石）。）））Assuming you can get past the kobolds, this wealth is all for the taking.（Assuming you can get past the kobolds, this wealth is all for the taking.（Assuming you can get past the kobolds（若能 get past the kobolds（绕过狗头人）），this wealth is all for the taking.（this wealth is all for the taking.（这财富任你取）。）））It has been reported that it is possible to embark within these encampments, resulting in remarkably quick fun.（It has been reported that it is possible to embark within these encampments, resulting in remarkably quick fun.（It has been reported（据报道）that it is possible to embark within these encampments（可以在这些营地里 embark（出发）），resulting in remarkably quick fun.（resulting in remarkably quick fun.（结果 remarkably quick fun（乐趣来得异常快）。）））Amusingly, they can and will attack kobold thieves that wander onto the map, which instantly triggers a loyalty cascade amongst every member of the camp, sparking a brutal and bloody civil war in which both sides try their level best to kill the other, often with their bare hands.（Amusingly建国（有趣的是），they can and will attack kobold thieves that wander onto the map（they can and will attack kobold thieves that wander onto the map（他们能且会攻击 wander onto the map（游荡进地图）的 kobold thieves（狗头人窃贼））），which instantly triggers a loyalty cascade amongst every member of the camp, sparking a brutal and bloody civil war in which both sides try their level best to kill the other, often with their bare hands.（which instantly triggers a loyalty cascade amongst every member of the camp（which instantly triggers a loyalty cascade amongst every member of the camp（这会 instantly触发营地每名成员的 loyalty cascade（忠诚级联））），sparking a brutal and bloody civil war in which both sides try their level best to kill the other, often with their bare hands.（sparking a brutal and bloody civil war in which both sides try their level best to kill the other, often with their bare hands.（sparking a brutal and bloody civil war（引发残酷血腥内战），in which both sides try their level best to kill the other, often with their bare hands.（in which both sides try their level best to kill the other, often with their bare hands.（双方都拼尽全力杀对方，often with their bare hands（常徒手）。））））Interestingly enough, one of the sides on the loyalty cascade will appear as hostile to your dwarves, while the other will appear as friendly.（Interestingly enough（有趣的是），one of the sides on the loyalty cascade will appear as hostile to your dwarves, while the other will appear as friendly.（one of the sides on the loyalty cascade will appear as hostile to your dwarves（忠诚级联一方将 appear as hostile to your dwarves（对你的矮人显示为敌对）），while the other will appear as friendly.（while the other will appear as friendly.（而另一方将 appear as friendly（显示为友善）。）））If the friendly kobolds win this civil war of sorts, you will be able to wander into their camp and take all their stuff, or, if you are feeling particularly generous, build a little something for them. Sadly, this above-ground camp will almost certainly be exterminated by the first goblin siege.（If the friendly kobolds win this civil war of sorts, you will be able to wander into their camp and take all their stuff, or, if you are feeling particularly generous, build a little something for them. Sadly, this above-ground camp will almost certainly be exterminated by the first goblin siege.（If the friendly kobolds win this civil war of sorts（若友善狗头人赢了这 civil war of sorts（某种内战）），you will be able to wander into their camp and take all their stuff（you will be able to wander into their camp and take all their stuff（你可 wander into their camp（走进其营地）and take all their stuff（拿走他们全部东西））），or, if you are feeling particularly generous, build a little something for them.（or, if you are feeling particularly generous, build a little something for them.（or 若你 feeling particularly generous（特别慷慨），build a little something for them.（为他们建点什么）。））Sadly, this above-ground camp will almost certainly be exterminated by the first goblin siege.（Sadly（不幸的是），this above-ground camp will almost certainly be exterminated by the first goblin siege.（this above-ground camp（这个地上营地）will almost certainly be exterminated by the first goblin siege.（几乎必将 first goblin siege（被第一场哥布林围攻）exterminated（灭绝）。）））</p>
+<p>The fact that kobolds are unable to communicate with other races makes them hostile to anyone in either mode, including a kobold adventurer. Despite being a major race in the game, they do not conduct sieges.（The fact that kobolds are unable to communicate with other races makes them hostile to anyone in either mode, including a kobold adventurer. Despite being a major race in the game, they do not conduct sieges.（The fact that kobolds are unable to communicate with other races（狗头人 unable to communicate with other races（无法与其它种族交流）这一事实）makes them hostile to anyone in either mode, including a kobold adventurer.（makes them hostile to anyone in either mode, including a kobold adventurer.（使他们在两种模式下对任何人 hostile（敌对），including a kobold adventurer（包括狗头人冒险者）。））Despite being a major race in the game, they do not conduct sieges.（Despite being a major race in the game（尽管是游戏中 major race（主要种族）），they do not conduct sieges.（they do not conduct sieges.（他们不 conduct sieges（发动围攻）。）））</p>
+</main>
+</body></html>

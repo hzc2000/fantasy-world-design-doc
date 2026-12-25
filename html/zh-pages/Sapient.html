@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sapient - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Sapient" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Sapient.html">英文原页</a></nav>
+<h1>Sapient<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325273（2026-11-22T05:13:31Z）· <a href="https://dwarffortresswiki.org/index.php/Sapient" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（4 节）</summary><ul><li style="margin-left:0px"><a href="#Overview">1 总览</a></li><li style="margin-left:0px"><a href="#Defining_sapience">2 定义智慧</a></li><li style="margin-left:0px"><a href="#Ethical_implications">3 伦理意涵</a></li><li style="margin-left:16px"><a href="#Notes:">3.1 注</a></li><li style="margin-left:0px"><a href="#Modding">4 Mod</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Sapient">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><b>有智慧的（sapient）</b>生物通常指能学习（<a href="../pages/Learn.html">learn</a>）并提升技能（<a href="../pages/Skills.html">skills</a>）的生物（<a href="Creature.html">creature</a>）。这包括一切被承认为文明（<a href="Civilization.html">civilization</a>）常规公民（citizens）的生物，也包括若干更“原始”的（如穴居人 troglodytes 与巨魔 trolls）。</p>
+<p>智慧（<a href="../pages/Sapience.html">Sapience</a>）通常同义于生物令牌（<a href="../pages/Creature_Token.html">creature token</a>）<code>[INTELLIGENT]</code>，它也允许有智慧的生物说话；该令牌是 <code>[CAN_LEARN]</code>+<code>[CAN_SPEAK]</code> 两者的功能简写。尽管关于智慧的大多数属性仅由 <code>[CAN_LEARN]</code> 定义，但说话能力对于生物在要塞模式单位列表（<a href="../pages/Unit_list.html">unit list</a>）中被视为公民至关重要，没有它，若干生物（如肥头菇人 <a href="../pages/Plump_helmet.html">plump helmet</a> men）虽有智慧，却与牲口一起分类。</p>
+<p><i>“Sapient”与“sapience”是本 wiki 页面为plain English（通俗英文）之目的所用词，并非游戏明确传达给玩家的词。</i></p>
+<h2 id="Overview">1 总览（Overview）</h2>
+<p>有智慧的生物有许多独有机制；作为公民（citizens），它们在大多数情形下在要塞模式中行为与你的矮人完全一样：能做工作（<a href="../pages/Jobs.html">jobs</a>）学技能，需要吃、喝、睡，有需求（<a href="../pages/Needs.html">needs</a>），且不擅长应付压力（<a href="Stress.html">stress</a>），极端情形可导致发脾气（tantrums）、疯狂（<a href="Insanity.html">insanity</a>），并不断向你的市长（<a href="../pages/Mayor.html">mayor</a>）抱怨。看到其它有智慧生物的尸体（corpses）也会让他们紧张，不过会慢慢习惯，直到他们<span class="fname">don't care <a href="About.html">about</a> anything anymore</span>（什么都不在乎了），随后宁愿以酒（<a href="../pages/Booze.html">booze</a>）浇愁，哪怕此前并非 <code>[ALCOHOL_DEPENDENT]</code>（酒精依赖）。</p>
+<p>在你这要塞中无所属或敌对的有智慧者，不受未满足需求影响，也不会试图繁殖，但野生、本地或驯服的有智慧者可以。有智慧的公民须先结婚（<a href="../pages/Married.html">married</a>）才能共同生育子女（<a href="Children.html">children</a>），除非是穴居人一类“文明化”后仍像动物（<a href="../pages/Animals.html">animals</a>）一样繁殖者。有智慧的访客（<a href="../pages/Visitors.html">visitors</a>）不必真结婚即可繁殖，但须其它方面能正常结婚。 有智慧生物的繁殖频率低于非智慧生物。</p>
+<p>有智慧的生物理解公民身份（<a href="../pages/Citizenship.html">citizenship</a>）概念，并会在成为要塞成员一段时间、却尚无完整权利时为之请愿（<a href="../pages/Petition.html">petition</a>）。接受请愿会使他们同时成为你的文明（civilization）成员，甚至外来矮人若此前在另一要塞获你文明公民身份，也可出现在后续移民潮（<a href="../pages/Migrant.html">migrant</a> waves）中。若非公民有智慧者被驯服，他们可能表现出一些奇怪行为（strange behavior）；穴居人……（原文：<a href="../pages/Gremlins.html">gremlins</a> 精怪是观察到的唯一例子）。若驯服的有智慧者同时成为公民，此奇怪行为可被放大。</p>
+<p>视文明伦理（<a href="../pages/Ethics.html">ethics</a>）而定，涉及被视为有智慧生物的某些行动可能不被允许。这些是食人（cannibalism，针对任何有智慧种族，非仅己族）、把被杀敌人做成战利品（trophies）、奴役（<a href="../pages/Slavery.html">slavery</a>）与折磨（torture）。例如，只有哥布林（<a href="../pages/Goblins.html">goblins</a>）会行屠宰（<a href="../pages/Butchery.html">butchery</a>）并吃有智慧生物，并走得更远，把杀敌与杀陌生人“require”（视为必须）。哪怕某生物本可挤奶（milkable），在要塞模式中有智慧生物也不能如此。然而，尽管没有可允许挤奶的伦理（ethics）令牌，且要塞模式中屠宰有智慧者不可能，奶、奶酪与屠宰副产品仍可作为贸易品出售，无论商人文明伦理如何。</p>
+<h2 id="Defining_sapience">2 定义智慧（Defining sapience）</h2>
+<div class="center"><i>"Bibo ergo sum. I <a href="../pages/Drink.html">drink</a>, therefore I am."（我饮酒，故我在。）——<a href="../pages/Urist.html">Urist</a> McThinker，矮人哲学家</i></div>
+<p><figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Personality_thoughts_recent-thoughts_alpaca.png</span><br>An <a href="Alpaca.html">alpaca</a>, probably not sapient, reacting to stimuli.（一只羊驼，大概不是有智慧的，对刺激作出反应。）</figure>作为实用定义，就《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》而言，有智慧的生物是任何带 <code>[CAN_LEARN]</code> 令牌（并由此也带 <code>[INTELLIGENT]</code>）的生物。然而，在更哲学的层面，无论 <a href="../pages/RAW.html">raw</a> 令牌与底层机制如何，游戏可能以多种其它方式表现智慧；建模那些可能更被常规与“人性”（personhood）或“灵魂”（<a href="../pages/Soul.html">soul</a>）概念关联的能力与互动。</p>
+<p>尽管密切相关且常互换使用，感知（<a href="../pages/Sentience.html">sentience</a>）不应与智慧（sapience）混淆。虽然功能上（以及现实世界中），两者之间的界线可以有些模糊，大多数生物按游戏表现都可视为有感知；他们能感受与体验情感（emotions）并对刺激反应，排除其进行抽象思考（<a href="Thought.html">thought</a>）与推理之能力，以及自学之能力。</p>
+<h2 id="Ethical_implications">3 伦理意涵（Ethical implications）</h2>
+<p>生物被定性为有智慧生物最直接的意涵，是不同文明对如何对待其它有智慧者、以及如何对待自身公民有不同的禁令（proscriptions）。</p>
+<table class="wt"><caption>各文明对有智慧者的伦理禁令（Ethical proscriptions on sapients by civilization）</caption>
+<tr><th>实体（<a href="../pages/Entity.html">Entity</a>）</th><th><a href="../pages/Kill.html">Kill</a>（公民）</th><th>Kill（敌人）</th><th>Kill（陌生人）</th><th><a href="../pages/Cannibal.html">Cannibal</a>（屠宰）</th><th>Cannibal（敌尸）</th><th>Enslave（奴役）</th><th>Trophy（sapient）</th><th>Trophy（同族）</th><th>Torture（example）</th><th>Torture（<a href="../pages/Fun.html">fun</a>）</th><th>Torture（information）</th></tr>
+<tr><td><a href="Dwarf.html">Dwarf</a>（矮人）</td><td>死刑 <a href="../pages/Capital.html">Capital</a> punishment<sup>1</sup></td><td>Acceptable（可接受）</td><td>Acceptable</td><td>Unthinkable<sup>2</sup>（不可想象）</td><td>Unthinkable</td><td>死刑 Capital punishment<sup>1</sup></td><td>Shun（避而不见）</td><td>Apalling（骇人，原拼写如此）</td><td>Unthinkable</td><td>Unthinkable</td><td>Unthinkable</td></tr>
+<tr><td><a href="Elf.html">Elf</a>（精灵）</td><td>Justified（有理，若极端缘由 if extreme reason）</td><td>Acceptable</td><td>Acceptable</td><td>Unthinkable</td><td>Acceptable</td><td><a href="../pages/Exile.html">Exile</a>（流放）</td><td>Unthinkable</td><td>Unthinkable</td><td>Acceptable</td><td>Unthinkable</td><td>Misguided（误导）</td></tr>
+<tr><td><a href="../pages/Human.html">Human</a>（人类）</td><td>Justified（有理，若良好缘由 if <a href="../pages/Good.html">good</a> reason）</td><td>Acceptable</td><td>Justified（若无后果 if no repercussions）</td><td>Unthinkable</td><td>Unthinkable</td><td>Acceptable</td><td>Acceptable</td><td>Acceptable</td><td>Acceptable</td><td>Acceptable</td><td>Acceptable</td></tr>
+<tr><td><a href="Goblin.html">Goblin</a>（哥布林）</td><td>Personal matter（私人事务）</td><td>Required（必须）</td><td>Required</td><td>Personal matter</td><td>Personal matter</td><td>Acceptable</td><td>Acceptable</td><td>Personal matter</td><td>Acceptable</td><td>Acceptable</td><td>Acceptable</td></tr>
+<tr><td><a href="Kobold.html">Kobold</a>（狗头人）</td><td>Exile（流放）</td><td>Required</td><td>Required</td><td>Unthinkable</td><td>Unthinkable</td><td>Unthinkable</td><td>Unthinkable</td><td>Unthinkable</td><td>Unthinkable</td><td>Unthinkable</td><td>N/A<sup>3</sup></td></tr></table>
+<h3 id="Notes:">3.1 注（<a href="../pages/Notes.html">Notes</a>:）</h3>
+<ol><li>死刑在矮人看来<i>不</i>算一次处决（execution）。</li>
+<li>要塞模式中被杀的有智慧生物永远不能屠宰。</li>
+<li>狗头人使用发声（<a href="../pages/Utterances.html">utterances</a>）而非言语，无法与其它实体交流。</li></ol>
+<p>🖼 <span class="fname">File:D4Dwarf.png</span>——本节已评 <a href="../pages/D_for_dwarf.html">D for Dwarf</a>，可能含机智幽默、不那么机智的幽默、糟糕幽默、内部梗、流行文化引用与对 Bay12 <a href="../pages/Forums.html">forums</a> 的引用。不要相信读到的一切，错过一些引用也别担心。这在所难免。</p>
+<p>精灵（以及曾经一名特别疯狂且持异见的矮人<sup>†</sup>）声称他们比矮人更合伦理，引用他们眼中对不善待智能生物往往更严厉的惩罚。这当然是无稽之谈，不止因为这暗示精灵是“智能”，也因为每个矮人都知道五十锤是对任何严重罪行唯一的恰当惩罚。</p>
+<dl><dd>† 所涉矮人被判了几近闻所未闻的惩罚：<i>多于</i>五十锤。</dd></dl>
+<h2 id="Modding">4 <a href="../pages/Mod.html">Mod</a>（<a href="Modding.html">Modding</a>）</h2>
+<p>🖼 <span class="fname">File:Mod_icon.png</span>——本页包含<b><a href="../pages/Mods.html">mods</a></b>。内容不是正式发布版 DF 的一部分。更改游戏文件有时会造成意外结果，应始终小心谨慎地进行。</p>
+<p>尽管游戏从未在排除 <code>[CAN_LEARN]</code> 令牌的情况下定义某生物，<code>[SLOW_LEARNER]</code>（慢学型）令牌应允许定义一种能学习但不被视为有智慧的生物。</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

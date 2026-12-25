@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bogeyman - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Bogeyman" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Bogeyman.html">英文原页</a></nav>
+<h1>Bogeyman<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 319199（2026-08-22T02:41:13Z）· <a href="https://dwarffortresswiki.org/index.php/Bogeyman" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Bogeyman" title="DF2014:Bogeyman"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<table style="border-collapse: collapse; background: #f0f0f0; border: 1px solid #aaa; border-left: 10px solid #666666; max-width:75%; margin-top: 24px; margin-bottom: 6px;"><tbody><tr><td><span class="img-ph">🖼 Announce research <a href="../pages/Icon.html">icon</a>.png</span></td><td style="padding: 6px 12px;"><b>注意：</b>本页关于 <a href="../pages/Bogeymen.html">bogeymen</a> 与冒险模式的生成数值可能过时。</td></tr></tbody></table>
+<dl><dd><i>一种畸形的人形夜行生物，常独自出现在夜晚荒野中，袭击独行冒险者。</i></dd></dl>
+<p><b>Bogeymen</b> <code>ñ</code> 是一种程序生成的夜间生物，最为人所知的是袭击夜间在室外旅行或睡觉的、孤身一人的不知情冒险者，一旦处于与阴影或噩梦相连的邪恶领域——快速旅行与在本地地图上正常旅行都会触发 bogeymen 出现。Bogeymen 是许多年轻冒险者的克星，对缺乏经验与准备不足者可谓致命强敌。
+</p><p>图形上，bogeymen 使用的默认精灵是畸形的人形生物，与它们随机生成的样貌相符。其他程序生成生物如<a href="Megabeast.html" class="mw-redirect" title="Megabeast">巨兽（megabeasts）</a>与<a href="Demon.html" class="mw-redirect" title="Demon">恶魔（demons）</a>也用这一套。不过，鉴于 bogeymen 可变形为其他生物，它们也可能借用其他精灵。它们的肖像会保持为它们最后变形所成的生物，哪怕变回来后也是如此。
+</p><p>每次世界创建都会程序生成若干种不同类型的 bogeyman，类似于<a href="Night_troll.html" title="Night troll">night trolls（夜妖）</a>。它们的数量通常取决于世界大小，但在高级世界生成中可直接控制——若你不想对付 bogeymen，把世界生成为 “Number of bogeymen types”（bogeyman 种类数）设为 0，便可确保你的世界中没有任何 bogeymen。</p>
+<h2><span class="mw-headline" id="Characteristics">特征</span></h2>
+<p><span class="img-ph">🖼 Bogeyman sprite preview.png</span> <span class="img-ph">🖼 Bogeyman2.png</span> <span class="img-ph">🖼 Bogeymen_transforming_anim.gif</span></p>
+<p>尽管是程序生成的，bogeymen 都有某些共同特征。它们都是奇幻、邪恶阵营的人形生物，带有额外或缺失的特征；例如，有些 bogeymen 生成时带翅膀，因而能飞行，但这通常不影响冒险者，除非冒险者也能飞。其他 bogeymen 可能生成角等附属物，可用来顶其猎物。所有 bogeymen 都有智慧生物，阅读它们的描述会显示 bogeyman “hurls vicious insults constantly”（不断扔出恶毒侮辱）。Bogeymen 被限制在与恶魔邪恶对齐的区域，尤其噩梦或黑暗领域。Bogeymen 可被具备适当秘法（secrets）的<a href="Necromancer.html" title="Necromancer">死灵法师（necromancers）</a>召唤，也可被与噩梦对齐的恶魔召唤。</p>
+<p>Bogeymen 是所有夜间生物中体型最小的（变身的小生物除外），范围 10,000 cm³ 至20,000 cm³，使最大的 bogeymen 与一只<a href="Kobold.html" class="mw-redirect" title="Kobold">狗头人（kobold）</a>一样大。然而，这并不意味着应低估它们；所有 bogeymen 在摔跤、咬、战斗、抓击、踢、闪避与观察（observing）上都有 Expert（专家）技能，再加上是游戏中最敏捷的生物类型之一，使它们异常难以命中。Bogeymen 可水下呼吸、不感劳累（feel no exertion）、不能被击晕，且对疼痛、恶心、眩晕与发烧免疫。Bogeymen 无需食物、水或睡眠即可生存，也不需呼吸，意味着它们不能被淹死或掐死。有趣的是，它们的 <a href="../pages/Raws.html">Raws</a> 还显示对陷阱免疫、能摧毁建筑、且宠物价值 2,000。先前版本中，它们在要塞模式不存在，但似乎造访的死灵法师现在有时可在战斗中召唤它们。</p>
+<p>Bogeymen 有变形为动物的力量，包括巨型动物与灭绝生物（无论世界是否启用它们），以及“呼唤夜幕”（call upon the night）并召唤其他生物——包括更多 bogeymen！它们大概是通过使用 Summon（召唤）互动做到的。这可让哪怕单个 bogeyman 很快变成好几个，每个又开始召唤野兽如老虎。关于这些能力的确切限制还需要更多研究，且由于召唤互动既新又难逆向工程，确切数据难以推断。</p>
+<p>Bogeymen 被杀死后不久便消散为无害烟雾。被砍断的身体部位可被捡起，但它们也会很快汽化。不过，若你在它们冒烟前捡起并快速旅行离开，有时可保住它们。它们不能被死灵法师复活。被攻击时，它们是仅有的两种能流粉红色血（bleed pink <a href="../pages/Blood.html">blood</a>）的生物之一，另一种是噩梦（nightmares）。</p>
+<p>在 bogeyman 袭击期间，Esc 界面里的 “give up”（放弃）选项变为 Give in to the night（屈服于夜幕）。选它会立即结束游戏——若你以此方式结束游戏，你在传奇模式中会被记述为死于黑暗中。</p>
+<p>有些矮人<i>喜欢</i> bogeymen 的<i>制造恐怖的怪行（terror-inspiring antics）</i>。</p>
+<h2><span class="mw-headline" id="Avoiding_bogeymen">躲避 bogeymen</span></h2>
+<p>Bogeymen 可通过不去邪恶、与噩梦对齐的区域旅行来躲避，且现在不需要同伴也可避免它们。</p>
+<p>当你被 bogeymen 伏击时，你会收到这样的信息：</p>
+<div class="thumb tnone"><div class="thumbinner" style="width:auto;"><blockquote><p>夜幕降临……</p></blockquote></div></div>
+<p>收到此信息后回合，4–6 只 bogeymen 会开始在你周围生成。</p>
+<p>若你尝试旅行或睡眠/等待，而仍至少有一只 bogeymen 活着，你会收到这样的信息：</p>
+<div class="thumb tnone"><div class="thumbinner" style="width:auto;"><blockquote><p>你无法逃脱它们……</p></blockquote></div></div>
+<p>有趣的是，bogeymen 对带 [NOFEAR] 标记的生物友善。扮演这类生物将使你完全免于 bogeymen 袭击；在未模组游戏中，目前（三种）带此标记的可用生物是人形蛛形人：<a href="Bark_scorpion_man.html" title="Bark scorpion man">bark scorpion man</a>、<a href="Brown_recluse_spider_man.html" title="Brown recluse spider man">brown recluse spider man</a> 与 <a href="Jumping_spider_man.html" title="Jumping spider man">jumping spider man</a>。不过它不阻止 bogeyman 遭遇；在荒野睡觉仍可能被咯咯笑声包围，bogeymen 仍会传送向你，并阻止你睡眠或旅行。</p>
+<p>Bogeymen 会伏击<a href="Werebeast.html" title="Werebeast">兽化人（werebeasts）</a>，对它们与对其他任何人一样不友好，但会在游戏小时内自行消失。</p>
+<h2><span class="mw-headline" id="Dealing_with_bogeymen">应对 bogeymen</span></h2>
+<p>若你扮演速度超过 1000 的冒险者，你可能能逃离 bogeymen。然而，无处可逃夜幕。无论你跑向哪里，只要你离太远，bogeymen 都会传送到你附近。你可用三种办法摆脱这些讨厌的生物：</p>
+<h3><span class="mw-headline" id="Killing_them_all">杀光它们</span></h3>
+<p>最显而易见的办法。不过，这大概对缺乏经验的冒险者最难，任何想这样做的人都应做好充分准备。一旦你的冒险者变得熟练，这通常会变得轻而易举，但别低估它们的重击。更多信息见 “Fighting bogeymen”（与 bogeymen 战斗）一节。</p>
+<h3><span class="mw-headline" id="Surviving_until_dawn">活到黎明</span></h3>
+<p>清晨的太阳会汽化 bogeymen，所以若你杀不掉它们、但能逃离或很好地躲闪/格挡其攻击，你还有另一选项：一直做下去，直到黎明降临。不幸的是，这可能要花相当一阵工夫，视你被伏击时夜里的时间而定。</p>
+<h3><span class="mw-headline" id="Entering_a_shelter">进入庇护所</span></h3>
+<p>此处的 “Shelter”（庇护所）指（未损毁的）建筑、（当前使用的）铺石路、（有人或无人居住的）巢穴（包括神殿与迷宫）和洞穴。寻找这类地方避难，会让 bogeymen 在一团烟中消失。顺便说，这也是城镇居民劝你夜宿他们家的原因之一。你可在 Q uest <a href="../pages/Log.html">Log</a>（任务日志）中查看地图找到最近的庇护所。</p>
+<p>一旦你成功做到上述任一件事，你会收到这样的信息：</p>
+<div class="thumb tnone"><div class="thumbinner" style="width:auto;"><blockquote><p>黎明降临，bogeymen 消散……</p></blockquote></div></div>
+<p>然后你可回去冒险了。它们今夜不会再攻击。</p>
+<p>请注意，哪怕你用上述三种方法成功击败 bogeymen，你永远无法永久摆脱它们，因为若你不加预防，它们某晚还会再伏击你。</p>
+<h2><span class="mw-headline" id="Fighting_bogeymen">与 bogeymen 战斗</span></h2>
+<p><span class="img-ph">🖼 Bogeyman_Attack.png</span></p>
+<p>Bogeymen 之所以难对付，是因为它们敏捷极高，速度很快，且天生精通徒手格斗与闪避，所以它们的拳头很疼、且它们很难命中。武器技能低时你很难打中它们，但一旦你能打中，它们便变得极易杀死。若你知道如何有效对付它们，它们会出人意料地容易倒下。这里有几条对付它们的技巧：</p>
+<ul><li>冲过去揍它们——记住，俯卧的 bogeymen 慢得多，所以尽可能常向它们冲锋，把它们打翻。你也可试着砍断它们的脚或腿，使它们永久俯卧。若你带了很多重物，扔下你的背包、或更好，把更重和/或更尖的物品扔向 bogeymen（若它们离你不太近）可能是好主意。</li>
+<li>若你不反对投机取巧的战术，或跑得太慢逃不掉，你也可通过点燃草火阻挡它们的视线。若你能在周围造至少部分或完整的火圈，陆地 bogeymen 将无法与你战斗。一旦 bogeymen 失去你的视线，接下来便是 trivial（轻而易举）的抓什么扔什么游戏。若你感觉特别恶毒，你可跳出它们身后的火、直接砍头。小心树木，因为 bogeymen 从上方爬来毫不犹豫。</li>
+<li>若你对速度真的极度渴望，你可能也想考虑扔掉甲胄，若它让你慢得太厉害。请注意，额外速度固然对你的生存至关重要，但你也将更暴露于 bogeymen 攻击之下，若你不是好的闪避者，大概会更快死去。你可能想考虑保留你的头盔——一拳打头足以把你的头盖骨砸进脑里、结束你的生命。</li></ul>
+<p>尽管你的想象可能暗示相反，bogeymen 其实是有机生物。这意味着它们可因脑损伤、斩首、腰斩（下半身与上半身分离）与失血过多而被杀死，且一般也容易斩肢断骨。然而，与许多其他夜间生物一样，bogeymen 不感疼痛、不呼吸，所以它们不会因疼痛相关惩罚而受损，也不会因窒息而死。这意味着对付它们最有效的武器是刃武器。武器技能足够时，很容易命中一击斩肢、或刺穿如心脏等要害器官。因其体型小，也很容易砍掉头或下半身，瞬间杀死 bogeyman。</p>
+<h2><span class="mw-headline" id="Summoning">召唤</span></h2>
+<p>有些死灵秘法允许召唤 bogeymen，它们会出现在召唤者周围随机位置。Bogeyman 仍会对任何能感受恐惧的生物敌对，这几乎总是包括召唤它们的死灵法师。高级世界生成中，把 bogeyman 种类数设为 0 可阻止此能力，且所有死灵召唤也可禁用。</p>
+<p>Bogeymen 大概不会把受害者带去一个叫 “Never-Never Land”（永无岛）的地方。</p>
+<p><span class="img-ph">🖼 D4Dwarf.png</span></p>
+<table class="collapsible collapsed infobox gamedata" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em; table-layout: fixed;">
+<tbody><tr style="line-height: 1.5em;"><th scope="col" style="background: #cce6b3; padding: 0.25em 1em; text-align: center; display: table-cell;"><div style="font-size: 114%; margin: 0 9em;"><a href="Bogeyman_raw.html" title="Bogeyman/raw">Raws</a></div></th></tr>
+<tr style="line-height: 1.5em; text-align: left; display: table-cell;"><td><div style="overflow: auto;"><span class="gamedata-content" style="font-family: monospace; font-size:1.25em; white-space:pre;">[<a href="Creature.html">CREATURE</a>:NIGHT_CREATURE_16]
+	[<a href="../pages/Name.html">NAME</a>:bogeyman:bogeymen:bogeyman]
+	[CASTE_NAME:bogeyman:bogeymen:bogeyman]
+	[GENERATED]
+	[ATTACK_TRIGGER:50:5000:50000]
+	[NIGHT_CREATURE_BOGEYMAN]
+	[NATURAL_SKILL:<a href="../pages/Wrestling.html">WRESTLING</a>:6]
+	[NATURAL_SKILL:BITE:6]
+	[NATURAL_SKILL:MELEE_COMBAT:6]
+	[NATURAL_SKILL:GRASP_STRIKE:6]
+	[NATURAL_SKILL:STANCE_STRIKE:6]
+	[NATURAL_SKILL:<a href="../pages/Dodging.html">DODGING</a>:6]
+	[NATURAL_SKILL:SITUATIONAL_AWARENESS:6]
+	[CAN_LEARN]
+	[CAN_SPEAK]
+	[NO_GENDER]
+	[CLUSTER_NUMBER:4:6]
+	[PHYS_ATT_RANGE:<a href="../pages/Strength.html">STRENGTH</a>:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:<a href="../pages/Toughness.html">TOUGHNESS</a>:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:<a href="../pages/Endurance.html">ENDURANCE</a>:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:<a href="../pages/Recuperation.html">RECUPERATION</a>:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500]
+	[MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:<a href="../pages/Focus.html">FOCUS</a>:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:<a href="../pages/Willpower.html">WILLPOWER</a>:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:<a href="../pages/Patience.html">PATIENCE</a>:0:333:666:1000:2333:3666:5000]
+	[MENT_ATT_RANGE:<a href="../pages/Memory.html">MEMORY</a>:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250]
+	[MENT_ATT_RANGE:<a href="../pages/Musicality.html">MUSICALITY</a>:0:333:666:1000:2333:3666:5000]
+	[MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500]
+	[<a href="../pages/Personality.html">PERSONALITY</a>:ANXIETY_PROPENSITY:0:0:0]
+	[PERSONALITY:DEPRESSION_PROPENSITY:0:0:0]
+	[PERSONALITY:BASHFUL:0:0:0]
+	[PERSONALITY:STRESS_VULNERABILITY:0:0:0]
+	[PERSONALITY:FRIENDLINESS:0:0:0]
+	[PERSONALITY:ASSERTIVENESS:100:100:100]
+	[PERSONALITY:DISDAIN_ADVICE:100:100:100]
+	[PERSONALITY:CHEER_PROPENSITY:0:0:0]
+	[PERSONALITY:GRATITUDE:0:0:0]
+	[PERSONALITY:TRUST:0:0:0]
+	[PERSONALITY:ALTRUISM:0:0:0]
+	[PERSONALITY:SWAYED_BY_EMOTIONS:0:0:0]
+	[PERSONALITY:CRUELTY:100:100:100]
+	[PERSONALITY:HUMOR:100:100:100]
+	[NO_DRINK]
+	[NO_EAT]
+	[NO_SLEEP]
+	[BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]
+	[BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110]
+	[LARGE_PREDATOR]
+	[<a href="../pages/Evil.html">EVIL</a>]
+	[SUPERNATURAL]
+	[<a href="../pages/Fanciful.html">FANCIFUL</a>]
+	[<a href="../pages/Amphibious.html">AMPHIBIOUS</a>]
+	[SWIMS_INNATE]
+	[NONAUSEA]
+	[NOEXERT]
+	[NO_DIZZINESS]
+	[NOPAIN]
+	[NOSTUN]
+	[PETVALUE:2000]
+	[ALL_ACTIVE]
+	[NOFEAR]
+	[NO_FEVERS]
+	[LARGE_PREDATOR]
+	[<a href="../pages/Sphere.html">SPHERE</a>:MISERY]
+	[SPHERE:NIGHT]
+	[SPHERE:NIGHTMARES]
+	[BODY_SIZE:0:0:14000]
+	[CREATURE_TILE:164]
+	[<a href="../pages/Body.html">BODY</a>:RCP_UPPER_BODY:RCP_LOWER_BODY:RCP_NECK:RCP_HEAD:RCP_TWO_PART_ARMS:RCP_TWO_PART_LEGS:RCP_TRUNK:RCP_2_EYES:RCP_LUNGS:RCP_HEART:RCP_GUTS:RCP_SPINE:RCP_UPPER_SPINE:RCP_BRAIN:RCP_SKULL:RCP_MOUTH:RCP_TONGUE:RCP_RIBS]
+	[CANOPENDOORS]
+	[EQUIPS]
+	[BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+		[REMOVE_MATERIAL:<a href="../pages/Hair.html">HAIR</a>]
+		[REMOVE_MATERIAL:<a href="../pages/Skin.html">SKIN</a>]
+	[BODY_DETAIL_PLAN:STANDARD_TISSUES]
+		[REMOVE_TISSUE:HAIR]
+		[REMOVE_TISSUE:SKIN]
+	[BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:NONE:<a href="../pages/Fat.html">FAT</a>:MUSCLE:<a href="Bone.html">BONE</a>:<a href="../pages/Cartilage.html">CARTILAGE</a>]
+	[BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_RIBCAGE_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_RELSIZES]
+	[USE_MATERIAL_TEMPLATE:SINEW:SINEW_TEMPLATE]
+	[TENDONS:LOCAL_CREATURE_MAT:SINEW:200]
+	[LIGAMENTS:LOCAL_CREATURE_MAT:SINEW:200]
+	[HAS_NERVES]
+	[NOBREATHE]
+	[HOMEOTHERM:10040]
+	[NO_UNIT_TYPE_COLOR]
+	[<a href="Color.html">COLOR</a>:0:0:1]
+	[SELECT_TISSUE_LAYER:<a href="../pages/Heart.html">HEART</a>:BY_CATEGORY:HEART]
+	 [PLUS_TISSUE_LAYER:<a href="../pages/Scale.html">SCALE</a>:BY_CATEGORY:THROAT]
+		[TL_MAJOR_ARTERIES]
+	[USE_MATERIAL_TEMPLATE:<a href="Blood.html">BLOOD</a>:BLOOD_TEMPLATE]
+		[STATE_COLOR:ALL:DARK_INDIGO]
+	[BLOOD:LOCAL_CREATURE_MAT:BLOOD:<a href="../pages/Liquid.html">LIQUID</a>]
+	[<a href="../pages/Attack.html">ATTACK</a>:PUNCH:BODYPART:BY_TYPE:GRASP]
+		[ATTACK_SKILL:GRASP_STRIKE]
+		[ATTACK_VERB:punch:punches]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:2:2]
+		[ATTACK_FLAG_WITH]
+		[ATTACK_PRIORITY:MAIN]
+	[<a href="Attack.html">ATTACK</a>:KICK:BODYPART:BY_TYPE:STANCE]
+		[ATTACK_SKILL:STANCE_STRIKE]
+		[ATTACK_VERB:kick:kicks]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:2:2]
+		[ATTACK_FLAG_WITH]
+		[ATTACK_PRIORITY:MAIN]
+		[ATTACK_FLAG_BAD_MULTIATTACK]
+	[ATTACK:BITE:BODYPART:BY_CATEGORY:MOUTH]
+		[ATTACK_SKILL:BITE]
+		[ATTACK_VERB:bite:bites]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:2:2]
+		[ATTACK_PRIORITY:MAIN]
+		[ATTACK_FLAG_CANLATCH]
+	[<a href="../pages/Gait.html">GAIT</a>:<a href="../pages/Swim.html">SWIM</a>:Maximum Swim <a href="../pages/Speed.html">Speed</a>:725:10:3:2175:50:LAYERS_SLOW:STRENGTH:<a href="../pages/Agility.html">AGILITY</a>:STEALTH_SLOWS:50]
+	[GAIT:SWIM:Faster Swim:1450:5:3:2175:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:SWIM:Fast Swim:2175:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:SWIM:Swim:2900:NO_BUILD_UP:0]
+	[GAIT:SWIM:Slow Swim:3900:NO_BUILD_UP:0]
+	[GAIT:SWIM:Creeping Swim:5900:NO_BUILD_UP:0]
+	[GAIT:WALK:Sprint:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:WALK:Run:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:WALK:Jog:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:WALK:Walk:900:NO_BUILD_UP:0]
+	[GAIT:WALK:Stroll:1900:NO_BUILD_UP:0]
+	[GAIT:WALK:Creep:2900:NO_BUILD_UP:0]
+	[GAIT:CRAWL:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:CRAWL:Faster Crawl:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:CRAWL:Fast Crawl:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:CRAWL:Crawl:900:NO_BUILD_UP:0]
+	[GAIT:CRAWL:Slow Crawl:1900:NO_BUILD_UP:0]
+	[GAIT:CRAWL:Creep:2900:NO_BUILD_UP:0]
+	[GAIT:<a href="../pages/Climb.html">CLIMB</a>:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:CLIMB:Faster Climb:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:CLIMB:Fast Climb:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:CLIMB:Climb:900:NO_BUILD_UP:0]
+	[GAIT:CLIMB:Slow Climb:1900:NO_BUILD_UP:0]
+	[GAIT:CLIMB:Creep:2900:NO_BUILD_UP:0]
+	[CAN_DO_INTERACTION:BOGEYMAN_POLYMORPH]
+		[CDI:ADV_NAME:Transform]
+		[CDI:<a href="../pages/Target.html">TARGET</a>:A:SELF_ONLY]
+		[CDI:USAGE_HINT:DEFEND]
+		[CDI:WAIT_PERIOD:100]
+	[DESCRIPTION:A small skinless <a href="../pages/Humanoid.html">humanoid</a>.  It has a curling trunk and it hurls vicious insults constantly.  Now you will know why you fear the night.]
+	[PREFSTRING:terror-inspiring antics]
+
+[CREATURE:NIGHT_CREATURE_17]
+	[NAME:bogeyman:bogeymen:bogeyman]
+	[CASTE_NAME:bogeyman:bogeymen:bogeyman]
+	[GENERATED]
+	[ATTACK_TRIGGER:50:5000:50000]
+	[NIGHT_CREATURE_BOGEYMAN]
+	[NATURAL_SKILL:WRESTLING:6]
+	[NATURAL_SKILL:BITE:6]
+	[NATURAL_SKILL:MELEE_COMBAT:6]
+	[NATURAL_SKILL:GRASP_STRIKE:6]
+	[NATURAL_SKILL:STANCE_STRIKE:6]
+	[NATURAL_SKILL:DODGING:6]
+	[NATURAL_SKILL:SITUATIONAL_AWARENESS:6]
+	[CAN_LEARN]
+	[CAN_SPEAK]
+	[NO_GENDER]
+	[CLUSTER_NUMBER:4:6]
+	[PHYS_ATT_RANGE:STRENGTH:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:TOUGHNESS:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:ENDURANCE:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:RECUPERATION:450:1050:1150:1250:1350:1550:2250]
+	[PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500]
+	[MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:FOCUS:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:WILLPOWER:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:PATIENCE:0:333:666:1000:2333:3666:5000]
+	[MENT_ATT_RANGE:MEMORY:1250:1500:1750:2000:2500:3000:5000]
+	[MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250]
+	[MENT_ATT_RANGE:MUSICALITY:0:333:666:1000:2333:3666:5000]
+	[MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500]
+	[PERSONALITY:ANXIETY_PROPENSITY:0:0:0]
+	[PERSONALITY:DEPRESSION_PROPENSITY:0:0:0]
+	[PERSONALITY:BASHFUL:0:0:0]
+	[PERSONALITY:STRESS_VULNERABILITY:0:0:0]
+	[PERSONALITY:FRIENDLINESS:0:0:0]
+	[PERSONALITY:ASSERTIVENESS:100:100:100]
+	[PERSONALITY:DISDAIN_ADVICE:100:100:100]
+	[PERSONALITY:CHEER_PROPENSITY:0:0:0]
+	[PERSONALITY:GRATITUDE:0:0:0]
+	[PERSONALITY:TRUST:0:0:0]
+	[PERSONALITY:ALTRUISM:0:0:0]
+	[PERSONALITY:SWAYED_BY_EMOTIONS:0:0:0]
+	[PERSONALITY:CRUELTY:100:100:100]
+	[PERSONALITY:HUMOR:100:100:100]
+	[NO_DRINK]
+	[NO_EAT]
+	[NO_SLEEP]
+	[BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]
+	[BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110]
+	[LARGE_PREDATOR]
+	[EVIL]
+	[SUPERNATURAL]
+	[FANCIFUL]
+	[AMPHIBIOUS]
+	[SWIMS_INNATE]
+	[NONAUSEA]
+	[NOEXERT]
+	[NO_DIZZINESS]
+	[NOPAIN]
+	[NOSTUN]
+	[PETVALUE:2000]
+	[ALL_ACTIVE]
+	[NOFEAR]
+	[NO_FEVERS]
+	[LARGE_PREDATOR]
+	[SPHERE:MISERY]
+	[SPHERE:NIGHT]
+	[SPHERE:NIGHTMARES]
+	[BODY_SIZE:0:0:14000]
+	[CREATURE_TILE:164]
+	[BODY:RCP_UPPER_BODY:RCP_LOWER_BODY:RCP_NECK:RCP_HEAD:RCP_TWO_PART_ARMS:RCP_TWO_PART_LEGS:RCP_TWO_FLIGHTLESS_WINGS:RCP_2_EYES:RCP_LUNGS:RCP_HEART:RCP_GUTS:RCP_THROAT:RCP_SPINE:RCP_UPPER_SPINE:RCP_BRAIN:RCP_SKULL:RCP_MOUTH:RCP_TONGUE:RCP_RIBS]
+	[CANOPENDOORS]
+	[EQUIPS]
+	[BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+		[REMOVE_MATERIAL:HAIR]
+	[BODY_DETAIL_PLAN:STANDARD_TISSUES]
+		[REMOVE_TISSUE:HAIR]
+	[BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SKIN:FAT:MUSCLE:BONE:<a href="Cartilage.html">CARTILAGE</a>]
+	[BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_RIBCAGE_POSITIONS]
+	[BODY_DETAIL_PLAN:HUMANOID_RELSIZES]
+	[USE_MATERIAL_TEMPLATE:SINEW:SINEW_TEMPLATE]
+	[TENDONS:LOCAL_CREATURE_MAT:SINEW:200]
+	[LIGAMENTS:LOCAL_CREATURE_MAT:SINEW:200]
+	[HAS_NERVES]
+	[NOBREATHE]
+	[HOMEOTHERM:10040]
+	[SELECT_MATERIAL:SKIN]
+		[STATE_COLOR:ALL_SOLID:SLATE_GRAY]
+	[NO_UNIT_TYPE_COLOR]
+	[COLOR:0:0:1]
+	[SELECT_TISSUE_LAYER:HEART:BY_CATEGORY:HEART]
+	 [PLUS_TISSUE_LAYER:SCALE:BY_CATEGORY:THROAT]
+		[TL_MAJOR_ARTERIES]
+	[USE_MATERIAL_TEMPLATE:BLOOD:BLOOD_TEMPLATE]
+		[STATE_COLOR:ALL:DARK_INDIGO]
+	[BLOOD:LOCAL_CREATURE_MAT:BLOOD:LIQUID]
+	[ATTACK:PUNCH:BODYPART:BY_TYPE:GRASP]
+		[ATTACK_SKILL:GRASP_STRIKE]
+		[ATTACK_VERB:punch:punches]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:2:2]
+		[ATTACK_FLAG_WITH]
+		[ATTACK_PRIORITY:MAIN]
+	[ATTACK:KICK:BODYPART:BY_TYPE:STANCE]
+		[ATTACK_SKILL:STANCE_STRIKE]
+		[ATTACK_VERB:kick:kicks]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:2:2]
+		[ATTACK_FLAG_WITH]
+		[ATTACK_PRIORITY:MAIN]
+		[ATTACK_FLAG_BAD_MULTIATTACK]
+	[ATTACK:BITE:BODYPART:BY_CATEGORY:MOUTH]
+		[ATTACK_SKILL:BITE]
+		[ATTACK_VERB:bite:bites]
+		[ATTACK_CONTACT_PERC:100]
+		[ATTACK_PREPARE_AND_RECOVER:2:2]
+		[ATTACK_PRIORITY:MAIN]
+		[ATTACK_FLAG_CANLATCH]
+	[GAIT:SWIM:Maximum Swim Speed:725:10:3:2175:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:SWIM:Faster Swim:1450:5:3:2175:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:SWIM:Fast Swim:2175:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:SWIM:Swim:2900:NO_BUILD_UP:0]
+	[GAIT:SWIM:Slow Swim:3900:NO_BUILD_UP:0]
+	[GAIT:SWIM:Creeping Swim:5900:NO_BUILD_UP:0]
+	[GAIT:WALK:Sprint:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:WALK:Run:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:WALK:Jog:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:WALK:Walk:900:NO_BUILD_UP:0]
+	[GAIT:WALK:Stroll:1900:NO_BUILD_UP:0]
+	[GAIT:WALK:Creep:2900:NO_BUILD_UP:0]
+	[GAIT:CRAWL:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:CRAWL:Faster Crawl:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:CRAWL:Fast Crawl:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:CRAWL:Crawl:900:NO_BUILD_UP:0]
+	[GAIT:CRAWL:Slow Crawl:1900:NO_BUILD_UP:0]
+	[GAIT:CRAWL:Creep:2900:NO_BUILD_UP:0]
+	[GAIT:CLIMB:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+	[GAIT:CLIMB:Faster Climb:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+	[GAIT:CLIMB:Fast Climb:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+	[GAIT:CLIMB:Climb:900:NO_BUILD_UP:0]
+	[GAIT:CLIMB:Slow Climb:1900:NO_BUILD_UP:0]
+	[GAIT:CLIMB:Creep:2900:NO_BUILD_UP:0]
+	[CAN_DO_INTERACTION:BOGEYMAN_POLYMORPH]
+		[CDI:ADV_NAME:Transform]
+		[CDI:TARGET:A:SELF_ONLY]
+		[CDI:USAGE_HINT:DEFEND]
+		[CDI:WAIT_PERIOD:100]
+	[DESCRIPTION:A small humanoid with lidless eyes.  It has thin wings of stretched skin and it hurls vicious insults constantly.  Its <a href="../pages/Slate.html">slate</a> gray skin is sleek and <a href="../pages/Smooth.html">smooth</a>.  Now you will know why you fear the night.]
+	[PREFSTRING:terror-inspiring antics]</span></div></td></tr></tbody></table>
+<table class="collapsible collapsed infobox gamedata" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em; table-layout: fixed;">
+<tbody><tr style="line-height: 1.5em;"><th scope="col" style="background: #cce6b3; padding: 0.25em 1em; text-align: center; display: table-cell;"><div style="font-size: 114%; margin: 0 9em;">Script（<a href="../pages/Lua.html">Lua</a> 生成脚本）</div></th></tr>
+<tr style="line-height: 1.5em; text-align: left; display: table-cell;"><td><div style="overflow: auto;"><pre>creatures.night_creature.bogeyman.default=function(tok)
+    local lines={}
+    local options={
+        can_bogey_polymorph=true,
+        spheres={
+            NIGHT=true,
+            NIGHTMARES=true,
+            MISERY=true
+        },
+        forced_color={
+            f=0,
+            b=0,
+            br=1
+        },
+        no_general_poison=true,
+        blood_color=function(cl)
+            -- DARKER MAGENTA COLORS
+            return cl.h&gt;=260 and cl.h&lt;=340 and cl.v&lt;=0.5 and cl.v &gt;= 0.1
+        end,
+        fallback_pref_str="terror-inspiring antics",
+        token=tok
+    }
+    night_creature_universals(lines,options)
+    options.cannot_have_antennae=false
+    if one_in(10) then options.glowing_eyes=true end
+    lines[#lines+1]="[NIGHT_CREATURE_BOGEYMAN]"
+
+    lines[#lines+1]="[NATURAL_SKILL:WRESTLING:6]"
+    lines[#lines+1]="[NATURAL_SKILL:BITE:6]"
+    lines[#lines+1]="[NATURAL_SKILL:MELEE_COMBAT:6]"
+    lines[#lines+1]="[NATURAL_SKILL:GRASP_STRIKE:6]"
+    lines[#lines+1]="[NATURAL_SKILL:STANCE_STRIKE:6]"
+    lines[#lines+1]="[NATURAL_SKILL:DODGING:6]"
+    lines[#lines+1]="[NATURAL_SKILL:SITUATIONAL_AWARENESS:6]"
+
+    lines[#lines+1]="[CAN_LEARN][CAN_SPEAK]"
+    options.can_learn=true;
+    lines[#lines+1]="[NO_GENDER]"
+    lines[#lines+1]="[CLUSTER_NUMBER:4:6]"
+    --[[******************************* BOGEY
+        --atts
+    lines[#lines+1]="[PHYS_ATT_RANGE:STRENGTH:450:1050:1150:1250:1350:1550:2250]"
+    lines[#lines+1]="[PHYS_ATT_RANGE:TOUGHNESS:450:1050:1150:1250:1350:1550:2250]"
+    lines[#lines+1]="[PHYS_ATT_RANGE:ENDURANCE:450:1050:1150:1250:1350:1550:2250]"
+    lines[#lines+1]="[PHYS_ATT_RANGE:RECUPERATION:450:1050:1150:1250:1350:1550:2250]"
+    lines[#lines+1]="[PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500]"
+    lines[#lines+1]="[MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000]"
+    lines[#lines+1]="[MENT_ATT_RANGE:FOCUS:1250:1500:1750:2000:2500:3000:5000]"
+    lines[#lines+1]="[MENT_ATT_RANGE:WILLPOWER:1250:1500:1750:2000:2500:3000:5000]"
+    lines[#lines+1]="[MENT_ATT_RANGE:PATIENCE:0:333:666:1000:2333:3666:5000]"
+    lines[#lines+1]="[MENT_ATT_RANGE:MEMORY:1250:1500:1750:2000:2500:3000:5000]"
+    lines[#lines+1]="[MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250]"
+    lines[#lines+1]="[MENT_ATT_RANGE:MUSICALITY:0:333:666:1000:2333:3666:5000]"
+    lines[#lines+1]="[MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500]"
+MENTAL_ATTRIBUTE_CREATIVITY,
+MENTAL_ATTRIBUTE_INTUITION,
+MENTAL_ATTRIBUTE_SPATIAL_SENSE,
+MENTAL_ATTRIBUTE_KINESTHETIC_SENSE,
+MENTAL_ATTRIBUTE_EMPATHY,
+    ]]
+    lines[#lines+1]="[PERSONALITY:ANXIETY_PROPENSITY:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:DEPRESSION_PROPENSITY:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:BASHFUL:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:STRESS_VULNERABILITY:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:FRIENDLINESS:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:ASSERTIVENESS:100:100:100]"
+    lines[#lines+1]="[PERSONALITY:DISDAIN_ADVICE:100:100:100]"
+    lines[#lines+1]="[PERSONALITY:CHEER_PROPENSITY:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:GRATITUDE:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:TRUST:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:ALTRUISM:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:SWAYED_BY_EMOTIONS:0:0:0]"
+    lines[#lines+1]="[PERSONALITY:CRUELTY:100:100:100]"
+    --lines[#lines+1]="[PERSONALITY:PRIDE:100:100:100]"
+    lines[#lines+1]="[PERSONALITY:HUMOR:100:100:100]"
+    add_regular_tokens(lines,options)
+    populate_sphere_info(lines,options)
+    local rcp={
+        name_string="humanoid",
+		tile='H',
+		body_base="HUMANOID",
+		c_class="AMPHIBIAN", -- FOR SKIN/ORGANS AND NO HAIR/FEATHERS AT FIRST
+		min_size=1,
+        cannot_have_shell=true
+    }
+    add_body_size(lines,10000+trandom(11)*1000,options)
+    lines[#lines+1]="[CREATURE_TILE:164]" --ñ
+    options.custom_desc_func=function(options)
+        return "it hurls vicious insults constantly"
+    end
+    build_procgen_creature(rcp,lines,options)
+    lines[#lines+1]="[GO_TO_START]"
+    local name_str="bogeyman:bogeymen:bogeyman]"
+    lines[#lines+1]="[NAME:"..name_str
+    lines[#lines+1]="[CASTE_NAME:"..name_str
+    return {raws=lines,weight=1}
+end</pre></div></td></tr></tbody></table>
+<table class="collapsible collapsed infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #d0e1d0;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_creatures" title="Template:V50 creatures"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_creatures" class="new" title="Template talk:V50 creatures (page does not exist)"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_creatures"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Creature.html" title="Creature">生物导航</a></div></th></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">种族（Races）</th><td><a href="Dwarf.html">Dwarf</a> · <a href="Elf.html">Elf</a> · <a href="Goblin.html">Goblin</a> · <a href="../pages/Human.html">Human</a> · Kobold；洞穴类：<a href="../pages/Amphibian_man.html">Amphibian man</a> · <a href="../pages/Antman.html">Antman</a> · <a href="../pages/Bat_man.html">Bat man</a> · <a href="../pages/Cave_fish_man.html">Cave fish man</a> · <a href="../pages/Cave_swallow_man.html">Cave swallow man</a> · <a href="../pages/Olm_man.html">Olm man</a> · <a href="../pages/Reptile_man.html">Reptile man</a> · <a href="../pages/Rodent_man.html">Rodent man</a> · <a href="../pages/Serpent_man.html">Serpent man</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">鸟类（Birds）</th><td><a href="../pages/Albatross_man.html">Albatross (man</a> · <a href="../pages/Giant_barn_owl.html">giant) · Barn owl</a> (<a href="../pages/Man.html">man</a> · <a href="../pages/Giant_bluejay.html">giant) · Bluejay</a> (man · <a href="../pages/Giant_bushtit.html">giant) · Bushtit</a> (man · <a href="../pages/Giant_cardinal.html">giant) · Cardinal</a> (man · <a href="../pages/Giant_cassowary.html">giant) · Cassowary</a> (man · <a href="../pages/Giant_cockatiel.html">giant) · Cockatiel</a> (man · <a href="../pages/Giant_crow.html">giant) · Crow</a> (man · <a href="Giant_eagle.html">giant) · Eagle</a> (man · <a href="../pages/Giant_emu.html">giant) · Emu</a> (man · <a href="../pages/Giant_grackle.html">giant) · Grackle</a> (man · <a href="../pages/Giant_great_horned_owl.html">giant) · Great horned owl</a> (man · <a href="../pages/Giant_grey_parrot.html">giant) · Grey parrot</a> (man · <a href="../pages/Giant_hornbill.html">giant) · Hornbill</a> (man · <a href="../pages/Giant_kakapo.html">giant) · Kakapo</a> (man · <a href="../pages/Giant_kea.html">giant) · Kea</a> (man · <a href="../pages/Giant_kestrel.html">giant) · Kestrel</a> (man · <a href="../pages/Giant_kiwi.html">giant) · Kiwi</a> (man · <a href="../pages/Giant_loon.html">giant) · Loon</a> (man · <a href="../pages/Giant.html">giant</a>) · etc.（Birds 行余项同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">昆虫类（<a href="../pages/Bugs.html">Bugs</a>）</th><td><a href="../pages/Bark_scorpion_man.html">Bark scorpion (man</a> · <a href="../pages/Giant_beetle.html">giant) · Beetle</a> (man · <a href="../pages/Giant_brown_recluse_spider.html">giant) · Brown recluse spider</a> (man · <a href="../pages/Giant_damselfly.html">giant) · Damselfly</a> (man · <a href="../pages/Giant_dragonfly.html">giant) · Dragonfly</a> (man · <a href="../pages/Giant_firefly.html">giant) · Firefly</a> (man · <a href="../pages/Giant_fly.html">giant) · Fly</a> (man · <a href="../pages/Giant_grasshopper.html">giant) · Grasshopper</a> (man · giant) · etc.（余项同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">沙漠（<a href="../pages/Desert.html">Desert</a>）</th><td><a href="../pages/Cheetah.html">Cheetah</a> · <a href="../pages/Hyena.html">Hyena</a> · <a href="../pages/Lion.html">Lion</a> · <a href="../pages/Tiger.html">Tiger</a> 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">家养（Domestic）</th><td><a href="../pages/Alpaca.html">Alpaca</a> · <a href="../pages/Blue_peafowl.html">Blue peafowl</a> · <a href="../pages/Cat.html">Cat</a> · <a href="../pages/Cavy.html">Cavy</a> · <a href="../pages/Chicken.html">Chicken</a> · <a href="../pages/Cow.html">Cow</a> · <a href="../pages/Dog.html">Dog</a> · <a href="../pages/Donkey.html">Donkey</a> · <a href="../pages/Duck.html">Duck</a> · <a href="../pages/Goat.html">Goat</a> · <a href="../pages/Goose.html">Goose</a> · <a href="../pages/Guineafowl.html">Guineafowl</a> · <a href="../pages/Horse.html">Horse</a> · <a href="../pages/Llama.html">Llama</a> · <a href="../pages/Mule.html">Mule</a> · <a href="../pages/Pig.html">Pig</a> · <a href="../pages/Rabbit.html">Rabbit</a> · <a href="../pages/Reindeer.html">Reindeer</a> · <a href="../pages/Sheep.html">Sheep</a> · <a href="../pages/Turkey.html">Turkey</a> · <a href="../pages/Water_buffalo.html">Water buffalo</a> · <a href="../pages/Yak.html">Yak</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">山地（<a href="../pages/Mountain.html">Mountain</a>）</th><td><a href="../pages/Chinchilla_man.html">Chinchilla (man</a> · giant) · <a href="../pages/Dark_gnome.html">Dark gnome</a> · <a href="../pages/Hoary_marmot_man.html">Hoary marmot (man</a> · giant) · <a href="../pages/Mountain_gnome.html">Mountain gnome</a> · <a href="../pages/Mountain_goat_man.html">Mountain goat (man</a> · <a href="../pages/Giant_wolverine.html">giant) · Wolverine</a> (man · giant)</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">海洋（<a href="../pages/Ocean.html">Ocean</a>）</th><td><a href="../pages/Angelshark.html">Angelshark</a> · <a href="../pages/Basking_shark.html">Basking shark</a> · <a href="../pages/Blacktip_reef_shark.html">Blacktip reef shark</a> · <a href="../pages/Blue_shark.html">Blue shark</a> 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">河流/湖泊（<a href="../pages/River.html">River</a>/<a href="../pages/Lake.html">Lake</a>）</th><td><a href="../pages/Axolotl_man.html">Axolotl (man</a> · <a href="../pages/Giant_beaver.html">giant) · Beaver</a> (man · giant) · <a href="../pages/Carp.html">Carp</a> · <a href="../pages/Hippo_man.html">Hippo (man</a> · giant) 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">温带（<a href="../pages/Temperate.html">Temperate</a>）</th><td><a href="../pages/Adder_man.html">Adder (man</a> · <a href="../pages/Giant_alligator.html">giant) · Alligator</a> (man · <a href="../pages/Giant_badger.html">giant) · Badger</a> (man · giant) 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">热带（<a href="../pages/Tropical.html">Tropical</a>）</th><td><a href="../pages/Aardvark_man.html">Aardvark (man</a> · <a href="../pages/Giant_anaconda.html">giant) · Anaconda</a> (man · <a href="../pages/Giant_armadillo.html">giant) · Armadillo</a> (man · giant) 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">苔原（<a href="../pages/Tundra.html">Tundra</a>）</th><td><a href="../pages/Elk_man.html">Elk (man</a> · <a href="../pages/Giant_lynx.html">giant) · Lynx</a> (man · <a href="../pages/Giant_muskox.html">giant) · Muskox</a> (man · <a href="../pages/Giant_polar_bear.html">giant) · Polar bear</a> (man · <a href="../pages/Giant_stoat.html">giant) · Stoat</a> (man · giant)</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">地下（<a href="../pages/Subterranean.html">Subterranean</a>）</th><td><a href="../pages/Amethyst_man.html">Amethyst man</a> · <a href="../pages/Blind_cave_bear.html">Blind cave bear</a> · <a href="../pages/Blind_cave_ogre.html">Blind cave ogre</a> · <a href="../pages/Blood_man.html">Blood man</a> · <a href="../pages/Bugbat.html">Bugbat</a> · <a href="../pages/Cave_blob.html">Cave blob</a> · <a href="../pages/Cave_crocodile.html">Cave crocodile</a> · <a href="../pages/Cave_dragon.html">Cave dragon</a> · <a href="../pages/Cave_floater.html">Cave floater</a> · <a href="../pages/Creeping_eye.html">Creeping eye</a> · <a href="../pages/Crundle.html">Crundle</a> · <a href="../pages/Draltha.html">Draltha</a> 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">哺乳类（Mammals）</th><td><a href="../pages/Chipmunk_man.html">Chipmunk (man</a> · <a href="../pages/Giant_flying_squirrel.html">giant) · Flying squirrel</a> (man · <a href="../pages/Giant_gray_squirrel.html">giant) · Gray squirrel</a> (man · <a href="../pages/Giant_hamster.html">giant) · Hamster</a> (man · <a href="../pages/Giant_hedgehog.html">giant) · Hedgehog</a> (man · <a href="../pages/Giant_rat.html">giant) · Rat</a> (man) · <a href="../pages/Red_squirrel_man.html">Red squirrel (man</a> · giant)</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">爬行类（Reptiles）</th><td><a href="../pages/Anole_man.html">Anole (man</a> · <a href="../pages/Giant_chameleon.html">giant) · Chameleon</a> (man · <a href="../pages/Giant_desert_tortoise.html">giant) · Desert tortoise</a> (man · <a href="../pages/Giant_gila_monster.html">giant) · Gila monster</a> (man · <a href="../pages/Giant_iguana.html">giant) · Iguana</a> (man · <a href="../pages/Giant_leopard_gecko.html">giant) · Leopard gecko</a> (man · <a href="../pages/Giant_lizard.html">giant) · Lizard</a> (man · <a href="../pages/Giant_skink.html">giant) · Skink</a> (man · <a href="../pages/Giant_toad.html">giant) · Toad</a> (man · giant) · <a href="../pages/Two-legged_rhino_lizard.html">Two-legged rhino lizard</a> · <a href="../pages/Wagon.html">Wagon</a> · <a href="../pages/Worm_man.html">Worm (man</a> · giant)</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">杂项（Miscellaneous）</th><td><a href="../pages/Beak_dog.html">Beak dog</a> · <a href="../pages/Blizzard_man.html">Blizzard man</a> · Bogeyman · <a href="../pages/Cyclops.html">Cyclops</a> 等（同源）</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">奇幻（Fantasy）</th><td><a href="Beak_dog.html">Beak dog</a> · Blizzard man · <a href="../pages/Foul_blendec.html">Foul blendec</a> · <a href="Gremlin.html">Gremlin</a> · <a href="../pages/Grimeling.html">Grimeling</a> · <a href="Harpy.html">Harpy</a> · <a href="../pages/Ice_wolf.html">Ice wolf</a> · <a href="../pages/Merperson.html">Merperson</a> · <a href="../pages/Nightwing.html">Nightwing</a> · <a href="../pages/Ogre.html">Ogre</a> · <a href="../pages/Sasquatch.html">Sasquatch</a> · <a href="../pages/Satyr.html">Satyr</a> · <a href="../pages/Sea_monster.html">Sea monster</a> · <a href="../pages/Sea_serpent.html">Sea serpent</a> · <a href="../pages/Strangler.html">Strangler</a> · <a href="../pages/Troll.html">Troll</a> · <a href="../pages/Unicorn.html">Unicorn</a> · <a href="../pages/Yeti.html">Yeti</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">灭绝（<a href="../pages/Extinct.html">Extinct</a>）</th><td><a href="../pages/Afrovenator_man.html">Afrovenator (man</a>) · <a href="../pages/Allosaurus_man.html">Allosaurus (man</a>) · <a href="../pages/Amargasaurus_man.html">Amargasaurus (man</a>) · <a href="../pages/Andrewsarchus_man.html">Andrewsarchus (man</a>) · <a href="../pages/Ankylosaurus_man.html">Ankylosaurus (man</a>) · <a href="../pages/Anteosaurus_man.html">Anteosaurus (man</a>) · <a href="../pages/Archaeopteryx_man.html">Archaeopteryx (man</a>) · <a href="../pages/Arthropleura_man.html">Arthropleura (man</a>) · <a href="../pages/Brachiosaurus_man.html">Brachiosaurus (man</a>) · <a href="../pages/Brontosaurus_man.html">Brontosaurus (man</a>) · <a href="../pages/Buitreraptor_man.html">Buitreraptor (man</a>) · <a href="../pages/Carnotaurus_man.html">Carnotaurus (man</a>) · <a href="../pages/Ceratosaurus_man.html">Ceratosaurus (man</a>) · <a href="../pages/Colepiocephale_man.html">Colepiocephale (man</a>) · <a href="../pages/Deinonychus_man.html">Deinonychus (man</a>) · <a href="../pages/Deinotherium_man.html">Deinotherium (man</a>) · <a href="../pages/Diadectes_man.html">Diadectes (man</a>) · <a href="../pages/Dilophosaurus_man.html">Dilophosaurus (man</a>) · <a href="../pages/Diplodocus_man.html">Diplodocus (man</a>) · <a href="../pages/Dodo_man.html">Dodo (man</a>) · <a href="../pages/Drepanopterus_man.html">Drepanopterus (man</a>) · <a href="../pages/Drepanosaurus_man.html">Drepanosaurus (man</a>) · <a href="../pages/Entelodon_man.html">Entelodon (man</a>) · <a href="../pages/Eoraptor_man.html">Eoraptor (man</a>) · <a href="../pages/Europasaurus_man.html">Europasaurus (man</a>) · <a href="../pages/Glyptodon_man.html">Glyptodon (man</a>) · <a href="../pages/Hypsilophodon_man.html">Hypsilophodon (man</a>) · <a href="../pages/Iguanodon_man.html">Iguanodon (man</a>) · <a href="../pages/Jeholopterus_man.html">Jeholopterus (man</a>) · <a href="../pages/Megalodon_man.html">Megalodon (man</a>) · <a href="../pages/Mimetaster.html">Mimetaster</a> · <a href="../pages/Mosasaurus_man.html">Mosasaurus (man</a>) · <a href="../pages/Oestocephalus_man.html">Oestocephalus (man</a>) · <a href="../pages/Titanoboa_man.html">Titanoboa (man</a>) · <a href="../pages/Triceratops_man.html">Triceratops (man</a>) · <a href="../pages/Tyrannosaurus_man.html">Tyrannosaurus (man</a>) · <a href="../pages/Woolly_mammoth_man.html">Woolly mammoth (man</a>) · <a href="../pages/Woolly_rhinoceros_man.html">Woolly rhinoceros (man</a>)</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">灭绝（水生）（Extinct <a href="../pages/Aquatic.html">Aquatic</a>）</th><td><a href="../pages/Archelon_man.html">Archelon (man</a>) · Basilosaurus (man) · <a href="../pages/Dunkleosteus_man.html">Dunkleosteus (man</a>) · <a href="../pages/Hibbertopterus_peachi_man.html">Hibbertopterus peachi (man</a>) · <a href="../pages/Hibbertopterus_scouleri_man.html">Hibbertopterus scouleri (man</a>) · <a href="../pages/Ichthyosaurus_man.html">Ichthyosaurus (man</a>) · <a href="../pages/Jaekelopterus_man.html">Jaekelopterus (man</a>) · Megalodon (man) · <a href="../pages/Mimetaster_man.html">Mimetaster (man</a>) · Mosasaurus (man) · Oestocephalus (man) · <a href="../pages/Opabinia_man.html">Opabinia (man</a>) · <a href="../pages/Ostenocaris_man.html">Ostenocaris (man</a>) · <a href="../pages/Plesiosaurus_man.html">Plesiosaurus (man</a>) · <a href="../pages/Psephoderma_man.html">Psephoderma (man</a>) · <a href="../pages/Spinosaurus_aegyptiacus_man.html">Spinosaurus aegyptiacus (man</a>) · <a href="../pages/Spinosaurus_mirabilis_man.html">Spinosaurus mirabilis (man</a>) · <a href="../pages/Tiktaalik_man.html">Tiktaalik (man</a>) · Titanoboa (man) · <a href="../pages/Trilobite_man.html">Trilobite (man</a>)</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">夜间生物（<a href="../pages/Night_creatures.html">Night creatures</a>）</th><td><a class="mw-selflink selflink">Bogeyman</a> · <a href="../pages/Nightmare.html">Nightmare</a> · <a href="../pages/Night_troll.html">Night troll</a> · Nightwing</td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">半巨兽（Semi-megabeasts）</th><td>Cyclops · <a href="../pages/Ettin.html">Ettin</a> · Giant · <a href="../pages/Minotaur.html">Minotaur</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">巨兽（<a href="../pages/Megabeasts.html">Megabeasts</a>）</th><td><a href="../pages/Bronze_colossus.html">Bronze colossus</a> · <a href="Dragon.html">Dragon</a> · <a href="Forgotten_beast.html">Forgotten beast</a> · <a href="../pages/Hydra.html">Hydra</a> · <a href="../pages/Roc.html">Roc</a> · <a href="../pages/Titan.html">Titan</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">隐藏的乐子（<a href="../pages/Hidden_fun_stuff.html">Hidden Fun Stuff</a>）</th><td><a href="../pages/Angel.html">Angel</a> · Demon · <a href="../pages/Dungeon_guardian.html">Dungeon guardian</a></td></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;">不存在（Nonexistent）</th><td><a href="../pages/Centaur.html">Centaur</a> · <a href="../pages/Chimera.html">Chimera</a> · <a href="Griffon.html">Griffon</a></td></tr>
+<tr><td colspan="2" style="background: #ddf; padding: 0.25em 1em; text-align: center;">另见：<a href="Vermin.html" title="Vermin">Vermins</a>、<a href="Random_creature_profile.html" title="Random creature profile">Random creature profile</a></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

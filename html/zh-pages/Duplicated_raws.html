@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duplicated raws - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Duplicated_raws" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Duplicated_raws.html">英文原页</a></nav>
+<h1>Duplicated raws<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 312673（2025-12-21T19:03:33Z）· <a href="https://dwarffortresswiki.org/index.php/Duplicated_raws" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="padding:0.2em; border:1px solid #b8f; border-radius: 2px; background:#e4ccff; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fostress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Duplicated_raws" title="DF2014:Duplicated raws"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div style="border-collapse: collapse; background: #f0f0f0; border: 1px solid #aaa; border-left: 10px solid #666666; max-width:75%; margin-top: 24px; margin-bottom: -10px; margin-left:auto; margin-right:auto">
+<div style="padding: 0.5em 1em 0.5em 0.5em; text-align: center;"><span class="img-ph">🖼 Mod</span></div>
+<div style="padding: 0.5em 0.5em; width: 100%;">本页包含 mods（模组）。内容不是正常 DF 发布的一部分。更改游戏文件有时可能产生意外结果，应始终谨慎小心。</div>
+</div>
+<p><span class="img-ph">🖼 Duplicated raws error message.png</span> 原图：重复 raw 文件条目的错误消息。</p>
+<p><b>重复 raw 文件条目</b>（Duplication of raw file entries）是一种游戏 bug（游戏缺陷），因这一特定缺陷对 world generation（世界生成）的奇异影响而在社区广为人知，通常由 modding accident（模组事故）引起，尽管过去有些玩家故意制造重复 raws 以创造 crazy glitches（疯狂故障）。
+</p><p>该缺陷的 exact effects（确切影响）发生在 worldgen 末尾，随重复 raw 条目的 type（类型）与 amount（数量）而异。
+</p><p>自 52.01 起，尝试用重复 raws 生成世界会提示错误消息并把用户送回 setup screen（设置界面）。任何 offending mods（有问题的模组）必须从 load order（加载顺序）中移除后才能继续。
+</p>
+<h2><span class="mw-headline" id="Duplicated_creatures">重复生物</span></h2>
+<p>重复 creature raws（生物 raw）导致 wrong creatures appearing in the wrong places and assuming the wrong roles during gameplay（错误的生物出现在错误的地方并承担错误的角色），产生 many messy and/or hilarious results（许多混乱和/或可笑的结果）。已知会导致 cave crocodiles to live in houses（洞穴鳄住在房子里），civilizations of elephants to form（象群文明形成），camels to wear clothes（骆驼穿衣服），fluf……（原文续接以原页为准）。
+</p><p>这种 raw 文件重复极易 spontaneous crashing（自发崩溃），重复所有生物几乎肯定在 worldgen 期间崩溃，因此不建议在常规游玩中这样做。
+</p>
+<h2><span class="mw-headline" id="Duplicated_plants">重复植物</span></h2>
+<p>重复 plant raws（植物 raw）最可见的结果之一是 complete lack of trees（完全无树）。其他植被很可能被 uniform dark green grass composed of non-grass plants（由非草本植物组成的均匀深绿草）或 generic grass（通用草，如 v0.31.19 发布前）替代。
+</p><p>植物材料，特别是 wood（木材），会被 screw up the same way creature materials are in creature raws duplication（像生物 raw 重复时生物材料那样搞坏）——也就是说，你本应的 wooden items（木制物品）会 instead composed of plump helmets（改为由 plump helmets）、frozen booze（冷冻酒）、dye（染料）或 "unknown frozen plant substance"（"未知冷冻植物物质"）制成。其他 plant-derived items（植物衍生物品）也会受影响……（原文续接）。
+</p>
+<h2><span class="mw-headline" id="Duplicated_materials">重复材料</span></h2>
+<p>重复 inorganic material raws（无机材料 raw）导致 wrong materials forming geological layers and inclusions（错误的材料形成地质层与夹杂物），其中有些通常不会出现在世界地壳中。这些在开采时可产生 unusual resources（不寻常资源），如 metal boulders（金属巨石）。下面是可遇到的材料列表，以及……（原文续接）。
+</p><p>n.b. Although duplication of "default" (rather than 'inorganic') materials have been a feature of a few mods for quite some time, and there have been no verified bugs directly related to this, the developers of the game have assured the community that these definitely will be causing errors, even if……（原文续接）。
+</p>
+<h3><span class="mw-headline" id="Displaced_minerals.2C_soils.2C_and_metal_layers">移位的矿物、土壤与金属层</span></h3>
+<p>The amount of displaced minerals will depend on the place in which raw file duplication has occurred - sometimes, you can even find entire layers composed of usable ore .
+</p><p>Soil , sand , and clay tiles can also be displaced, which will likely result in aquifers being generated in unexpected places, such as in mineral deposits . The tiles themselves will be unusable in sand/clay production, however, unless they happen to form the entire layer.
+</p><p>Contrary to what you might think, metal layers produce metal boulders when mined, which can either be melted into a meager amount of metal bars , or directly made into short swords , the same way obsidian swords are made.
+</p>
+<h3><span class="mw-headline" id="Evil_weather_materials">邪恶天气材料</span></h3>
+<p>Evil weather materials have no melting or boiling point, and, thus, will always be mined as solids. These can be used either as basic construction material, or in jewelry , but not stoneworking . Note that mining them and working with created 'boulders' is perfectly safe, but cave-in dust will transfer any syndromes of……（原文续接）。
+</p>
+<h3><span class="mw-headline" id="Divine_fabric">神圣织物</span></h3>
+<p>While not fire-safe, divine fabric has an astonishingly-high base value of 300, making it perfect for decoration . Unfortunately, 'boulders' composed of it cannot be processed into thread, being workable only at a jeweler's workshop .
+</p>
+<h3><span class="mw-headline" id="Divine_metal">神圣金属</span></h3>
+<p>This metal of the gods is completely impervious to heat , and superior to anything other than adamantine . Mined boulders of it can be processed the same way as boulders of other metals, discussed above.
+</p>
+<h3><span class="mw-headline" id="Undefined_materials">未定义材料</span></h3>
+<p>If a given region's list of geological layers ends up not containing any Stone or Soil materials, the corresponding terrain tiles will rapidly flicker between all possible inorganic materials. Attempting to designate such Wall tiles will randomly fail whenever the game picks an undiggable material such as slade (and su... (原文续接)。
+</p>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:122px;"><span class="img-ph">🖼 120px-Flickering_ground.gif</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Flickering_ground.gif" class="internal" title="Enlarge"></a></div>Flickering tiles are one of the effects of material duplication.（闪烁图块是材料重复的效应之一。）</div></div></div></div>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:122px;"><span class="img-ph">🖼 120px-Duplicated_raws_embark.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Duplicated_raws_embark.png" class="internal" title="Enlarge"></a></div>The embark screen can be used to inspect material weirdnesses.（出发界面可用于检查材料异常。）</div></div></div></div>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:95px;"><span class="img-ph">🖼 120px-Duplicated_raws_grass.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Duplicated_raws_grass.png" class="internal" title="Enlarge"></a></div>Glitched vegetation in a world with duplicated plants.（重复植物世界中的故障植被。）</div></div></div></div>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:108px;"><span class="img-ph">🖼 106px-Duplicated_raws_layer.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Duplicated_raws_layer.png" class="internal" title="Enlarge"></a></div>Unusual stone layer composition, characteristic to worlds with duplicated minerals.（不寻常的石层组成，是重复矿物世界的特点。）</div></div></div></div>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:108px;"><span class="img-ph">🖼 120px-Duplicated_raws_artifact.png</span><div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Duplicated_raws_artifact.png" class="internal" title="Enlarge"></a></div>An artifact created in a world with duplicated raws.（在重复 raws 世界中创建的神器。）</div></div></div></div>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

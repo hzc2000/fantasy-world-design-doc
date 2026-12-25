@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damselfly - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Damselfly" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Damselfly.html">英文原页</a></nav>
+<h1>Damselfly<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 314078（2026-01-13T23:54:03Z）· <a href="https://dwarffortresswiki.org/index.php/Damselfly" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<table class="wikitable"><tbody>
+<tr><th>Damselfly（豆娘）∙</th><td><span class="img-ph">🖼 Damselfly sprite.png</span> <a href="../pages/Urist.html">Urist</a> <a href="../pages/Likes.html">likes</a> damselflies for their coloration.（乌瑞斯特喜欢豆娘的色彩。）</td></tr>
+<tr><th>肖像（Portrait）</th><td><span class="img-ph">🖼 Damselfly portrait.png</span></td></tr>
+<tr><th>生态群系（<a href="Biome.html">Biome</a>）</th><td>Any <a href="../pages/Pool.html">Pool</a>（任意水池）</td></tr>
+<tr><th>变体（Variations）</th><td>Damselfly - <a href="Damselfly_man.html">Damselfly man</a> - <a href="../pages/Giant_damselfly.html">Giant damselfly</a></td></tr>
+<tr><th>属性（<a href="../pages/Attributes.html">Attributes</a>）</th><td>· <a href="../pages/Flying.html">Flying</a>（飞行）</td></tr>
+<tr><th>活跃季节（Active <a href="../pages/Seasons.html">Seasons</a>）</th><td><a href="../pages/Spring.html">Spring</a>（春）· <a href="../pages/Summer.html">Summer</a>（夏）· <a href="../pages/Autumn.html">Autumn</a>（秋）· <a href="../pages/Winter.html">Winter</a>（冬）</td></tr>
+<tr><td colspan="2"><a href="https://en.wikipedia.org/wiki/Damselfly" rel="nofollow" class="external autonumber">Wikipedia article（维基百科条目）</a></td></tr></tbody></table>
+<p>一种 tiny, colorful, long-bodied insect（微小、色彩鲜艳、长身昆虫）。</p>
+<p>Damselflies（豆娘）是 unremarkable <a href="../pages/Above_ground.html">above ground</a> <a href="../pages/Vermin.html">vermin</a>（不起眼的地上害虫类）物种，may be found in pools（可在池塘中找到）。They will not appear in areas during the winter, and can not be caught in built <a href="../pages/Animal_traps.html">animal traps</a>, but can be caught with a "Capture a Live Land <a href="../pages/Animal.html">Animal</a>" <a href="../pages/Job.html">job</a> if the <a href="Dwarf.html">dwarf</a> happens to find one. All damselflies possess <a href="../pages/Legendary.html">Legendary</a> <a href="Skill.html">skill</a> in <a href="../pages/Climbing.html">climbing</a>.</p>
+<p>（译：Damselflies 是不起眼的地上害虫类物种，可能在池塘中找到。They will not appear in areas during the winter（冬季它们不会出现在各区域），and can not be caught in built animal <a href="../pages/Traps.html">traps</a>（且无法在已建动物陷阱中捕获），but can be caught with a "Capture a Live Land Animal" job if the dwarf happens to find one.（但若矮人恰好发现一只，可用"Capture a Live Land Animal（捕获活陆地动物）"工作捕获。）All damselflies possess Legendary skill in climbing.（所有豆娘都 possess Legendary skill in climbing（具传奇级攀爬技能）。））</p>
+<p>Some <a href="../pages/Dwarves.html">dwarves</a> <a href="../pages/Like.html">like</a> damselflies for their coloration.（有些矮人喜欢豆娘的色彩。）</p>
+<p><span class="img-ph">🖼</span> Admired for its coloration.（因其色彩而受人欣赏。）</p>
+<p>Damselflies <a href="../pages/Were.html">were</a> sponsored by the generous contributions of the Bay 12 community. C.J. Hull（豆娘由 Bay 12 社区的慷慨捐助赞助。C.J. Hull 保留英文）</p>
+<h2><span class="mw-headline" id="Raws"><a href="../pages/Raws.html">Raws</a>（原始数据）</span></h2>
+<pre>[CREATURE:DAMSELFLY]
+[DESCRIPTION:A tiny, colorful, long-bodied insect.]
+[NAME:damselfly:damselflies:damselfly]
+[CASTE_NAME:damselfly:damselflies:damselfly]
+[CREATURE_TILE:249][COLOR:3:0:1]
+[NATURAL]
+[BIOME:ANY_POOL]
+[VERMIN_GROUNDER][FREQUENCY:100]
+[VERMIN_NOTRAP]
+[POPULATION_NUMBER:250:500]
+[SMALL_REMAINS][NO_WINTER]
+[PREFSTRING:coloration]
+[FLIER]
+[DIURNAL]
+[NO_SLEEP]
+[APPLY_CREATURE_VARIATION:STANDARD_FLYING_GAITS:900:750:600:439:1900:2900] 20 kph, NO DATA
+[APPLY_CREATURE_VARIATION:STANDARD_WALKING_GAITS:9000:8900:8825:8775:9500:9900] 1 kph
+[APPLY_CREATURE_VARIATION:STANDARD_CRAWLING_GAITS:9000:8900:8825:8775:9500:9900] 1 kph
+[APPLY_CREATURE_VARIATION:STANDARD_CLIMBING_GAITS:9000:8900:8825:8775:9500:9900] 1 kph
+[STANCE_CLIMBER][NATURAL_SKILL:CLIMBING:15]
+[MUNDANE]
+[NOT_BUTCHERABLE]
+[NOBONES]
+[BODY:INSECT:2EYES:HEART:GUTS:BRAIN:MOUTH:2WINGS]
+[BODY_DETAIL_PLAN:CHITIN_MATERIALS]
+[BODY_DETAIL_PLAN:CHITIN_TISSUES]
+[BODY_DETAIL_PLAN:EXOSKELETON_TISSUE_LAYERS:CHITIN:FAT:MUSCLE]
+[BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS]
+[USE_MATERIAL_TEMPLATE:SINEW:SINEW_TEMPLATE]
+[TENDONS:LOCAL_CREATURE_MAT:SINEW:200]
+[LIGAMENTS:LOCAL_CREATURE_MAT:SINEW:200]
+[HAS_NERVES]
+[USE_MATERIAL_TEMPLATE:ICHOR:ICHOR_TEMPLATE]
+[BLOOD:LOCAL_CREATURE_MAT:ICHOR:LIQUID]
+[CREATURE_CLASS:GENERAL_POISON]
+[GETS_WOUND_INFECTIONS]
+[GETS_INFECTIONS_FROM_ROT]
+[USE_MATERIAL_TEMPLATE:PUS:PUS_TEMPLATE]
+[PUS:LOCAL_CREATURE_MAT:PUS:LIQUID]
+[BODY_SIZE:0:0:1]
+[MAXAGE:1:1]
+[CASTE:FEMALE]
+[FEMALE]
+[CASTE:MALE]
+[MALE]
+[SELECT_CASTE:ALL]
+[SET_TL_GROUP:BY_CATEGORY:ALL:CHITIN]
+[TL_COLOR_MODIFIER:AQUAMARINE:1]
+[TLCM_NOUN:chitin:SINGULAR]
+[SET_TL_GROUP:BY_CATEGORY:EYE:EYE]
+[TL_COLOR_MODIFIER:BLACK:1]
+[TLCM_NOUN:eyes:PLURAL]</pre>
+<table class="wikitable"><tbody>
+<tr><th>V · T · E Vermin（害虫类）</th></tr>
+<tr><td><b>Insects &amp; <a href="../pages/Bugs.html">bugs</a>（昆虫与虫类）</b>：<a href="Acorn_fly.html">Acorn fly</a> · <a href="../pages/Ant.html">Ant</a> · <a href="Bark_scorpion.html">Bark scorpion</a> · <a href="Beetle.html">Beetle</a> · <a href="../pages/Blood_gnat.html">Blood gnat</a> · <a href="../pages/Brown_recluse_spider.html">Brown recluse spider</a> · <a href="../pages/Bumblebee.html">Bumblebee</a> · Damselfly · <a href="../pages/Dragonfly.html">Dragonfly</a> · <a href="../pages/Firefly.html">Firefly</a> · <a href="../pages/Fly.html">Fly</a> · <a href="../pages/Grasshopper.html">Grasshopper</a> · <a href="../pages/Honey_bee.html">Honey bee</a> · <a href="../pages/Jumping_spider.html">Jumping spider</a> · <a href="../pages/Knuckle_worm.html">Knuckle worm</a> · <a href="../pages/Large_roach.html">Large roach</a> · <a href="../pages/Louse.html">Louse</a> · <a href="../pages/Mantis.html">Mantis</a> · <a href="../pages/Monarch_butterfly.html">Monarch butterfly</a> · <a href="../pages/Mosquito.html">Mosquito</a> · <a href="../pages/Moth.html">Moth</a> · <a href="../pages/Phantom_spider.html">Phantom spider</a> · <a href="../pages/Slug.html">Slug</a> · <a href="../pages/Snail.html">Snail</a> · <a href="../pages/Termite.html">Termite</a> · <a href="../pages/Thrips.html">Thrips</a> · <a href="../pages/Tick.html">Tick</a> · <a href="../pages/Worm.html">Worm</a></td></tr>
+<tr><td><b><a href="../pages/Subterranean.html">Subterranean</a>（地下）</b>：<a href="Bat.html">Bat</a> · <a href="Cap_hopper.html">Cap hopper</a> · <a href="../pages/Cave_fish.html">Cave fish</a> · <a href="../pages/Cave_lobster.html">Cave lobster</a> · <a href="../pages/Cave_spider.html">Cave spider</a> · <a href="../pages/Cave_swallow.html">Cave swallow</a> · <a href="../pages/Creepy_crawler.html">Creepy crawler</a> · <a href="../pages/Fire_snake.html">Fire snake</a> · <a href="../pages/Olm.html">Olm</a> · <a href="../pages/Purring_maggot.html">Purring maggot</a></td></tr>
+<tr><td><b>Birds（鸟类）</b>：<a href="../pages/Blue_jay.html">Blue jay</a> · <a href="../pages/Bushtit.html">Bushtit</a> · <a href="Cardinal.html">Cardinal</a> · <a href="../pages/Cockatiel.html">Cockatiel</a> · <a href="Crow.html">Crow</a> · <a href="../pages/Grackle.html">Grackle</a> · <a href="../pages/Lorikeet.html">Lorikeet</a> · <a href="../pages/Magpie.html">Magpie</a> · <a href="../pages/Masked_lovebird.html">Masked lovebird</a> · <a href="../pages/Oriole.html">Oriole</a> · <a href="../pages/Parakeet.html">Parakeet</a> · <a href="../pages/Peach-faced_lovebird.html">Peach-faced lovebird</a> · <a href="../pages/Red-winged_blackbird.html">Red-winged blackbird</a> · <a href="../pages/Sparrow.html">Sparrow</a> · <a href="../pages/Wren.html">Wren</a></td></tr>
+<tr><td><b>Mammals（哺乳类）</b>：<a href="../pages/Chipmunk.html">Chipmunk</a> · <a href="Demon_rat.html">Demon rat</a> · <a href="../pages/Flying_squirrel.html">Flying squirrel</a> · <a href="../pages/Fox_squirrel.html">Fox squirrel</a> · <a href="../pages/Gray_squirrel.html">Gray squirrel</a> · <a href="../pages/Hamster.html">Hamster</a> · <a href="../pages/Hedgehog.html">Hedgehog</a> · <a href="../pages/Lion_tamarin.html">Lion tamarin</a> · <a href="../pages/Rat.html">Rat</a> · <a href="../pages/Red_squirrel.html">Red squirrel</a></td></tr>
+<tr><td><b>Oceanic（海洋）</b>：<a href="../pages/Anchovy.html">Anchovy</a> · <a href="Bat_ray.html">Bat ray</a> · <a href="../pages/Brook_lamprey.html">Brook lamprey</a> · <a href="../pages/Clownfish.html">Clownfish</a> · <a href="../pages/Cuttlefish.html">Cuttlefish</a> · <a href="../pages/Flounder.html">Flounder</a> · <a href="../pages/Glasseye.html">Glasseye</a> · <a href="../pages/Hagfish.html">Hagfish</a> · <a href="../pages/Hake.html">Hake</a> · <a href="../pages/Herring.html">Herring</a> · <a href="../pages/Mackerel.html">Mackerel</a> · <a href="../pages/Moon_snail.html">Moon snail</a> · <a href="../pages/Mussel.html">Mussel</a> · <a href="../pages/Nautilus.html">Nautilus</a> · <a href="Oyster.html">Oyster</a> · <a href="Salmon.html">Salmon</a> · <a href="../pages/Sea_nettle_jellyfish.html">Sea nettle jellyfish</a> · <a href="../pages/Seahorse.html">Seahorse</a> · <a href="../pages/Shad.html">Shad</a> · <a href="../pages/Sole.html">Sole</a> · <a href="../pages/Spotted_ratfish.html">Spotted ratfish</a> · <a href="../pages/Squid.html">Squid</a> · <a href="../pages/Steelhead_trout.html">Steelhead trout</a> · <a href="../pages/Thornback_ray.html">Thornback ray</a> · <a href="../pages/White-spotted_puffer.html">White-spotted puffer</a></td></tr>
+<tr><td><b><a href="../pages/Rivers.html">Rivers</a> &amp; lakes（河流与湖泊）</b>：<a href="Axolotl.html">Axolotl</a> · <a href="Banded_knifefish.html">Banded knifefish</a> · <a href="../pages/Black_bullhead.html">Black bullhead</a> · <a href="../pages/Brown_bullhead.html">Brown bullhead</a> · <a href="../pages/Char.html">Char</a> · <a href="../pages/Clown_loach.html">Clown loach</a> · <a href="../pages/Guppy.html">Guppy</a> · <a href="../pages/Leech.html">Leech</a> · <a href="../pages/Lungfish.html">Lungfish</a> · <a href="../pages/Perch.html">Perch</a> · <a href="../pages/Rainbow_trout.html">Rainbow trout</a> · <a href="Sailfin_molly.html">Sailfin molly</a> · <a href="../pages/Yellow_bullhead.html">Yellow bullhead</a></td></tr>
+<tr><td><b>Reptiles &amp; amphibians（爬行与两栖类）</b>：<a href="../pages/Anole.html">Anole</a> · <a href="../pages/Chameleon.html">Chameleon</a> · <a href="Green_tree_frog.html">Green tree frog</a> · <a href="../pages/Leopard_gecko.html">Leopard gecko</a> · <a href="../pages/Lizard.html">Lizard</a> · <a href="../pages/Moghopper.html">Moghopper</a> · <a href="../pages/Pond_turtle.html">Pond turtle</a> · <a href="../pages/Skink.html">Skink</a> · <a href="../pages/Toad.html">Toad</a> · <a href="../pages/Two-legged_rhino_lizard.html">Two-legged rhino lizard</a></td></tr>
+<tr><td><b><a href="../pages/Extinct.html">Extinct</a>（灭绝）</b>：<a href="../pages/Anomalocaris.html">Anomalocaris</a> · <a href="../pages/Archaeopteryx.html">Archaeopteryx</a> · <a href="../pages/Drepanopterus.html">Drepanopterus</a> · <a href="../pages/Haikouichthys.html">Haikouichthys</a> · <a href="../pages/Hallucigenia.html">Hallucigenia</a> · <a href="../pages/Jeholopterus.html">Jeholopterus</a> · <a href="../pages/Linhenykus.html">Linhenykus</a> · <a href="../pages/Meganeura.html">Meganeura</a> · <a href="../pages/Mimetaster.html">Mimetaster</a> · <a href="../pages/Oestocephalus.html">Oestocephalus</a> · <a href="../pages/Opabinia.html">Opabinia</a> · <a href="../pages/Ostenocaris.html">Ostenocaris</a> · <a href="../pages/Procompsognathus.html">Procompsognathus</a> · <a href="../pages/Pterodactylus.html">Pterodactylus</a> · <a href="../pages/Sharovipteryx.html">Sharovipteryx</a> · <a href="../pages/Tullimonstrum.html">Tullimonstrum</a> · <a href="../pages/Wiwaxia.html">Wiwaxia</a></td></tr>
+<tr><td><b>Other（其他）</b>：<a href="../pages/Fairy.html">Fairy</a> · <a href="../pages/Fluffy_wambler.html">Fluffy wambler</a> · <a href="../pages/Pixie.html">Pixie</a></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

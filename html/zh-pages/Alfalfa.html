@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfalfa - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Alfalfa" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Alfalfa.html">英文原页</a></nav>
+<h1>Alfalfa<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 299969（2024-04-28T03:41:14Z）· <a href="https://dwarffortresswiki.org/index.php/Alfalfa" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<table class="wikitable"><tbody>
+<tr><th>Alfalfa（苜蓿）≈ τ ═ ·</th><td><a href="../pages/Urist.html">Urist</a> <a href="../pages/Likes.html">likes</a> alfalfa for their sprouts.（乌瑞斯特喜欢苜蓿的嫩芽。）</td></tr>
+<tr><th>种子（<a href="Seed.html">Seed</a>）</th><td>· / <span class="img-ph">🖼 Alfalfa seeds sprite.png</span> Alfalfa seeds（苜蓿种子）</td></tr>
+<tr><th>图像（Graphic）</th><td><span class="img-ph">🖼 Alfalfa <a href="../pages/Shrub.html">shrub</a> sprite.png</span></td></tr>
+<tr><th>季节（<a href="../pages/Seasons.html">Seasons</a>）</th><td><a href="../pages/Spring.html">Spring</a>（春）· <a href="../pages/Summer.html">Summer</a>（夏）· <a href="../pages/Autumn.html">Autumn</a>（秋）· <a href="../pages/Winter.html">Winter</a>（冬）</td></tr>
+<tr><th>生态群系（<a href="Biome.html">Biome</a>）</th><td>Any land except <a href="../pages/Mountain.html">Mountain</a>, <a href="Glacier.html">Glacier</a>, <a href="../pages/Tundra.html">Tundra</a>（除 <a href="Mountain.html">Mountain</a> 山地、Glacier 冰川、Tundra 苔原外任意陆地）<br><a href="../pages/Wet.html">Wet</a> / <a href="../pages/Dry.html">Dry</a></td></tr>
+<tr><th>产物（Products）</th><td></td></tr>
+<tr><th>植物性质（<a href="Plant.html">Plant</a> Properties）</th><td>Edible（可食）Yes（是）<br>Cookable（可烹）Yes</td></tr>
+<tr><th>种子性质（Seed Properties）</th><td>Edible（可食）No（否）<br>Cookable（可烹）Yes</td></tr>
+<tr><th>用途（Uses）</th><td><a href="Food.html">Food</a>（食物）</td></tr>
+<tr><td colspan="2"><a href="https://en.wikipedia.org/wiki/Alfalfa" rel="nofollow" class="external autonumber">Wikipedia article（维基百科条目）</a></td></tr></tbody></table>
+<p>Alfalfa 是一种 <a href="../pages/Aboveground.html">aboveground</a> <a href="Crop.html">crop</a>（地上作物）。它可 all seasons（四季）播种，其 <a href="../pages/Leaves.html">leaves</a>（叶）可生吃或烹食，seeds（种子）熟后可食。</p>
+<p>Some <a href="../pages/Dwarves.html">dwarves</a> <a href="../pages/Like.html">like</a> alfalfa for its sprouts.（有些矮人喜欢苜蓿的嫩芽。）</p>
+<p><span class="img-ph">🖼</span> Admired for its sprouts.（因其嫩芽而受人欣赏。）</p>
+<h2><span class="mw-headline" id="Raws"><a href="../pages/Raws.html">Raws</a>（原始数据）</span></h2>
+<pre>[PLANT:ALFALFA] Medicago sativa
+[NAME:alfalfa][NAME_PLURAL:alfalfa][ADJ:alfalfa]
+[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE] *** people can eat sprouts, adult plant is animal fodder
+[MATERIAL_REACTION_PRODUCT:SEED_MAT:LOCAL_PLANT_MAT:SEED]
+[MATERIAL_VALUE:2]
+[EDIBLE_VERMIN]
+[EDIBLE_RAW]
+[EDIBLE_COOKED]
+[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+[DRY][BIOME:NOT_FREEZING]
+[VALUE:2]
+[SPRING][SUMMER][AUTUMN][WINTER]
+[USE_MATERIAL_TEMPLATE:FLOWER:FLOWER_TEMPLATE]
+[STATE_COLOR:ALL:PURPLE]
+[DISPLAY_COLOR:5:0:1]
+[USE_MATERIAL_TEMPLATE:LEAF:LEAF_TEMPLATE]
+[STATE_COLOR:ALL:GREEN]
+[DISPLAY_COLOR:2:0:0]
+[USE_MATERIAL_TEMPLATE:SEED:SEED_TEMPLATE]
+[MATERIAL_VALUE:1]
+[EDIBLE_VERMIN]
+[EDIBLE_COOKED]
+[SEED:alfalfa seed:alfalfa seeds:0:0:1:LOCAL_PLANT_MAT:SEED]
+[FREQUENCY:50]
+[CLUSTERSIZE:5]
+[PREFSTRING:sprouts]
+[GROWTH:LEAVES]
+[GROWTH_NAME:alfalfa leaf:alfalfa leaves]
+[GROWTH_ITEM:PLANT_GROWTH:NONE:LOCAL_PLANT_MAT:LEAF]
+[GROWTH_DENSITY:1000]
+[GROWTH_PRINT:0:6:2:0:0:ALL:1]
+[GROWTH:FLOWERS]
+[GROWTH_NAME:alfalfa flower cluster:STP]
+[GROWTH_ITEM:PLANT_GROWTH:NONE:LOCAL_PLANT_MAT:FLOWER]
+[GROWTH_DENSITY:1000]
+[GROWTH_TIMING:60000:119999]
+[GROWTH_PRINT:5:5:5:0:1:60000:119999:2]</pre>
+<p>文末 <a href="../pages/Plants.html">Plants</a> 导航：<a href="../pages/Crops.html">Crops</a> and <a href="../pages/Shrubs.html">shrubs</a> 作物与灌木——Surface-Crops 地上作物（33 种，含 Alfalfa）、Garden 园圃（约 61 种）、Other 其他（15 种）、<a href="../pages/Subterranean.html">Subterranean</a> 地下（6 种）；<a href="../pages/Trees.html">Trees</a> 树木——Surface 地上（70 种）、Subterranean 地下（8 种）；Grasses 草——Surface 地上（约 40 种）、Subterranean 地下（<a href="../pages/Cave_moss.html">Cave moss</a> · <a href="../pages/Floor_fungus.html">Floor fungus</a> · <a href="../pages/Underlichen.html">Underlichen</a>）。条目名保留英文。</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

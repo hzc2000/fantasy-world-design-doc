@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mead - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Mead" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Mead.html">英文原页</a></nav>
+<h1>Mead<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 272322（2022-12-20T03:41:50Z）· <a href="https://dwarffortresswiki.org/index.php/Mead" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p><span class="img-ph">🖼 <a href="Alcohol.html">Alcohol</a> <a href="../pages/Barrel.html">barrel</a> sprite.png</span> Alcohol（酒精饮料）是矮人们最喜欢的饮料；一名矮人平均每季会 <a href="../pages/Drink.html">drink</a> <a href="../pages/Booze.html">booze</a>（喝酒）五次来解渴，尽管他们靠 <a href="../pages/Water.html">water</a>（水）也能 subsist（生存），但没有 booze（酒），他们工作将越来越慢。<a href="../pages/Dwarves.html">Dwarves</a> 喜欢喝的东西有 variety（多样性），若被迫 repeatedly drink the same variety of drink（反复喝同一种饮料），会产生 bad <a href="Thought.html">thought</a>（坏想法）（"has been <a href="../pages/Tired.html">tired</a> of <a href="../pages/Drinking.html">drinking</a> the same old booze lately"（最近喝腻了同样的老酒））。同样每个矮人对 various types of drinks（各类饮料）都有 <a href="../pages/Preferences.html">preferences</a>（喜好）。因此 alcohol 对维持你的要塞（至少底线）重要，对（投入多样性后）保持矮人 <a href="../pages/Happy.html">happy</a>（快乐）也重要。</p>
+<p>Alcohol 也可作 <a href="../pages/Prepared_meals.html">prepared meals</a>（预制餐）的 ingredient（食材）。然而，用 alcohol 做的 meals 不再让你的矮人 <a href="../pages/Drunk.html">drunk</a>（喝醉），也无法解渴。</p>
+<p><b>目录</b>：1 获取 Acquisition · 2 机制 <a href="../pages/Mechanics.html">Mechanics</a>（2.1 酒精中毒 Alcohol poisoning）· 3 酒精清单 List of alcohol · 4 模组 <a href="Modding.html">Modding</a> · 5 错误 <a href="../pages/Bugs.html">Bugs</a> · 6 另见 See also</p>
+<h2><span class="mw-headline" id="Acquisition">获取（Acquisition）</span></h2>
+<p><span class="img-ph">🖼</span> Where adults drink, and <a href="Children.html">children</a> play. No matter the <a href="Age.html">age</a>, alcohol is always important.（大人喝酒、孩子玩耍之处。无论年龄，酒精总是重要。）<span class="img-ph">🖼</span> A booze <a href="../pages/Stockpile.html">stockpile</a> at work. ASCII mode.（工作中酒库存。ASCII 模式。）Most <a href="../pages/Crops.html">crops</a> and <a href="../pages/Fruit.html">fruit</a> <a href="../pages/Trees.html">trees</a> in the game can have their produce turned into drink, and, thus, most drink is sourced from <a href="../pages/Dwarven.html">dwarven</a> <a href="Farming.html">farming</a>, both <a href="../pages/Indoors.html">indoors</a> and out.（大多数作物与果树产物可在游戏中变成饮料，因此大多数饮料来自矮人农业，室内外皆然。）Most of the <a href="../pages/Plants.html">plants</a> gathered from the wild can also be used for <a href="../pages/Brewing.html">brewing</a>, but the reduced yields relative to farming makes it a less ideal solution, though the added variety of drinks can make it worthwhile.（野生采集的植物大多也可用于酿造，但相对农业的 reduced yields（产量降低）使其 less ideal（不理想），不过饮料多样性的增加可使之 worthwhile（物有所值）。）Drinks can be sourced at embarkation, and taking at least a few <a href="../pages/Barrels.html">barrels</a> with you is recommended to hold your initial dwarves over until you can build a <a href="../pages/Still.html">still</a>.（饮料可在 embarkation（出发时）获得，建议至少带几 <a href="Barrel.html">barrel</a>（桶）以撑到你能建 still（蒸馏器）。）<a href="../pages/Caravans.html">Caravans</a> always bring some drinks along as <a href="../pages/Well.html">well</a>, although not enough to <a href="../pages/Support.html">support</a> a reasonably large <a href="../pages/Fortress.html">fortress</a>.（Caravans（商队）总会顺带 some drinks（一些饮料），不过不够支撑 moderately large fortress（规模尚可的大要塞）。）Finally, <a href="../pages/Honey.html">honey</a> acquired through <a href="../pages/Beekeeping.html">beekeeping</a> can be brewed into alcoholic mead, the only form of drink that is not derived from plants or <a href="Fruit.html">fruit</a>.（最后，beekeeping（养蜂）获得的 honey（蜂蜜）可酿成 alcoholic mead（酒精蜂蜜酒），这是唯一不 derived from plants or fruit（源自植物或果实）的饮料形态。）</p>
+<p>The most direct way to acquire the booze itself is through a still; large fortresses will usually have one or more dedicated brewers keeping the dwarven drinks cellar well-stocked.（获得酒本身最直接的途径是通过 still（蒸馏器）；大要塞通常有一名或多名 dedicated brewers（专职酿酒师）保持 dwarven drinks cellar（矮人饮品地窖）库存充足。）To <a href="../pages/Brew.html">brew</a> a drink, a <a href="Brewer.html">brewer</a> will <a href="../pages/Need.html">need</a> an empty watertight <a href="../pages/Container.html">container</a> of some kind (either a barrel or <a href="../pages/Large_pot.html">large pot</a>) and a <a href="../pages/Stack.html">stack</a> of brewables.（要酿酒，酿酒师需要某种 empty watertight container（空的水密容器）（barrel 桶或 large <a href="../pages/Pot.html">pot</a> 大锅二选一）和一摞 brewables（可酿物）。）Each brewing <a href="../pages/Job.html">job</a> produces five units of alcohol per brewable <a href="../pages/Item.html">item</a>, and deposits the alcohol in the container, recovering any <a href="Plant.html">plant</a> seeds in the process.（每个酿造工作每件可酿物品产 5 units of alcohol（单位酒精），把酒精 deposit（存放）进容器，并在过程中 recover（回收）植物种子。）The <a href="../pages/Size.html">size</a> of a stack does not affect how long it takes to brew it, which is based entirely on the brewer's <a href="Skill.html">skill</a>, making brewing <a href="../pages/Jobs.html">jobs</a> performed on large stacks much more efficient than those done on individual consumables.（一摞的大小不影响酿造耗时，后者完全基于酿酒师 skill（技能），使对 large stacks（大摞）的酿造工作远比 individual consumables（单件消耗品）efficient（高效）。）Stacks of alcohol do not have <a href="../pages/Quality.html">quality</a> levels, and the <a href="../pages/Strength.html">strength</a> of a happy thought obtained by drinking alcohol is based entirely on the <a href="../pages/Value.html">value</a> of the drink (including the stack size) and the dwarf's personal preferences.（酒精摞没有 quality levels（品质等级），喝酒得到的 happy thought（快乐想法）强度完全基于饮料 <a href="Value.html">value</a>（价值）（包括 stack size 摞大小）与矮人 personal preferences（个人喜好）。）</p>
+<h2><span class="mw-headline" id="Mechanics">机制（Mechanics）</span></h2>
+<p>Dwarven <a href="../pages/Thirst.html">thirst</a> is constrained by the important [ALCOHOL_DEPENDENT] <a href="../pages/Creature_Token.html">creature token</a>, which causes them to suffer severe <a href="../pages/Performance.html">performance</a> penalties when deprived of alcohol. "<a href="../pages/Dry.html">Dry</a>" dwarves increasingly lose walking <a href="../pages/Speed.html">speed</a> and <a href="../pages/Attack.html">attack</a> speed. Alcohol withdrawal appears in the dwarf's <a href="../pages/Thoughts_and_preferences.html">thoughts and preferences</a> as "starting to work slowly due to its scarcity" after 3 <a href="../pages/Months.html">months</a>, "really wants a drink" after 6 months, "has gone without a drink for far, far too long" after 9 months, and finally "can't even remember the last <a href="../pages/Time.html">time</a> he/she had some" after an entire <a href="../pages/Year.html">year</a>. Precisely how much dwarves trudge their feet due to alcohol withdrawal is <a href="../pages/Unknown.html">unknown</a>.</p>
+<p>Even with a well installed, dwarves will prioritize drinking alcohol over <a href="Water.html">water</a>. Citizens and residents of other species will also choose alcoholic drinks if available, regardless of their alcohol dependency or immoderation.</p>
+<p>All <a href="../pages/Creatures.html">creatures</a> can theoretically survive drinking nothing but alcohol for their entire lives, though they may be subject to alcohol poisoning due to not having the same tolerance <a href="../pages/Level.html">level</a> as dwarves. Neither dwarves nor any other <a href="../pages/Race.html">race</a> of <a href="Creature.html">creature</a> will accept an alcohol ration if resting in a <a href="Hospital.html">hospital</a>, and must instead be given fresh water until they recover. Water may also be given to busy dwarves that become <a href="../pages/Thirsty.html">thirsty</a>. <a href="../pages/Bug.html">Bug</a>: 2448</p>
+<p>Vampiric dwarves are just as alcohol-dependent as the mortal kind. Despite this, in <a href="../pages/Fortress_mode.html">fortress mode</a>, they will only ever drink <a href="../pages/Blood.html">blood</a>, ensuring they eventually suffer withdrawal, even if your pantry is stocked to the brim with every beverage imaginable. This does not stop <a href="../pages/Tavern.html">tavern</a> keepers from giving them drink, if such is available <a href="../pages/Inside.html">inside</a> the tavern.</p>
+<p>Despite popular <a href="../pages/Belief.html">belief</a>, setting booze on <a href="Fire.html">fire</a> will not cause it to explode, but exposing it to high temperatures will cause it to boil away. If the container is flammable, it (and, subsequently, the booze) will be consumed by fire; <a href="../pages/Magma-safe.html">magma-safe</a> <a href="../pages/Containers.html">containers</a> would never be destroyed by <a href="Magma.html">magma</a>, but any booze inside will likely quickly perish due to <a href="../pages/Heat.html">heat</a> transfer (unless the container is made of <a href="../pages/Nether-cap.html">nether-cap</a>).</p>
+<p>Alcohol, <a href="../pages/Like.html">like</a> all other <a href="../pages/Liquids.html">liquids</a>, does not have a quality modifier. The level of happy thought generated by drinking a preferred alcohol is dependent upon the value of the entire stack of alcohol. [1])</p>
+<p>Dwarves prefer drinking alcohol out of a <a href="../pages/Mug.html">mug</a>, <a href="../pages/Cup.html">cup</a>, or <a href="../pages/Goblet.html">goblet</a>, and will receive an <a href="../pages/Unhappy_thought.html">unhappy thought</a> for drinking alcohol without one of these three vessel types. If drinking vessels are placed in coffers in designated <a href="../pages/Taverns.html">taverns</a>, staff may serve drinks to dwarves or <a href="../pages/Visitors.html">visitors</a>. Vessels placed in a tavern are reserved for service, therefore not available for dwarves to use on their own. Furthermore, tavern drink service is not limited by thirst or safety, therefore high availability may induce alcohol poisoning.</p>
+<h3><span class="mw-headline" id="Alcohol_poisoning">酒精中毒（Alcohol poisoning）</span></h3>
+<p>Over-consumption of alcohol can <a href="../pages/Lead.html">lead</a> to harmful <a href="../pages/Syndromes.html">syndromes</a>, progressing to inebriation, <a href="../pages/Unconsciousness.html">unconsciousness</a>, and <a href="../pages/Death.html">death</a>. Each individual has their own tolerance level based on their size (with dwarves having 1.5× the resistance for their size) and each individual will consume more, or less, according to their need to drink. Mysterious deaths from suffocation in your taverns are most likely cases of acute alcohol poisoning. <a href="../pages/Note.html">Note</a> that the lethal effects of alcohol poisoning are caused by impairing the function of a creature's lungs, making creatures that lack lungs, or the need to breathe, immune to <a href="Death.html">death</a> from alcohol poisoning.</p>
+<p>Lax tavern keepers may be caught <a href="../pages/Sneaking.html">sneaking</a> extra drinks to others, causing an <a href="Announcement.html">announcement</a> to appear.</p>
+<h2><span class="mw-headline" id="List_of_alcohol">酒精清单（List of alcohol）</span></h2>
+<p><span class="img-ph">🖼</span> <a href="../pages/Plump_helmets.html">Plump Helmets</a> grow slowly, and dwarves reuse the seeds after consuming the <a href="../pages/Wine.html">wine</a>.（肥头盔蘑菇生长缓慢，矮人饮酒后重复利用种子。）<span class="img-ph">🖼</span> <a href="../pages/Dwarven_ale.html">Dwarven Ale</a>.（矮人艾尔啤酒。）下表列名、产出饮料与价值保留英文，类型与来源译中文。</p>
+<table class="wikitable">
+<tbody><tr><th>原料（Ingredient）</th><th>产出饮料（Beverage produced）</th><th>饮料价值（Drink value）</th><th>类型（Type）</th><th>来源（Source）</th></tr>
+<tr><td><a href="../pages/Plump_helmet.html">Plump helmet</a></td><td><span class="img-ph">🖼 <a href="../pages/Dwarven_wine.html">Dwarven wine</a> sprite.png</span> Wine: Dwarven wine</td><td>2☼</td><td>Plant-based（植物基）</td><td><a href="../pages/Subterranean.html">Subterranean</a> <a href="Crop.html">crop</a>（地下作物）</td></tr>
+<tr><td><a href="../pages/Pig_Tail.html">Pig tail</a></td><td><span class="img-ph">🖼 Dwarven <a href="../pages/Ale.html">ale</a> sprite.png</span> <a href="../pages/Beer.html">Beer</a>: Dwarven ale</td><td>2☼</td><td>Subterraneancrop</td><td>Subterranean crop</td></tr>
+<tr><td><a href="../pages/Cave_Wheat.html">Cave wheat</a></td><td><span class="img-ph">🖼 <a href="../pages/Dwarven_beer.html">Dwarven beer</a> sprite.png</span> <a href="Beer.html">Beer</a>: Dwarven beer</td><td>2☼</td><td>Subterranean crop</td><td>Subterranean crop</td></tr>
+<tr><td><a href="../pages/Sweet_Pod.html">Sweet pod</a></td><td><span class="img-ph">🖼 <a href="../pages/Dwarven_rum.html">Dwarven rum</a> sprite.png</span> Other: Dwarven <a href="../pages/Rum.html">rum</a></td><td>2☼</td><td>Subterranean crop</td><td>Subterranean crop</td></tr>
+<tr><td><a href="../pages/Muck_root.html">Muck root</a></td><td><span class="img-ph">🖼 <a href="../pages/Swamp_whiskey.html">Swamp whiskey</a> sprite.png</span> Other: <a href="../pages/Swamp.html">Swamp</a> <a href="../pages/Whiskey.html">whiskey</a></td><td>1☼</td><td>Surface crop（地上作物）</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Bloated_Tuber.html">Bloated tuber</a></td><td><span class="img-ph">🖼 <a href="../pages/Tuber_beer.html">Tuber beer</a> sprite.png</span> Beer: Tuber beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Prickle_berry.html">Prickle berry</a></td><td><span class="img-ph">🖼 <a href="../pages/Prickle_berry_wine.html">Prickle berry wine</a> sprite.png</span> Wine: Prickle berry wine</td><td>1☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Longland_Grass.html">Longland grass</a></td><td><span class="img-ph">🖼 <a href="../pages/Longland_beer.html">Longland beer</a> sprite.png</span> Beer: Longland beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Rat_weed.html">Rat weed</a></td><td><span class="img-ph">🖼 <a href="../pages/Sewer_brew.html">Sewer brew</a> sprite.png</span> Other: Sewer brew</td><td>1☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Fisher_berry.html">Fisher berry</a></td><td><span class="img-ph">🖼 <a href="../pages/Fisher_berry_wine.html">Fisher berry wine</a> sprite.png</span> Wine: Fisher berry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Rope_reed.html">Rope reed</a></td><td><span class="img-ph">🖼 <a href="../pages/River_spirits.html">River spirits</a> sprite.png</span> Other: <a href="../pages/River.html">River</a> <a href="../pages/Spirits.html">spirits</a></td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Sliver_barb.html">Sliver barb</a></td><td><span class="img-ph">🖼 <a href="../pages/Gutter_cruor.html">Gutter cruor</a> sprite.png</span> Other: Gutter <a href="../pages/Cruor.html">cruor</a></td><td>1☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Sun_berry.html">Sun berry</a></td><td><span class="img-ph">🖼 <a href="../pages/Sunshine.html">Sunshine</a> sprite.png</span> Other: Sunshine</td><td>5☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Whip_vine.html">Whip vine</a></td><td><span class="img-ph">🖼 Whip vine sprite.png</span> Wine: <a href="../pages/Whip_wine.html">Whip wine</a></td><td>3☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Beet.html">Beet</a></td><td><span class="img-ph">🖼 Beetroot wine sprite.png</span> Wine: Beetroot wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Wild_carrot.html">Wild carrot</a></td><td><span class="img-ph">🖼 <a href="../pages/Carrot.html">Carrot</a> wine sprite.png</span> Wine: Carrot wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Cassava.html">Cassava</a></td><td><span class="img-ph">🖼 <a href="Cassava.html">Cassava</a> beer sprite.png</span> Beer: Cassava beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Parsnip.html">Parsnip</a></td><td><span class="img-ph">🖼 Parsnip wine sprite.png</span> Wine: Parsnip wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Potato.html">Potato</a></td><td><span class="img-ph">🖼 Potato wine sprite.png</span> Wine: Potato wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Radish.html">Radish</a></td><td><span class="img-ph">🖼 Radish wine sprite.png</span> Wine: Radish wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Sweet_potato.html">Sweet potato</a></td><td><span class="img-ph">🖼 Sweet potato wine sprite.png</span> Wine: Sweet potato wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Turnip.html">Turnip</a></td><td><span class="img-ph">🖼 Turnip wine sprite.png</span> Wine: Turnip wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Single-grain_wheat.html">Single-grain wheat</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Single-grain wheat beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Two-grain_wheat.html">Two-grain wheat</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Two-grain wheat beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Soft_wheat.html">Soft wheat</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Soft wheat beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Hard_wheat.html">Hard wheat</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Hard wheat beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Spelt.html">Spelt</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Spelt beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Barley.html">Barley</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Wine: <a href="Barley.html">Barley</a> wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Buckwheat.html">Buckwheat</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Buckwheat beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Rye.html">Rye</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Rye beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Sorghum.html">Sorghum</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Sorghum beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Rice.html">Rice</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Rice beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Maize.html">Maize</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Maize beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Quinoa.html">Quinoa</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Quinoa beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Kaniwa.html">Kaniwa</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Kaniwa beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Pendant_amaranth.html">Pendant amaranth</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Pendant amaranth beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Blood_amaranth.html">Blood amaranth</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Blood amaranth beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Purple_amaranth.html">Purple amaranth</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Purple amaranth beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Pearl_millet.html">Pearl millet</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Pearl millet beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/White_millet.html">White millet</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: White millet beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Finger_millet.html">Finger millet</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Finger millet beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Foxtail_millet.html">Foxtail millet</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Foxtail millet beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Fonio.html">Fonio</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Fonio beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Teff.html">Teff</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: Teff beer</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Apple.html">Apple</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Cider: <a href="Apple.html">Apple</a> cider</td><td>2☼</td><td>Fruit-based（果实基）</td><td>Surface <a href="Tree.html">tree</a>（地上树）</td></tr>
+<tr><td><a href="../pages/Apricot.html">Apricot</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Wine: Apricot wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Banana.html">Banana</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Beer: <a href="Banana.html">Banana</a> beer</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Bayberry.html">Bayberry</a></td><td><span class="img-ph">🖼 <a href="Bayberry.html">Bayberry</a> wine sprite.png</span> Wine: Bayberry wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Carambola.html">Carambola</a></td><td><span class="img-ph">🖼 <a href="Carambola.html">Carambola</a> wine sprite.png</span> Wine: Carambola wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Cherry.html">Cherry</a></td><td><span class="img-ph">🖼 Cherry wine sprite.png</span> Wine: Cherry wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Custard-apple.html">Custard-apple</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Cider: Custard-apple cider</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Date.html">Date</a></td><td><span class="img-ph">🖼 Date wine sprite.png</span> Wine: Date wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Durian.html">Durian</a></td><td><span class="img-ph">🖼 Durian wine sprite.png</span> Wine: Durian wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Guava.html">Guava</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Wine: Guava wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Lychee.html">Lychee</a></td><td><span class="img-ph">🖼 Lychee wine sprite.png</span> Wine: Lychee wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="Mango.html">Mango</a></td><td><span class="img-ph">🖼 Mango wine sprite.png</span> Wine: Mango wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Papaya.html">Papaya</a></td><td><span class="img-ph">🖼 <a href="Papaya.html">Papaya</a> wine sprite.png</span> Wine: Papaya wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Peach.html">Peach</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Cider: <a href="Peach.html">Peach</a> cider</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Pear.html">Pear</a></td><td><span class="img-ph">🖼 <a href="../pages/Perry.html">Perry</a> sprite.png</span> Other: Perry</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Persimmon.html">Persimmon</a></td><td><span class="img-ph">🖼 Persimmon wine sprite.png</span> Wine: Persimmon wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Plum.html">Plum</a></td><td><span class="img-ph">🖼 <a href="Plum.html">Plum</a> wine sprite.png</span> Wine: Plum wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Pomegranate.html">Pomegranate</a></td><td><span class="img-ph">🖼 Pomegranate wine sprite.png</span> Wine: Pomegranate wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Rambutan.html">Rambutan</a></td><td><span class="img-ph">🖼 Rambutan wine sprite.png</span> Wine: Rambutan wine</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Sand_pear.html">Sand pear</a></td><td><span class="img-ph">🖼 Grain beer sprite.png</span> Cider: <a href="Sand_pear.html">Sand pear</a> cider</td><td>2☼</td><td>Surface tree</td><td>Surface tree</td></tr>
+<tr><td><a href="../pages/Artichoke.html">Artichoke</a></td><td><span class="img-ph">🖼 <a href="Artichoke.html">Artichoke</a> wine sprite.png</span> Wine: Artichoke wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Tomato.html">Tomato</a></td><td><span class="img-ph">🖼 Tomato wine sprite.png</span> Wine: Tomato wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Tomatillo.html">Tomatillo</a></td><td><span class="img-ph">🖼 Tomatillo wine sprite.png</span> Wine: Tomatillo wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Passion_fruit.html">Passion fruit</a></td><td><span class="img-ph">🖼 Passion fruit wine sprite.png</span> Wine: Passion fruit wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Grape.html">Grape</a></td><td><span class="img-ph">🖼 Wine sprite.png</span> Wine: Wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Cranberry.html">Cranberry</a></td><td><span class="img-ph">🖼 Cranberry wine sprite.png</span> Wine: Cranberry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Bilberry.html">Bilberry</a></td><td><span class="img-ph">🖼 <a href="Bilberry.html">Bilberry</a> wine sprite.png</span> Wine: Bilberry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Blueberry.html">Blueberry</a></td><td><span class="img-ph">🖼 Blueberry wine sprite.png</span> Wine: Blueberry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Blackberry.html">Blackberry</a></td><td><span class="img-ph">🖼 Blackberry wine sprite.png</span> Wine: Blackberry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Raspberry.html">Raspberry</a></td><td><span class="img-ph">🖼 Raspberry wine sprite.png</span> Wine: Raspberry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Pineapple.html">Pineapple</a></td><td><span class="img-ph">🖼 Pineapple wine sprite.png</span> Wine: Pineapple wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td><a href="../pages/Strawberry.html">Strawberry</a></td><td><span class="img-ph">🖼 <a href="../pages/Strawberry_wine.html">Strawberry wine</a> sprite.png</span> Wine: Strawberry wine</td><td>2☼</td><td>Surface crop</td><td>Surface crop</td></tr>
+<tr><td>Honey</td><td><span class="img-ph">🖼 Mead sprite.png</span> Other: Mead</td><td>2☼</td><td>Animal-based（动物基）</td><td>Surface apiary（地上蜂场）</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Modding">模组（Modding）</span></h2>
+<p><span class="img-ph">🖼 <a href="../pages/Mod.html">Mod</a></span> This page includes <a href="../pages/Mods.html">mods</a>. The <a href="../pages/Content.html">content</a> is not part of normal DF as released. Changing game <a href="../pages/Files.html">files</a> can sometimes cause unexpected results, and should always be done with care and caution.（本页含模组内容，非正常发行版 DF 的一部分。更改游戏文件有时会造成意料外结果，务必小心谨慎。）</p>
+<p>Any item of type DRINK:NONE is considered to be an alcoholic beverage as far as the game is concerned, regardless of the <a href="Material.html">material</a> used. Thus, if you <a href="../pages/Were.html">were</a> to make a <a href="Reaction.html">reaction</a> which produces drinks of, say, <a href="Elf.html">elf</a> <a href="Blood.html">blood</a>, your dwarves would happily chug them down, sating their alcohol dependency in the process. Note that DRINK <a href="../pages/Items.html">items</a> don't cause inebriation <a href="../pages/Symptoms.html">symptoms</a> by themselves; these are dependent on a <a href="Syndrome.html">syndrome</a> associated with the consumed substance (see the PLANT_ALCOHOL_TEMPLATE <a href="../pages/Raws.html">raws</a> below for an example). However, you could always add this syndrome, or another one of your own design, to the material you want to use.</p>
+<h2><span class="mw-headline" id="Bugs">错误（Bugs）</span></h2>
+<p>Cooks will only <a href="Cook.html">cook</a> alcohol and other fluids as a last resort, instead preferring to cook solid foods with solid foods. <a href="Bug.html">Bug</a>: 2393 For more information, see the <a href="Kitchen.html">kitchen</a> page.</p>
+<h2><span class="mw-headline" id="See_also_2">另见（See also）</span></h2>
+<p><a href="../pages/Alcohol_plant_stockpile.html">Alcohol plant stockpile</a> — <a href="../pages/Brewery.html">Brewery</a> input <a href="Stockpile.html">stockpile</a> helper page<br>Brewer（酿酒师）<br><a href="../pages/Beekeeping_Industry.html">Beekeeping industry</a>（养蜂产业）<br>Crop（作物）<br>Thirst（口渴）</p>
+<h2><span class="mw-headline" id="Raws">Raws（原始数据）</span></h2>
+<pre>[MATERIAL_TEMPLATE:PLANT_ALCOHOL_TEMPLATE]
+[STATE_COLOR:ALL_SOLID:BROWN]
+[STATE_NAME:ALL_SOLID:frozen alcohol]
+[STATE_ADJ:ALL_SOLID:frozen alcohol]
+[STATE_COLOR:LIQUID:BROWN]
+[STATE_NAME:LIQUID:alcohol]
+[STATE_ADJ:LIQUID:alcohol]
+[STATE_COLOR:GAS:BROWN]
+[STATE_NAME:GAS:boiling alcohol]
+[STATE_ADJ:GAS:boiling alcohol]
+[DISPLAY_COLOR:6:0:0]
+[MATERIAL_VALUE:1]
+[SPEC_HEAT:2440]
+[IGNITE_POINT:10800]
+[MELTING_POINT:9850]
+[BOILING_POINT:10150]
+[HEATDAM_POINT:NONE]
+[COLDDAM_POINT:NONE]
+[MAT_FIXED_TEMP:NONE]
+[SOLID_DENSITY:789]
+[LIQUID_DENSITY:789]
+[MOLAR_MASS:20000]
+[IMPACT_YIELD:10000]
+[IMPACT_FRACTURE:10000]
+[IMPACT_STRAIN_AT_YIELD:100]
+[COMPRESSIVE_YIELD:10000]
+[COMPRESSIVE_FRACTURE:10000]
+[COMPRESSIVE_STRAIN_AT_YIELD:100]
+[TENSILE_YIELD:10000]
+[TENSILE_FRACTURE:10000]
+[TENSILE_STRAIN_AT_YIELD:100]
+[TORSION_YIELD:10000]
+[TORSION_FRACTURE:10000]
+[TORSION_STRAIN_AT_YIELD:100]
+[SHEAR_YIELD:6600] used high salinity ice
+[SHEAR_FRACTURE:6600]
+[SHEAR_STRAIN_AT_YIELD:100]
+[BENDING_YIELD:10000]
+[BENDING_FRACTURE:10000]
+[BENDING_STRAIN_AT_YIELD:100]
+[MAX_EDGE:500]
+[ABSORPTION:100]
+[ALCOHOL_PLANT]
+[SYNDROME]
+[SYN_NAME:inebriation]
+[SYN_IDENTIFIER:INEBRIATION]
+[SYN_AFFECTED_CLASS:GENERAL_POISON]
+[SYN_INGESTED]
+[SYN_INJECTED]
+[SYN_NO_HOSPITAL]
+[SYN_CONCENTRATION_ADDED:100:1000]
+[CE_NAUSEA:SEV:35:PROB:100:SIZE_DILUTES:START:120:PEAK:480:END:1200:DWF_STRETCH:4]
+[CE_DIZZINESS:SEV:50:PROB:100:SIZE_DILUTES:START:20:PEAK:240:END:600:DWF_STRETCH:4] for ataxia
+[CE_UNCONSCIOUSNESS:SEV:25:PROB:100:SIZE_DILUTES:START:120:PEAK:480:END:1200:DWF_STRETCH:4]
+[CE_CHANGE_PERSONALITY:FACET:BASHFUL:-50:FACET:PRIVACY:-50:FACET:BRAVERY:25:FACET:CONFIDENCE:25:FACET:POLITENESS:-25:FACET:THOUGHTLESSNESS:25:PROB:100:SIZE_DILUTES:START:10:PEAK:120:END:480:DWF_STRETCH:4]
+[CE_FEEL_EMOTION:EMOTION:EUPHORIA:SEV:75:PROB:100:SIZE_DILUTES:START:10:PEAK:120:END:480:DWF_STRETCH:4]
+[CE_ERRATIC_BEHAVIOR:SEV:50:PROB:100:SIZE_DILUTES:START:10:PEAK:120:END:480:DWF_STRETCH:4]
+[CE_IMPAIR_FUNCTION:SEV:20:BP:BY_TYPE:BREATHE:ALL:PROB:100:SIZE_DILUTES:START:120:PEAK:480:END:1200:DWF_STRETCH:4]</pre>
+<table class="wikitable"><tbody>
+<tr><th>V · T · E Industries（产业）</th></tr>
+<tr><td><b>Primary（一级）</b>：Beekeeping（养蜂）· Farming（农业）· <a href="../pages/Fishing.html">Fishing</a>（捕鱼）· Gathering（采集）· <a href="../pages/Meat.html">Meat</a>（肉类）· Poultry（家禽）· <a href="../pages/Stone.html">Stone</a>（石材）· <a href="Wood.html">Wood</a>（木材）</td></tr>
+<tr><td><b>Secondary（二级）</b>：Alcohol · <a href="Armor.html">Armor</a> · Arms · <a href="../pages/Ceramic.html">Ceramic</a> · <a href="../pages/Extract.html">Extract</a> · <a href="../pages/Finished_Goods.html">Finished goods</a> · <a href="../pages/Fuel.html">Fuel</a> · <a href="Furniture.html">Furniture</a> · <a href="Gem.html">Gem</a> · <a href="../pages/Glass.html">Glass</a> · <a href="Metal.html">Metal</a> · <a href="../pages/Paper.html">Paper</a> · <a href="../pages/Soap.html">Soap</a> · Textile</td></tr>
+<tr><td><b>Tertiary（三级）</b>：<a href="Military.html">Military</a> · <a href="../pages/Health_Care.html">Health care</a> · <a href="../pages/Noble.html">Noble</a> · <a href="../pages/Trade.html">Trade</a> · Tavern</td></tr>
+<tr><td><b>Quaternary（四级）</b>：<a href="Library.html">Library</a> · <a href="../pages/Temple.html">Temple</a></td></tr></tbody></table>
+<table class="wikitable"><tbody>
+<tr><th>V · T · E <a href="../pages/Materials.html">Materials</a>（材料）</th></tr>
+<tr><td>More: <a href="../pages/Gems.html">Gems</a> • <a href="../pages/Metals.html">Metals</a> • <a href="../pages/Stones.html">Stones</a></td></tr>
+<tr><td><b>Creature（生物）</b>：Blood • <a href="Bone.html">Bone</a> • <a href="../pages/Cartilage.html">Cartilage</a> • <a href="../pages/Cheese.html">Cheese</a> • <a href="../pages/Chitin.html">Chitin</a> • <a href="../pages/Egg.html">Egg</a> • <a href="../pages/Fat.html">Fat</a> • <a href="../pages/Feather.html">Feather</a> • <a href="../pages/Hair.html">Hair</a> (<a href="../pages/Wool.html">Wool</a> • <a href="../pages/Yarn.html">Yarn</a>) • <a href="../pages/Hoof.html">Hoof</a> • <a href="../pages/Horn.html">Horn</a> • <a href="../pages/Ichor.html">Ichor</a> • <a href="Leather.html">Leather</a> • <a href="Milk.html">Milk</a> • Meat • <a href="../pages/Nail.html">Nail</a> • <a href="../pages/Nervous_tissue.html">Nervous tissue</a> • Organs • <a href="../pages/Parchment.html">Parchment</a> • <a href="../pages/Pearl.html">Pearl</a> • <a href="../pages/Scale.html">Scale</a> • <a href="../pages/Shell.html">Shell</a> • <a href="../pages/Silk.html">Silk</a> • <a href="../pages/Skin.html">Skin</a> • <a href="../pages/Spit.html">Spit</a> • <a href="../pages/Sweat.html">Sweat</a> • <a href="../pages/Tallow.html">Tallow</a> • <a href="../pages/Tears.html">Tears</a> • <a href="../pages/Teeth.html">Teeth</a> • <a href="../pages/Wax.html">Wax</a></td></tr>
+<tr><td><b>Plant（植物）</b>：Fiber (Paper • <a href="../pages/Slurry.html">Slurry</a>) • <a href="../pages/Flower.html">Flower</a> • Fruit • <a href="../pages/Leaf.html">Leaf</a> • <a href="../pages/Oil.html">Oil</a> • Plant powders (<a href="Dye.html">Dye</a> • <a href="../pages/Flour.html">Flour</a> • <a href="../pages/Sugar.html">Sugar</a>) • <a href="../pages/Seed.html">Seed</a> (<a href="../pages/Press_cake.html">Press cake</a>) • Wood</td></tr>
+<tr><td><b>Creature/Plant（生物/植物）</b>：Alcohol • <a href="../pages/Cloth.html">Cloth</a> / <a href="../pages/Thread.html">Thread</a> • Extract (<a href="../pages/Golden_salve.html">Golden salve</a> • <a href="../pages/Gnomeblight.html">Gnomeblight</a> • Honey • <a href="../pages/Royal_jelly.html">Royal jelly</a> • <a href="../pages/Syrup.html">Syrup</a> • <a href="../pages/Venom.html">Venom</a>) • <a href="../pages/Glob.html">Glob</a> • Liquids • <a href="Soap.html">Soap</a></td></tr>
+<tr><td><b>Inorganic（无机）</b>：Metal • <a href="../pages/Milk_of_lime.html">Milk of lime</a> • <a href="../pages/Soil.html">Soil</a> (<a href="../pages/Clay.html">Clay</a> • <a href="../pages/Sand.html">Sand</a>) • <a href="Stone.html">Stone</a> (<a href="../pages/Ash_glaze.html">Ash glaze</a> • <a href="../pages/Earthenware.html">Earthenware</a> • Gem • <a href="../pages/Gypsum_plaster.html">Gypsum plaster</a> • <a href="../pages/Porcelain.html">Porcelain</a> • <a href="../pages/Quicklime.html">Quicklime</a> • <a href="../pages/Stoneware.html">Stoneware</a> • <a href="../pages/Tin_glaze.html">Tin glaze</a>)</td></tr>
+<tr><td><b>Hardcoded（硬编码）</b>：<a href="../pages/Amber.html">Amber</a> • <a href="../pages/Ash.html">Ash</a> • <a href="../pages/Coral.html">Coral</a> • <a href="../pages/Filth.html">Filth</a> • <a href="Fuel.html">Fuel</a> • <a href="Glass.html">Glass</a> • <a href="../pages/Grime.html">Grime</a> • <a href="Ice.html">Ice</a> • <a href="../pages/Lye.html">Lye</a> • Magma • <a href="../pages/Mud.html">Mud</a> • <a href="../pages/Pearlash.html">Pearlash</a> • <a href="../pages/Potash.html">Potash</a> • <a href="../pages/Salt.html">Salt</a> • <a href="../pages/Unknown_substance.html">Unknown substance</a> • <a href="../pages/Vomit.html">Vomit</a> • Water</td></tr>
+<tr><td><b>Glitch（故障类）</b>：<a href="../pages/Unknown_material.html">Unknown material</a> • <a href="../pages/Unknown_frozen_creature_substance.html">Unknown frozen creature substance</a> • <a href="../pages/Unknown_frozen_plant_substance.html">Unknown frozen plant substance</a></td></tr></tbody></table>
+<p>另见（See also）：<a href="Material_science.html">Material science</a>（材料学）</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

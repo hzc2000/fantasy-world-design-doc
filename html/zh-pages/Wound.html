@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wound - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Wound" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Wound.html">英文原页</a></nav>
+<h1>Wound<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325149（2026-11-17T20:36:43Z）· <a href="https://dwarffortresswiki.org/index.php/Wound" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Wound" title="DF2014:Wound"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<div class="floatright"><span class="img-ph">🖼 Injury preview.png</span></div>
+<p>损伤（Injuries）可通过环境或战斗伤到肢体与器官。游戏中有五级损伤，从无到完全部件丧失——以默认色显示如下：
+</p>
+<div class="thumb tright"><div class="thumbinner" style="width:340px;"><span class="img-ph">🖸 250px-Injury_list_v50.png</span>  <div class="thumbcaption">损伤等级列表。</div></div></div>
+<p>诊断与治疗损伤的方法，见 health care（医疗保健）。
+</p>
+<h2><span class="mw-headline" id="Wound_effects">伤口影响</span></h2>
+<p>脑（Brain）：任何结构伤害致立即死亡。未致 FUNCTION LOSS（功能丧失）的瘀伤可存活，生物不受受伤脑的影响、生活如常。
+</p><p>喉（Throat）：喉有与心相同的大动脉。喉的瘀伤无特殊影响，然而任何结构伤害可“open a major artery in the throat”（打开喉中大动脉），产生与撕裂心脏相同出血。
+</p><p>眼（Eyes）：眼伤致失明，限制生物感知。
+</p><p>嘴/鼻/耳/颊（Mouth/nose/ears/cheeks）：无特殊影响。
+</p><p>齿（Teeth）：可用以咬攻的齿更少。
+</p><p>肺（Lungs）：一肺受损干扰呼吸。生物韧性影响其在呼吸受损下存活程度。双肺同时受损几乎总致窒息。肺瘀伤可致 FUNCTION LOSS 因 impair breathing（损害呼吸）；尽管愈合远快于撕裂肺，双肺同时瘀伤合并功能丧失可致命（冒险模式队友可用 Travel（旅行）疗愈它们）。
+</p><p>心（Heart）：任何结构伤害 cause massive, fatal bleeding（造成大出血致死）。心脏本身不是生命必需——是极端出血在心脏被刺时致死。如此，瘀伤的心无不良影响。
+</p><p>胰/肝（Pancreas/liver）：无影响。尽管合理推测矮人肝已进化为完全 indestructible（不可毁），肝伤亦不使其它残废。矮人肝比任何其它有智物种大，使他们更常受肝伤，因更易被击中。
+</p><p>肠（Guts）：肠伤 cause great pain and nausea（致大痛与恶心）。生物会呕吐然后反复干呕，依所致伤害多少。这使生物减速并可能脱水。肠被刺穿时，可能 spill out of the wound（从伤口溢出）。这可见为灰色“~”拖在生物身后。这 cause a lot of bleeding（大出血）并使肠本身暴露为瞄准攻击目标。切下暴露肠 cause heavy bleeding（重出血），几乎总致死。被切肠可被拾起用作武器。
+</p><p>脊髓伤（Spinal injuries）：同时撕神经组织的脊攻击极严重。下脊伤永久 disable（瘫痪）生物双腿——它们再不能站或踢。上脊与中脊伤 disable（瘫痪）全身每肢，使生物除默认“push”（推）攻击外无能为力，若仍有齿可咬，且移动极慢。这也 disable（瘫痪）脑外全身每器官。因这 disable 肺，上脊伤通常数回合内致窒息。然而，脊骨骨折不造成不可修复伤害——只有神经组织伤害如此。若矮人脊骨骨折而无神经伤，只给他们石膏（cast），终会愈合。
+</p><p>去势（Gelding）：攻击可去势生物（包括雄矮人）下半身（或理论上任何其它 geldables（可阉割者）可能藏处），极少可致“gelding strike”（去势一击）。除预期的出血与痛外，这使生物永久 incapable of reproducing（不能繁殖），正如非战斗去势。
+</p>
+<h2><span class="mw-headline" id="Pain">疼痛</span></h2>
+<p>损伤引起疼痛；过度疼痛会使你的矮人因休克昏厥。
+</p><p>疼痛如何运作：
+</p>
+<ul><li>瘀伤（bruising）造成 raw files（原始文件）中疼痛值的 1×</li>
+<li>部分受损组织造成 2× 疼痛</li>
+<li>断裂组织造成 3× 疼痛</li>
+<li>有 150+ 疼痛造成昏厥</li></ul>
+<p>多数组织有 [PAIN_RECEPTORS:5]，除骨为 [PAIN_RECEPTORS:50]。所以在肠上被拳（瘀伤皮肤脂肪肌肉肠）造成 20 疼痛与一些恶心。任何骨断造成 15+50×3=165 疼痛（假定瘀伤皮肤脂肪肌肉）。好属性 presumably（推测）使疼痛快速消退，但那不会使角色在昏厥后更早醒来。
+</p><p>缺失身体部件不再产痛，所以完全 severed（ severed，割断）的肢体或指不造成疼痛。不断骨，生物需在约十个不同身体部件瘀伤三层，或约四个部件断三层，才会因痛倒下（且刃武器常伤感觉神经，减疼痛）。
+</p><p>疼痛与身体部件大小无关。
+</p>
+<h2><span class="mw-headline" id="Miscellaneous_injuries">杂项损伤</span></h2>
+<p>（杂项损伤包括不 targeting 特定器官的 generic tears（泛撕裂）、cuts（切割）和 breaks（骨折）。）
+</p><p>击碎指甲或角的攻击生成 cosmetic injury report（ cosmetic 损伤报告），但除非感染否则无其它影响。同样，撕毛的攻击无不良影响，但毛发伤害在锁喉动物（如狮鬃被锁喉损坏）时常见。
+</p><p>仅撕皮肤的损伤往往出血少、轻疤痕，而撕脂肪层的损伤出血更坏、重疤痕但痛小。肌层损伤有时可使受 affect 肢体 unusable（不可用）。这在肌腱、韧带或运动神经被 severed（割断）时，或肢体达 BROKEN（断裂）时发生。若肌肉在臂中且失功能，手中物品会掉落。损腿或足肌肉可能使生物倒下且在损伤愈合前无法行走。感觉神经损伤消除该身体部件疼痛，且可能减用该部件攻击力。
+</p><p>骨伤致 extreme pain（极痛），尤其骨 fracture（骨折）或 broken（断裂）时。那些是 Dwarf Fortress 中最痛损伤，几乎 invariably（必然）致痛昏厥。肢中骨断会使该肢 inoperative（失效）。骨被打够猛可能 shatter（粉碎）并 jammed（卡入）其身体部件肌肉、或附近骨与身体部件，造成远更多伤害——这在头骨最 notable（显著）。对头骨的硬击（或任何击）致骨折可迫使断部件进入脑，造成 immediate death（立即死）。断臂也可 jammed 进肩，断之，断骨有时撕周围肌肉，造成出血。
+</p><p>近期版本中颈 append 于上身，头 append 于颈（这就是你现在要按“d”瞄头、“c”为颈的原因——颈须先定义）。你再不能通过攻击头直伤上脊，尽管极强的攻击可经“twisting”（扭转）伤相邻身体部件，所以对头或其部件极强攻击可经扭颈伤上脊。
+</p><p>请注意脊中骨骨折不致麻痹，麻痹只在脊中神经被撕时发生。
+</p><ul><li>0.40.xx 中颈内上脊被撕 disable 一切并致窒息。</li>
+<li>上身中脊被撕 disable 一切并致窒息。</li>
+<li>下身中脊被撕麻痹双腿，防踢并消除双腿与下脊本身疼痛。</li></ul>
+<p>若颈被毁灭（pulped（打烂）、broken（断裂）或 cleaved（劈开）），上脊也会被毁。
+</p>
+<h2><span class="mw-headline" id="Missing_limb">缺失肢体</span></h2>
+<p>如名所示，这信号肢体已被完全 severed（割断）。断肢矮人常要么死于失血，要么永久滞留医院。康复者可能发现自己无法做过去做的同样任务。
+</p><p>无臂矮人无法搬运物品，但仍能采集农作物或在工坊工作。物品一旦 created/gathered（制作/采集），就留在原地直至另一矮人来移它们。他们也无法 equip armor/clothing（穿护甲/衣物穿戴装备），但这不会阻止他们 combat（战斗）中 bite/kick（咬踢）。无臂矮人无法操作螺杆泵，且试 dress or clean themselves（自穿衣或清洁）常导致不断取消刷屏。
+</p>
+<h2><span class="mw-headline" id="Function_loss">功能丧失</span></h2>
+<p>青色“Function loss”（功能丧失）信号某器官受损，对之“broken”（断裂）或“bruised”（瘀伤）无意义。内脏器官与眼被观察到变青，提示视力、肝功能及其它疾病失效。
+</p><p>矮人还可受感觉和/或运动神经损伤。例如，腿运动神经损伤意该矮人永不能再站起，这会在其个人健康界面显为“Ability to stand lost”（站立能力丧失），外加神经损伤信息。感觉神经损伤使疼痛消失，并被认为使生物攻击变弱。用拐杖（crutch）后，腿神经伤矮人可再 mobile/useful（能动/有用）。脊神经组织损伤 disconnects（断开）受损点下方所有神经功能。对上与中脊，这可包括肺，所以损伤导致窒息。
+</p><p>生物可设为通过进入 raws、找 tissue_template_default 并在 NERVE_TEMPLATE 处设如 [HEALING_RATE:100] 数值来愈脊神经损伤。更高数值译为更慢愈合率，骨等愈合率为 1000 为例。然而此设置不影响非脊神经，因它们不计作“nervous tissue”（神经组织）。
+</p>
+<h2><span class="mw-headline" id="Scarring">疤痕</span></h2>
+<p>受大伤矮人可能永不完全愈合——该部件将总在其 Wounds（伤口）一节列为“Minor”（轻微）或“Inhibited”（受限），且矮人在 Thoughts and Preferences（思想与偏好）界面的描述将注其带有不同程度类型疤痕，如（Tiny, very short, short, long, very long, massive, huge, etc.）（极小、很短、短、长、很长、巨大、庞大等）；（Jagged, Dent, Straight, etc.）（锯齿、凹陷、笔直等）。尽管并非所有疤痕有效果，这可能导致健康界面如“Ability to grasp somewhat impaired”（抓握能力稍受损）注记。这意生物抓握部件之一（通常手）已失去抓握能力。军人矮人若抓握能力 Inhibited，其残臂不会持武器或盾。然而他们下次装备时会自动用好手同时抓武器与盾，当然假定他们设为用此二物。
+</p>
+<h2><span class="mw-headline" id="Permanent_injury">永久损伤</span></h2>
+<p>高技士兵若伤重不能继续现役，可在军队留任教官。把他们放入与新兵同小队，让他们教 green maggots（新兵蛋子）何谓当兵。新兵练成型后，可转现役小队。
+</p><p>有数种矮人永不恢复的损伤——神经损伤是永久的，肢体丧失亦然，而某些综合征为 lifelong（终身）。结果，你可能有一名矮人丧失一或多身体部件功能，或 continually exhibits（持续表现）某种 problematic symptom（问题症状）。但这些矮人，若无 unfortunate accident（不幸事故），仍可非常有用。
+</p>
+<h3><span class="mw-headline" id="Function_loss_legs">功能丧失：腿</span></h3>
+<p>失去一条腿使用能力的矮人无法行走（或战斗中踢敌，但那是 minor problem 小问题）。若所问矮人足或腿被截肢，或腿神经损伤，他们可由你医院医生 issued a crutch（配给拐杖）。此后，他们每当用库存中拐杖移动时获 crutch-walking（拄拐行走）技能。最终，他们用拐速度可比以前更快，因每步获 Agility（敏捷）且移动惩罚降至 0。用拐矮人可回军役而不损失效能；事实上，独臂矮人完全可能同时持盾、弩和拐（偶尔以拐 bash 其敌人——推荐给军人矮人制金属拐）。
+</p>
+<h3><span class="mw-headline" id="Lower_body_paralysis">下半身麻痹</span></h3>
+<p>下脊或双腿神经损伤矮人无法使用它们，且不能从拐杖受益。康复后（你可能需拆其医院床才能让他们出来），他们可移动——但极慢。此类矮人显然不适合军役（除作 stick to fortifications（固守防御工事）的神射手外）——他们仍可挥战斧，但不会在整小队完工并转去 claim 敌人袜子前抵达战场。此类矮人最佳工作是不需多移动者——为最佳效果，create a burrow containing（建含）矮人工作坊、食物酒储存区与卧室。除你想矮人做的一劳动外关掉全部劳动；最重要的是关搬运。麻痹矮人也可 idle（闲置）于拉杆室，那里他们仍比另一矮人快五步地移动五十步；或可任命为 broker 并 burrowed（洞穴）于贸易站。你也可把此类矮人做 hammerer（锤人），效果 exemplary（典范）。
+</p><p>尚无人对用矿车运瘫痪矮人的可能性做过 Science（科学实验）。你的要塞会是第一个吗？
+</p>
+<h3><span class="mw-headline" id="Function_loss_arms">功能丧失：臂</span></h3>
+<p>失去一臂使用能力的矮人可照常生活，甚至可同时持盾与战斧。在军队中，他们唯一受限是不能用 too large to be wielded one-handed（太大无法单手用）的武器，在军队外，他们能和其他矮人一样工作。
+</p><p>失去双臂是另一回事。失去双臂使用能力的矮人几乎不能做任何任务。哪怕经理、记录保管员与经纪人也须至少能用一臂。他们无法拾武器或盾，也无法搬运物品。最烦人地，他们无法 clean themselves（自洁），也无法拾衣穿上，并可能 probably spam cancellation messages（取消消息刷屏）给你（认真考虑此情形关 o 部命令菜单中工作取消消息）。这些矮人有因缺衣在当前一套烂掉后疯掉风险，尽管他们可能幸运穿了不会磨损的护甲。军人矮人仍可演示非武器技能，且完全可能成为 good wrestler, biter, and/or kicker（好摔跤手、咬者和/或踢者）（若他们仍有 functioning legs 能用腿）。无臂矮人也可用作哨兵；把他们 burrowed 在瞭望塔中 spot ambushes（窥探埋伏）。
+</p>
+<h3><span class="mw-headline" id="Blindness">失明</span></h3>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖸 300px-Blind_in_adventure_mode.png</span>  <div class="thumbcaption">冒险模式中的失明。</div></div></div>
+<p>双眼皆损矮人无法看——他们看不见的，他们不会害怕。因此，盲矮人可做平民劳动而不必在附近有野兽时丢下一切逃跑。他们工作品质将严重下降，但这不影响产品无品质等级的工作，如烧木（wood burning）。
+</p><p>不幸的是，军人矮人失明后较不有用。他们能同样好地 homing in on（锁定）任何附近敌人，但闪避能力将受显著惩罚，以至于传奇闪避矮人也可能比未训平民更常被击中。如此，他们死得太快，除作 cannon fodder（炮灰）外无用。盲军人矮人仍可能有用，因其训练已使他们得高战斗技能加 organizer（组织者）一定量，意味他们成 great champions（伟大冠军），或甚至只是训练小队 permanent teachers（常驻教官）。
+</p>
+<h3><span class="mw-headline" id="Chronic_syndrome">慢性综合征</span></h3>
+<p>最常见的慢性综合征大概是洞穴蜘蛛（cave spider）的咬，引起长期轻度头晕。矮人似乎 fine（没事）且工作如常，只除工作往往低质，因矮人 feeling under the weather（身体不适）。哪怕传奇矮人，若头晕够重，也无法产出大师工艺品——把这些矮人指派去生产无品质等级的货物。头晕矮人在战斗中表现也显著更差；他们闪避、格挡与成功命中都少于正常。这轻微到他们仍可在战斗中有用，并可能值得设他们训练更久以抵消惩罚。
+</p>
+<h2><span class="mw-headline" id="Adventure_Mode">冒险模式</span></h2>
+<p>冒险模式受伤角色可能无法用受伤肢体、或用它们做动作——例如，mangled arm（破烂臂）者不能挥剑。伤口随时间愈合，但快速旅行（fast-Travel）模式中移动哪怕一格也会极大加速恢复，立即愈合所有可随时间愈合的伤。recuperation（恢复力）更高的冒险者比他人愈合更快。然而，有些伤永不愈合。
+</p><p>如要塞模式矮人一样，缺失肢体与非功能神经、失明及类似永久损伤无论时过多久不愈。下半身麻痹尤其危险，因受累角色只能在地 crawling（爬行）。然而，夹板（splints）可能提供一些 limited assistance（有限帮助）。
+</p>
+<h3><span class="mw-headline" id="Advanced_healing">高级愈合</span></h3>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖸 300px-Healing_liquid_message.png</span>  <div class="thumbcaption">治愈液体消息。</div></div></div>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖸 300px-Injured_dwarf.png</span>  <div class="thumbcaption">受伤矮人。</div></div></div>
+<p>有些事件可愈合 normally permanent injuries（通常永久损伤）：
+</p>
+<ul><li>占卜骰（divination die）幸运一掷会愈合所有伤。</li>
+<li>经历变形（如兽人诅咒，或把你变生物的占卜效果）愈合所有伤。</li>
+<li>饮用在 mysterious dungeons and palaces（神秘地牢与宫殿）找到、由 dungeon guardians（地牢守护者）持有的一种 healing substance（治愈物质），会愈合所有伤。</li></ul>
+<p>所有这些选项都 regrow（重长）缺失身体部件并愈合神经损伤。
+</p>
+<table class="wikitable floatright">
+<tbody><tr>
+<td>其它<b><a href="Language.html" title="Language">语言</a></b>中的“Wound” <span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table>
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">矮人语</a></b>：
+</th>
+<td>oslan
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">精灵语</a></b>：
+</th>
+<td>élitho
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">哥布林语</a></b>：
+</th>
+<td>esmên
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">人类语</a></b>：
+</th>
+<td>kortil
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+

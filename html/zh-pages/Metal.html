@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metal - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Metal" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Metal.html">英文原页</a></nav>
+<h1>Metal<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 325579（2026-12-02T15:00:02Z）· <a href="https://dwarffortresswiki.org/index.php/Metal" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Metal" title="DF2014:Metal"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Metal sprites preview.png</span></figure><p>金属（Metal）是在冶炼炉（<a href="../pages/Smelter.html">smelter</a>）从矿石中提取的材料，把矿石变成纯金属条（<a href="../pages/Bars.html">bars</a>）（特殊金属则成片 wafers 而非条）。冶炼所得金属条用于在锻炉（<a href="../pages/Forge.html">forge</a>）制作武器、护甲、家具与工艺品等物品。
+</p><p>金属有时可结合形成合金金属（<a href="../pages/Alloy.html">alloy</a> metal，见下文），同样以条计量。合金通常改进其组分的性质，给出更多用途或更高价值。
+</p><p>把纯矿石冶炼成相应条，会把基础价值从石料的（3）提高到条的（5）。再乘以金属的材料倍率（<a href="../pages/Material_multiplier.html">material multiplier</a>），得到条的最终价值。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Alloys">1 合金</a></li><li><a href="#List_of_metals">2 金属列表</a><ul><li><a href="#Pure_metals">2.1 纯金属</a></li><li><a href="#Alloys_2">2.2 合金</a></li><li><a href="#Special_metals">2.3 特殊金属</a></li></ul></li><li><a href="#Weapon_and_armor_quality">3 武器与护甲品质</a><ul><li><a href="#Preliminary_combat_testing_and_analysis">3.1 初步战斗测试与分析</a></li></ul></li><li><a href="#See_also">4 参见</a></li></ul></details>
+<h2><span class="mw-headline" id="Alloys">合金</span></h2>
+<p><a href="Dwarf_Fortress.html">Dwarf Fortress</a> 中有十一种纯金属，加一种第十二种特殊金属，其中许多可混合成另外十四种合金。在某些情况下，制合金会带来整体价值提升，或所得合金在锻造武器或护甲时更强，不过许多合金在效用或所造财富上无整体提升。（这些价值提升可在下表“Difference（差值）”列中对比。）
+</p><p>合金有许多用途：
+</p>
+<ul><li>护甲或武器性能提升。</li>
+<li>价值提升（尤其当以银矿石替代银时）。</li>
+<li>拉长稀缺金属的供应。</li>
+<li>造出不同颜色物品（如 <a href="../pages/Rose_gold.html">rose gold</a> 玫瑰金呈品红色 magenta），用于家具、房间或拉杆的颜色编码，或艺术构造（包括地板马赛克）。</li>
+<li>对特别喜欢某合金的矮人，提升其幸福感或房间感知价值。</li>
+<li>若直接以矿石制合金，减少燃料消耗（如 <a href="../pages/Bronze.html">bronze</a> 只需一次冶炼任务，便从 2 块矿石得 8 条）。</li></ul>
+<p>用于制合金的条数恒等于产出条数：输入条数等于输出条数。不过，冶炼矿石产出的条数是四倍（X 矿石入 = 4X 条出）。
+</p>
+<h2><span class="mw-headline" id="List_of_metals">金属列表</span></h2>
+<h3><span class="mw-headline" id="Pure_metals">纯金属</span></h3>
+<table class="wikitable">
+<tbody><tr><th>金属名（Metal <a href="../pages/Name.html">Name</a>）</th><th>图块颜色（<a href="../pages/Tile.html">Tile</a> <a href="Color.html">Color</a>）(ASCII)</th><th>(<a href="../pages/Tileset.html">Tileset</a>)</th><th>来源矿石（Source <a href="Ore.html">Ore</a>(<a href="../pages/%s.html">s</a>)）</th><th>密度（g/cm³）</th><th>熔点（<a href="../pages/Melting_point.html">Melting point</a>）</th><th>材料价值（<a href="../pages/Material_value.html">Material value</a>）</th><th>价值差（<a href="../pages/Value.html">Value</a> difference）</th><th>注记与其他用途（<a href="../pages/Notes.html">Notes</a> and Other Uses）</th></tr>
+<tr><td><a href="../pages/Aluminum.html">Aluminum</a></td><td>≡ ‼ 7:7:1</td><td><span class="img-ph">🖼 AluminumSwatch.png</span></td><td><a href="../pages/Native_aluminum.html">Native aluminum</a></td><td>2.70</td><td>11188 °U</td><td>40</td><td>+0</td><td></td></tr>
+<tr><td><a href="../pages/Bismuth.html">Bismuth</a></td><td>≡ ‼ 5:5:1</td><td><span class="img-ph">🖼 <a href="Bismuth.html">Bismuth</a> Swatch.png</span></td><td><a href="../pages/Bismuthinite.html">Bismuthinite</a></td><td>9.78</td><td>10488 °U</td><td>2</td><td>+1</td><td>仅用于合成为铋青铜（<a href="../pages/Bismuth_Bronze.html">bismuth bronze</a>）</td></tr>
+<tr><td><a href="../pages/Copper.html">Copper</a></td><td>≡ ‼ 6:4:0</td><td><span class="img-ph">🖼 <a href="Copper.html">Copper</a> Swatch.png</span></td><td><a href="../pages/Native_copper.html">Native copper</a>, <a href="../pages/Malachite.html">Malachite</a>, <a href="../pages/Tetrahedrite.html">Tetrahedrite</a></td><td>8.93</td><td>11952 °U</td><td>2</td><td>+0, +0, -1*</td><td>可锻造全部武器、护甲、弹药与镐子（picks）</td></tr>
+<tr><td><a href="Gold.html">Gold</a></td><td>≡ ‼ 6:6:1</td><td><span class="img-ph">🖼 Gold Swatch.png</span></td><td><a href="../pages/Native_gold.html">Native gold</a></td><td>19.32</td><td>11915 °U</td><td>30</td><td>+0</td><td></td></tr>
+<tr><td><a href="Iron.html">Iron</a></td><td>≡ ‼ 0:7:1</td><td><span class="img-ph">🖼 Iron Swatch.png</span></td><td><a href="../pages/Hematite.html">Hematite</a>, <a href="../pages/Limonite.html">Limonite</a>, <a href="Magnetite.html">Magnetite</a></td><td>7.85</td><td>12768 °U</td><td>10</td><td>+2</td><td>可锻造全部武器、护甲、弹药、镐子与铁砧（<a href="../pages/Anvils.html">anvils</a>）</td></tr>
+<tr><td><a href="../pages/Lead.html">Lead</a></td><td>≡ ‼ 0:7:1</td><td><span class="img-ph">🖼 <a href="Lead.html">Lead</a> Swatch.png</span></td><td><a href="../pages/Galena.html">Galena</a></td><td>11.34</td><td>10589 °U</td><td>2</td><td>-3*</td><td></td></tr>
+<tr><td><a href="../pages/Nickel.html">Nickel</a></td><td>≡ ‼ 7:3:0</td><td><span class="img-ph">🖼 <a href="Nickel.html">Nickel</a> Swatch.png</span></td><td><a href="../pages/Garnierite.html">Garnierite</a></td><td>8.80</td><td>12619 °U</td><td>2</td><td>+0</td><td></td></tr>
+<tr><td><a href="../pages/Platinum.html">Platinum</a></td><td>≡ ‼ 7:7:1</td><td><span class="img-ph">🖼 <a href="Platinum.html">Platinum</a> Swatch.png</span></td><td><a href="../pages/Native_platinum.html">Native platinum</a></td><td>21.40</td><td>13182 °U</td><td>40</td><td>+0</td><td></td></tr>
+<tr><td><a href="../pages/Silver.html">Silver</a></td><td>≡ ‼ 7:7:1</td><td><span class="img-ph">🖼 <a href="Silver.html">Silver</a> Swatch.png</span></td><td><a href="../pages/Native_silver.html">Native silver</a>, <a href="../pages/Horn_Silver.html">Horn silver</a>, <a href="Galena.html">Galena</a> (50%), Tetrahedrite (20%)</td><td>10.49</td><td>11731 °U</td><td>10</td><td>+0, +0, +5*, +7*</td><td>可锻造近战武器与弹药</td></tr>
+<tr><td><a href="../pages/Tin.html">Tin</a></td><td>≡ ‼ 7:3:0</td><td><span class="img-ph">🖼 Tin Swatch.png</span></td><td><a href="../pages/Cassiterite.html">Cassiterite</a></td><td>7.28</td><td>10417 °U</td><td>2</td><td>+0</td><td></td></tr>
+<tr><td><a href="../pages/Zinc.html">Zinc</a></td><td>≡ ‼ 7:3:0</td><td><span class="img-ph">🖼 <a href="Zinc.html">Zinc</a> Swatch.png</span></td><td><a href="../pages/Sphalerite.html">Sphalerite</a></td><td>7.13</td><td>10755 °U</td><td>2</td><td>+0</td><td></td></tr></tbody></table>
+<p>图例：
+</p>
+<ul><li>Tile Color 对应该金属制品在游戏中的显示方式，即前景色与背景色。</li>
+<li>Source Ore(s) 指示可提供该金属的具体矿石。若金属产量不保证，矿石后会标百分比概率。</li>
+<li><a href="../pages/Density.html">Density</a> 用于决定成品的不同重量。</li>
+<li>Melting point 用于决定材料是否耐岩浆（<a href="../pages/Magma-safe.html">magma-safe</a>）：岩浆为 12000°U。</li>
+<li>Material <a href="Value.html">value</a> 是该金属所制物品基础价值的乘数，用以决定其价值。</li>
+<li>Value difference 指示金属与矿石之间材料价值的差值，多种矿石价值不同时以逗号分隔。还请记住，每块矿石圆石冶炼会产多条金属，使价值差进一步增大。</li>
+<li>*——带星号的值标记可产多种金属的矿石。平均而言，冶炼 tetrahedrite 的期望价值差为 +1，galena 为 +2。</li></ul>
+<h3><span class="mw-headline" id="Alloys_2">合金</span></h3>
+<p>（除非另有说明，成分矿石可替代金属条用于合金反应）
+</p>
+<table class="wikitable">
+<tbody><tr><th>金属名（Metal Name）</th><th>图块颜色 (ascii)</th><th>(tileset)</th><th>反应（<a href="Reaction.html">Reaction</a>）</th><th>密度（g/cm³）</th><th>熔点</th><th>材料价值</th><th>价值差</th><th>注记与其他用途</th></tr>
+<tr><td><a href="../pages/Billon.html">Billon</a></td><td>≡ ‼ 7:3:0</td><td><span class="img-ph">🖼 <a href="Billon.html">Billon</a> Swatch.png</span></td><td>Silver + Copper</td><td>8.93</td><td>11952 °U</td><td>6</td><td>+0</td><td>见注记 1)</td></tr>
+<tr><td>Bismuth <a href="Bronze.html">bronze</a></td><td>≡ ‼ 6:6:1</td><td><span class="img-ph">🖼 BismuthBronze Swatch.png</span></td><td>1 Tin + 2 Copper + 1 Bismuth *</td><td>8.25</td><td>11868 °U</td><td>6</td><td>+4</td><td>可锻造全部武器、护甲、弹药与镐子。战斗相关属性与标准 Bronze 完全相同</td></tr>
+<tr><td><a href="../pages/Black_bronze.html">Black bronze</a></td><td>≡ ‼ 5:6:0</td><td><span class="img-ph">🖼 BlackBronze Swatch.png</span></td><td>2 Copper + 1 Silver + 1 Gold *</td><td>8.93</td><td>11952 °U</td><td>11</td><td>+0</td><td>独特颜色</td></tr>
+<tr><td><a href="../pages/Brass.html">Brass</a></td><td>≡ ‼ 6:6:1</td><td><span class="img-ph">🖼 <a href="Brass.html">Brass</a> Swatch.png</span></td><td>Zinc + Copper</td><td>8.55</td><td>11656 °U</td><td>7</td><td>+5</td><td>若以 tetrahedrite 替代铜，价值差为 +4.5</td></tr>
+<tr><td>Bronze</td><td>≡ ‼ 6:4:0</td><td><span class="img-ph">🖼 Bronze Swatch.png</span></td><td>Tin + Copper</td><td>8.25</td><td>11868 °U</td><td>5</td><td>+3</td><td>若以 tetrahedrite 替代铜，价值差为 +2.5。可锻造全部武器、护甲、弹药与镐子</td></tr>
+<tr><td><a href="../pages/Electrum.html">Electrum</a></td><td>≡ ‼ 6:6:1</td><td><span class="img-ph">🖼 <a href="Electrum.html">Electrum</a> Swatch.png</span></td><td>Silver + Gold</td><td>14.905</td><td>11828 °U</td><td>20</td><td>+0</td><td>见注记 2)</td></tr>
+<tr><td><a href="../pages/Fine_pewter.html">Fine pewter</a></td><td>≡ ‼ 7:7:1</td><td><span class="img-ph">🖼 FinePewter Swatch.png</span></td><td>3 Tin + 1 Copper</td><td>7.28</td><td>10417 °U</td><td>5</td><td>+3</td><td>若以 tetrahedrite 替代铜，价值差为 +2.75</td></tr>
+<tr><td><a href="../pages/Lay_Pewter.html">Lay pewter</a></td><td>≡ ‼ 3:7:0</td><td><span class="img-ph">🖼 LayPewter Swatch.png</span></td><td>2 Tin + 1 Copper + 1 Lead *</td><td>7.28</td><td>10417 °U</td><td>3</td><td>+1</td><td>独特颜色</td></tr>
+<tr><td><a href="../pages/Nickel_silver.html">Nickel silver</a></td><td>≡ ‼ 7:7:1</td><td><span class="img-ph">🖼 NickelSilver Swatch.png</span></td><td>2 Nickel + 1 Copper + 1 Zinc *</td><td>8.65</td><td>11620 °U</td><td>3</td><td>+1</td><td></td></tr>
+<tr><td><a href="../pages/Pig_Iron.html">Pig iron</a></td><td>≡ ‼ 0:7:1</td><td><span class="img-ph">🖼 PigIron Swatch.png</span></td><td>Iron + <a href="../pages/Flux_stone.html">flux stone</a> + <a href="../pages/Fuel.html">fuel</a> *</td><td>7.85</td><td>12106 °U</td><td>10</td><td>+0</td><td>仅用于制钢（<a href="../pages/Steel.html">steel</a>）</td></tr>
+<tr><td>Rose gold</td><td>≡ ‼ 5:5:1</td><td><span class="img-ph">🖼 RoseGold Swatch.png</span></td><td>3 Gold + 1 Copper *</td><td>19.32</td><td>11915 °U</td><td>23</td><td>+0</td><td>独特颜色</td></tr>
+<tr><td><a href="Steel.html">Steel</a></td><td>≡ ‼ 7:3:0</td><td><span class="img-ph">🖼 Steel Swatch.png</span></td><td>Iron + Pig iron + <a href="../pages/FLUX.html">flux</a> <a href="../pages/Stone.html">stone</a> + <a href="Fuel.html">fuel</a> *</td><td>7.85</td><td>12718 °U</td><td>30</td><td>+20</td><td>可锻造全部武器、护甲、弹药、镐子与铁砧</td></tr>
+<tr><td><a href="../pages/Sterling_Silver.html">Sterling silver</a></td><td>≡ ‼ 7:7:1</td><td><span class="img-ph">🖼 SterlingSilver Swatch.png</span></td><td>3 Silver + 1 Copper *</td><td>10.49</td><td>11602 °U</td><td>8</td><td>+0</td><td></td></tr>
+<tr><td><a href="../pages/Trifle_Pewter.html">Trifle pewter</a></td><td>≡ ‼ 7:3:0</td><td><span class="img-ph">🖼 TriflePewter Swatch.png</span></td><td>2 Tin + 1 Copper</td><td>7.28</td><td>10417 °U</td><td>4</td><td>+2</td><td>若以 tetrahedrite 替代铜，价值差为 +1.67</td></tr></tbody></table>
+<p>注记
+</p>
+<ul><li>1) Billon 可用 tetrahedrite 或 galena 矿石（替代银条）制作以提高价值：(<a href="../pages/Copper_ore.html">Copper ore</a> + Tetrahedrite: +3.5; Tetrahedrite + Tetrahedrite: +3; Copper ore + Galena: +2.5; Tetrahedrite + Galena: +2)。</li>
+<li>2) Electrum 可用 tetrahedrite 或 galena 矿石（替代银条）制作以提高价值：(Gold + Tetrahedrite: +3.5; Gold + Galena: +2.5)。</li></ul>
+<p>图例：
+</p>
+<ul><li>Tile Color 对应该合金制品在游戏中的显示方式，即前景色与背景色。</li>
+<li>Reaction 指示合金的基本配方——不含操作冶炼炉（smelter）所需的任何燃料。该合金条目或冶炼页面见其他可能替代法。</li>
+<li>*——此反应只能用金属条，不能用矿石。</li>
+<li><a href="Density.html">Density</a> 用于决定成品的不同重量。</li>
+<li>Melting point 用于决定材料是否耐岩浆：岩浆为 12000°U。</li>
+<li>Material value 是该合金所制物品基础价值的乘数，用以决定其价值。</li>
+<li>Value difference 指示所需金属条平均价值与所得合金条价值之差——进去什么 vs 出来什么，按每条计。“+0”表示所得合金正是各组分金属的完美平均值。请注意，以 tetrahedrite 替代铜矿石总导致价值降低，而以 tetrahedrite 或 galena 替代银条总导致价值增加。</li></ul>
+<h3><span class="mw-headline" id="Special_metals">特殊金属</span></h3>
+<table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_monster_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文或本节包含少量剧透。你可能想避开阅读。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table>
+<table class="wikitable">
+<tbody><tr><th>金属名</th><th>图块颜色 (ASCII)</th><th>(Tileset)</th><th>来源矿石</th><th>密度（g/cm³）</th><th>熔点</th><th>材料价值</th><th>价值差</th><th>注记与其他用途</th></tr>
+<tr><td><a href="Adamantine.html">Adamantine</a></td><td>≡ ‼</td><td><span class="img-ph">🖼 Adamantine Swatch.png</span></td><td><a href="../pages/Raw_adamantine.html">Raw adamantine</a></td><td>0.200</td><td>25000 °U</td><td>300</td><td>+50</td><td>见下文</td></tr>
+<tr><td><a href="../pages/Divine_metal.html">Divine metal</a></td><td>≡ ‼</td><td><span class="img-ph">🖼 DivineMetal Swatch.png</span></td><td>none（无）</td><td>1</td><td>none</td><td>300</td><td></td><td>见下文</td></tr></tbody></table>
+<ul><li>Adamantine * 不能直接冶炼，必须先提取（extracted）。</li>
+<li>可锻造除床（<a href="../pages/Beds.html">beds</a>）外任何东西。</li>
+<li>刀刃比标准金属锋利 10×，结合其很高的 <a href="../pages/Shear.html">shear</a> fracture/yield，对利刃武器比钢有效逾 100x。</li>
+<li>尽管 yield 与 fracture 值近乎无与伦比，但太轻而无法制成有效钝器。</li>
+<li>Divine metal 有与神祇（<a href="../pages/Deities.html">deities</a>）相关的程序生成（即半随机）名称。</li>
+<li>刀刃比标准金属锋利 1.2×。</li>
+<li>密度低，对钝器不如全部常规金属，但仍优于 adamantine。</li>
+<li>整体属性强于钢、弱于 adamantine。</li></ul>
+<h2><span class="mw-headline" id="Weapon_and_armor_quality">武器与护甲品质</span></h2>
+<table class="wikitable">
+<tbody><tr><th>金属</th><th>价值</th><th>密度（Density）</th><th>冲击屈服（Impact yield）</th><th>冲击断裂（Impact fracture）</th><th>冲击弹性（<a href="../pages/Impact_elasticity.html">Impact elasticity</a>）</th><th>剪切屈服（Shear yield）</th><th>剪切断裂（Shear fracture）</th><th>剪切弹性（<a href="../pages/Shear_elasticity.html">Shear elasticity</a>）</th><th>注记</th></tr>
+<tr><td>Adamantine</td><td>300</td><td>0.200</td><td>5000</td><td>5000</td><td>0</td><td>5000</td><td>5000</td><td>0</td><td>可锻造除床外任何东西</td></tr>
+<tr><td>Divine metal</td><td>300</td><td>1.0</td><td>1000</td><td>2000</td><td>0</td><td>1000</td><td>2000</td><td>0</td><td>可锻造全部武器、护甲、弹药、镐子与铁砧</td></tr>
+<tr><td>Steel</td><td>30</td><td>7.85</td><td>1505</td><td>2520</td><td>940</td><td>430</td><td>720</td><td>215</td><td>可锻造全部武器、护甲、弹药、镐子与铁砧</td></tr>
+<tr><td>Bismuth bronze</td><td>6</td><td>8.25</td><td>602</td><td>843</td><td>547</td><td>172</td><td>241</td><td>156</td><td>可锻造全部武器、护甲、弹药与镐子</td></tr>
+<tr><td>Bronze</td><td>5</td><td>8.25</td><td>602</td><td>843</td><td>547</td><td>172</td><td>241</td><td>156</td><td>可锻造全部武器、护甲、弹药与镐子</td></tr>
+<tr><td>Iron</td><td>10</td><td>7.85</td><td>542</td><td>1080</td><td>319</td><td>155</td><td>310</td><td>189</td><td>可锻造全部武器、护甲、弹药、镐子与铁砧</td></tr>
+<tr><td>Copper</td><td>2</td><td>8.93</td><td>245</td><td>770</td><td>175</td><td>70</td><td>220</td><td>145</td><td>可锻造全部武器、护甲、弹药与镐子</td></tr>
+<tr><td>Silver</td><td>10</td><td>10.49</td><td>350</td><td>595</td><td>350</td><td>100</td><td>170</td><td>333</td><td>可锻造近战武器与弹药</td></tr>
+<tr><td>Platinum</td><td>40</td><td>21.4</td><td>350</td><td>700</td><td>152</td><td>100</td><td>200</td><td>164</td><td>仅以神器武器形式供应。</td></tr></tbody></table>
+<p>战斗信息由游戏内部用于决定该金属所制武器与护甲的战斗性质：
+</p>
+<ul><li>Density：与其他因素结合使用——更重的武器（数值越高）打得更有力，轻武器穿透 tends 更少。更密的护甲也能吸收更多透过的力，不过低弹性是更可靠的防护。此处数值是 g/cm³，即原始值除以 10³。</li>
+<li>Impact yield：用于钝力战斗；越高对武器越好，但对护甲越低越好。这是原始值除以 10³（即 kPa）。</li>
+<li>Impact fracture：用于钝力战斗；越高越好。这是原始值除以 10³（即 kPa）。</li>
+<li>Impact elasticity：用于钝力战斗；越低越好。这是原始值。</li>
+<li>Shear yield：用于战斗中的切割计算；越高越好。这是原始值除以 10³（即 kPa）。</li>
+<li>Shear fracture：用于战斗中的切割计算；越高越好。这是原始值除以 10³（即 kPa）。</li>
+<li>Shear elasticity：用于战斗中对切割武器的护甲防护；越低越好。这是原始值。</li></ul>
+<p>一般术语解释（引自维基百科）
+</p>
+<ul><li>屈服强度（Yield <a href="../pages/Strength.html">Strength</a>）——材料应变从弹性形变转为塑性形变的应力点，此后永久形变。</li>
+<li>断裂强度（Fracture Strength）——应力-应变曲线上断裂点的应力坐标。</li>
+<li>应力（<a href="Stress.html">Stress</a>）——单位面积力 = F/A</li>
+<li>应变（Strain）——固体因应力产生的形变 = 应力/杨氏模量（Young's Modulus）</li></ul>
+<p>所以……
+</p>
+<p>解释！
+</p>
+<ul><li>屈服强度是使材料永久形变（弯曲）所需的应力大小（塑性形变）。</li>
+<li>断裂强度是使材料永久断裂（rupture）所需的应力大小。</li>
+<li>弹性（或 <a href="../pages/Raws.html">raws</a> 中的 IMPACT_STRAIN_AT_YIELD）是屈服点发生的形变量（弯曲），以十万分之几计。</li>
+<li>对矮人要塞战斗的含义：屈服与弹性结合可说明材料在应力（无论来自锤、斧或箭）下会如何作为。屈服越高，形变所需应力越大；弹性越低，施加应力时的形变越小。</li></ul>
+<h3><span class="mw-headline" id="Preliminary_combat_testing_and_analysis">初步战斗测试与分析</span></h3>
+<p>对刃口武器和护甲而言，adamantine 与 steel 分居第一、遥远的第二，iron 与 bronze 并列第三紧随。Copper 是第二差的材料，正如旧版本一样，silver 在刃口武器方面仍稳居最差可用材料（木制训练武器现已供应，不再有益）。对钝器而言，全部标准材料（即非 adamantine 与 divine metal）表现都尚可，steel 略占上风。细节见此帖：http://www.bay12forums.com/smf/index.php?<a href="../pages/Topic.html">topic</a>=53571.0
+</p><p>请记住这套系统有多么复杂；此处无一应被奉为定律。这些结果也忽略了装备重量对矮人的影响。矮人，尤其没高 <a href="../pages/Armor_user.html">Armor User</a>（护甲使用）技能的弱者，穿重甲、带重武器与弹药时会慢得多。这可能比防护的边际改进更重要。
+</p>
+<table class="wikitable">
+<tbody><tr><th></th><th>最佳（Best）</th><th>较好（Better）</th><th>良好（<a href="../pages/Good.html">Good</a>）</th><th>一般（Fair）</th><th>差（Poor）</th><th>糟糕（Terrible）</th><th>注记</th></tr>
+<tr><td><a href="Armor.html">Armor</a>（护甲）</td><td>Adamantine</td><td>Divine metal, Steel</td><td>Iron, Bronze, Bismuth Bronze</td><td></td><td>Copper</td><td></td><td>对刺穿铁甲（iron armor），copper 优于 bronze；对刺穿铜或青铜甲，bronze 优于 copper。Adamantine 是 divine metal 的逾 20 倍好，是唯一能可靠切穿护甲的金属，哪怕对劈砍攻击也是如此。</td></tr>
+<tr><td>Edged <a href="../pages/Weapons.html">Weapons</a>（刃口武器）</td><td>Adamantine</td><td>Divine metal, Steel</td><td>Iron</td><td>Bronze, Bismuth Bronze</td><td>Copper</td><td>Silver</td><td></td></tr>
+<tr><td><a href="../pages/Ammunition.html">Ammunition</a>（弹药）</td><td>Steel, Divine metal</td><td>Adamantine</td><td>Iron</td><td>Bronze, Bismuth Bronze, Copper</td><td></td><td>Silver</td><td>低于 1.333 g/cm³ 时 adamantine 弩箭会从 adamantine 甲上弹开，但此是罕见情形。密度对高于 1.333 g/cm³ 的弩箭无关，全部普通金属至少五倍于此。</td></tr>
+<tr><td><a href="../pages/Blunt.html">Blunt</a> Weapons（钝器）</td><td>Platinum（仅神器）</td><td></td><td>Steel, Silver</td><td>Copper, Bismuth Bronze, Bronze</td><td>Iron</td><td>Divine metal, Adamantine</td><td>六种标准武器金属几乎完全相同。Steel 致命伤率略高，silver 略更可能刺穿护甲。Platinum（仅神器武器）密度是 silver 的两倍，还有其他若干改进性质，是冲击武器最佳金属，尽管产量极有限。</td></tr></tbody></table>
+<p>把这张表与本节顶部表交叉对照，似乎表明低密度、高冲击断裂与高剪切断裂有助于刃口武器的杀伤力。
+</p>
+<figure>🖼 <span class="fname">File:Pure <a href="../pages/Metals.html">metals</a>.jpg</span><br>不同类型的纯金属。</figure>
+<h2><span class="mw-headline" id="See_also">参见</span></h2>
+<ul><li>Shinziril 对护甲 vs 不同武器类型的杰出研究。</li>
+<li>弩箭材料分析（旧研究已因 <a href="../pages/Bug.html">Bug</a>: 5516 修复而过时）。</li></ul>
+<table class="wikitable floatright" style="text-align:center;">
+<tbody><tr>
+<td>其他<a href="Language.html" title="Language"><b>语言</b></a>中的“Metal” <span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table style="text-align:left;">
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">Dwarven</a></b>（矮人语）:
+</th>
+<td>kel
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">Elven</a></b>（精灵语）:
+</th>
+<td>lethi
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">Goblin</a></b>（哥布林语）:
+</th>
+<td>snusm
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">Human</a></b>（人类语）:
+</th>
+<td>rigu
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<table class="collapsible collapsed infobox"><tbody><tr><th style="text-align:center;">材料（<a href="../pages/Materials.html">Materials</a>）</th></tr>
+<tr><td>更多：<a href="../pages/Gems.html">Gems</a> · Metals · <a href="../pages/Stones.html">Stones</a><br />
+<b>生物（<a href="Creature.html">Creature</a>）</b>：<a href="../pages/Blood.html">Blood</a> · <a href="Bone.html">Bone</a> · <a href="../pages/Cartilage.html">Cartilage</a> · <a href="../pages/Cheese.html">Cheese</a> · <a href="../pages/Chitin.html">Chitin</a> · <a href="../pages/Egg.html">Egg</a> · <a href="../pages/Fat.html">Fat</a> · <a href="../pages/Feather.html">Feather</a> · <a href="../pages/Hair.html">Hair</a> (<a href="../pages/Wool.html">Wool</a> · <a href="../pages/Yarn.html">Yarn</a>) · <a href="../pages/Hoof.html">Hoof</a> · <a href="../pages/Horn.html">Horn</a> · <a href="../pages/Ichor.html">Ichor</a> · <a href="Leather.html">Leather</a> · <a href="Milk.html">Milk</a> · <a href="../pages/Meat.html">Meat</a> · <a href="../pages/Nail.html">Nail</a> · <a href="../pages/Nervous_tissue.html">Nervous tissue</a> · Organs · <a href="../pages/Parchment.html">Parchment</a> · <a href="../pages/Pearl.html">Pearl</a> · <a href="../pages/Scale.html">Scale</a> · <a href="../pages/Shell.html">Shell</a> · <a href="../pages/Silk.html">Silk</a> · <a href="../pages/Skin.html">Skin</a> · <a href="../pages/Spit.html">Spit</a> · <a href="../pages/Sweat.html">Sweat</a> · <a href="../pages/Tallow.html">Tallow</a> · <a href="../pages/Tears.html">Tears</a> · <a href="../pages/Teeth.html">Teeth</a> · <a href="../pages/Wax.html">Wax</a><br />
+<b>植物（<a href="Plant.html">Plant</a>）</b>：Fiber (<a href="../pages/Paper.html">Paper</a> · <a href="../pages/Slurry.html">Slurry</a>) · <a href="../pages/Flower.html">Flower</a> · <a href="../pages/Fruit.html">Fruit</a> · <a href="../pages/Leaf.html">Leaf</a> · <a href="../pages/Oil.html">Oil</a> · Plant powders (<a href="Dye.html">Dye</a> · <a href="../pages/Flour.html">Flour</a> · <a href="../pages/Sugar.html">Sugar</a>) · <a href="../pages/Seed.html">Seed</a> (<a href="../pages/Press_cake.html">Press cake</a>) · <a href="Wood.html">Wood</a><br />
+<b>生物/植物（Creature/Plant）</b>：<a href="Alcohol.html">Alcohol</a> · <a href="../pages/Cloth.html">Cloth</a>/<a href="../pages/Thread.html">Thread</a> · <a href="../pages/Extract.html">Extract</a> (<a href="../pages/Golden_salve.html">Golden salve</a> · <a href="../pages/Gnomeblight.html">Gnomeblight</a> · <a href="../pages/Honey.html">Honey</a> · <a href="../pages/Royal_jelly.html">Royal jelly</a> · <a href="../pages/Syrup.html">Syrup</a> · <a href="../pages/Venom.html">Venom</a>) · <a href="../pages/Glob.html">Glob</a> · <a href="../pages/Liquids.html">Liquids</a> · <a href="../pages/Soap.html">Soap</a><br />
+<b>无机（Inorganic）</b>：Metal · <a href="../pages/Milk_of_lime.html">Milk of lime</a> · <a href="../pages/Soil.html">Soil</a> (<a href="../pages/Clay.html">Clay</a> · <a href="../pages/Sand.html">Sand</a>) · <a href="Stone.html">Stone</a> (<a href="../pages/Ash_glaze.html">Ash glaze</a> · <a href="../pages/Earthenware.html">Earthenware</a> · <a href="Gem.html">Gem</a> · <a href="../pages/Gypsum_plaster.html">Gypsum plaster</a> · <a href="../pages/Porcelain.html">Porcelain</a> · <a href="../pages/Quicklime.html">Quicklime</a> · <a href="../pages/Stoneware.html">Stoneware</a> · <a href="../pages/Tin_glaze.html">Tin glaze</a>)<br />
+<b>硬编码（Hardcoded）</b>：<a href="../pages/Amber.html">Amber</a> · <a href="../pages/Ash.html">Ash</a> · <a href="../pages/Coral.html">Coral</a> · <a href="../pages/Filth.html">Filth</a> · Fuel · <a href="../pages/Glass.html">Glass</a> · <a href="../pages/Grime.html">Grime</a> · <a href="Ice.html">Ice</a> · <a href="../pages/Lye.html">Lye</a> · <a href="Magma.html">Magma</a> · <a href="../pages/Mud.html">Mud</a> · <a href="../pages/Pearlash.html">Pearlash</a> · <a href="../pages/Potash.html">Potash</a> · <a href="../pages/Salt.html">Salt</a> · <a href="../pages/Unknown_substance.html">Unknown substance</a> · <a href="../pages/Vomit.html">Vomit</a> · <a href="../pages/Water.html">Water</a><br />
+<b>故障（Glitch）</b>：<a href="../pages/Unknown_material.html">Unknown material</a> · <a href="../pages/Unknown_frozen_creature_substance.html">Unknown frozen creature substance</a> · <a href="../pages/Unknown_frozen_plant_substance.html">Unknown frozen plant substance</a><br />
+另见：<a href="Material_science.html">Material science</a></td></tr></tbody></table>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

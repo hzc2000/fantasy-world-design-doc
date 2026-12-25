@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory hacking - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Memory_hacking" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Memory_hacking.html">英文原页</a></nav>
+<h1>Memory hacking<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 325626（2026-12-05T08:29:50Z）· <a href="https://dwarffortresswiki.org/index.php/Memory_hacking" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Memory_hacking" title="DF2014:Memory hacking"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><b>Memory hacking（内存修改）</b>指直接编辑游戏的内存数据，与 <a href="Modding.html">modding</a>（模组）不同。最常用的内存修改工具是 <a href="DFHack.html" class="mw-redirect" title="DFHack">DFHack</a>，它以人类可读形式提供对内部数据的访问，不像大多数只显示二进制值的工具那样。</p>
+<p><a href="../pages/DFHack.html">DFHack</a> 提供两个主要命令访问内存数据：<code>gui/gm-editor</code>（显示并允许编辑所选对象——<a href="Creature.html">creature</a>（生物）、<a href="../pages/Item.html">item</a>（物品）、<a href="../pages/Job.html">job</a>（工作）等——的数据）与 <code>gui/gm-editor world</code>（允许编辑全局变量）。</p>
+<h1><span class="mw-headline" id="Hacking_with_gui/gm-editor">用 gui/gm-editor 修改</span></h1>
+<p><span class="img-ph">🖼 Glazing_with_dfhack_4.png</span></p>
+<h2><span class="mw-headline" id="Creature_hacking">生物修改</span></h2>
+<p>在检查一只生物或在单位列表选中它时输入 <code>gui/gm-editor</code>，即可编辑该生物。</p>
+<p>下表行头译为：Field（字段）· <a href="../pages/Value.html">Value</a>（值/类型）· Effect（效果）。字段名与数值原样，效果栏译普通名词；完整 112 字段名清单见表后代码块。</p>
+<table class="wikitable"><tbody><tr><th>字段（Field）</th><th>值（<a href="Value.html">Value</a>）</th><th>效果（Effect）</th></tr>
+<tr><td><code>name</code></td><td>language_name object</td><td>该生物的名字，如 <a href="Cacame_Awemedinade.html">Cacame Awemedinade</a>。</td></tr>
+<tr><td><code>custom_profession</code></td><td>string</td><td>玩家给的自定义职业昵称，无则空白。</td></tr>
+<tr><td><code>profession</code></td><td><a href="../pages/Profession.html">profession</a> ID</td><td>生物当前职业。</td></tr>
+<tr><td><code>profession2</code></td><td>profession ID</td><td>（副职业 ID）</td></tr>
+<tr><td><code>race</code></td><td>creature ID</td><td>生物种族。</td></tr>
+<tr><td><code>pos</code></td><td>coord</td><td>当前坐标位置。</td></tr>
+<tr><td><code>flags1</code>–<code>flags4</code></td><td>bitfield</td><td>布尔真/假标志四数组（下节详解）。</td></tr>
+<tr><td><code>caste</code></td><td><a href="../pages/Caste.html">caste</a> ID</td><td>生物种姓。</td></tr>
+<tr><td><code>sex</code></td><td><a href="../pages/Male.html">male</a>/<a href="../pages/Female.html">female</a></td><td>性别。</td></tr>
+<tr><td><code>id</code></td><td>number</td><td>生物唯一 id。</td></tr>
+<tr><td><code>status</code> / <code>status2</code> / <code>counters2</code></td><td><a href="../pages/Objects.html">objects</a></td><td>状态与计数器对象（表尾）。</td></tr></tbody></table>
+<pre>完整生物字段（112）：name, custom_profession, profession, profession2, race, pos, idle_area, idle_area_threshold, idle_area_type, follow_distance, path, flags1, flags2, flags3, flags4, meeting, caste, sex, id, millpref, training_level, schedule_id, civ_id, population_id, breed_id, cultural_identity, invasion_id, invasion_section_index, invasion_role, invasion_plan_id, ... （中段字段：body、souls、labor、skills、appearance、health 族 — 细节见 df-structures 与源表）, uwss_skill_role_adjust, uwss_erratic_level, usable_interaction, counters2, status, hist_figure_id, hist_figure_id2, status2</pre>
+<h3><span class="mw-headline" id="Creature_flags">生物标志（Creature flags）</span></h3>
+<p>Creature flags 是布尔真/假值，分成名为 flags1–flags4 的四个数组。</p>
+<table class="wikitable"><tbody><tr><th>数组（Array）</th><th>名称（<a href="../pages/Name.html">Name</a>）</th><th>效果（Effect）</th></tr>
+<tr><td><code>flags1</code></td><td><code>move_state</code></td><td>移动状态。</td></tr>
+<tr><td><code>flags1</code></td><td><code>inactive</code></td><td>把生物标记为 <a href="../pages/Deceased.html">Deceased</a>（死亡）且不再是活跃单位。</td></tr>
+<tr><td><code>flags1</code></td><td><code>has_mood</code> / <code>had_mood</code></td><td>怪心情（<a href="Strange_mood.html">strange mood</a>）相关状态。</td></tr>
+<tr><td><code>flags2</code>–<code>flags4</code></td><td>（其余标志，含年龄相关）</td><td>要塞模式中因 <a href="../pages/Bug.html">bug</a> 被忽略——老死时生物总在春天第一天死去。</td></tr></tbody></table>
+<p>（flags1–flags4 共 116 行标志位，含 move_state、inactive、has_mood、had_mood 等；完整位名见源表与 df-structures。）</p>
+<h3><span class="mw-headline" id="Status">状态（<a href="../pages/Status.html">Status</a>）</span></h3>
+<p>生物的 misc_traits 等状态字段见下表（Field/Value/Effect 行头译中）。</p>
+<pre>misc_traits = vector of unit_misc_trait objects — 与生物特质关联的倒计时，如 cave-adapted（[CAVE_ADAPT]）或需饮酒（[ALCOHOL_DEPENDENCE]）
+eat_history = unit_consumption_logst object — 生物吃喝过的日志，用于由反复吃喝同一物生成不快乐想法
+demand_timeout, mandate_timeout = number
+attacker_ids, attacker_cntdn, face_direction, artifact_name, souls, current_soul, demands, labors, wrestle_items, observed_traps, complaints, parleys, requests, coin_debts, commands, last_command_received_year, last_command_received_season_count, command_gait_index, unit_command_flag, adv_sleep_timer, recent_job_area, recent_jobs（共 26 行）</pre>
+<p><span class="img-ph">🖼 Announce agreement <a href="../pages/Icon.html">icon</a>.png</span> <span class="img-ph">🖼 Adv ui <a href="../pages/%s.html">S</a>.png</span> <span class="img-ph">🖼 Announce monster icon.png</span> <span class="img-ph">🖼 Status yielded icon.png</span></p>
+<p>公告例：“The <a href="Forgotten_beast.html">Forgotten Beast</a> Juwog has come! A towering blob composed of flame. It has a stubby tail and it has a bloated <a href="../pages/Body.html">body</a>. Beware its <a href="Fire.html">fire</a>!”</p>
+<p>生物隐藏不可见时，此公告恰在生物被揭示的瞬间发生。否则立即公告。</p>
+<h2><span class="mw-headline" id="Job_hacking">工作修改</span></h2>
+<p>在检查一间至少排有一项 job 的 <a href="../pages/Workshop.html">workshop</a> 时输入 <code>gui/gm-editor</code>，即可编辑该工作。</p>
+<table class="wikitable"><tbody><tr><th>字段（Field）</th><th>值（Value）</th><th>效果（Effect）</th></tr>
+<tr><td><code>id</code> / <code>list_link</code> / <code>posting_index</code></td><td>number / job_list_link</td><td>工作标识与列表链接。</td></tr>
+<tr><td><code>job_type</code></td><td>number</td><td>工作类型，决定它会做哪些物品。</td></tr>
+<tr><td><code>items</code></td><td>vector</td><td>工作所用物品。</td></tr>
+<tr><td><code>order_id</code></td><td>number</td><td>工作订单 id。</td></tr></tbody></table>
+<pre>完整工作字段（30）：id, list_link, posting_index, job_type, job_subtype, pos, completion_timer, maxdur, flags, mat_type, mat_index, spell, item_type, item_subtype, specflag, specdata, material_category, reaction_name, expire_timer, recheck_cntdn, aux_id, items, specific_refs, general_refs, job_items, guide_path, cur_path_index, spec_loc, art_spec, order_id</pre>
+<h3><span class="mw-headline" id="Job_items">工作物品（Job <a href="../pages/Items.html">items</a>）</span></h3>
+<p>job_items 包含工作所需全部配料的 vector。你可往里插入新 job_item 定义、或删除已有定义，以增删所用配料。所需配料也可通过编辑其数据更改：</p>
+<table class="wikitable"><tbody><tr><th>字段（Field）</th><th>值（Value）</th><th>效果（Effect）</th></tr>
+<tr><td><code>item_type</code></td><td><a href="Item_token.html">item token</a> ID</td><td>工作只接受此种类型物品。-1 接受任何符合其他要求的类型。</td></tr>
+<tr><td><code>item_subtype</code></td><td>item subtype ID</td><td>把所需物品类型进一步限制到特定 subtype。-1 接受任何 subtype。</td></tr>
+<tr><td><code>mat_type</code></td><td><a href="../pages/Material_token.html">material token</a> ID</td><td>工作只接受此材料制成的物品。-1 接受任何材料。</td></tr>
+<tr><td><code>mat_index</code></td><td><a href="Material.html">material</a> subtype ID</td><td>只接受某材料的特定 subtype 制成的物品。-1 接受该材料任何 subtype。</td></tr>
+<tr><td><code>quantity</code></td><td>number</td><td>所需数量。</td></tr>
+<tr><td><code>metal_ore</code> / <code>reaction_class</code> / <code>has_material_reaction_product</code></td><td>flags</td><td>金属矿/反应类/反应产物要求。</td></tr></tbody></table>
+<pre>完整 job_item 字段（24）：item_type, item_subtype, mat_type, mat_index, flags1, quantity, vector_id, flags2, flags3, flags4, flags5, metal_ore, reaction_class, has_material_reaction_product, min_dimension, reagent_index, contains, reaction_id, has_tool_use, dye_color, job_details_flags, job_details_mat_type, job_details_mat_index, job_details_item_flags2</pre>
+<h3><span class="mw-headline" id="Job_item_flags">工作物品标志（Job item flags）</span></h3>
+<p>所有 job ingredient flags 是布尔真/假值，分成名为 flags1–flags3 的三个数组。flags4 与 flags5 设为 0、不存任何标志，大概因为尚未实现。</p>
+<table class="wikitable"><tbody><tr><th>数组（Array）</th><th>名称（Name）</th><th>效果（Effect）</th></tr>
+<tr><td><code>flags1</code></td><td><code>improvable</code></td><td>用于装饰工作，允许此物品每种材料只可装饰一次。“improvable”资格见源注。</td></tr>
+<tr><td><code>flags1</code></td><td><code>butcherable</code></td><td>只允许未屠宰尸体与身体部位。</td></tr>
+<tr><td><code>flags1</code></td><td><code>millable</code></td><td>只允许可在 “<a href="../pages/Mill.html">Mill</a> <a href="../pages/Plants.html">plants</a>” 工作中磨成粉的植物。</td></tr>
+<tr><td><code>flags1</code></td><td><code>allow_buryable</code></td><td>允许带 dead_dwarf 标志的物品。</td></tr>
+<tr><td><code>flags2</code>–<code>flags3</code></td><td>（其余配料标志，共 87 行）</td><td>见源表；flags4/5 为 0。</td></tr></tbody></table>
+<p>加工不可加工植物不产 <a href="../pages/Thread.html">thread</a>（线），只产 seeds（种子）。v52.03 之前，它产 <a href="../pages/Unknown_material.html">unknown material</a>（未知材料）制的线。</p>
+<h1><span class="mw-headline" id="Legacy_hacking">旧版修改（Legacy hacking）</span></h1>
+<p>以下信息多已过时、被 <a href="DFHack.html" class="mw-redirect" title="DFHack">df-structures</a> 取代。</p>
+<h2><span class="mw-headline" id="Version_identification">版本识别</span></h2>
+<p>下表行头：<a href="../pages/Version.html">Version</a>（版本）· MD5 hash · PE timestamp。数值原样（源表多为空格占位与哈希/时间戳值，见源页）。</p>
+<pre>Version | MD5 hash | PE timestamp
+（源表 6 行，含 11a7da1fda05dfc826655d8aff4e9f9b、53BEF285 等值）</pre>
+<h2><span class="mw-headline" id="General_offsets">通用偏移</span></h2>
+<h3><span class="mw-headline" id="Legacy_versions">Legacy 版本</span></h3>
+<p>表头：Description（描述）· 0.40.01 legacy · 0.40.02 legacy。偏移值原样保留（源表 11 行）。</p>
+<h3><span class="mw-headline" id="SDL_versions">SDL 版本</span></h3>
+<p>表头：Description · 0.40.01 SDL · 0.40.02 SDL · 0.47.04 SDL x86。示例值：1D0CD40 / 20f8bc8、1D0CD44 / 20f8bcc、1D0CD48 / 20f8bd0（源表 11 行，数值原样）。</p>
+<h2><span class="mw-headline" id="Map_data">地图数据</span></h2>
+<h3><span class="mw-headline" id="Legacy_versions_2">Legacy 版本</span></h3>
+<p>表头同上（0.40.01/0.40.02 legacy，3 行）。</p>
+<h3><span class="mw-headline" id="SDL_versions_2">SDL 版本</span></h3>
+<p>表头同上（1D0CD40 系，3 行）；示例：2996f24 / 2be609c、2996f3c / ?</p>
+<h3><span class="mw-headline" id="map_info_struct">map_info struct（结构体）</span></h3>
+<table class="wikitable"><tbody><tr><th>类型（Type）</th><th>名称（Name）</th><th>描述（Description）</th></tr>
+<tr><td><code>int32</code></td><td><code>block_count_x</code></td><td>当前地图区域以 16x16 <a href="../pages/Blocks.html">blocks</a> 计的尺寸。</td></tr>
+<tr><td><code>int32</code></td><td><code>block_count_y</code></td><td>（同上 Y 维）</td></tr>
+<tr><td><code>int32</code></td><td><code>block_count_z</code></td><td>应与 tile_count_z 相同。</td></tr>
+<tr><td><code>int32</code></td><td><code>tile_count_x</code></td><td>当前地图区域以 tiles 计的尺寸。</td></tr>
+<tr><td><code>int32</code></td><td><code>tile_count_y</code> / <code>tile_count_z</code></td><td>其余维度计数（共 9 行）。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Map_block_data_offsets">地图块数据偏移</span></h3>
+<p>表头：Description · 0.40.01–02 · 0.47.04 SDL x86。示例：0060→0054、0062→0056、0064→0058、006a→005e（源表 15 行，偏移原样）。</p>
+<p>版本兼容说明：0.40.01/0.40.02 legacy 与 SDL 及 0.47.04 SDL x86 为主要历史偏移目标；更晚版本请用 df-structures 与 DFHack gui/gm-editor（见上文现代路径），不要套用本节旧偏移。风险：写错偏移/标志位可直接损坏存档或崩溃——尤其 flags、job_items 增删与地址值，须在备份存档上操作。</p>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macros and keymaps - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Macros_and_keymaps" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Macros_and_keymaps.html">英文原页</a></nav>
+<h1>Macros and keymaps<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 325370（2026-11-26T07:14:19Z）· <a href="https://dwarffortresswiki.org/index.php/Macros_and_keymaps" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="padding:0.2em; border:1px solid #db8; border-radius: 2px; background:#FFE0CC; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Macros_and_keymaps" title="DF2014:Macros and keymaps"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p>玩 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 意味着大量点击和/或打字。游戏有内置的宏/键位映射系统。使用它或任何外部程序，能在倾倒、重砌墙、指定等事上为你省下大把时间。游戏设置里可把 “Keyboard cursor enabled”（启用键盘光标）设为 yes，以便宏采矿指定。不幸的是宏只能做键盘输入，意味着随着 v50 鼠标/UI 大改，宏远比过去受限。据说有重新引入更多键盘控制的计划，但尚未实现。
+</p><p><b>请记住，本页列出的许多功能与技术在 v50 版本中尚未测试。</b>
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#DF_macros"><span class="tocnumber">1</span> <span class="toctext">DF 宏</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Creating_macros"><span class="tocnumber">1.1</span> <span class="toctext">创建宏</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Tuning_macros"><span class="tocnumber">1.2</span> <span class="toctext">调优宏</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-4"><a href="#External_utilities"><span class="tocnumber">2</span> <span class="toctext">外部工具</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#QuickFort"><span class="tocnumber">2.1</span> <span class="toctext">QuickFort</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#AutoHotKey"><span class="tocnumber">2.2</span> <span class="toctext">AutoHotKey</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Fluxbox_.2B_xvkbd"><span class="tocnumber">2.3</span> <span class="toctext">Fluxbox + xvkbd</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-8"><a href="#Useful_Macro_Ideas"><span class="tocnumber">3</span> <span class="toctext">有用的宏点子</span></a>
+<ul>
+<li class="toclevel-2 tocsection-9"><a href="#Large_Bedrooms"><span class="tocnumber">3.1</span> <span class="toctext">大卧室</span></a>
+<ul><li class="toclevel-3 tocsection-10"><a href="#Placing_Beds_and_Furnitures"><span class="tocnumber">3.1.1</span> <span class="toctext">摆放床与家具</span></a></li></ul></li>
+<li class="toclevel-2 tocsection-11"><a href="#Mass_Trap_Builder"><span class="tocnumber">3.2</span> <span class="toctext">批量陷阱建造器</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Custom_Uniforms"><span class="tocnumber">3.3</span> <span class="toctext">自定义制服</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Digging_in_Odd_Directions.2FShapes"><span class="tocnumber">3.4</span> <span class="toctext">奇异方向/形状挖掘</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Downshafts"><span class="tocnumber">3.5</span> <span class="toctext">下行竖井</span></a></li>
+</ul></li>
+<li class="toclevel-1 tocsection-15"><a href="#Troubleshooting_Scripts"><span class="tocnumber">4</span> <span class="toctext">脚本排障</span></a>
+<ul><li class="toclevel-2 tocsection-16"><a href="#General_Fortress_Mode_Hotkeys_Script"><span class="tocnumber">4.1</span> <span class="toctext">通用要塞模式快捷键脚本</span></a></li></ul></li>
+</ul></div>
+
+<h2><span class="mw-headline" id="DF_macros">DF 宏</span></h2>
+<h3><span class="mw-headline" id="Creating_macros">创建宏</span></h3>
+<p>在 DF 内创建宏的<a href="Controls.html" title="Controls">控制</a>如下：
+</p>
+<ul><li><kbd>Ctrl</kbd>+<kbd>r</kbd> = 录制（屏幕左上角会显示 REC，再按 <kbd>Ctrl</kbd>+<kbd>r</kbd> 结束录制）</li>
+<li><kbd>Ctrl</kbd>+<kbd>s</kbd> = 保存（给宏命名后按 <kbd>Enter</kbd>）</li>
+<li><kbd>Ctrl</kbd>+<kbd>l</kbd> = 加载（load）</li>
+<li><kbd>Ctrl</kbd>+<kbd>u</kbd>+number = 设为重复 [number] 次（最多 99）——注意这似乎在 v50.05 已坏</li>
+<li><kbd>Ctrl</kbd>+<kbd>p</kbd> = 播放（play）（屏幕左上角会显示 PLAY，按住时重复播放，鼠标光标离开游戏界面时重复的宏会停止）</li></ul>
+<p>要创建宏，按 <kbd>Ctrl</kbd>+<kbd>r</kbd> 开始录制你的操作。录完想录的动作后，再按 <kbd>Ctrl</kbd>+<kbd>r</kbd> 停止录制，并用 <kbd>Ctrl</kbd>+<kbd>s</kbd> 保存宏。宏随即加入你的宏列表。要从列表加载宏，只需按 <kbd>Ctrl</kbd>+<kbd>l</kbd>。若你刚录了宏，哪怕不保存它也已加载。随后你可用 <kbd>Ctrl</kbd>+<kbd>p</kbd> 随时播放该宏。你也可按 <kbd>Ctrl</kbd>+<kbd>u</kbd>、输入两位数、再按 <kbd>Ctrl</kbd>+<kbd>p</kbd> 开始播放会话，来把宏设为重复。从播放窗口移开鼠标、或以其他方式让 <a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a> 失焦，是打断宏会话继续进行的好（恼人）方法（也是唯一已知方法）。
+</p><p>宏存放在 <code>&lt;Dwarf Fortress&gt;/prefs/macros/</code> 文件夹中。宏以 .mak 格式保存。宏文件第一行必须与文件名匹配，否则文件不会被识别为有效宏。哪怕简单宏的录制文件——例如创建一条宽 3 格的斜坡——也可能已有高达 50 条命令列出。这是因为按下的键的每个可能<a href="Key_bindings.html" class="mw-redirect" title="Key bindings">绑定</a>都包含在宏中、放在一个块里（而 <kbd>r</kbd> 代表斜坡，默认有很多绑定）。
+</p>
+<pre>pressing_enter_recorded
+		SELECT
+		CLOSE_MEGA_ANNOUNCEMENT
+		WORLD_PARAM_ENTER_VALUE
+		SETUPGAME_SAVE_PROFILE_GO
+		D_BURROWS_DEFINE
+		D_MILITARY_ALERTS_SET
+	End of group
+		CUSTOM_CTRL_R
+	End of group
+End of macro
+</pre>
+<p>在此例中，录制开始、按下回车、录制停止。使用此宏时，文件中每个底层命令都会被调用（若可能）。若你在指定菜单中，它会像选择一样反应，其他命令会被忽略。若你在活动区菜单中，它会像在那里按回车。宏总是以一个包含录制结束的块结尾。但执行宏似乎会忽略此命令。若你改过键位绑定，你会得到不同结果，因为记录的是底层命令，而非按下的键。<br />
+创建或编辑你自己的宏时，只用那些你真正想要的命令是个好主意。
+</p>
+<pre>ramping_created
+		DESIGNATE_RAMP
+	End of group
+		CURSOR_DOWN_Z
+	End of group
+		SELECT
+	End of group
+		CURSOR_RIGHT
+	End of group
+		CURSOR_RIGHT
+	End of group
+		SELECT
+	End of group
+		CURSOR_LEFT
+	End of group
+		CURSOR_LEFT
+	End of group
+		CURSOR_UP
+	End of group
+End of macro
+</pre>
+<p>这个自制例子会指定一条宽 3 格、位于下方一个 <a href="../pages/Z-level.html">z-level</a> 的斜坡，并把光标放在可使宏下次执行继续往下走的位置。第一行必须是文件名。你可以看到每次按键都有分组标签。这些对可工作的宏很重要。<br />
+未知是否有创建循环/迭代、其他编程功能或注释的可能。<br />
+</p><p>在游戏内删除宏，可按 <kbd>Esc</kbd>，然后选择 <a href="../pages/Keybindings.html">Keybindings</a> &gt; <a href="../pages/Macros.html">Macros</a>（键位绑定 &gt; 宏）。在想删的宏上按 <kbd>Backspace</kbd>，再按 <kbd>Esc</kbd> 并选择 "<a href="../pages/Save.html">Save</a> and Exit"（保存并退出）。这会永久删除对应的宏文件。否则，你可从 <a href="../pages/Init.html">init</a>/macros/ 文件夹删除对应的 .mak 文件，不过那只在下次运行 DF 时才生效。
+</p><p>游戏运行时更改宏，用的是反直觉流程。编辑宏文件后，给它备份一份、按上法删除该宏。但在保存改动前，把备份文件放到 init/macros/ 文件夹。然后保存改动，并用 <kbd>Ctrl</kbd>+<kbd>l</kbd> 重新加载宏。
+</p><p>添加宏也可做，借助上述改宏流程。会先录一个“dummy”（哑）宏并保存，再删除它。要添加的宏会替代那个哑文件。
+</p>
+<pre>macroscreen
+		OPTIONS
+	End of group
+		STANDARDSCROLL_DOWN
+		CURSOR_DOWN
+	End of group
+		STANDARDSCROLL_DOWN
+		CURSOR_DOWN
+	End of group
+		SELECT
+	End of group
+		SELECT
+	End of group
+End of macro
+</pre>
+<h3><span class="mw-headline" id="Tuning_macros">调优宏</span></h3>
+<p>宏包含的命令越少，运行越快。这意味着加速宏的第一种方法，是通过优化你指定动作的“路径”，避免不必要的步骤。
+</p><p>第二种、也是最有效加速的方法，是删掉 DF 录制的所有多余命令。你保存的宏位于 <code>prefs/macros</code> 文件夹（位置见<a href="Game_folders_and_files.html" title="Game folders and files">游戏文件夹与文件</a>），可用任何基本文本编辑程序编辑。多余命令会被游戏忽略，但处理它们仍要花时间。移动光标 3 处（上/下）或 4 处（右/左）就会录下命令，大多数其他键绑定更多命令。例如按 <kbd>d</kbd> 会录下超过 30 条命令。
+</p><p>例如，下面的代码是一个简单宏：它选择挖掘指定，把光标右移一格，然后指定那格开挖。
+</p>
+<pre>example
+		OPTION4
+		CUSTOM_D
+		WORLD_PARAM_DELETE
+		LEGENDS_EXPORT_DETAILED_MAP
+		A_COMBAT_DODGE
+		A_STATUS_DESC
+		A_SLEEP_DAWN
+		A_INV_DROP
+		SETUP_NOTES_DELETE_NOTE
+		BUILDJOB_TARGET_RIGHT
+		BUILDJOB_BED_DORMITORY
+		BUILDJOB_FARM_WINTER
+		BUILDJOB_RACKSTAND_KILL2
+		HOTKEY_BUILDING_DOOR
+		HOTKEY_BUILDING_CONSTRUCTION_STAIR_DOWN
+		HOTKEY_BUILDING_WORKSHOP_DYER
+		BUILDING_ORIENT_RIGHT
+		BUILDING_ADVANCE_STAGE
+		BUILDING_TRIGGER_MAX_SIZE_DOWN
+		BUILDING_TRACK_STOP_DUMP
+		HOTKEY_GLASS_DOOR
+		HOTKEY_CARPENTER_DOOR
+		HOTKEY_MASON_DOOR
+		HOTKEY_TRAP_DOOR
+		BUILDJOB_STOCKPILE_DELETE_CHILD
+		STOCKPILE_ARMOR
+		STOCKPILE_SETTINGS_DISABLE
+		STORES_DUMP
+		ORDERS_DYED_CLOTH
+		ORDERS_ZONE_DRINKING
+		D_DESIGNATE
+		D_HAULING_STOP_LC_DIR
+		D_BURROWS_DELETE
+		D_NOTE_DELETE
+		D_NOTE_ROUTE_DELETE
+		D_BITEM_DUMP
+		D_LOOK_DUMP
+		ARENA_CREATURE_SIDE_UP
+		ASSIGNTRADE_SORT
+		DESIGNATE_DUMP
+		DESIGNATE_DIG
+		ITEM_DUMP
+		D_MILITARY_DISBAND_SQUAD
+		D_MILITARY_ALERTS_DELETE
+		D_MILITARY_AMMUNITION_REMOVE_ITEM
+		D_MILITARY_DELETE_UNIFORM
+		STRING_A100
+	End of group
+		STANDARDSCROLL_RIGHT
+		CURSOR_RIGHT
+		WORLD_PARAM_INCREASE
+		A_MOVE_E
+	End of group
+		SELECT
+		CLOSE_MEGA_ANNOUNCEMENT
+		WORLD_PARAM_ENTER_VALUE
+		SETUPGAME_SAVE_PROFILE_GO
+		D_BURROWS_DEFINE
+		D_MILITARY_ALERTS_SET
+	End of group
+		SELECT
+		CLOSE_MEGA_ANNOUNCEMENT
+		WORLD_PARAM_ENTER_VALUE
+		SETUPGAME_SAVE_PROFILE_GO
+		D_BURROWS_DEFINE
+		D_MILITARY_ALERTS_SET
+	End of group
+		CUSTOM_CTRL_R
+	End of group
+End of macro
+</pre>
+<p>这里是同一代码，删去全部多余命令后优化过。每宏末尾还有一条额外的 CUSTOM_CTRL_R 命令，也可删掉。
+</p>
+<pre>example
+		DESIGNATE_DIG
+	End of group
+		CURSOR_RIGHT
+	End of group
+		SELECT
+	End of group
+		SELECT
+	End of group
+End of macro
+</pre>
+<p><br />
+第三种加速宏的方法，是在游戏或 <code><a href="Init.txt.html" title="Init.txt">init.txt</a></code> 文件中改<a href="Settings.html#Input_timings" title="Settings">设置</a>，需找到以下行：
+</p>
+<pre>[KEY_REPEAT_ACCEL_LIMIT:8]
+[KEY_REPEAT_ACCEL_START:10]
+[MACRO_MS:15]
+</pre>
+<ul><li><code>MACRO_MS</code> 设置是宏指令间隔的毫秒数（默认 15，允许每秒 1000/15 条指令，约 66 条）。减小它会让宏运行<b>更快</b>，不过减小过头会使宏运行期间游戏无响应、或跳过宏命令。</li>
+<li><code>KEY_REPEAT_ACCEL_START</code> 与 <code>KEY_REPEAT_ACCEL_LIMIT</code> 设置仅与录制宏时相关。</li></ul>
+<h2><span class="mw-headline" id="External_utilities">外部工具</span></h2>
+<h3><span class="mw-headline" id="QuickFort"><a rel="nofollow" class="external text" href="https://docs.dfhack.org/en/stable/docs/tools/gui/quickfort.html">QuickFort</a></span></h3>
+<p>这是 quickfort 脚本的图形界面，它读取存好的蓝图文件、把它们应用到游戏地图上。你可以应用指定挖掘、建造建筑、放置库存堆放区、标记区域等蓝图。若你发觉自己花时间在要塞里做类似或重复的设计，此工具能帮上大忙。
+</p>
+<h3><span class="mw-headline" id="AutoHotKey"><a href="../pages/AutoHotKey.html">AutoHotKey</a></span></h3>
+<p>AutoHotKey 是一种强大、易用的脚本语言，能模拟按键。（还有其他功能）
+</p><p>入门：
+</p>
+<ol><li>去 <a rel="nofollow" class="external text" href="http://www.autohotkey.com/">AutoHotKey 网站</a>下载 AutoHotKey。安装简单，该程序系统资源占用极小。</li>
+<li>阅读它的<a rel="nofollow" class="external text" href="http://www.autohotkey.com/docs/Tutorial.htm">快速入门指南</a>，开始写你的宏脚本（文件类型 .ahk），可包含任意数量命令。你可通过双击 .ahk 文件、或给你宏分配快捷键来激活脚本。两者都可随时进行——哪怕就在游戏中间。AutoHotKey 还允许自动激活脚本。</li></ol>
+<h3><span id="Fluxbox_+_xvkbd"></span><span class="mw-headline" id="Fluxbox_.2B_xvkbd">Fluxbox + xvkbd</span></h3>
+<p>在 Linux 上，这是个相当酷的方案。可以用外部工具（如 fluxbox——linux 窗口管理器 + xvkbd——带一些宏能力的 linux 虚拟键盘，供信息亭使用）创建宏。见文档<a href="Fluxbox_macros.html" title="Fluxbox macros">此处</a>。
+</p><p>优点：
+</p>
+<ul><li>执行更快</li>
+<li>脚本编写更易</li>
+<li>代码可移植</li></ul>
+<p>缺点：
+</p>
+<ul><li>有时需要时序配合</li>
+<li>需要 xvkbd（至少在 Linux 上）</li>
+<li>需要一些特殊键位保留</li></ul>
+<p><b>另请参阅 <a href="https://dwarffortresswiki.org/index.php/40d:Macros_and_Keymaps" class="mw-redirect" title="40d:Macros and Keymaps">40d 宏页</a>，那里很多内容完全适用。若你验证了它能用，请把它移到本页。</b>
+</p>
+<h2><span class="mw-headline" id="Useful_Macro_Ideas">有用的宏点子</span></h2>
+<p>以下是其他玩家发现有用的宏点子，可能使你的要塞管理更易。大多数宏强烈建议在按播放键前先<b>暂停游戏</b>，避免矮人做出意外行为，例如矮人生产，或任何自动缩放至别处位置的事。
+</p>
+<h3><span class="mw-headline" id="Large_Bedrooms">大卧室</span></h3>
+<p>卧室、尤其较大的或一大片相同的，涉及很多指定与建造订单。这些宏就是为简化流程而设计。对所有这类批量建造宏，你可能想临时禁止任何神器或大师家具，避免把过分贵重的物品给你的矮人平民。
+</p>
+<h4><span class="mw-headline" id="Placing_Beds_and_Furnitures">摆放床与家具</span></h4>
+<p>放任何床或家具前，它有些障碍，因为键盘光标每次指定建造时都会回到屏幕中间格。
+</p><p>于是你录了一个宏挖出一系列卧室，现在得把它们填满。调出 <kbd>b</kbd>uild（建造）菜单，选 <kbd>f</kbd>urniture（家具）<kbd>b</kbd>ed（床），选 "use closest <a href="Material.html">material</a>"（用最近材料）和 "<a href="../pages/Keep.html">keep</a> <a href="../pages/Building.html">building</a> after placement"（放置后继续建造），走到你想放第一张床的位置。
+</p><p>开一个新宏（<kbd>Ctrl</kbd>+<kbd>r</kbd>），放这张床（从列表选第一张床），然后移动到序列中的下一间卧室。重复直到到达这一排的末尾。若你在多排长卧室里放床，把光标移到下一排第一张床处，能更快。用 <kbd>w</kbd>/<kbd>a</kbd>/<kbd>s</kbd>/<kbd>d</kbd> 让宏向前循环——记录的宏会从起点移开 11 格。关掉宏录制（<kbd>Ctrl</kbd>+<kbd>r</kbd>），但不要退出建造菜单。
+</p><p>随后你可如愿保存你的宏，不过没必要。
+</p><p>播放该宏（<kbd>Ctrl</kbd>+<kbd>p</kbd>），你刚刚又摆好了一排。重复直到你有足够卧室、或床用完。
+</p>
+<h3><span class="mw-headline" id="Mass_Trap_Builder">批量陷阱建造器</span></h3>
+<p>这基本上和在卧室里建物品一样，只是对象换成陷阱。适合给整条走廊布满武器陷阱或落石陷阱。
+</p>
+<h3><span class="mw-headline" id="Custom_Uniforms">自定义制服</span></h3>
+<p>由于自定义制服无法从一座要塞保存到另一座，每次新出发后重制它们可能很繁琐。相反，你可以录几个宏来创建你的每套自定义制服（全盔甲斧矮人、轻甲摔跤手、弓箭手、平民等）。建议在进入 (m)ilitary（军事）界面之前、从主窗口开始录每条宏，并避免在宏里包含制服命名。由于制服菜单的设置方式，你还应注意，录宏时不要把光标移回制服列表，否则可能出问题。照例，开始录制或播放前先暂停游戏。
+</p>
+<h3><span id="Digging_in_Odd_Directions/Shapes"></span><span class="mw-headline" id="Digging_in_Odd_Directions.2FShapes">奇异方向/形状挖掘</span></h3>
+<p>虽然在 6 个可能的线性方向（North 北、East 东、South 南、West 西、Up 上、Down 下）中长距离指定采矿非常简单快速，但专门挖掘如斜向走廊、圆形房间等就更难了。例如，值得录 4 条宏，每条在非标准方向（NE、NW、SW、SE）挖一段宽 3 格的短走廊。这样当你想要一条 45 度角的走廊时，只需加载合适的宏、不断播放直到走廊达到所需长度。
+</p>
+<h3><span class="mw-headline" id="Downshafts">下行竖井</span></h3>
+<p>简单的上下楼梯很容易做，但若你的标准要塞布局包含楼梯周边有空档，如下……
+</p>
+<pre>       (rooms)
+
+        %%..%%
+        %....%
+(more   ..XX.. (still
+ rooms) ..XX..  more
+        %....%  rooms)
+        %%..%%
+
+       (etc...)
+</pre>
+<p>……一次为多个 Z-level 指定这一切可能很麻烦。相反，从一个参考点（比如 2x2 竖井的左上楼梯或类似）创建一个宏、按录制，然后按你喜欢的样子指定楼梯区域。把光标移回参考点、下移一个 Z-level，然后停止录制。现在你可加载它，在任何需要的地方播放。
+</p><p>为更酷，在文本编辑器里按上法剪掉多余命令。然后高亮整个宏、复制粘贴到一个新文件，把命令复制 5 次或你想要的任意次数。然后把新宏另存为单独文件（务必同时在宏文本顶部改名）。这样你就能有易用的宏来挖你自己的标准楼梯井。分 1 层、5 层、20 层单独的宏似乎效果很好。
+</p>
+<h2><span class="mw-headline" id="Troubleshooting_Scripts">脚本排障</span></h2>
+<p>用户在让外部脚本工作时可能遇到一些问题，尤其在低帧率下使用循环脚本时。
+</p>
+<ul><li>若帧率低，试在宏内加延迟（例如 "<a href="../pages/Sleep.html">Sleep</a> 100" 暂停 100 毫秒），让界面跟得上。若有嵌套循环，有时在内层循环末尾加一个暂停，就是刷新键盘缓冲所需的全部。</li>
+<li>在每次模拟按键期间和之后加延迟的另一种方法是，在宏开头放 <b>SetKeyDelay, 40, 40</b>。</li>
+<li>确保 Dwarf Fortress 保持焦点。IM 窗口是敌人！谁还需要朋友？你有 Dwarf Fortress。</li>
+<li>这可能不言自明，但大多数宏假定标准键位映射。若你用的是非标准键位，你可能得改宏才能让它工作。</li>
+<li>来访的联络官可能调出吞噬按键的界面，使长循环脚本与游戏预期错位。在跑长脚本前等告别界面出现，或干脆事先暂停游戏。</li>
+<li><b>SendPlay</b> 函数支持 <b>Send</b> 函数不支持的键，例如 <kbd>Shift-Enter</kbd>。据 AutoHotKey 文档，<b>SendPlay</b> 也可能更能防止按键丢失。</li></ul>
+<h3><span class="mw-headline" id="General_Fortress_Mode_Hotkeys_Script">通用要塞模式快捷键脚本</span></h3>
+<p>一次加速各种指定的尝试。包括上下楼梯建造器、快速上下移动，以及一些选中并前进的键。详见 <a href="https://dwarffortresswiki.org/index.php/User:DDR" title="User:DDR">user:DDR#Dwarf_Fortress_General_AHK_Script</a>。
+</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

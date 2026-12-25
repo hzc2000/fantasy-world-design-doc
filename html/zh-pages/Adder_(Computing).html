@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adder (Computing) - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Adder_%28Computing%29" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Adder_(Computing).html">英文原页</a></nav>
+<h1>Adder (Computing)<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 295176（2023-09-14T23:15:53Z）· <a href="https://dwarffortresswiki.org/index.php/Adder_%28Computing%29" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（14 节）</summary><ul><li style="margin-left:16px"><a href="#Incrementation">递增</a></li><li style="margin-left:32px"><a href="#1_bit_incrementation">1 位递增</a></li><li style="margin-left:32px"><a href="#2_bit_incrementation">2 位递增</a></li><li style="margin-left:32px"><a href="#2_bit_decrementation">2 位递减</a></li><li style="margin-left:32px"><a href="#3_or_more_bit_incrementation_or_decrementation">3 位以上递增或递减</a></li><li style="margin-left:32px"><a href="#Counting">计数</a></li><li style="margin-left:32px"><a href="#Addition_via_increment.2Fdecrement">通过递增／递减进行加法</a></li><li style="margin-left:16px"><a href="#Addition">加法</a></li><li style="margin-left:32px"><a href="#1_bit_add">1 位加法</a></li><li style="margin-left:32px"><a href="#2_or_more_bit_add">2 位以上加法</a></li><li style="margin-left:32px"><a href="#n_bit_subtract">n 位减法</a></li><li style="margin-left:32px"><a href="#Add_with_carry">带进位加法</a></li><li style="margin-left:32px"><a href="#Look-ahead_carry">超前进位</a></li><li style="margin-left:16px"><a href="#Multiplication_and_division">乘法与除法</a></li></ul></details>
+<main>
+<p>!!<a href="../pages/Unknown.html">UNKNOWN</a>!! · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Adder_%28Computing%29">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p><b><a href="Computing.html">Computing</a> 系列的一部分（Part of a series on Computing）</b> <a href="../pages/Logic.html">Logic</a>（逻辑）：<a href="../pages/Animal.html">Animal</a> <a href="Creature.html">Creature</a> <a href="../pages/Fluid.html">Fluid</a> Mechanical <a href="../pages/Minecart.html">Minecart</a> | Components（组件）：<a href="Adder.html">Adder</a> <a href="../pages/Memory.html">Memory</a> <a href="../pages/Repeater.html">Repeater</a></p>
+<p>如需蛇类，见 Adder（蝰蛇）。</p>
+<p><span class="img-ph">🖼 7x191.PNG</span></p>
+<p>理解加法原理对许多 <a href="../pages/Dwarven.html">dwarven</a> logic devices（矮人逻辑装置）很重要。Addition 可用于追踪各种数值的装置，如 <a href="../pages/Stockpile.html">stockpile</a> 中的物品数量、自某个特定事件以来过去的年份数，或更抽象的 computation（计算）。Addition 在处理 binary <a href="../pages/Values.html">values</a>（二进制值）时最简单。其他进制的加法也是可能的，但本页专注于二进制加法（binary addition）。Addition 需要选择任意数量的 bits（位，即数位）进行相加，不过大于加法器设计范围的数字可通过带进位的 sequential additions（顺序加法）相加。为了讨论方便，最低有效数位（least significant digit）被看作第一位或最右边的数位。在开始做一个 adder（加法器）之前，应熟悉逻辑门 NOT（非）、OR（或）、XOR（异或）和 AND（与）。这些逻辑门的描述见 mechanical（机械）、fluid（流体）、creature（生物）和 <a href="Animal_logic.html">animal logic</a>（动物逻辑）。Addition 还需要要相加的值，这些值需要存放在某种 memory（存储）中。</p>
+<h2 id="Incrementation">递增</h2>
+<p>简单设计通常不需要完整加法器，而只需要对某个值进行递增或递减——每当某个事件发生时给该值加一或减一。</p>
+<h3 id="1_bit_incrementation">1 位递增</h3>
+<p>最简单的递增是 1 位递增器：它像一个 toggle（翻转开关）。因为它只有 1 位，所以它只能表示 0 和 1 两态。</p>
+<h3 id="2_bit_incrementation">2 位递增</h3>
+<p>一个递增器有时也称为 counter（计数器），会数 0、1、2、3、0、1…，依此类推。它本质上是两条二进制位（binary digits），[1] 与 [2]，其中 [1] 是最低有效位（least significant bit），[2] 是最高有效位（most significant bit）。计数时（递增时），[1] 每一"步"都会翻转，而 [2] 只在 [1] 从开翻到关（或反之，取决于其逻辑类型）时翻转——这会在二进制中产生 00 -&gt; 01 -&gt; 10 -&gt; 11 -&gt; 00 的计数循环。</p>
+<h3 id="2_bit_decrementation">2 位递减</h3>
+<p>一个递减计数器会数 3、2、1、0、3、2…依此类推。它本质上是两条二进制位（binary digits），[1] 与 [2]，其中 [1] 是最低有效位（least significant bit），[2] 是最高有效位（most significant bit）。递减计数时，[2] 只在 [1] 从关翻到开（取决于其逻辑类型）时翻转，而 [1] 每一"步"都会翻转——这会在二进制中产生 11 -&gt; 10 -&gt; 01 -&gt; 00 -&gt; 11 的计数循环。</p>
+<h3 id="3_or_more_bit_incrementation_or_decrementation">3 位以上递增或递减</h3>
+<p>超过 2 位后，3 位以上计数器会 propagation（传播）carry（进位）到更高的位。上面给出的 2 位设计并不难推广到任意位宽。</p>
+<p>递增（伪代码，未译）：</p>
+<pre>set [carry] equal to [1]  -- if our first bit is 1, begin a carry
+[1] becomes equal to NOT[1] -- our first bit inverts its value
+set n equal to 2  -- move to the next bit position
+while n&lt;=bitcount -- while we have yet not dealt with all bits
+  [n] becomes equal to [n]XOR[carry]  -- increment the next bit if we have a carry
+  [carry] becomes equal to NOT[n] AND [carry] -- if our value for the nth bit has rolled over, propagate the carry; otherwise, end the carry
+  n becomes equal to n+1 -- move to the next bit position
+end</pre>
+<p>递减（伪代码，未译）：</p>
+<pre>set [carry] equal to NOT[1]  -- if our first bit is 0, begin a carry
+[1] becomes equal to NOT[1] -- our first bit inverts its value
+set n equal to 2  -- move to the next bit position
+while n&lt;=bitcount -- while we have yet not dealt with all bits
+  [n] becomes equal to [n]XOR[carry]  -- decrement the next bit if we have a carry
+  [carry] becomes equal to [n] AND [carry] -- if our value for the nth bit has rolled over, propagate the carry; otherwise, end the carry
+  n becomes equal to n+1 -- move to the next bit position
+end</pre>
+<h3 id="Counting">计数</h3>
+<p>大多数计数器都要数到 <a href="../pages/Count.html">count</a> 指定的任意数值，例如在某事件发生指定次数后才激活。读者若有兴趣，可参考其他计数器设计（链接： decrementation counters 递减计数器）。</p>
+<h3 id="Addition_via_increment.2Fdecrement">通过递增／递减进行加法</h3>
+<p>若你已有一台 counter（计数器），你也可以用它进行加法：在 counter 归零时给你的操作模块（operational module）发一个信号即可，而不是等计数器的 next state（下一状态）被触发（这在没有 counter 时很难做到）。</p>
+<h2 id="Addition">加法</h2>
+<p>一个从两数 A 与 B 求和 C 的简单加法器，由两个 bit inputs（位输入）和两个 bit outputs（位输出）构成。</p>
+<h3 id="1_bit_add">1 位加法</h3>
+<p>一个 1 位加法器是一个 XOR gate（异或门），带通向 C 的输出和通向 carry 位的输出。逻辑很简单：若 A 与 B 两者都为真，则 C 保持为假、carry 为真；若只有 A 或 B 为真，则 C 为真、carry 为假；若两者都为假，则 C 与 carry 都为假。这就是 XOR 的工作方式，加上一个 AND gate（与门）给 carry 位。</p>
+<h3 id="2_or_more_bit_add">2 位以上加法</h3>
+<p><span class="img-ph">🖼 9bit adder prototype 10100010notes.PNG</span></p>
+<p>正如递增器那样，adder 可以扩展到串联任意多位。每一位都需要一个 XOR gate 与一个 AND gate 组成全加器（full adder），以及亚 threshold（阈值）的 carry propagation（进位传播）的条件，归因于模拟信号的延迟（delay）和逻辑门的复杂性。构建一个 2 位加法器相对简单，但可能会占好几个 tiles。</p>
+<h3 id="n_bit_subtract">n 位减法</h3>
+<p>正如最初展示的那样，比较两个数的另一个方法，是把两个数都递增到数值相等或它们本身相等为止。用二进制做减法，需要在开端借一个 borrow bit（借位）。</p>
+<h3 id="Add_with_carry">带进位加法</h3>
+<p>进位处理会消耗额外开关。带进位加法本身就是一个全加器。</p>
+<h3 id="Look-ahead_carry">超前进位</h3>
+<p>Add with carry 的一个设计特点是，你需要在进行每一位的加法前，先算出每一次比较所有位的和的进位。基于此，可以并行地处理各种位长度的加法，因为进位不会传播过一个 carry-ending bit（以进位结束的位）。这可以极大地减少两个数值相加所需的时间。</p>
+<p>Jong 的矮人计算机使用 look-ahead（超前）来加速加法，且能够进行 add-with-carry（带进位加法）。该设计可以进一步压缩成一个非常紧凑且通用的全加器： User:Larix/Adder。如需使用 <a href="Creature_logic.html">creature logic</a>（生物逻辑）的示例，见 Look-ahead Add（超前加法）。</p>
+<h2 id="Multiplication_and_division">乘法与除法</h2>
+<p>虽然超出本页范围，但类似的逻辑工具可用来乘或除两个数值。最简单（但最慢）的实现中，两者都可表示为 sequential addition or subtraction（顺序加法或减法），把一个 adder 与一个 counter 集成起来。也可用 Egyptian multiplication and division（埃及乘除法）来做。</p>
+<p>User:BaronW 的页面演示了这样一台 awe-inspiring mechanical calculator（令人叹为观止的机械计算器）的动作。</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

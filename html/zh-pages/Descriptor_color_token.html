@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descriptor color token - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Descriptor_color_token" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Descriptor_color_token.html">英文原页</a></nav>
+<h1>Descriptor color token<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 298900（2024-04-02T16:12:17Z）· <a href="https://dwarffortresswiki.org/index.php/Descriptor_color_token" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffootresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Descriptor_color_token" title="DF2014:Descriptor color token"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p>用于定义游戏中 descriptive <a href="../pages/Colors.html">colors</a>（描述色）的 <a href="../pages/Tokens.html">Tokens</a>（标记），供 dyes（染料）、<a href="../pages/Materials.html">materials</a>（材料）与 tissues（组织）使用。勿与定义游戏内图形显示颜色的 game's <a href="Color_scheme.html">color scheme</a>（游戏配色方案）混淆。</p>
+<h2><span class="mw-headline" id="Tokens">Tokens（标记）</span></h2>
+<table class="wikitable"><tbody><tr><th><a href="Token.html">Token</a></th><th>Arguments（参数）</th><th>Usage（用法）</th><th>Description（说明）</th></tr>
+<tr><td><code>NAME</code></td><td>string</td><td>Required</td><td>此色在游戏内如何称呼（What this <a href="Color.html">color</a> will be called in-game）。</td></tr>
+<tr><td><code>WORD</code></td><td>tag</td><td>Required</td><td>把此色与任意数量 words（词）关联。历史人物可按其 TL_COLOR_MODIFIER 的颜色命名（Historical figures can be named after the color of their TL_COLOR_MODIFIER）。若该描述只能为单色似乎 more notable（更显著）。</td></tr>
+<tr><td><code>RGB</code></td><td>red:green:blue</td><td>Required</td><td>以 additive RGB system（加色 RGB 系统）决定此色 exact color <a href="Value.html">value</a>（确切色值）。此色不在游戏内显示，但随机生成野兽使用此色时，其 <a href="../pages/Tile.html">tile</a> color 由此近似定义。[<a href="../pages/Verify.html">Verify</a>] 每值范围 0-255。</td></tr></tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #d0e1d0;"><div style="font-size: 114%; margin: 0 6em;"><a href="Modding.html" title="Modding">模组导航</a></div></th></tr>
+<tr><th scope="row" style="background-color:#d0e1d0;"><a href="../pages/RAW.html">Raw</a> 对象</th><td><a href="../pages/Descriptor_color.html">Descriptor color</a> · Color · Descriptor pattern · Descriptor <a href="../pages/Shape.html">shape</a> · <a href="Material.html">Material</a> type · Material definition · <a href="Creature.html">Creature</a> · <a href="../pages/Body.html">Body</a> · Tissue · Body detail plan</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weapon - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Weapon" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Weapon.html">英文原页</a></nav>
+<h1>Weapon<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325747（2026-12-08T17:26:45Z）· <a href="https://dwarffortresswiki.org/index.php/Weapon" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V">更多信息（More Info）</a></p>
+<dl><dd><i>本页只讨论制造武器。天然武器见 <a href="Natural_weapon.html" title="Natural weapon">Natural weapon（天然武器）</a>。</i></dd></dl>
+<div class="floatright"><span class="img-ph">🖼 <a href="../pages/File.html">File</a>:Weapons_sprites_preview.png</span></div><p><b>武器（weapon）</b>，在本页所述意义上，是任何专门设计用于在<a href="Combat.html" title="Combat">战斗（combat）</a>中对他人使用的<a href="Item.html" title="Item">物品（item）</a>。在<a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式（fortress mode）</a>中，武器可以在<a href="Metalsmith's_forge.html" title="Metalsmith's forge">金属锻造台（metalsmith's forge）</a>制造（所有金属武器，包括<a href="Crossbow.html" title="Crossbow">十字弓（crossbow）</a>，以及每堆 25 支的<a href="Bolt.html" title="Bolt">弩箭（bolt）</a>），使用一根金属锭*；在<a href="Bowyer's_Workshop.html" title="Bowyer's workshop">制弓作坊（bowyer's workshop）</a>制造（木制和骨制十字弓及弩箭，分别每堆 25 或 5 支），使用一根<a href="Log.html" class="mw-redirect" title="Log">原木（log）</a>或<a href="Bone.html" title="Bone">骨头（bone）</a>；或在<a href="Craftsdwarf's_Workshop.html" title="Craftsdwarf's workshop">工艺矮人作坊（craftsdwarf's workshop）</a>制造（仅 <a href="../pages/Obsidian.html">obsidian</a> short swords 黑曜石短剑*），使用一块黑曜石加一根原木。</p>
+<dl><dd>（* 大多数非木制武器不需要“木柄（wooden handle）”。<a href="Short_sword.html" title="Short sword">短剑（short sword）</a>的<a href="Obsidian.html" title="Obsidian">黑曜石（obsidian）</a>选项是唯一例外。任何金属武器，包括金属制短剑，都不需要木材生产。）</dd></dl>
+<p>图形上，每种武器的调色板会根据制造材料而变化。</p>
+<p>许多有类人形态的<a href="Creature.html" title="Creature">生物</a>（<a href="Giant.html" title="Giant">giant 巨人</a>、<a href="Magma_man.html" title="Magma man">magma men 岩浆人</a>、<a href="Animal_people.html" class="mw-redirect" title="Animal people">animal people 动物人</a>等），甚至某些有手的非类人生物也可以使用武器。<a href="Civilization.html" title="Civilization">文明</a>生物和动物人的精灵图会显示他们使用武器；否则，武器可以在生物的“<a href="../pages/Items.html">items</a>（物品）”标签页中看到。</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Basics"><span class="tocnumber">1</span> <span class="toctext">基础</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Native_vs._foreign"><span class="tocnumber">1.1</span> <span class="toctext">原生与外来</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Types_of_weapons"><span class="tocnumber">1.2</span> <span class="toctext">武器类型</span></a>
+<ul>
+<li class="toclevel-3 tocsection-4"><a href="#Slashing_weapons"><span class="tocnumber">1.2.1</span> <span class="toctext">斩击武器</span></a></li>
+<li class="toclevel-3 tocsection-5"><a href="#Crushing_weapons"><span class="tocnumber">1.2.2</span> <span class="toctext">钝击武器</span></a></li>
+<li class="toclevel-3 tocsection-6"><a href="#Piercing_weapons"><span class="tocnumber">1.2.3</span> <span class="toctext">穿刺武器</span></a></li>
+<li class="toclevel-3 tocsection-7"><a href="#Ranged_weapons"><span class="tocnumber">1.2.4</span> <span class="toctext">远程武器</span></a></li>
+<li class="toclevel-3 tocsection-8"><a href="#Training_weapons"><span class="tocnumber">1.2.5</span> <span class="toctext">训练武器</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-9"><a href="#Weapon_skill"><span class="tocnumber">1.3</span> <span class="toctext">武器技能</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Attachment"><span class="tocnumber">1.4</span> <span class="toctext">依恋</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Quality_and_strange_moods"><span class="tocnumber">1.5</span> <span class="toctext">品质与怪心情</span></a>
+<ul>
+<li class="toclevel-3 tocsection-12"><a href="#Moods_and_other_metals"><span class="tocnumber">1.5.1</span> <span class="toctext">怪心情与其他金属</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-13"><a href="#Weapons_as_tools"><span class="tocnumber">1.6</span> <span class="toctext">作为工具的武器</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Ammunition"><span class="tocnumber">1.7</span> <span class="toctext">弹药</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Secondary_weapons"><span class="tocnumber">1.8</span> <span class="toctext">副武器</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#.22Best.22_weapon_choices"><span class="tocnumber">1.9</span> <span class="toctext">“最佳”武器选择</span></a>
+<ul>
+<li class="toclevel-3 tocsection-17"><a href="#Superior_metal_rule"><span class="tocnumber">1.9.1</span> <span class="toctext">优等金属规则</span></a></li>
+<li class="toclevel-3 tocsection-18"><a href="#Shields_and_Crossbows"><span class="tocnumber">1.9.2</span> <span class="toctext">盾牌与十字弓</span></a></li>
+<li class="toclevel-3 tocsection-19"><a href="#vs._unarmored"><span class="tocnumber">1.9.3</span> <span class="toctext">对无甲</span></a></li>
+<li class="toclevel-3 tocsection-20"><a href="#vs._armored"><span class="tocnumber">1.9.4</span> <span class="toctext">对有甲</span></a></li>
+<li class="toclevel-3 tocsection-21"><a href="#vs._undead"><span class="tocnumber">1.9.5</span> <span class="toctext">对不死生物</span></a></li>
+<li class="toclevel-3 tocsection-22"><a href="#vs._Undead_megabeast_and_other_large_fleshy_creatures"><span class="tocnumber">1.9.6</span> <span class="toctext">对不死巨兽与其他大型血肉生物</span></a></li>
+<li class="toclevel-3 tocsection-23"><a href="#vs._others"><span class="tocnumber">1.9.7</span> <span class="toctext">对其他</span></a></li>
+<li class="toclevel-3 tocsection-24"><a href="#Final_verdict"><span class="tocnumber">1.9.8</span> <span class="toctext">最终结论</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-25"><a href="#Technical"><span class="tocnumber">2</span> <span class="toctext">技术数据</span></a>
+<ul>
+<li class="toclevel-2 tocsection-26"><a href="#Weapons"><span class="tocnumber">2.1</span> <span class="toctext">武器</span></a>
+<ul>
+<li class="toclevel-3 tocsection-27"><a href="#Native_weapons"><span class="tocnumber">2.1.1</span> <span class="toctext">原生武器</span></a></li>
+<li class="toclevel-3 tocsection-28"><a href="#Details"><span class="tocnumber">2.1.2</span> <span class="toctext">细节</span></a></li>
+<li class="toclevel-3 tocsection-29"><a href="#Training_weapons_2"><span class="tocnumber">2.1.3</span> <span class="toctext">训练武器</span></a></li>
+<li class="toclevel-3 tocsection-30"><a href="#Foreign_weapons"><span class="tocnumber">2.1.4</span> <span class="toctext">外来武器</span></a></li>
+<li class="toclevel-3 tocsection-31"><a href="#Special_variations"><span class="tocnumber">2.1.5</span> <span class="toctext">特殊变体</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-32"><a href="#Size"><span class="tocnumber">2.2</span> <span class="toctext">体型</span></a></li>
+<li class="toclevel-2 tocsection-33"><a href="#Material"><span class="tocnumber">2.3</span> <span class="toctext">材料</span></a>
+<ul>
+<li class="toclevel-3 tocsection-34"><a href="#Explanation"><span class="tocnumber">2.3.1</span> <span class="toctext">说明</span></a></li>
+<li class="toclevel-3 tocsection-35"><a href="#Implications"><span class="tocnumber">2.3.2</span> <span class="toctext">影响</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-36"><a href="#Combat_formulae"><span class="tocnumber">2.4</span> <span class="toctext">战斗公式</span></a></li>
+<li class="toclevel-2 tocsection-37"><a href="#Combat_testing"><span class="tocnumber">2.5</span> <span class="toctext">战斗测试</span></a>
+<ul>
+<li class="toclevel-3 tocsection-38"><a href="#Analysis"><span class="tocnumber">2.5.1</span> <span class="toctext">分析</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-39"><a href="#Bugs"><span class="tocnumber">2.6</span> <span class="toctext">错误</span></a></li>
+<li class="toclevel-2 tocsection-40"><a href="#See_also"><span class="tocnumber">2.7</span> <span class="toctext">另见</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Basics">基础</span></h2>
+<h3><span class="mw-headline" id="Native_vs._foreign">原生与外来</span></h3>
+<div class="floatright"><span class="img-ph">🖼 File:Weapon_prev1.png</span></div><p>在要塞模式中，武器可分为两类：你能生产的，和你不能生产的。<a href="Weaponsmith.html" title="Weaponsmith">武器匠（Weaponsmith）</a>可以在<a href="Metalsmith's_forge.html" title="Metalsmith's forge">金属锻造台</a>生产七种原生武器，但还有十四种外来武器可以在敌方战斗人员手中缴获，或从贸易商队购买（注意，由于体型问题，若干外来武器目前对矮人实际不可用）。它们可能使用你的矮人不熟悉的技能，无法批量购买，且品质与材料各不相同。与所有武器一样，它们作为贸易品往往很贵，如果你能弄到一件高质量的，或许值得使用（见下文<a href="#Quality_and_strange_moods">品质</a>）。由于它们在其他国家很常见，当你要与使用它们的敌人作战时，理解其属性很重要。</p>
+<h3><span class="mw-headline" id="Types_of_weapons">武器类型</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Attack_types.html" title="Attack types">Attack types（攻击类型）</a></i></div></dd></dl>
+<p>机制上，所有武器攻击分为“刃（<a href="../pages/Edge.html">edge</a>）”和“钝（<a href="../pages/Blunt.html">blunt</a>）”两类，尽管它们可进一步分为四个实际类别：</p>
+<ul><li>斩击（<a href="../pages/Slashing.html">Slashing</a>）</li>
+<li>穿刺（<a href="../pages/Piercing.html">Piercing</a>）</li>
+<li>钝击（Crushing）</li>
+<li>远程（Ranged）</li></ul>
+<p>（矮人文化原生、矮人能自己制造的武器列在最前，<i>外来武器</i>——必须从死去的敌人身上缴获或通过贸易获得的类型——列在括号斜体中。矮人能使用许多外来武器，但找到品质好的很难。）</p>
+<h4><span class="mw-headline" id="Slashing_weapons">斩击武器</span></h4>
+<ul><li><a href="Battle_axe.html" title="Battle axe">battle axes（战斧）</a>、<a href="Short_sword.html" title="Short sword">short swords（短剑）</a> <i>（另有 <a href="Scimitar.html" title="Scimitar">scimitars（弯刀）</a>、<a href="Scourge.html" title="Scourge">scourges（鞭梢）</a>、<a href="Great_axe.html" title="Great axe">great axes（巨斧）</a>、<a href="Halberd.html" title="Halberd">halberds（戟）</a>、<a href="Long_sword.html" title="Long sword">long swords（长剑）</a>和 <a href="Two-handed_sword.html" title="Two-handed sword">two-handed swords（双手剑）</a>）</i></li></ul>
+<p>它们通过将力量集中在锋利的刃口上发挥作用，使其能割开伤口或完全切断身体部位。当身体部位的厚度小于武器的接触刃（contact <a href="Edge.html">edge</a>）时，切断最可能发生。它们对付没有巨大体型的无甲对手最快。然而对有甲目标效果差得多，因为盔甲通常能阻止切割，把斩击转化为更弱的钝击伤害。切断部位的一个好处是不能再被锁定攻击，使矮人能更好地专注于更要害的部位。</p>
+<p><b>短剑（Short swords）</b>一般来说不如斧头有效。尽管归类为“斩击”武器，战斗统计分析显示短剑也会造成穿刺和钝击（后者来自手柄尾端）。然而，它在这些类别做每件事都不如其他武器有效，是“万金油、样样通样样松”的武器。不过，对付重甲对手时，它那种偶尔的穿刺攻击是其对斧头的优势（如果仅此而已）。此外，如果有<a href="Obsidian.html" title="Obsidian">黑曜石</a>（连同备用的木材），黑曜石短剑可以在通常的金属生产链之外生产。</p>
+<h4><span class="mw-headline" id="Crushing_weapons">钝击武器</span></h4>
+<ul><li><a href="War_hammer.html" title="War hammer">war hammers（战锤）</a>、<a href="Mace.html" title="Mace">maces（锤）</a>、训练武器攻击（见下文）、用<a href="Crossbow.html" title="Crossbow">十字弓</a>近战攻击 <i>（另有 <a href="Flail.html" title="Flail">flails（连枷）</a>、<a href="Maul.html" title="Maul">mauls（大槌）</a>、<a href="Whip.html" title="Whip">whips（鞭）</a>）</i></li></ul>
+<p>也称为“钝（blunt）”或“钝击（<a href="../pages/Bludgeoning.html">bludgeoning</a>）”武器，它们通过把力量集中在一个小而钝的点后发挥作用（值得注意的是，战锤的接触面积是矛的一半），直接穿透盔甲并打断其下的骨头。断骨造成极度疼痛，能感受疼痛的活物往往会“屈服（give in）”于疼痛而迅速失去意识。对这类无助目标的攻击总是会准确、正正地打到头部，通常造成致命的脑损伤。尽管如此，钝器对无甲敌人的杀伤速度仍慢于斩击武器。</p>
+<h4><span class="mw-headline" id="Piercing_weapons">穿刺武器</span></h4>
+<ul><li><a href="Spear.html" title="Spear">spears（矛）</a>、<a href="Pick.html" title="Pick">picks（镐）</a>、<a href="Crossbow.html" title="Crossbow">十字弓</a>弩箭 <i>（另有 <a href="Dagger.html" title="Dagger">daggers（匕首）</a>、<a href="Pike_(weapon).html" title="Pike (weapon)">pikes（长枪）</a>、<a href="Morningstar.html" title="Morningstar">morningstar（晨星锤）</a>、<a href="Arrow.html" title="Arrow">arrows（箭）</a>和 <a href="Blowdart.html" title="Blowdart">blowdarts（吹箭）</a>）</i></li></ul>
+<p>它们通过把力量集中在一个点上发挥作用，使其能刺穿盔甲并伤害内脏。它们常卡在对手身上，迫使使用者在两次使用之间花宝贵时间把武器拔出来。</p>
+<h4><span class="mw-headline" id="Ranged_weapons">远程武器</span></h4>
+<ul><li><a href="Crossbow.html" title="Crossbow">crossbows（十字弓）</a> <i>（另有 <a href="Bow.html" title="Bow">bows（弓）</a>和 <a href="Blowgun.html" title="Blowgun">blowguns（吹管）</a>）</i></li></ul>
+<div class="floatright"><span class="img-ph">🖼 File:Weapon_prev2.png</span></div><p>它们实际上是轻型穿刺武器，在远距离发挥作用。当对手近身使用者时，使用者被迫把它们当作近战武器使用。远程武器依靠射击力（shoot <a href="../pages/Force.html">force</a>）和弹药的材料组成造成伤害。最适合对付轻到中甲目标。所有远程弹药都造成“刃（edged）”伤害。不推荐把它们当近战武器使用。</p>
+<h4><span class="mw-headline" id="Training_weapons">训练武器</span></h4>
+<p>还有一个更广义的武器类别：所谓的“<b>训练武器（<a href="../pages/Training_weapon.html">training weapon</a>）</b>”。训练武器是木制的，在<a href="Carpenter's_Workshop.html" title="Carpenter's workshop">木匠作坊（carpenter's workshop）</a>制造。训练斧、矛和短剑可以在要塞模式中建造。它们都造成钝击伤害，但由于木材作为战斗武器的<a href="Material_science.html" title="Material science">材料性能（material properties）</a>很差，伤害量极小。虽然每种武器在<a href="Training.html" title="Training">对练（sparring）</a>中实际都安全可用，但训练武器在要塞模式中的主要用途是让你在金属工业建立起来之前就能开始训练矮人。它们也可以在实弹战斗演习中使用（痛打一名被缴械的哥布林等），以延长训练时段。最后，它们可以发给卫兵，以降低<a href="Justice.html" title="Justice">刑事惩罚殴打（criminal beating）</a>的致死性。</p>
+<h3><span class="mw-headline" id="Weapon_skill">武器技能</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Combat_skill.html#Weapon_skills" title="Combat skill">Combat skill#Weapon skills（战斗技能#武器技能）</a></i></div></dd></dl>
+<p>每种武器都有其关联的<a href="Military.html" title="Military">军事（military）</a><a href="Skill.html" title="Skill">技能（skill）</a>。矮人在某武器上的技能越高，他在战斗中就越能更好地使用它，把锤击落到更有优势的甜点上，以更大的准确度把矛刺穿敌人的心脏和肺。武器技能越高，矮人的战斗能力就越强。</p>
+<p>一旦矮人在某件武器上达到“Great”技能，他们就成为该特定武器的<b>[weapon] lords（武器领主）</b>。他们会热爱战斗，不再抱怨漫长的巡逻职责。武器技能通过在战斗中与敌人交战、示范和战斗操练来训练。</p>
+<h3><span class="mw-headline" id="Attachment">依恋</span></h3>
+<p>使用某件武器长久的矮人会对其产生<a href="Attachment.html" title="Attachment">依恋（attached）</a>，每当制服允许时都会装备它。如果他们拿着的是一把 ☼<a href="../pages/Steel.html">steel</a> <a href="../pages/Mace.html">mace</a>☼（钢锤），这没问题；但如果他们拿着的是打算用作训练武器（木斧或铜矛）的东西，那就是大麻烦。避免这一陷阱的方法是：在真正开始武器锻造之前，不要使用训练武器，也不要锻造武器。这些事件会产生<a href="Announcement.html" title="Announcement">公告（announcements）</a>。如果矮人确实依恋上了，你可以通过在他 <a href="../pages/Equipment.html">equipment</a>（装备）视图中改为指定‘specific weapon（特定武器）’，轻松迫使他放弃该武器。</p>
+<p>此外，达到一定杀敌数或等级、或长期用某件武器训练的矮人，会给它命名。这会触发一条重大公告。相关武器可能没有任何击杀记录（传奇矮人偶尔会在训练时给武器命名）。命名后，武器会出现在神器列表中，不过是蓝色的。尚不清楚命名武器是否比未命名武器表现更好。矮人也会依恋盾牌并以同样方式命名。</p>
+<h3><span class="mw-headline" id="Quality_and_strange_moods">品质与怪心情</span></h3>
+<p>武器的<a href="Quality.html" class="mw-redirect" title="Quality">品质（quality）</a>对其实战表现以及其<a href="Item_value.html" title="Item value">价值（value）</a>有重大影响。</p>
+<table class="wikitable" style="text-align:center;">
+<tbody><tr>
+<th><a href="Item_Designations.html" title="Item designations">标记（Designation）</a></th>
+<th>描述</th>
+<th>价值倍率（物品）</th>
+<th>价值加成（物品）</th>
+<th><a href="Edge.html" title="Edge">锋利度（Sharpness）</a></th>
+<th>武器命中 / 盔甲偏转修正</th>
+<th>采矿速度</th></tr>
+<tr><td><a href="../pages/Item.html">Item</a> <a href="../pages/Name.html">Name</a>（物品名）</td><td>—</td><td>1×</td><td>+0</td><td>50%</td><td>1×</td><td>100%</td></tr>
+<tr><td>-Item Name-</td><td>Well-crafted（精制）</td><td>1.1×</td><td>+3</td><td>60%</td><td>1.2×</td><td>120%</td></tr>
+<tr><td>+Item Name+</td><td>Finely-crafted（精细制作）</td><td>1.2×</td><td>+6</td><td>70%</td><td>1.4×</td><td>140%</td></tr>
+<tr><td>*Item Name*</td><td>Superior <a href="../pages/Quality.html">quality</a>（优良品质）</td><td>1.333×</td><td>+10</td><td>80%</td><td>1.6×</td><td>160%</td></tr>
+<tr><td>≡Item Name≡</td><td><a href="../pages/Exceptional.html">Exceptional</a>（卓越）</td><td>1.5×</td><td>+15</td><td>90%</td><td>1.8×</td><td>180%</td></tr>
+<tr><td>☼Item Name☼</td><td>Masterful（大师之作级）</td><td>2×</td><td>+30</td><td>100%</td><td>2×</td><td>200%</td></tr>
+<tr><td><i>Unique name（唯一名称）</i></td><td><a href="Artifact.html" class="mw-redirect" title="Artifact">Artifact（神器）</a></td><td>20×</td><td>+300</td><td>100%</td><td>3×</td><td>200%</td></tr>
+<tr><td>«Item Name»</td><td><a href="Decoration.html" title="Decoration">Decorated（装饰过的）</a>物品</td><td>不固定（Varies）</td><td>不固定</td><td colspan="3">无效果（no effect）</td></tr></tbody></table>
+<p>武器锻造（<a href="../pages/Weaponsmithing.html">Weaponsmithing</a>）是<a href="Moodable.html" class="mw-redirect" title="Moodable">可触发怪心情（moodable）</a>的职业，这意味着你可以得到<a href="Artifact.html" class="mw-redirect" title="Artifact">神器</a>武器。神器武器有 3x 战斗加成，可以用广泛的材料制成；通常用<a href="Hippo.html" title="Hippo">河马（hippo）</a><a href="Bone.html" title="Bone">骨</a>制矛是不可能的，但怪心情中的矮人可以用一堆河马骨造出一把。材料完全不合适的神器武器，不如用武器级金属制成的普通武器，尽管确切的平衡尚在讨论中。与其他可触发怪心情的技能一样，用武器锻造技能创造神器的矮人，成为传奇武器匠的<a href="Strange_mood.html#Skills_and_workshops" title="Strange mood">概率很高</a>。</p>
+<h4><span class="mw-headline" id="Moods_and_other_metals">怪心情与其他金属</span></h4>
+<p>一些（很早、2011 年的）<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=92852.msg2601760#msg2601760">矮人科学（dwarven science）</a>还用非武器级材料制成的镐研究了斩击值。这些（有些有限的）结果似乎表明，按<i>斩击（slashing）</i>武器性能的如下<i>粗略</i>偏好顺序（但请注意神器的命中倍率）（<a href="Weapons-grade.html" class="mw-redirect" title="Weapons-grade">武器级</a>金属加<u>下划线</u>）：<u><a href="Adamantine.html">Adamantine</a>（精金）</u>、<u><a href="Steel.html">Steel</a>（钢）</u>、<u><a href="../pages/Iron.html">Iron</a>（铁）/<a href="../pages/Pig_Iron.html">Pig Iron</a>（生铁）*</u>、<u><a href="../pages/Bronze.html">Bronze</a>（青铜）/<a href="../pages/Bismuth_Bronze.html">Bismuth Bronze</a>（铋青铜）*</u>、<a href="../pages/Platinum.html">Platinum</a>（铂）、<a href="../pages/Brass.html">Brass</a>（黄铜）、<a href="../pages/Black_bronze.html">Black Bronze</a>（黑青铜）、<a href="../pages/Billon.html">Billon</a>（银铜合金）、<a href="../pages/Rose_gold.html">Rose Gold</a>（玫瑰金）、<a href="../pages/Electrum.html">Electrum</a>（琥珀金）、<a href="../pages/Bismuth.html">Bismuth</a>（铋）、<a href="../pages/Aluminum.html">Aluminum</a>（铝）、<a href="Gold.html">Gold</a>（金）、<u><a href="../pages/Copper.html">Copper</a>（铜）</u>、<a href="../pages/Tin.html">Tin</a>（锡）、<a href="../pages/Sterling_Silver.html">Sterling Silver</a>（纯银）、<u><a href="../pages/Silver.html">Silver</a>（银）</u>、<a href="../pages/Nickel.html">Nickel</a>（镍）、<a href="../pages/Zinc.html">Zinc</a>（锌）、<a href="../pages/Lead.html">Lead</a>（铅）、<a href="../pages/Nickel_silver.html">Nickel Silver</a>（镍银）、<a href="../pages/Trifle_Pewter.html">Trifle Pewter</a>（微量锡）、<a href="../pages/Fine_pewter.html">Fine Pewter</a>（精锡）、<a href="../pages/Lay_Pewter.html">Lay Pewter</a>（普通锡）。</p>
+<dl><dd>（* <a href="RAW.html" class="mw-redirect" title="RAW">RAWs</a> 显示 <a href="Bronze.html" title="Bronze">Bronze</a> 与 <a href="Bismuth_Bronze.html" class="mw-redirect" title="Bismuth Bronze">Bismuth Bronze</a> 数值相同。<i>测试当时</i>（2011 年），<a href="Iron.html" title="Iron">Iron</a> 与 <a href="Pig_Iron.html" class="mw-redirect" title="Pig Iron">Pig Iron</a> 同样相同，但生铁此后已明显劣于铁。）</dd></dl>
+<h3><span class="mw-headline" id="Weapons_as_tools">作为工具的武器</span></h3>
+<p><a href="Hunter.html" class="mw-redirect" title="Hunter">猎人（Hunters）</a>使用十字弓，<a href="Wood_cutter.html" title="Wood cutter">伐木工（wood cutters）</a>使用<a href="Battle_axe.html" title="Battle axe">战斧</a>，<a href="Miner.html" title="Miner">矿工（miners）</a>使用<a href="Pick.html" title="Pick">镐</a>。他们必须持有这些物品才能工作，就这么简单。</p>
+<p>猎人从打猎中获得<a href="Marksdwarf.html" class="mw-redirect" title="Marksdwarf">神射手（marksdwarf）</a>技能，但伐木工从砍树中不会获得<a href="Axedwarf.html" class="mw-redirect" title="Axedwarf">斧手（axedwarf）</a>武器技能。矿工获得<a href="Mining.html" title="Mining">采矿（mining）</a>技能，它不被视为军事技能，但在用镐战斗时用作武器技能。使用武器作工具的矮人不会把同一工具用作军事武器，而是放下工具去拿另一件作军事用途。<span class=""><sup><a href="#Bugs">错误（Bug）</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=1451">1451</a></sup></span> 矮人一次只能携带一件作为工具的武器；例如，伐木工/猎人每次开始打猎都会放下斧头去拿十字弓。</p>
+<h3><span class="mw-headline" id="Ammunition">弹药</span></h3>
+<dl><dd><i>主条目：<a href="Ammunition.html" title="Ammunition">Ammunition（弹药）</a></i></dd></dl>
+<p><a href="Crossbow.html" title="Crossbow">十字弓</a>和其他远程武器需要<a href="Ammunition.html" title="Ammunition">弹药（ammunition）</a>（十字弓的情形下是<a href="Bolt.html" title="Bolt">弩箭（bolts）</a>）。这些弹药装在<a href="Quiver.html" class="mw-redirect" title="Quiver">箭袋（quiver）</a>里，每包约 25 支，耗尽时他们会改用远程武器当粗糙的锤子。通常在他们弹药耗尽后让他们撤退是个好主意——十字弓是用来射击的，不是砸人的。</p>
+<h3><span class="mw-headline" id="Secondary_weapons">副武器</span></h3>
+<p>尽管听起来很酷，给神射手（<a href="../pages/Marksdwarf.html">marksdwarf</a>）装备一把备用短剑“以防万一”往往行不通，因为矮人冲向敌人用十字弓砸的动作，和他们拔剑正经打的一样快。</p>
+<h3><span id="&quot;Best&quot;_weapon_choices"></span><span class="mw-headline" id=".22Best.22_weapon_choices">“最佳”武器选择</span></h3>
+<p>简单地说，《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》背后的战斗系统<i>非常</i>复杂。它不只是<i>“哪件武器数字最大？”</i>的问题——这里没有这种东西。如果你想知道技术细节，那在本文下半部分（及其他地方）有说明，但就目前而言，从公式研究和观察到的行为来看，有些武器似乎对某些目标“最佳”，有些则不然，以及（基本上）为什么。</p>
+<p>《<a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a>》的战斗很少是“一击致命”，也不是慢慢磨掉一堆“生命值（hit points）”的长过程（DF 中不存在生命值）。你的最佳战术是迅速致残或眩晕对手，然后可以对（暂时）毫无防备的目标补上致命一击，再转向下一个对手。推荐武器就是以此为出发点选择的。</p>
+<h4><span class="mw-headline" id="Superior_metal_rule">优等金属规则</span></h4>
+<p>一般规则是：如果一件武器是斩击或穿刺，它希望由比它要刺穿的<a href="Armor.html" title="Armor">盔甲（armor）</a>“更好”的金属制成。如果是这样，它更容易穿过去；如果相等，会有些困难；如果更劣，会有很大的困难。这并<b>不</b>意味着铜矛伤不到穿优等金属的目标——只是要理解，与同等金属武器相比，几率下降了，同样，优等武器开始无视劣等金属的盔甲。</p>
+<p>还要记住，这实际上是按档次生效的——铜对青铜/铁目标是弱的，但对钢就是微弱的。</p>
+<p>（注意：本节中，如果两种金属彼此等价，会放在括号中便于比较。Bronze 与 Bismuth Bronze 在所有战斗数值上相同。）</p>
+<ul><li><a href="Steel.html" title="Steel">钢（steel）</a>，明显最佳*</li>
+<li>（<a href="Bronze.html" title="Bronze">青铜（bronze）</a>/<a href="Bismuth_Bronze.html" title="Bismuth bronze">铋青铜（bismuth bronze）</a>或<a href="Iron.html" title="Iron">铁（iron）</a>），非常体面，大致等价**</li>
+<li><a href="Copper.html" title="Copper">铜（copper）</a>，遥远的第三</li>
+<li><a href="Silver.html" title="Silver">银（silver）</a>，用于斩击/穿刺，是<i>非常</i>遥远的末位。对于钝击（锤/锤），是与钢大致等价的，但也重得多，会很快累坏除了<a href="Strength.html" class="mw-redirect" title="Strength">最强壮</a>和（或）最<a href="Attribute.html#Endurance" title="Attribute">耐久</a>的矮人以外的任何人。注意，银<i>不能</i>用于十字弓（其近战使用 <a href="../pages/Hammerdwarf.html">Hammerdwarf</a> 技能）。</li></ul>
+<dl><dd><dl><dd>（* 还有<a href="Adamantine.html" title="Adamantine">精金（adamantine）</a>和<a href="Divine_metal.html" title="Divine metal">神圣金属（divine metals）</a>，是游戏后期的东西，比钢高一个档次。这些不是“基础”讨论的对象。）</dd>
+<dd>（** 有些“X 武器对 Y 盔甲”情形中铁略好于青铜，但也有几个情形青铜实际上略好于铁——但每个都是非常特定的情形。“大致等价”是很好的经验法则。）</dd></dl></dd></dl>
+<p>远程攻击（对矮人是<a href="Crossbow.html" title="Crossbow">十字弓</a>，但敌人也有弓箭）也是穿刺的，而且受“优等金属”规则影响更大，尤其因为除了精金之外的一切，在弩箭方面由于其最大速度与力量，密度实际上都相等。在最关键时刻看所有便宜弩箭从有甲目标身上弹开，可能会非常令人泄气。</p>
+<p>注意，<a href="Attack_types.html#Blunt_weapons" title="Attack types">钝（blunt）</a>武器，如<a href="Mace.html" title="Mace">锤（maces）</a>或<a href="War_hammer.html" title="War hammer">战锤（war hammers）</a>，<i><b>不</b></i>遵守这条规则。对它们来说，一般来说“越重越好”，因此<a href="Density.html" title="Density">密度</a>大的金属，如银，表现良好，尽管钢的硬度使其成为另一强劲表现者。实际哪种更好，取决于挥舞武器的矮人的技能等级。没技能的矮人用钢好得多，因为它更轻；银会让他们累得太快。这意味着钢制钝器适合民兵，或任何不做大量专门训练的小队。但对更高技能的矮人，银的重量现在会让使用者累得慢得多，每一击的额外伤害使其在这种情形中优于钢。这意味着如果你有一支一年中大部分时间都在训练的小队，他们用银钝器会比钢钝器好用得多。对于其他武器级金属，它们都是紧随其后的第三名，完全够用，因为密度的小差异没那么重要。稀有的金或更好铂制的重型神器钝器，只多造成稍多一点的伤害（尽管铂的密度是钢的 273%，铂只得到约 1% 更多动量），但更大的重量也带来在长战斗中累坏使用者的更大风险。<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=181479">[1]</a></p>
+<h4><span class="mw-headline" id="Shields_and_Crossbows">盾牌与十字弓</span></h4>
+<div class="floatright"><span class="img-ph">🖼 File:Shield_crossbow_preview.png</span></div><p>两种非典型的“钝器”特别值得注意——<a href="Shield.html" class="mw-redirect" title="Shield">盾牌（shields）</a>和（进入近战后）<a href="Crossbow.html" title="Crossbow">十字弓</a>都被用来砸敌人，运用上文的基本原理。较重的金属盾牌和十字弓在砸击伤害上优于木质版；“典型”木材的<a href="Density.html" title="Density">密度（density）</a>约 500，铁（与钢）7850，青铜/铋青铜 8250，所以金属就是更有效。还有金属在打击时更硬，多加一点伤害，而且耐久得多——木质版会更快磨损最终破裂（在战斗中总是很尴尬，替换也烦）。注意银重 10,490，但盾牌或十字弓不能在稀有的<a href="Mood.html" class="mw-redirect" title="Mood">怪心情（moods）</a>之外用银制。</p>
+<p>还要注意，<a href="../pages/Shield.html">Shield</a>（盾牌）技能不仅提高攻防效能，还降低装备盾牌的有效负重（<a href="../pages/Encumbrance.html">Encumbrance</a>）。对新手来说，为了避免疲劳，强烈推荐较轻的木盾，而熟练的盾牌使用者可以把金属盾的有效重量降到接近木盾的数值，无需担忧。</p>
+<h4><span class="mw-headline" id="vs._unarmored">对无甲</span></h4>
+<p>这包括大多数野生<a href="Animal.html" title="Animal">动物（animals）</a>、攻城坐骑、<a href="Thief.html" title="Thief">窃贼（thieves）</a>、<a href="Kobold.html" title="Kobold">狗头人（kobolds）</a>等。皮革/骨盔甲能防动物攻击，但防不了金属武器。</p>
+<p>视具体情况，也可能包括某些<a href="Semi-megabeast.html" title="Semi-megabeast">半巨兽（semi-megabeasts）</a>和<a href="Megabeast.html" title="Megabeast">巨兽（megabeasts）</a>。</p>
+<ul><li>推荐武器：任何利刃武器</li></ul>
+<p>大多数无甲生物是比矮人大得多的生物，这种情形下矛在够到要害方面表现出色。斧头的穿透力是矛的 60%，剑是 40%，但面积大得多，导致流血更多、碾碎机会更大。理论上，所有刃武器都遵守“优等金属”规则，但对无甲目标，皮肤和骨头总是输给<i>任何</i>刃金属武器——连银都一样！（不过见下文“对不死生物”）</p>
+<p>钝器能打断骨头，使目标眩晕并可以补致命一击，但砍掉一条肢体显然更好。战锤比锤更容易打断骨头，造成疼痛，尽管锤能更早达成完全碾碎。然而，除非你面对的是小敌人，否则最好钝器也会输给最差的利刃武器。</p>
+<p>十字弓运气好的话能命中要害器官、膝盖或内脏，但否则致残缓慢，近战开始前可能只能射 2-3 发。不过，它们追击逃跑目标极佳，是对付各种窃贼/野兽的理想选择。</p>
+<p>这里的附加课是……给你的军队配甲。</p>
+<h4><span class="mw-headline" id="vs._armored">对<a href="Armor.html" title="Armor">有甲</a></span></h4>
+<p>通常只在<a href="Siege.html" title="Siege">围攻（siege）</a>或<a href="Ambush.html" title="Ambush">伏击（ambush）</a>期间出现。<a href="Quality.html" class="mw-redirect" title="Quality">品质</a>影响显著，但铜链甲片的阻挡力远不如青铜/铁板甲片。</p>
+<ul><li>推荐武器：钢矛</li>
+<li>其他选择：任何钢利刃武器，任何战锤或镐</li></ul>
+<p>你典型的哥布林或人类围攻永远不会有钢。即使不死生物有，覆盖也只是局部的。</p>
+<p>钢矛是唯一能稳定刺穿盔甲的刃武器。除非由极强壮的矮人持有或由精金制成，否则剑很难穿透胸甲，而斧头<b>永远</b>不行。</p>
+<p>钢剑攻击种类最多，能刺器官也能断肢。镐兼具钝器的速度与利刃的刃口，额外增加冲击力。实际上，有了“优等金属”，战斗会变得像脱掉敌人盔甲一样。</p>
+<p>（另注意，穿刺武器有卡在对手身上的概率，可能导致<a href="Wrestling.html" title="Wrestling">摔角（wrestling）</a>来拔出武器，或施加更多惩罚。）</p>
+<p>钝器对柔性链甲和无甲对手一样有效，能使实心盔甲变形（即一切“非链”盔甲）以打入致命一击。战锤在穿透实心“非链”盔甲和打断骨头方面优于锤。</p>
+<p>斩击武器在这里真的很吃亏，对非链目标尤其如此。如果你想让它们对重甲还有一点可靠效果，关键是它们必须由优等金属制成。幸运一击仍可能带走一条肢体，但斩击往往只能激怒目标，即使是钢制。</p>
+<p>十字弓对链甲双重受优等金属问题的困扰，对板甲更甚<sup><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=160814.msg7192083#msg7192083">3</a></sup></p>
+<h4><span class="mw-headline" id="vs._undead">对<a href="Animated_dead.html" title="Animated dead">不死生物（undead）</a></span></h4>
+<ul><li>推荐武器：单具尸体用锤或战锤，效率用斧头。</li>
+<li>其他选择：剑也能干得很好。</li></ul>
+<p>u/MrNorrelDoesHisPart：</p>
+<p>“锤在制造最少数量的额外复活对手方面确实表现最好。它们总是完美得分，因此没有误差余地。斧头制造了数量最多的额外复活对手，矛制造的相对较少复活身体部位……（然而）斧头和矛并列最快，锤遥远第三。虽然斧头确实比锤messier（更血腥混乱），但似乎斧头更大的杀伤能力完全弥补了这一问题。因此，当整洁是优先事项时锤似乎是最好选择，但当战斗效率重要时是最差选择。”</p>
+<ul><li>最新矮人<a rel="nofollow" class="external text" href="https://www.reddit.com/r/dwarffortress/comments/11bh54h/combat_science_iii_fighting_the_undead/">!!Science!!（科学）</a>表明，虽然斧头会造出一堆乱糟糟的复活尸体，但斧头杀死所有复活碎块通常只需 1/3 的时间。因此，不考虑额外的搬运劳力时，战斧是复活尸体的优越方案。</li></ul>
+<p>对付你不想复活的活敌人时，战锤可能优于锤。用战锤杀死活敌人通常也会像用锤一样得到一具 <a href="../pages/Mangled.html">mangled</a>（破烂不堪的）尸体，但战锤由于其穿透外层、伤害内脏和骨骼的能力更优，以及更好地眩晕敌人，造成更多伤害。斧头仍能更快杀死无甲活物，但会切下肢体和头颅，之后可能复活。复活的身体部位通常容易杀死，连徒手矮人也能对付（尽管有时它们明显更强，如复活的脖子杀死多个矮人），但会产生工作取消刷屏和被死者攻击的不快乐想法。此外，复活的身体部位可能需要杀多次才会被 mangled，即使使用锤或战锤。</p>
+<h4><span class="mw-headline" id="vs._Undead_megabeast_and_other_large_fleshy_creatures">对不死巨兽与其他大型血肉生物</span></h4>
+<ul><li><ul><li>能弄到钢时的推荐武器：装备钢矛的大军。</li>
+<li>能弄到精金时的推荐武器：精金斧。</li>
+<li>不推荐的武器：任何劣于钢的武器。</li></ul></li></ul>
+<p>结果随斧、矛、剑而异。当 4 名着劣于精金金属盔甲的矮人小队与一只不死独眼巨人战斗时，只有装备钢矛的才有机会获胜。装备斧、锤、剑的小队毫无胜算。</p>
+<p>但用精金武器时，斧和剑胜过矛。甚至一名装备精金斧的 grandmaster 斧手，就有机会击败不死独眼巨人。</p>
+<h4><span class="mw-headline" id="vs._others">对其他</span></h4>
+<p>这一类包括罕见的“不像任何已知东西”的生物，是你突破<a href="Cavern.html" title="Cavern">洞窟（caverns）</a>或<a href="Magma.html" title="Magma">岩浆（magma）</a>（或更深处）时会遇到的类型，或要塞大到引起其注意时。</p>
+<ul><li>推荐武器：（视情况而定）</li>
+<li>其他选择：任何钢斧（视情况）、十字弓（在防御工事后）、鞭</li></ul>
+<p>这里有许多不同类型，没有一种方法适用于全部。有些只是巨型但（多多少少）“正常”，但许多是非有机的，而且大多数带有“<a href="No_Pain.html" title="No Pain">不感疼痛（don't feel pain）</a>”标签，包括<a href="Titan.html" title="Titan">泰坦（titans）</a>、<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽（forgotten beasts）</a>、<a href="Bronze_colossus.html" title="Bronze colossus">青铜巨像（bronze colossuses）</a>、<a href="Iron_man.html" title="Iron man">铁人（iron men）</a>和 <a href="HFS.html" class="mw-redirect" title="HFS">hidden fun stuff（隐藏乐子）</a>。其中许多敌人在巨大的同时<i>没有</i>内脏，削弱了疼痛与穿刺的效果。有些仍是血肉之躯，实际上像无甲野兽，但有些由某种可能非常难以斩击的材料制成。* 在由钢制成的最坏情形中，只剩下一点点啃掉目标直到其因累积伤害倒下，这意味着要么刺穿很多盔甲（战锤，或理想地用鞭），要么打碎一切（锤）。少数巨兽是金属的（例如 <a href="Bronze_colossus.html" title="Bronze colossus">bronze colossus 青铜巨像</a>），“优等金属”规则在那里<i>强烈</i>生效——对它们用钢利刃武器，不过如果你没有，鞭会最好。</p>
+<p>（* 尽管由例如“<a href="../pages/Mud.html">mud</a>（泥）”制成的遗忘兽杀起来简单得可笑）</p>
+<p>远程攻击对对付那些本身不可接近却极其脆弱的目标很有用。而且至少你在上方雨点般射弩箭时风险更低，即使伤害不大。</p>
+<h4><span class="mw-headline" id="Final_verdict">最终结论</span></h4>
+<p>说了这么多，总的来说，如果你必须挑一件“最不差”的武器，恐怕得是……钢短剑。它没有真正的克星，没有它永远打不赢的敌人——尽管斧头会败给铁人和铜甲，锤/战锤/矛会败给大型生物。如果你弄不到钢，第二选择是哥布林造的鞭，对青铜巨像和大型野兽仍有些效果，而锤和战锤无论由什么制成总会有效。</p>
+<p>除此之外，对无甲（且非“异常”目标）的刃/穿刺武器（斧、矛、弩箭和剑），任何金属都overpowered（碾压），能同等地轻易切割/劈砍/穿刺。软目标不论，为对付盔甲，用你能得到的最好金属制造刃/穿刺武器（steel > iron > bronze > copper > silver）。钝击武器（顺序：战锤、锤、近战十字弓）可以用任何金属，钢对未训练矮人好得多，银对已训练矮人最好。如果你想把巨兽纳入考虑，任何武器类型都选钢以保安全。</p>
+<h1><span class="mw-headline" id="Technical">技术数据</span></h1>
+<p>从这里往下，有从 <a href="../pages/Raws.html">raws</a> 中提取的数值表、一些技术分析、一些统计观察，以及一些扎实和推测性的推理与结论。</p>
+<p>在此插入必需的“数学警告”。</p>
+<h2><span class="mw-headline" id="Weapons">武器</span></h2>
+<h3><span class="mw-headline" id="Native_weapons">原生武器</span></h3>
+<p>下表“类型（Type）”中武器专名（<a href="../pages/Battle_axe.html">Battle Axe</a> 等）保留英文；“攻击（<a href="../pages/Attack.html">Attack</a>）”如 Hack/Stab/Bash 为攻击动作专名保留英文；“攻击类型”为 Edge（刃）/Blunt（钝）；Graphic 列图片以 🖼 占位；数值、Yes/No（是/否）、<a href="Skill.html">Skill</a> Used（技能名）、Hands Used（one/two）原样保留。</p>
+<table class="wikitable">
+<tbody><tr><th>类型（Type）</th><th>图形（Graphic）</th><th>体型（<a href="../pages/Size.html">Size</a>）</th><th>攻击（<a href="Attack.html">Attack</a>）</th><th>攻击类型</th><th>接触面积</th><th>穿透</th><th>速度倍率</th><th>所用技能</th><th>使用手数</th><th>金属（<a href="Metal.html">Metal</a>）</th><th>木（<a href="Wood.html">Wood</a>）</th><th>骨（<a href="../pages/Bone.html">Bone</a>）</th><th>黑曜石（Obsidian）</th></tr>
+<tr><td>Battle <a href="../pages/Axe.html">Axe</a></td><td><span class="img-ph">🖼 Battle <a href="Axe.html">axe</a> sprite.png</span></td><td>800</td><td>Hack</td><td>Edge</td><td>40000</td><td>6000</td><td>1.25×</td><td rowspan="3">Axe</td><td rowspan="3">one（一只手）</td><td rowspan="3">是（Yes）</td><td rowspan="3">否（No）</td><td rowspan="3">否（No）</td><td rowspan="3">否（No）</td></tr>
+<tr><td>Flat slap（平拍）</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>40000</td><td>(6000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike（柄头打击）</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Crossbow.html">Crossbow</a> (<a href="../pages/Melee.html">melee</a>)</td><td><span class="img-ph">🖼</span></td><td>400</td><td>Bash</td><td>Blunt</td><td>10000</td><td>(4000)</td><td>1.25×</td><td><a href="../pages/Hammer.html">Hammer</a></td><td>two（双手）</td><td>是</td><td>是</td><td>是</td><td>否</td></tr>
+<tr><td>Crossbow <a href="../pages/Bolts.html">bolts</a> (melee)</td><td><span class="img-ph">🖼</span></td><td>150</td><td>Stab</td><td>Edge</td><td>5</td><td>1000</td><td>1.0×</td><td>Misc. object</td><td>one</td><td>是</td><td>是</td><td>是</td><td>否</td></tr>
+<tr><td>Mace</td><td><span class="img-ph">🖼</span></td><td>800</td><td>Bash</td><td>Blunt</td><td>20</td><td>(200)</td><td>2.0×</td><td>Mace</td><td>one</td><td>是</td><td>否</td><td>否</td><td>否</td></tr>
+<tr><td><a href="../pages/Pick.html">Pick</a> (<a href="../pages/Foreign.html">foreign</a>)</td><td><span class="img-ph">🖼</span></td><td>500</td><td>Strike</td><td>Edge</td><td>100</td><td>4000</td><td>2.0×</td><td><a href="Mining.html">Mining</a></td><td>one</td><td>是</td><td>否</td><td>否</td><td>否</td></tr>
+<tr><td><a href="../pages/Short_sword.html">Short Sword</a></td><td><span class="img-ph">🖼</span></td><td>300</td><td><a href="../pages/Slash.html">Slash</a></td><td>Edge</td><td>20000</td><td>4000</td><td>1.25×</td><td rowspan="4"><a href="../pages/Sword.html">Sword</a></td><td rowspan="4">one</td><td rowspan="4">是</td><td rowspan="4">否</td><td rowspan="4">否</td><td rowspan="4">是</td></tr>
+<tr><td>Stab（刺）</td><td></td><td></td><td>Stab</td><td>Edge</td><td>50</td><td>2000</td><td>1.0×</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>20000</td><td>(4000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Spear.html">Spear</a></td><td><span class="img-ph">🖼</span></td><td>400</td><td>Stab</td><td>Edge</td><td>20</td><td>10000</td><td>1.0×</td><td rowspan="2">Spear</td><td rowspan="2">one</td><td rowspan="2">是</td><td rowspan="2">否</td><td rowspan="2">否</td><td rowspan="2">否</td></tr>
+<tr><td>Shaft bash（柄杆敲击）</td><td></td><td></td><td>Shaft bash</td><td>Blunt</td><td>10000</td><td>(6000)</td><td>1.25×</td></tr>
+<tr><td><a href="../pages/War_hammer.html">War Hammer</a></td><td><span class="img-ph">🖼</span></td><td>400</td><td>Bash</td><td>Blunt</td><td>10</td><td>(200)</td><td>2.0×</td><td><a href="Hammer.html">Hammer</a></td><td>one</td><td>是</td><td>否</td><td>否</td><td>否</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Details">细节</span></h3>
+<p>如果你发现矮人穿戴着不止一件武器——或者说，任何不想要的盔甲——一个摆脱它们的方法是把武器从其物品界面丢弃（点击矮人 → Items 标签页 → 选中 <span class="img-ph">🖼</span> 上的物品 → <span class="img-ph">🖼</span> 或 <span class="img-ph">🖼</span>）。这并不总是有效，因为他们可能会重新装备该物品。另一个选项是在其军事装备界面上移除列出的任何武器和（或）盾牌。这也不总是有效。至少“左撇子（left-handedness）”似乎不成问题。如果你取消工作并选择了一项需要工具的工作，他们有时会把工具放回堆里。例如：矿工使用镐，取消其采矿工作后，他们会在你命令丢弃<i>之后</i>把镐放好。用武器比徒手战斗有效得多——一名装备铁武器的未训练 <a href="../pages/Swordsdwarf.html">swordsdwarf</a>（剑手）可以打败一名 <a href="../pages/Grand_master.html">grand master</a> <a href="../pages/Wrestler.html">wrestler</a>（摔角大师），只要双方都不穿盔甲。更大的武器由于动量公式倾向于造成更多伤害。武器的体型是其以 cm<sup>3</sup> 为单位的体积。EDGE 类攻击会根据接触面积和穿透深度，对目标进行切割或穿刺，而 BLUNT 攻击倾向于伤害内脏，不一定对外部层造成显著伤害。接触面积表示武器接触的面积，穿透决定攻击深入多深（钝击攻击显然完全忽略它——以括号中的数字表示）。游戏并不区分“穿刺（piercing）”和“斩击（slashing）”攻击，尽管本页经常使用这些词——唯一区别是穿刺武器接触面积小、斩击武器接触面积大。穿透在两者之间往往相同，但大接触面积使武器（困难得多地）穿过盔甲——矛勉强能刺穿的盔甲，斧头需要 400 倍的动量才能刺穿。速度是对攻击动量的直接倍率——例如，战锤有 2x 速度倍率，大概是为了模拟锤的质量集中在尖端、结合长柄使其能比质量均匀分布的武器（如剑）更用力挥舞这一事实。十字弓可以由金属、木材和骨头制成。金属十字弓由武器匠在锻造台制造，木与骨十字弓由制弓师在制弓作坊制造。十字弓的材料不影响其射击能力，只影响近战伤害。矮人的神射（marksmanship）技能只受弓核心品质的影响。这在决定由哪位矮人装备你的 marksmen（神射手）时可能是一个考虑因素：传奇制弓师是比 <a href="../pages/Proficient.html">proficient</a> <a href="../pages/Weaponsmith.html">weaponsmith</a>（熟练武器匠）更好的选择。如果允许“individual choice（个人选择）”，矮人永远不会选镐作武器。必须把镐指定为其制服的一部分，或在单个装备界面上指定，才能将其用作武器。</p>
+<h3><span class="mw-headline" id="Training_weapons_2">训练武器</span></h3>
+<p>所有训练武器必须在 <a href="../pages/Carpenter&#x27;s_Workshop.html">carpenter's workshop</a>（木匠作坊）由木材制成。</p>
+<table class="wikitable">
+<tbody><tr><th>类型（Type）</th><th>图形（Graphic）</th><th>体型（Size）</th><th>攻击（Attack）</th><th>攻击类型</th><th>接触面积</th><th>穿透</th><th>速度倍率</th><th>所用技能</th></tr>
+<tr><td><a href="../pages/Training_axe.html">Training Axe</a></td><td><span class="img-ph">🖼</span></td><td>800</td><td>Hack</td><td>Blunt</td><td>30000</td><td>(6000)</td><td>1.25×</td><td rowspan="3">Axe</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>30000</td><td>(6000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Training_sword.html">Training Sword</a></td><td><span class="img-ph">🖼</span></td><td>300</td><td>Slash</td><td>Blunt</td><td>20000</td><td>(4000)</td><td>1.25×</td><td rowspan="4">Sword</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Blunt</td><td>50</td><td>(2000)</td><td>1.0×</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>20000</td><td>(4000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Training_spear.html">Training Spear</a></td><td><span class="img-ph">🖼</span></td><td>400</td><td>Stab</td><td>Blunt</td><td>200</td><td>(10000)</td><td>1.0×</td><td rowspan="2">Spear</td></tr>
+<tr><td>Shaft bash</td><td></td><td></td><td>Shaft bash</td><td>Blunt</td><td>10000</td><td>(6000)</td><td>1.25×</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Foreign_weapons">外来武器</span></h3>
+<p>在单手中使用任何双手多抓握（multi-grasp）武器（即另一只手拿盾），而体型又不合适（要塞模式矮人几乎从不合适），会给你命中上的残疾（disability to hit）——例如不要给装备盾牌的矮人配双手剑。游戏不会阻止你这样做，所以要当心。在冒险者模式中，如果你的角色通过了单手使用多抓握武器的单手检查，就可以在一只手中无惩罚地挥舞双手剑或任何多抓握武器（从而同时使用盾牌）。例如，如果你创建一名人类角色，并恰好在某世界生成为“broad <a href="../pages/Body.html">body</a>（宽广体型）”或“tall body（高大体型）”，你就能单手使用任何多抓握武器（而且会被迫单手使用，就像被迫单手使用任何单抓握武器一样），从而能同时无残疾地使用盾牌，使你的伤害与防御能力远高于单抓握武器加盾牌。注意把 <a href="../pages/Strength.html">Strength</a>（力量）提升到 Superior（优良）、最终 Superhuman（超人）会使所有攻击更可能造成额外伤害，让你更容易切断敌人肢体。</p>
+<table class="wikitable">
+<tbody><tr><th>类型（Type）</th><th>图形</th><th>体型</th><th>攻击</th><th>攻击类型</th><th>接触面积</th><th>穿透</th><th>速度倍率</th><th>所用技能</th><th>使用者（Used by）</th><th>使用手数（平均人类）</th></tr>
+<tr><td><a href="../pages/Two-handed_sword.html">Two-handed sword</a></td><td><span class="img-ph">🖼</span></td><td>900</td><td>Slash</td><td>Edge</td><td>100000</td><td>8000</td><td>1.25×</td><td rowspan="4">Sword</td><td rowspan="4"><a href="Goblin.html">Goblin</a>（哥布林）, <a href="../pages/Human.html">Human</a>（人类）</td><td rowspan="4">Multi-grasp（多抓握）</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>50</td><td>4000</td><td>1.0×</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>100000</td><td>(8000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Blowgun.html">Blowgun</a> (Melee)</td><td><span class="img-ph">🖼</span></td><td>150</td><td>Bash</td><td>Blunt</td><td>10000</td><td>(4000)</td><td>1.25×</td><td>Sword</td><td><a href="../pages/Subterranean.html">Subterranean</a> <a href="../pages/Animal_people.html">animal people</a>（地下动物人）</td><td>Single-grasp（单抓握）</td></tr>
+<tr><td><a href="../pages/Bow.html">Bow</a> (Melee)</td><td><span class="img-ph">🖼</span></td><td>300</td><td>Bash</td><td>Blunt</td><td>10000</td><td>(4000)</td><td>1.25×</td><td>Sword</td><td><a href="Elf.html">Elf</a>（精灵）, Goblin, <a href="Human.html">Human</a>, <a href="../pages/Kobold.html">Kobold</a>（狗头人）</td><td>Single-grasp</td></tr>
+<tr><td><a href="../pages/Flail.html">Flail</a></td><td><span class="img-ph">🖼</span></td><td>500</td><td>Bash</td><td>Blunt</td><td>200</td><td>(4000)</td><td>2.5×</td><td>Mace</td><td>Goblin, Human</td><td>Single-grasp</td></tr>
+<tr><td><a href="../pages/Great_axe.html">Great Axe</a></td><td><span class="img-ph">🖼</span></td><td>1300</td><td>Hack</td><td>Edge</td><td>60000</td><td>8000</td><td>1.25×</td><td rowspan="3">Axe</td><td rowspan="3">Goblin, Human</td><td rowspan="3">Multi-grasp</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>60000</td><td>(8000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Halberd.html">Halberd</a></td><td><span class="img-ph">🖼</span></td><td>1200</td><td>Slash</td><td>Edge</td><td>20000</td><td>8000</td><td>1.25×</td><td rowspan="3">Axe</td><td rowspan="3">Goblin, Human</td><td rowspan="3">Multi-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>50</td><td>2000</td><td>1.0×</td></tr>
+<tr><td>Shaft bash</td><td></td><td></td><td>Shaft bash</td><td>Blunt</td><td>20000</td><td>(6000)</td><td>1.25×</td></tr>
+<tr><td><a href="../pages/Dagger.html">Dagger</a> (Large)</td><td><span class="img-ph">🖼</span></td><td>200</td><td>Slash</td><td>Edge</td><td>1000</td><td>800</td><td>1.25×</td><td rowspan="3">Dagger</td><td rowspan="3">Goblin, Kobold</td><td rowspan="3">Single-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>5</td><td>1000</td><td>1.0×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>20</td><td>(600)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Long_sword.html">Long Sword</a></td><td><span class="img-ph">🖼</span></td><td>700</td><td>Slash</td><td>Edge</td><td>60000</td><td>6000</td><td>1.25×</td><td rowspan="4">Sword</td><td rowspan="4">Elf, Goblin, Human</td><td rowspan="4">Single-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>50</td><td>3000</td><td>1.0×</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>60000</td><td>(6000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>100</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Maul.html">Maul</a></td><td><span class="img-ph">🖼</span></td><td>1300</td><td>Bash</td><td>Blunt</td><td>100</td><td>(6000)</td><td>2.0×</td><td>Hammer</td><td>Goblin, Human</td><td>Multi-grasp</td></tr>
+<tr><td><a href="../pages/Morningstar.html">Morningstar</a></td><td><span class="img-ph">🖼</span></td><td>500</td><td>Bash</td><td>Edge</td><td>10</td><td>500</td><td>2.0×</td><td rowspan="2">Mace</td><td rowspan="2">Goblin, Human</td><td rowspan="2">Single-grasp</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>50</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Pike.html">Pike</a></td><td><span class="img-ph">🖼</span></td><td>800</td><td>Stab</td><td>Edge</td><td>20</td><td>12000</td><td>1.0×</td><td rowspan="2">Pike</td><td rowspan="2">Goblin, Human</td><td rowspan="2">Multigrasp（多抓握）</td></tr>
+<tr><td>Shaft bash</td><td></td><td></td><td>Shaft bash</td><td>Blunt</td><td>10000</td><td>(6000)</td><td>1.25×</td></tr>
+<tr><td><a href="../pages/Scimitar.html">Scimitar</a></td><td><span class="img-ph">🖼</span></td><td>300</td><td>Slash</td><td>Edge</td><td>20000</td><td>4000</td><td>1.25×</td><td rowspan="4">Sword</td><td rowspan="4">Goblin, Human</td><td rowspan="4">Single-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>50</td><td>2000</td><td>1.0×</td></tr>
+<tr><td>Flat slap</td><td></td><td></td><td>Flat slap</td><td>Blunt</td><td>20000</td><td>(4000)</td><td>1.25×</td></tr>
+<tr><td>Pommel strike</td><td></td><td></td><td>Pommel strike</td><td>Blunt</td><td>50</td><td>(1000)</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Scourge.html">Scourge</a></td><td><span class="img-ph">🖼</span></td><td>300</td><td>Lash</td><td>Edge</td><td>10</td><td>50</td><td>2.0×</td><td><a href="../pages/Whip.html">Whip</a></td><td>Goblin</td><td>Single-grasp</td></tr>
+<tr><td>Whip</td><td><span class="img-ph">🖼</span></td><td>100</td><td>Lash</td><td>Blunt</td><td>1</td><td>(10)</td><td>5.0×</td><td>Whip</td><td>Goblin, Human</td><td>Single-grasp</td></tr>
+<tr><td><a href="../pages/Stone_Axe.html">Stone axe</a></td><td><span class="img-ph">🖼</span></td><td>400</td><td>Hack</td><td>Edge</td><td>800</td><td>400</td><td>1.25×</td><td rowspan="3">Axe</td><td rowspan="3">冒险者模式玩家（Player in <a href="Adventurer_mode.html">adventurer mode</a>）</td><td rowspan="3">Single-grasp</td></tr>
+<tr><td>Slap</td><td></td><td></td><td>Slap</td><td>Blunt</td><td>800</td><td>400</td><td>1.25×</td></tr>
+<tr><td>Strike</td><td></td><td></td><td>Strike</td><td>Blunt</td><td>20</td><td>400</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Carving_knife.html">Carving knife</a></td><td><span class="img-ph">🖼</span></td><td>150</td><td>Slash</td><td>Edge</td><td>800</td><td>600</td><td>1.25×</td><td rowspan="3">Dagger</td><td rowspan="3">冒险者模式非战士 NPC（Non-warrior NPCs in adventurer mode）</td><td rowspan="3">Single-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>4</td><td>800</td><td>1.0×</td></tr>
+<tr><td>Strike</td><td></td><td></td><td>Strike</td><td>Blunt</td><td>15</td><td>400</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Boning_knife.html">Boning knife</a></td><td><span class="img-ph">🖼</span></td><td>50</td><td>Slash</td><td>Edge</td><td>500</td><td>300</td><td>1.25×</td><td rowspan="3">Dagger</td><td rowspan="3">冒险者模式非战士 NPC</td><td rowspan="3">Single-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>2</td><td>400</td><td>1.0×</td></tr>
+<tr><td>Strike</td><td></td><td></td><td>Strike</td><td>Blunt</td><td>10</td><td>200</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Slicing_knife.html">Slicing knife</a></td><td><span class="img-ph">🖼</span></td><td>150</td><td>Slash</td><td>Edge</td><td>900</td><td>700</td><td>1.25×</td><td rowspan="3">Dagger</td><td rowspan="3">冒险者模式非战士 NPC</td><td rowspan="3">Single-grasp</td></tr>
+<tr><td>Stab</td><td></td><td></td><td>Stab</td><td>Edge</td><td>3</td><td>900</td><td>1.0×</td></tr>
+<tr><td>Strike</td><td></td><td></td><td>Strike</td><td>Blunt</td><td>15</td><td>400</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Meat_cleaver.html">Meat cleaver</a></td><td><span class="img-ph">🖼</span></td><td>300</td><td>Hack</td><td>Edge</td><td>800</td><td>400</td><td>1.25×</td><td rowspan="3">Axe</td><td rowspan="3">冒险者模式非战士 NPC</td><td rowspan="3">Single-grasp</td></tr>
+<tr><td>Clap</td><td></td><td></td><td>Clap</td><td>Blunt</td><td>800</td><td>400</td><td>1.25×</td></tr>
+<tr><td>Strike</td><td></td><td></td><td>Strike</td><td>Blunt</td><td>20</td><td>400</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Carving_fork.html">Carving fork</a></td><td><span class="img-ph">🖼</span></td><td>150</td><td>Stab</td><td>Edge</td><td>1</td><td>100</td><td>1.0×</td><td rowspan="2">Dagger</td><td rowspan="2">冒险者模式非战士 NPC</td><td rowspan="2">Single-grasp</td></tr>
+<tr><td>Strike</td><td></td><td></td><td>Strike</td><td>Blunt</td><td>15</td><td>400</td><td>1.0×</td></tr>
+<tr><td><a href="../pages/Arrows.html">Arrows</a> (melee)</td><td><span class="img-ph">🖼</span></td><td>150</td><td>Stab</td><td>Edge</td><td>5</td><td>1000</td><td>1.0×</td><td>Misc. object</td><td>从陷入的弹药中摔角拔出后使用（Wielded after <a href="../pages/Wrestling.html">wrestling</a> out stuck <a href="../pages/Ammo.html">ammo</a>）</td><td>Single-grasp</td></tr>
+<tr><td>Blowdarts (melee)</td><td><span class="img-ph">🖼</span></td><td>20</td><td>Stick in</td><td>Edge</td><td>1</td><td>50</td><td>1.0×</td><td>Misc. object</td><td>从陷入的弹药中摔角拔出后使用</td><td>Single-grasp</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Special_variations">特殊变体</span></h3>
+<p>一些稀有实体有其程序生成的武器变体。目前，这些武器通过复制“base（基础）”武器的默认属性，并添加形容词（“bulky（笨重的）”、“large-headed（大头的）”、“branching（分叉的）”等）或完全重命名（“blade（刃）”、“curved sword（弯剑）”）来产生。选择带某标签的所有武器的怪心情矮人，可能生产出这些程序生成的武器之一。由于它们保留基础物品的属性，这些武器应该和基础类型的标准武器一样可用。到目前为止，其中一些武器没有精灵图。</p>
+<h2><span class="mw-headline" id="Size">体型</span></h2>
+<p>武器有能使用的最低体型，和单手使用的最低体型。成年矮人体型因其身高与宽窄在 33,750 到 93,750 之间变化（平均 60,000）。“单手（one-handed）”与“双手（two-handed）”检查执行正确，但“能挥舞（can wield）”与“不能挥舞（can't wield）”检查忽略身高与宽窄修正。因此要塞模式矮人永远不会装备双手剑、巨斧、戟、大槌或长枪。其他武器最低挥舞体型小于 60000，若单个矮人体型足够大则单手挥舞。见这篇论坛帖。下表大致显示多少矮人能单手或双手使用每种武器（详情见该论坛帖），所有分数都是近似的。虽然身高与宽窄各有七个类别，但所用数字是从每类中随机选取的。注意还有其他因素（如脂肪与肌肉质量）影响矮人体型，例如 <a href="../pages/DFHack.html">DFHack</a> 的 Alt + I 会把它们计入，但（至少在冒险模式中）只有基础身高与宽窄似乎决定武器可用性。此外，即使生物体型足够大到用一只手/附肢挥舞武器，仍可能通过先把武器嵌入目标，再用空闲的手/附肢抓住，然后拔出来，以双手/多手使用它。括号中给出体型检查影响矮人使用武器时的正确近似数字。</p>
+<table class="wikitable">
+<tbody><tr><th>类型（Type）</th><th>最低体型（双手）</th><th>最低体型（单手）</th><th>无法挥舞的矮人</th><th>双手挥舞的矮人</th><th>单手挥舞的矮人</th></tr>
+<tr><td>Battle Axe</td><td>42500</td><td>47500</td><td>1/49 (0)</td><td>10/49 (11/49)</td><td>38/49</td></tr>
+<tr><td>Crossbow (Melee)</td><td>15000</td><td>0</td><td>-</td><td>-</td><td>49/49</td></tr>
+<tr><td>Mace</td><td>32500</td><td>37500</td><td>-</td><td>1/49</td><td>48/49</td></tr>
+<tr><td>Pick</td><td>42500</td><td>47500</td><td>1/49 (0)</td><td>10/49 (11/49)</td><td>38/49</td></tr>
+<tr><td>Short Sword</td><td>32500</td><td>37500</td><td>-</td><td>1/49</td><td>48/49</td></tr>
+<tr><td>Spear</td><td>5000</td><td>47500</td><td>-</td><td>11/49</td><td>38/49</td></tr>
+<tr><td>War Hammer</td><td>32500</td><td>37500</td><td>-</td><td>1/49</td><td>48/49</td></tr>
+<tr><td>Training Axe</td><td>42500</td><td>47500</td><td>1/49 (0)</td><td>10/49 (11/49)</td><td>38/49</td></tr>
+<tr><td>Training Sword</td><td>32500</td><td>37500</td><td>-</td><td>1/49</td><td>48/49</td></tr>
+<tr><td>Training Spear</td><td>42500</td><td>47500</td><td>1/49 (0)</td><td>10/49 (11/49)</td><td>38/49</td></tr>
+<tr><td><a href="../pages/2H_Sword.html">2H Sword</a></td><td>62500</td><td>77500</td><td>32/49 (ALL)</td><td>14/49 (0)</td><td>3/49 (0)</td></tr>
+<tr><td>Blowgun (Melee)</td><td>15000</td><td>0</td><td>-</td><td>-</td><td>49/49</td></tr>
+<tr><td>Bow (Melee)</td><td>15000</td><td>0</td><td>-</td><td>-</td><td>49/49</td></tr>
+<tr><td>Flail</td><td>42500</td><td>47500</td><td>1/49 (0)</td><td>10/49 (11/49)</td><td>38/49</td></tr>
+<tr><td>Great Axe</td><td>62500</td><td>77500</td><td>32/49 (ALL)</td><td>14/49 (0)</td><td>3/49 (0)</td></tr>
+<tr><td>Halberd</td><td>62500</td><td>77500</td><td>32/49 (ALL)</td><td>14/49 (0)</td><td>3/49 (0)</td></tr>
+<tr><td>Dagger (Large)</td><td>5000</td><td>27500</td><td>-</td><td>-</td><td>49/49</td></tr>
+<tr><td>Long Sword</td><td>52500</td><td>57500</td><td>11/49 (0)</td><td>7/49 (18/49)</td><td>31/49</td></tr>
+<tr><td>Maul</td><td>62500</td><td>77500</td><td>32/49 (ALL)</td><td>14/49 (0)</td><td>3/49 (0)</td></tr>
+<tr><td>Morningstar</td><td>32500</td><td>37500</td><td>-</td><td>1/49</td><td>48/49</td></tr>
+<tr><td>Pike</td><td>62500</td><td>77500</td><td>32/49 (ALL)</td><td>14/49 (0)</td><td>3/49 (0)</td></tr>
+<tr><td>Scimitar</td><td>32500</td><td>37500</td><td>-</td><td>1/49</td><td>48/49</td></tr>
+<tr><td>Scourge</td><td>22500</td><td>27500</td><td>-</td><td>-</td><td>49/49</td></tr>
+<tr><td>Whip</td><td>22500</td><td>27500</td><td>-</td><td>-</td><td>49/49</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Material">材料</span></h2>
+<p>一般规则是，武器和盔甲只能由武器级金属锻造：copper（铜）、bronze/bismuth bronze（青铜/铋青铜）、iron（铁）、steel（钢）、adamantine（精金）和 <a href="../pages/Divine_metal.html">divine metal</a>（神圣金属）。大多数武器（十字弓除外）也可以用 silver（银）制成，训练武器（仅斧、剑和矛）可以用 wood（木材）制成（尽管这些既不需要也不推荐）。<a href="../pages/Leather.html">Leather</a>（皮革）、wood、<a href="../pages/Shell.html">shell</a>（壳）或 bone（骨头）可用来制作非常轻型的标准盔甲部件。其他例外包括 obsidian short swords（黑曜石短剑）、<a href="../pages/Trap_weapons.html">trap weapons</a>（陷阱武器，也可用任意木材或任意玻璃锻造）以及怪心情期间创造的物品。</p>
+<table class="wikitable">
+<tbody><tr><th>金属（Metal）</th><th>价值（<a href="../pages/Value.html">Value</a>）</th><th>密度（<a href="../pages/Density.html">Density</a>）</th><th>冲击屈服（Impact yield）</th><th>冲击断裂（Impact fracture）</th><th>冲击弹性（<a href="../pages/Impact_elasticity.html">Impact elasticity</a>）</th><th>剪切屈服（<a href="../pages/Shear.html">Shear</a> yield）</th><th>剪切断裂（Shear fracture）</th><th>剪切弹性（<a href="../pages/Shear_elasticity.html">Shear elasticity</a>）</th><th>备注（<a href="../pages/Notes.html">Notes</a>）</th></tr>
+<tr><td>Adamantine</td><td>300</td><td>0.200</td><td>5000</td><td>5000</td><td>0</td><td>5000</td><td>5000</td><td>0</td><td></td></tr>
+<tr><td>Divine metal</td><td>300</td><td>1.0</td><td>1000</td><td>2000</td><td>0</td><td>1000</td><td>2000</td><td>0</td><td></td></tr>
+<tr><td>Steel</td><td>30</td><td>7.85</td><td>1505</td><td>2520</td><td>940</td><td>430</td><td>720</td><td>215</td><td></td></tr>
+<tr><td>Bismuth bronze</td><td>6</td><td>8.25</td><td>602</td><td>843</td><td>547</td><td>172</td><td>241</td><td>156</td><td></td></tr>
+<tr><td>Bronze</td><td>5</td><td>8.25</td><td>602</td><td>843</td><td>547</td><td>172</td><td>241</td><td>156</td><td></td></tr>
+<tr><td>Iron</td><td>10</td><td>7.85</td><td>542</td><td>1080</td><td>319</td><td>155</td><td>310</td><td>189</td><td></td></tr>
+<tr><td>Copper</td><td>2</td><td>8.93</td><td>245</td><td>770</td><td>175</td><td>70</td><td>220</td><td>145</td><td></td></tr>
+<tr><td>Silver</td><td>10</td><td>10.49</td><td>350</td><td>595</td><td>350</td><td>100</td><td>170</td><td>333</td><td></td></tr>
+<tr><td><a href="Platinum.html">Platinum</a></td><td>40</td><td>21.4</td><td>350</td><td>700</td><td>152</td><td>100</td><td>200</td><td>164</td><td>仅可作神器武器（Only available as <a href="../pages/Artifact.html">artifact</a> <a href="../pages/Weapons.html">weapons</a>）</td></tr>
+<tr><td>Bone</td><td>1</td><td>0.50</td><td>200</td><td>200</td><td>100</td><td>115</td><td>130</td><td>100</td><td></td></tr>
+<tr><td>Wood</td><td>1</td><td>0.50</td><td>10</td><td>10</td><td>1000</td><td>40</td><td>40</td><td>1000</td><td></td></tr>
+<tr><td>Shell</td><td>1</td><td>0.50</td><td>200</td><td>200</td><td>100</td><td>115</td><td>130</td><td>100</td><td>仅可作神器武器</td></tr>
+<tr><td><a href="Leather.html">Leather</a></td><td>1</td><td>0.50</td><td>10</td><td>10</td><td>50000</td><td>25</td><td>25</td><td>50000</td><td>为比较而加入的材料数据（<a href="Material.html">Material</a> data added for comparison）</td></tr>
+<tr><td>Obsidian</td><td>3</td><td>2.67</td><td>1000</td><td>1000</td><td>2222</td><td>35</td><td>35</td><td>114</td><td>仅可用于 Short Swords（短剑）</td></tr>
+<tr><td><a href="../pages/Crystal_glass.html">Crystal glass</a></td><td>10</td><td>2.6</td><td>1000</td><td>1000</td><td>2222</td><td>33</td><td>33</td><td>113</td><td>仅可作陷阱组件（<a href="../pages/Trap_components.html">trap components</a>）</td></tr>
+<tr><td><a href="../pages/Clear_glass.html">Clear glass</a></td><td>5</td><td>2.6</td><td>1000</td><td>1000</td><td>2222</td><td>33</td><td>33</td><td>113</td><td>仅可作陷阱组件</td></tr>
+<tr><td><a href="../pages/Green_Glass.html">Green glass</a></td><td>2</td><td>2.6</td><td>1000</td><td>1000</td><td>2222</td><td>33</td><td>33</td><td>113</td><td>仅可作陷阱组件</td></tr></tbody></table>
+<p>战斗信息被游戏内部用于决定该金属制成的武器和盔甲的战斗性能：<br>• Density（密度）：与其他因素结合使用——更重的武器（数越大）打击力量稍大，非常轻的武器穿透倾向更低。此处显示的数值是 g/cm<sup>3</sup>，即原始值除以 10<sup>3</sup>。<br>• Impact yield（冲击屈服）：用于钝击战斗；越高对钝器越好，对盔甲越低越好。原始值除以 10<sup>3</sup>（即 kPa）。<br>• Impact fracture（冲击断裂）：用于钝击战斗；越高越好。原始值除以 10<sup>3</sup>（即 kPa）。<br>• Impact elasticity（冲击弹性）（或 <a href="../pages/Strain_at_yield.html">strain at yield</a>，屈服应变）：用于钝击战斗；越低越好。原始值。<br>• Shear yield（剪切屈服）：用于战斗中的切割计算；越高越好。原始值除以 10<sup>3</sup>（即 kPa）。<br>• Shear fracture（剪切断裂）：用于战斗中的切割计算；越高越好。这是刃强度最重要的指标。原始值除以 10<sup>3</sup>（即 kPa）。<br>• Shear elasticity（剪切弹性）（或 strain at yield）：用于战斗中的切割计算；越低越好。原始值。<br>一般术语解释（来自 Wikipedia）：<br>• Yield Strength（屈服强度）- 材料应变从弹性变形变为塑性变形的应力，导致其永久变形。<br>• Fracture Strength（断裂强度）- 应力-应变曲线上断裂点处的应力坐标。<br>• <a href="Stress.html">Stress</a>（应力）- 每单位面积的力 = F/A<br>• Strain（应变）- 固体因应力产生的变形 = Stress/Young's Modulus（杨氏模量）</p>
+<h3><span class="mw-headline" id="Explanation">说明</span></h3>
+<p>屈服强度（Yield Strength）是使材料永久变形（弯曲）所需的应力（塑性变形）。断裂强度（Fracture Strength）是使材料永久断裂（rupture）所需的应力。弹性（Elasticity）或屈服应变（strain at yield）是屈服点时发生的变形（弯曲）量。</p>
+<h3><span class="mw-headline" id="Implications">影响</span></h3>
+<p>屈服强度结合屈服应变，可以告诉材料在应力下会如何表现（无论来自锤、斧或箭）；屈服越高，意味着变形所需应力越大，屈服应变越低，意味着施加应力时变形越少。</p>
+<h2><span class="mw-headline" id="Combat_formulae">战斗公式</span></h2>
+<p>穿透（Penetration）尚理解不深，但战斗的其余大部分已相当清楚。它可能定义刀刃能穿过多少层盔甲、血肉和骨骼、甚至切断肢体。这也许解释了为什么它不适用于不穿过层数的钝击攻击。首先，你需要计算武器的动量。</p>
+<p>近战武器动量：<code>M = Skill * Size * Str * Vel / (10^6 * (1 + i_Size/(w_density*w_size)))</code><br>矮人近战动量：<code>M = 0.06 * Str * Vel / (1 + i_Size/(w_density*w_size))</code><br>快速攻击使近战动量减半，wild（野蛮）和 heavy（重）攻击使其乘以 1.5。近战攻击 prone（倒地）的对手使动量翻倍。<br>远程武器动量：<code>M = (w_density*w_size)/10^5 * min(10^5*(SHOOT_FORCE/20)/(w_density*w_size), SHOOT_MAXVEL/10)</code><br>弓与十字弓动量：<code>M = (w_density*150)/10^5 * min(10^5/(w_density*3), 20)</code><br>如果 20 是较小者因为弹药密度 ≤1666，<code>M = w_density*3/100 = w_density*0.03</code>；如果 20 是较大者因为弹药密度 ≥1667，<code>M = 50</code>。<br>吹管动量：<code>M = (w_density*20)/10^5 * min(10^5/(w_density*4), 100)</code><br>如果 100 是较小者因为弹药密度 ≤250，<code>M = w_density/50 = w_density*0.02</code>；如果 100 是较大者因为弹药密度 ≥251，<code>M = 5</code>。</p>
+<p>其中：<br>• M 是动量。<br>• Skill 是基于技能等级的渐进倍率，从基础 1x 到 Grand <a href="../pages/Master.html">Master</a> 的 2x。<br>• Str 是生物的力量（例如普通矮人 1250）。<br>• Vel 是武器的速度修正（如有，例如 1.25x、2x）。<br>• Size 是生物的平均体型（例如矮人 60000）。<br>• i_Size 是该特定生物的体型。矮人体型范围从最小 33750 到最大 93750，平均 60000。<br>• w_density 近战时是武器材料密度，远程时是弹药密度。<br>• w_size 近战时是武器体型，远程时是弹药体型。<br>• SHOOT_FORCE 是远程武器的 SHOOT_FORCE 常量，用于决定其最大动量。<br>• SHOOT_MAXVEL 是远程武器的 SHOOT_MAXVEL 常量，用于决定其最大速度，其中 ammo momentum（弹药动量）= ammo <a href="../pages/Mass.html">mass</a>（弹药质量）* ammo velocity（弹药速度）。</p>
+<p>刃武器要进行如下比较：<code>M &gt;= (aSY/wSY + (A+1)*aSF/wSF) * (10 + 2*a_quality) / (Sha * w_quality)</code>，其中：<br>• aSY 是盔甲的 SHEAR_YIELD，基于其材料<br>• wSY 是武器的 SHEAR_YIELD，基于其材料<br>• aSF 是盔甲的 SHEAR_FRACTURE，基于其材料<br>• wSF 是武器的 SHEAR_FRACTURE，基于其材料<br>• A 是攻击接触面积<br>• Sha 是武器材料锋利度倍率（大多数金属 1x，神圣金属 1.2x，玻璃 1.5x，黑曜石 2x，精金 10x，所有其他材料 0.1x）<br>• w_quality 是武器品质锋利度倍率（普通品质 0.5x，精细 0.7x，大师之作 1x 等）<br>• a_quality 是盔甲品质倍率</p>
+<p>用上述项表示：<code>0.06 * Str * Vel / (1 + i_Size/(w_density*w_size)) &gt;= (aSY/wSY + (A+1)*aSF/wSF) * (10 + 2*Qa) / (Sha * w_quality)</code><br><code>0.06 * Sha * w_quality * Str * Vel / (1 + i_Size/(w_density*w_size)) &gt;= (aSY/wSY + (A+1)*aSF/wSF) * (10 + 2*a_quality)</code><br><code>0.06 * Sha * w_quality * Str * Vel / ((1 + i_Size/(w_density*w_size)) * (10 + 2*a_quality)) &gt;= aSY/wSY + (A+1)*aSF/wSF</code></p>
+<p>由于实际可用材料中 Shear Yield 与 Shear Fracture 总在 10 的幂次之内，而最小可能的 A 值是 20（一支吹箭，比矮人能穿的最小衣物/盔甲还小），这意味着实际上 Shear Fracture 比 Shear Yield 重要得多，你可以可靠地比较武器与盔甲而无需注意 Shear Yield。两种情形下，武器与盔甲上数值越高越好，品质也是。锋利度只对武器重要，接触面积越小对攻击者越好。</p>
+<p>如果测试通过，攻击动量减少约 5%，该层被视为刺穿/切断，过程继续到下一层，包括穿透防御者身体的层数。如果测试失败，攻击对该层变为钝击。</p>
+<p>如果攻击是钝击（无论一开始就是钝击还是未通过上述测试），则要接受这个测试：<code>2 * w_size * wIY &gt; A * a_density</code>，其中：<br>• a_density 是盔甲材料密度<br>• wIY 是武器的 impact yield（冲击屈服，MPa，即原始值除以 10<sup>6</sup>）。<sup>[<a href="../pages/Verify.html">Verify</a>]</sup></p>
+<p>失败意味着攻击弹开，意味着更密、更大的盔甲更好地抵抗钝击，但接触面积更小、冲击屈服更高的更大钝器更能穿过盔甲。这也意味着精金盔甲是游戏中在直接偏挡攻击方面最差的之一，因为其密度差，但这通常不相关，因为实际可用金属的 impact yields 通常至少是密度值的 10 倍，所以这一步对大多数武器无论相对材料如何都会常规通过。</p>
+<p>成功后，应用如下测试：<code>M &gt;= (2*aIF - aIY) * (2 + 0.4*a_quality) * A</code>，其中：<br>• aIF 是盔甲的 impact fracture（冲击断裂，MPa，即原始值除以 10<sup>6</sup>）<br>• aIY 是盔甲的 impact yield（冲击屈服，MPa，即原始值除以 10<sup>6</sup>）。</p>
+<p>注意，盔甲希望 impact fracture 尽可能高以使此测试失败。盔甲也希望 impact yield 低，尽管武器的 impact fracture 不重要，以及高品质和高接触面积。</p>
+<p>成功时，攻击动量减少约 5%，该层被视为刺穿/切断，过程继续到下一层，包括穿透防御者身体的层数。如果攻击是刃的，它重新变为刃的。失败时，动量对刃攻击乘以 SHEAR_STRAIN_AT_YIELD/50000，对钝攻击乘以 IMPACT_STRAIN_AT_YIELD/50000，然后<em>永久</em>变为钝，并传到下一层。这意味着大多数刚性金属盔甲会把被挡攻击减少 98%-99%，但弹性盔甲如锁子甲，其两个屈服应变值都提高到 50000，所以这一步乘以 1（即对动量不做任何事，但仍会把它转为钝），无论材料如何。</p>
+<h2><span class="mw-headline" id="Combat_testing">战斗测试</span></h2>
+<p>关于刃武器：精金与钢分别取得第一和遥远的第二，铁是游戏中小一点距离的第三好材料，几乎被青铜类材料追平。再之后是铜——第二差的材料，银是最差的可用武器材料（而且由于训练武器的存在，甚至不适合用作训练武器材料）。此外，关于钝器，几乎所有非精金材料表现都一样好，对钢和银有非常微小的优势。详情见该主题帖：<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=170698.0">[2]</a>。请记住，鉴于该系统复杂得难以置信，目前很少有什么能当作信条。</p>
+<table class="wikitable sortable">
+<tbody><tr><th></th><th>最佳（Best）</th><th>更好（Better）</th><th>良好（<a href="../pages/Good.html">Good</a>）</th><th>一般（Fair）</th><th>差（Poor）</th><th>糟糕（Terrible）</th><th>备注（Notes）</th></tr>
+<tr><td><a href="Armor.html">Armor</a>（盔甲）</td><td>Adamantine</td><td>Steel</td><td>Iron</td><td>Bronze, Bismuth Bronze</td><td>Copper</td><td></td><td></td></tr>
+<tr><td>Edged Weapons（刃武器）</td><td>Adamantine</td><td>Steel</td><td>Iron</td><td>Bronze, Bismuth Bronze</td><td>Copper</td><td>Silver</td><td>刺穿铁甲时，铜优于青铜，但刺穿铜或青铜甲时，青铜优于铜。</td></tr>
+<tr><td><a href="../pages/Ammunition.html">Ammunition</a>（弹药）</td><td>Steel, Iron, Bronze, Bismuth Bronze, Copper, Silver</td><td></td><td>Adamantine</td><td></td><td></td><td></td><td>精金弩箭会从精金盔甲上弹开，但否则其表现与其他金属制弩箭相当。</td></tr>
+<tr><td>Blunt Weapons（钝器）</td><td>Platinum, <a href="../pages/Slade.html">Slade</a></td><td>Steel, Silver</td><td>Copper, Bismuth Bronze, Bronze, Iron</td><td></td><td></td><td>Adamantine</td><td>六种标准武器金属表现几乎相同。钢的致命伤率稍高，银稍更可能刺穿盔甲。铂（仅可作神器武器）密度是银的两倍，还有若干其他改进性能，使其成为冲击武器最佳金属，不过产量非常有限。精金重量轻，使其成为钝器的糟糕选择，大约和用 <a href="../pages/Featherwood.html">featherwood</a>（羽木）或 cork（软木）做武器一样。</td></tr></tbody></table>
+<p>把这张表与本节顶部的表交叉参照，似乎表明低密度、高冲击断裂和高剪切断裂，有助于刃武器的杀伤力。</p>
+<h3><span class="mw-headline" id="Analysis">分析</span></h3>
+<p>在物体测试竞技场（<a href="Object_testing_arena.html">object testing arena</a>）测试武器（15 矮人对 15 矮人战斗）表明，对无甲类人生物最好的矮人制造武器是战斧，对有甲目标战锤表现最好。即使在 15×（钢甲+银战锤）对 15×（精金甲+精金战斧）的对决中，锤手矮人以不到 50% 伤亡取胜（大多是一击致命）。然而，当相关矮人没有盔甲或只穿皮革/布时，结果反转——斧手矮人以不到 50% 伤亡取胜。在与巨兽的战斗中，6 名银锤矮人 barely 能在青铜巨像上划出痕迹（攻击被 glancing away 滑开），因为青铜是更好的“武器”材料。这是因为银是矮人能常规制成武器的材料中密度最高的实心材料。测试表明，金和铂（密度递增）确实造成递增的伤害，战锤仍然是首选工具，然而它们只能由怪心情矮人生产（还得非常幸运）。关于远程弹药的更多内容见论坛帖 <a href="../pages/Dwarven.html">Dwarven</a> Research: A Comparison <a href="../pages/Study.html">Study</a> on the Effectiveness of Bolts vs Armors（矮人研究：弩箭对盔甲效能的比较）。更多竞技场测试见 <a href="../pages/Military_testing.html">Military testing</a>（军事测试）条目。</p>
+<h2><span class="mw-headline" id="Bugs">错误</span></h2>
+<p>军事装备武器/盔甲不稳定。这可能是因为一件武器/盔甲被错误地分配给多个矮人，似在矮人升级装备或进行突袭时发生。为所有军事矮人移除并重新分配装备可暂时修复此问题。错误：535。在 <a href="../pages/Premium.html">Premium</a> 版本中，装备的精灵图集大多不完整。装备材料目前对矮人、精灵与狗头人的盔甲（包括金属盔甲）、以及精灵的木武器有区分；其他一切都是默认“灰色”调色板。Premium 版本有装备神器装备的占位精灵图（可为任意材料），但它们没有用于物体测试竞技场中生成的非标准材料装备，导致使用它们的生物看起来像未装备。</p>
+<h2><span class="mw-headline" id="See_also">另见</span></h2>
+<p>Shinziril 对武器与盔甲的杰出研究。</p>
+<table class="wikitable"><tbody><tr><th>V · T · E Weapons（武器）</th></tr>
+<tr><td><b>远程与弹药（Ranged and ammunition）</b>：Blowgun and <a href="../pages/Blowdart.html">blowdart</a>（吹管与吹箭）· Bow and <a href="../pages/Arrow.html">arrow</a>（弓与箭）· Crossbow and <a href="../pages/Bolt.html">bolt</a>（十字弓与弩箭）</td></tr>
+<tr><td><b>钝器（Blunt）</b>：Flail（连枷）· Mace（锤）· Maul（大槌）· <a href="../pages/Training.html">Training</a> weapons（训练武器）· War hammer（战锤）· Whip（鞭）</td></tr>
+<tr><td><b>刃（斩击）（Edged (slashing)）</b>：Battle axe（战斧）· Great axe（巨斧）· Halberd（戟）· Long sword（长剑）· Scimitar（弯刀）· Scourge（鞭梢）· Short sword（短剑）· Two-handed sword（双手剑）</td></tr>
+<tr><td><b>刃（穿刺）（Edged (piercing)）</b>：Dagger（匕首）· Morningstar（晨星锤）· Pike（长枪）· Spear（矛）</td></tr>
+<tr><td><b>挖掘（<a href="../pages/Digging.html">Digging</a>）</b>：Pick（镐）· <a href="../pages/Great_pick.html">Great pick</a>（大镐）</td></tr>
+<tr><td>另见：<a href="../pages/Attack_types.html">Attack types</a>（攻击类型）· <a href="../pages/Tool.html">Tool</a>（工具）· <a href="Material_science.html">Material science</a>（材料科学）</td></tr></tbody></table>
+<table class="wikitable"><tbody><tr><th>V · T · E Industries（产业）</th></tr>
+<tr><td><b>Primary（一级）</b>：<a href="../pages/Beekeeping.html">Beekeeping</a>（养蜂）· <a href="Farming.html">Farming</a>（农耕）· <a href="../pages/Fishing.html">Fishing</a>（捕鱼）· Gathering（采集）· <a href="../pages/Meat.html">Meat</a>（肉类）· Poultry（家禽）· <a href="../pages/Stone.html">Stone</a>（石料）· Wood（木材）</td></tr>
+<tr><td><b>Secondary（二级）</b>：<a href="Alcohol.html">Alcohol</a>（酿酒）· Armor（盔甲）· Arms（武器）· <a href="../pages/Ceramic.html">Ceramic</a>（陶器）· <a href="../pages/Extract.html">Extract</a>（提取）· <a href="../pages/Finished_Goods.html">Finished goods</a>（成品）· <a href="../pages/Fuel.html">Fuel</a>（燃料）· <a href="../pages/Furniture.html">Furniture</a>（家具）· <a href="Gem.html">Gem</a>（宝石）· <a href="../pages/Glass.html">Glass</a>（玻璃）· Metal（金属）· <a href="../pages/Paper.html">Paper</a>（纸）· <a href="../pages/Soap.html">Soap</a>（肥皂）· Textile（纺织）</td></tr>
+<tr><td><b>Tertiary（三级）</b>：<a href="Military.html">Military</a>（军事）· <a href="../pages/Health_Care.html">Health care</a>（医疗）· <a href="../pages/Noble.html">Noble</a>（贵族）· <a href="../pages/Trade.html">Trade</a>（贸易）· <a href="../pages/Tavern.html">Tavern</a>（酒馆）</td></tr>
+<tr><td><b>Quaternary（四级）</b>：<a href="../pages/Library.html">Library</a>（图书馆）· <a href="../pages/Temple.html">Temple</a>（神殿）</td></tr></tbody></table>
+
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

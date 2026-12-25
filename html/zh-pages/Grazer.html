@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grazer - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Grazer" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Grazer.html">英文原页</a></nav>
+<h1>Grazer<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 316387（2026-06-27T20:42:42Z）· <a href="https://dwarffortresswiki.org/index.php/Grazer" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Grazer" title="DF2014:Grazer"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<table class="metadata plainlinks ambox ambox-speedy" style="background-color:#fcc;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Giant_mosquito_sprite.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">此功能有一个或多个未解决的<b>缺陷</b>。详情见<a href="#Bugs">缺陷</a>一节。</span></td></tr></tbody></table>
+<div class="thumb tright"><div class="thumbinner" style="width:273px;"><span class="img-ph">🖼 V50_grazing_preview.png</span>  <div class="thumbcaption">草对它们来说吃起来完全像拉面。</div></div></div><p>驯服的<b>食草（<a href="../pages/Grazing.html">grazing</a>）</b>动物（带有 <code><a href="Creature_Token.html#STANDARD_GRAZER" title="Creature token">[STANDARD_GRAZER]</a></code> 标记的）需要持续的<a href="Grass.html" title="Grass">草</a>或<a href="Cave_moss.html" title="Cave moss">洞穴苔藓（cave moss）</a>来源才能存活。<a href="Pasture.html" title="Pasture">牧场（Pastures）</a>目前是最容易的这类来源，但须注意牧场要足够大，能为所有被指派的动物（及任何自动指派的幼崽）提供食物。其他来源是<a href="Animal_caretaker.html" title="Animal caretaker">动物照料者（animal caretakers）</a>喂养被锁链/关笼的生物，以及矮人喂养他们的<a href="Pet.html" title="Pet">宠物</a>。
+</p><h2><span class="mw-headline" id="Grazing_animals_and_pasture_size">食草动物与牧场面积</span></h2>
+<p>食草动物使用 <code><a href="Creature_Token.html#STANDARD_GRAZER" title="Creature token">[STANDARD_GRAZER]</a></code>，它按以下公式计算一个值<sup><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=140544.msg5655205#msg5655205">[1]</a></sup>：
+</p>
+<pre>GRAZER = 20000 × G × (max size)<sup>-3/4</sup>
+</pre>
+<p><i><b>G</b> 可在 d_init 或设置中的 game 标签页中设定，列为 Grazing Coefficient（放牧系数，默认 100）</i>
+</p><p><i><b>max <a href="../pages/Size.html">size</a></b> 是生物能达到的最大体型除以 10。</i>
+</p><p><i>所得 GRAZER 值的最小值上限为 150，最大值上限为 300 万。</i>
+</p><p>自定义生物也可直接用 <code>[<a href="Creature_Token.html#GRAZER" title="Creature token">GRAZER</a>:&lt;value&gt;]</code> 标记设定该值。无论哪种情况，这都是个逆数——GRAZER 值表示吃一单位草减少多少饥饿（饥饿每 <a href="../pages/Tick.html">tick</a> 增加；生物在达到 100,000 时死亡）。GRAZER 值十倍大的生物需要的草（及牧场土地）是小 GRAZER 值生物的十分之一。因此，明智之举是把大动物的放牧区与其它动物隔开，因为大动物很可能不给其它动物留够草，导致它们饿死。若你的要塞建在亡灵生物群系，你可能需要给牧场留更多空间，因为大部分草已死——动物不会吃死草，只吃仍活着的草丛。
+</p><p>食草动物通常是很好的牲畜候选，因为其中许多可以被<a href="Milk.html" title="Milk">挤奶（milked）</a>，三种还能<a href="Shear.html" class="mw-redirect" title="Shear">剪毛（sheared）</a>得<a href="Wool.html" title="Wool">羊毛</a>。体型大的生物消耗更多草，但被<a href="Butcher.html" title="Butcher">屠宰</a>时也产更多肉。作为宠物的食草动物偶尔会被主人喂养，无需牧场也能自由活动，不过由于宠物喂养是优先级很低的工作，它们常饿死、可能死亡，若不照看的话。食草动物吃光一格的草时，该格会变回底层材质，可能是<a href="Sand.html" title="Sand">沙</a>、<a href="Clay.html" title="Clay">黏土</a>或<a href="Soil.html" title="Soil">土壤</a>。以这种方式，你能直观看到所需牧场的面积。
+</p>
+<h2><span class="mw-headline" id="List_of_grazing_animals">食草动物清单</span></h2>
+<table class="listlinkbox noprint" style="float: right; background: #fff; margin: .3em .3em .3em 1em; padding: 3px; text-align: center;"><tbody><tr><th style="border: none; background: transparent;">
+<div style="position: relative; width: 84px; height: 94px; overflow: hidden;">
+<div style="position: absolute; top: 16px; left: 0px; width:84px; overflow: hidden; z-index: 3;"><a href="https://dwarffortresswiki.org/index.php/Category:Grazer" title="Category:Grazer">查看<br />相关<br />分类</a></div>
+<div style="position: absolute; top: 0px; left: 0px; z-index: 2;"><span class="img-ph">🖼 Catback.png</span></div>
+</div>
+</th></tr></tbody></table>
+<p>以下数字请留一分怀疑；它们忽略了各生物群系补充草的能力的不同，而是基于一条经验法则：20000=Grazer*Required_tiles（所需方格数）。通常用小得多的牧场也能应付。尽管如此，一大群牲口能很快导致过度放牧，所以请留意饥饿的动物和荒芜的<a href="Grass.html" title="Grass">无草</a>牧场。
+</p>
+<table class="wikitable sortable" style="text-align:left">
+<tbody><tr>
+<th>动物</th>
+<th>Grazer<br />值</th>
+<th>生物<br />体型</th>
+<th><a href="Milking.html" class="mw-redirect" title="Milking">可挤奶（Milkable）</a></th>
+<th><a href="Shearing.html" class="mw-redirect" title="Shearing">可剪毛（Shearable）</a></th>
+<th>每只推荐<br />牧场面积</th>
+<th>所需方格<br />（按经验法则）</th>
+<th>所需方格<br />平方根</th></tr>
+<tr><td><a href="Elephant.html" title="Elephant">Elephant</a></td><td style="text-align:right">106.366</td><td style="text-align:right">5,000,000</td><td></td><td></td><td>19 × 10</td><td>188.03</td><td>13.7</td></tr>
+<tr><td><a href="Giant_moose.html" title="Giant moose">Giant bull moose</a></td><td style="text-align:right">119.990</td><td style="text-align:right">4,257,750</td><td></td><td></td><td>14 × 12</td><td>166.68</td><td>12.9</td></tr>
+<tr><td><a href="Rhinoceros.html" title="Rhinoceros">Rhinoceros</a></td><td style="text-align:right">156.023</td><td style="text-align:right">3,000,000</td><td></td><td></td><td>13 × 10</td><td>128.19</td><td>11.3</td></tr>
+<tr><td><a href="Giant_moose.html" title="Giant moose">Giant moose cow</a></td><td style="text-align:right">176.008</td><td style="text-align:right">2,554,650</td><td></td><td></td><td>13 × 9</td><td>113.63</td><td>10.7</td></tr>
+<tr><td><a href="Draltha.html" title="Draltha">Draltha</a></td><td style="text-align:right">178.885</td><td style="text-align:right">2,500,000</td><td></td><td></td><td>14 × 8</td><td>111.80</td><td>10.6</td></tr>
+<tr><td><a href="Gigantic_panda.html" title="Gigantic panda">Gigantic panda ♠</a></td><td style="text-align:right">318.005</td><td style="text-align:right">1,160,900</td><td></td><td></td><td>9 × 7 ♠</td><td>62.89 ♠</td><td>7.9 ♠</td></tr>
+<tr><td><a href="Water_buffalo.html" title="Water buffalo">Water buffalo</a></td><td style="text-align:right">355.656</td><td style="text-align:right">1,000,000</td><td>Yes（是）</td><td></td><td>10 × 6</td><td>56.23</td><td>7.5</td></tr>
+<tr><td><a href="Giraffe.html" title="Giraffe">Giraffe</a></td><td style="text-align:right">355.656</td><td style="text-align:right">1,000,000</td><td></td><td></td><td>10 × 6</td><td>56.23</td><td>7.5</td></tr>
+<tr><td><a href="Yak.html" title="Yak">Yak</a></td><td style="text-align:right">464.736</td><td style="text-align:right">700,000</td><td>Yes（是）</td><td></td><td>9 × 5</td><td>43.04</td><td>6.6</td></tr>
+<tr><td><a href="Cow.html" title="Cow">Cow</a></td><td style="text-align:right">521.695</td><td style="text-align:right">600,000</td><td>Yes（是）</td><td></td><td>8 × 5</td><td>38.34</td><td>6.2</td></tr>
+<tr><td><a href="Unicorn.html" title="Unicorn">Unicorn</a></td><td style="text-align:right">521.695</td><td style="text-align:right">600,000</td><td></td><td></td><td>8 × 5</td><td>38.34</td><td>6.2</td></tr>
+<tr><td><a href="Moose.html" title="Moose">Bull moose</a></td><td style="text-align:right">576.648</td><td style="text-align:right">525,000</td><td></td><td></td><td>7 × 5</td><td>34.68</td><td>5.9</td></tr>
+<tr><td><a href="Giant_capybara.html" title="Giant capybara">Giant capybara</a></td><td style="text-align:right">578.011</td><td style="text-align:right">523,350</td><td></td><td></td><td>7 × 5</td><td>34.60</td><td>5.9</td></tr>
+<tr><td><a href="Horse.html" title="Horse">Horse</a></td><td style="text-align:right">598.140</td><td style="text-align:right">500,000</td><td>Yes（是）</td><td></td><td>7 × 5</td><td>33.44</td><td>5.8</td></tr>
+<tr><td><a href="Camel.html" title="Camel">Camel</a> (both)</td><td style="text-align:right">598.140</td><td style="text-align:right">500,000</td><td>Yes（是）</td><td></td><td>7 × 5</td><td>33.44</td><td>5.8</td></tr>
+<tr><td><a href="Mule.html" title="Mule">Mule</a></td><td style="text-align:right">707.107</td><td style="text-align:right">400,000</td><td></td><td></td><td>6 × 5</td><td>28.28</td><td>5.3</td></tr>
+<tr><td><a href="Moose.html" title="Moose">Cow moose</a></td><td style="text-align:right">845.857</td><td style="text-align:right">315,000</td><td></td><td></td><td>5 × 5</td><td>23.64</td><td>4.9</td></tr>
+<tr><td><a href="Donkey.html" title="Donkey">Donkey</a></td><td style="text-align:right">877.383</td><td style="text-align:right">300,000</td><td>Yes（是）</td><td></td><td>5 × 5</td><td>22.80</td><td>4.8</td></tr>
+<tr><td><a href="Elk.html" title="Elk">Elk</a></td><td style="text-align:right">877.383</td><td style="text-align:right">300,000</td><td></td><td></td><td>5 × 5</td><td>22.80</td><td>4.8</td></tr>
+<tr><td><a href="Muskox.html" title="Muskox">Muskox</a></td><td style="text-align:right">911.793</td><td style="text-align:right">285,000</td><td></td><td></td><td>5 × 5</td><td>21.93</td><td>4.7</td></tr>
+<tr><td><a href="Giant_red_panda.html" title="Giant red panda">Giant red panda ♠</a></td><td style="text-align:right">1,053.393</td><td style="text-align:right">235,100</td><td></td><td></td><td>5 × 4 ♠</td><td>18.99 ♠</td><td>4.4 ♠</td></tr>
+<tr><td><a href="Tapir.html" title="Tapir">Tapir</a></td><td style="text-align:right">1,189.207</td><td style="text-align:right">200,000</td><td>Yes（是）</td><td></td><td>6 × 3</td><td>16.82</td><td>4.1</td></tr>
+<tr><td><a href="Llama.html" title="Llama">Llama</a></td><td style="text-align:right">1,286.991</td><td style="text-align:right">180,000</td><td>Yes（是）</td><td>Yes（是）</td><td>4 × 4</td><td>15.54</td><td>3.9</td></tr>
+<tr><td><a href="Deer.html" title="Deer">Deer</a></td><td style="text-align:right">1,553.939</td><td style="text-align:right">140,000</td><td></td><td></td><td>5 × 3</td><td>12.87</td><td>3.6</td></tr>
+<tr><td><a href="Reindeer.html" title="Reindeer">Reindeer</a></td><td style="text-align:right">1,642.754</td><td style="text-align:right">130,000</td><td>Yes（是）</td><td></td><td>5 × 3</td><td>12.17</td><td>3.5</td></tr>
+<tr><td><a href="Panda.html" title="Panda">Panda ♠</a></td><td style="text-align:right">1,642.754</td><td style="text-align:right">130,000</td><td></td><td></td><td>5 × 3 ♠</td><td>12.17 ♠</td><td>3.5 ♠</td></tr>
+<tr><td><a href="Warthog.html" title="Warthog">Warthog</a></td><td style="text-align:right">2,000.000</td><td style="text-align:right">100,000</td><td></td><td></td><td>4 × 3</td><td>10.00</td><td>3.2</td></tr>
+<tr><td><a href="Elk_bird.html" title="Elk bird">Elk bird</a></td><td style="text-align:right">2,000.000</td><td style="text-align:right">100,000</td><td></td><td></td><td>4 × 3</td><td>10.00</td><td>3.2</td></tr>
+<tr><td><a href="Kangaroo.html" title="Kangaroo">Kangaroo</a></td><td style="text-align:right">2,164.453</td><td style="text-align:right">90,000</td><td>Yes（是）</td><td></td><td>4 × 3</td><td>9.24</td><td>3.0</td></tr>
+<tr><td><a href="Alpaca.html" title="Alpaca">Alpaca</a></td><td style="text-align:right">2,613.403</td><td style="text-align:right">70,000</td><td>Yes（是）</td><td>Yes（是）</td><td>4 × 2</td><td>7.65</td><td>2.8</td></tr>
+<tr><td><a href="Goat.html" title="Goat">Goat</a></td><td style="text-align:right">3,363.586</td><td style="text-align:right">50,000</td><td>Yes（是）</td><td></td><td>3 × 2</td><td>5.95</td><td>2.4</td></tr>
+<tr><td><a href="Mountain_goat.html" title="Mountain goat">Mountain goat</a></td><td style="text-align:right">3,363.586</td><td style="text-align:right">50,000</td><td></td><td></td><td>3 × 2</td><td>5.95</td><td>2.4</td></tr>
+<tr><td><a href="Ibex.html" title="Ibex">Ibex</a></td><td style="text-align:right">3,363.586</td><td style="text-align:right">50,000</td><td></td><td></td><td>3 × 2</td><td>5.95</td><td>2.4</td></tr>
+<tr><td><a href="Impala.html" title="Impala">Impala</a></td><td style="text-align:right">3,363.586</td><td style="text-align:right">50,000</td><td></td><td></td><td>3 × 2</td><td>5.95</td><td>2.4</td></tr>
+<tr><td><a href="Sheep.html" title="Sheep">Sheep</a></td><td style="text-align:right">3,363.586</td><td style="text-align:right">50,000</td><td>Yes（是）</td><td>Yes（是）</td><td>3 × 2</td><td>5.95</td><td>2.4</td></tr>
+<tr><td><a href="Capybara.html" title="Capybara">Capybara</a></td><td style="text-align:right">3,640.161</td><td style="text-align:right">45,000</td><td></td><td></td><td>3 × 2</td><td>5.49</td><td>2.3</td></tr>
+<tr><td><a href="Wombat.html" title="Wombat">Wombat</a></td><td style="text-align:right">5,656.854</td><td style="text-align:right">25,000</td><td></td><td></td><td>2 × 2</td><td>3.54</td><td>1.9</td></tr>
+<tr><td><a href="Gazelle.html" title="Gazelle">Gazelle</a></td><td style="text-align:right">6,687.403</td><td style="text-align:right">20,000</td><td></td><td></td><td>2 × 2</td><td>2.99</td><td>1.7</td></tr>
+<tr><td><a href="Hoary_marmot.html" title="Hoary marmot">Hoary marmot</a></td><td style="text-align:right">11,246.827</td><td style="text-align:right">10,000</td><td></td><td></td><td>2 × 1</td><td>1.78</td><td>1.3</td></tr>
+<tr><td><a href="Red_panda.html" title="Red panda">Red panda ♠</a></td><td style="text-align:right">18,914.832</td><td style="text-align:right">5,000</td><td></td><td></td><td>2 × 1 ♠</td><td>1.06 ♠</td><td>1.0 ♠</td></tr>
+<tr><td><a href="Hare.html" title="Hare">Hare</a></td><td style="text-align:right">24,716.044</td><td style="text-align:right">3,500</td><td></td><td></td><td>1 × 1</td><td>0.81</td><td>0.9</td></tr>
+<tr><td><a href="Groundhog.html" title="Groundhog">Groundhog</a></td><td style="text-align:right">27,745.276</td><td style="text-align:right">3,000</td><td></td><td></td><td>1 × 1</td><td>0.72</td><td>0.8</td></tr>
+<tr><td><a href="Cavy.html" title="Cavy">Cavy</a></td><td style="text-align:right">74767.439</td><td style="text-align:right">800</td><td></td><td></td><td>1 × 1</td><td>0.27</td><td>0.5</td></tr>
+<tr><td><a href="Rabbit.html" title="Rabbit">Rabbit</a></td><td style="text-align:right">106365.918</td><td style="text-align:right">500</td><td></td><td></td><td>1 × 1</td><td>0.19</td><td>0.4</td></tr></tbody></table>
+<p>Key（图例）：♠ 四种熊猫物种只吃竹子（任意种类），实际上即使在竹子生长的地图上也需要大得多的牧场面积，模组化后在竹子不生长的地图上也需要。</p>
+<p>此处未列出的巨型动物尚未收入，因为工作量很大，且我不确定它们中还有多少（若有）仍有缺陷。</p>
+<h2><span class="mw-headline" id="Bugs">缺陷</span></h2>
+<ul><li>草在山地生物群系不长回来。<a href="../pages/Bug.html">Bug</a>：4164</li>
+<li>产蛋食草动物会坐在巢箱上把自己饿死。<a href="Bug.html">Bug</a>：4637</li>
+<li>论坛帖中有一些变通办法。</li>
+<li>食草幼崽倾向于挤在母亲同一方格，导致饥饿和拥挤。对多胎物种如 <a href="../pages/Giant.html">giant</a> capybaras（巨水豚）尤其成问题。[待核实 <a href="../pages/Verify.html">Verify</a>]</li>
+<li>平民警报生效时，警报掩体之外（<a href="Burrow.html">burrow</a>之外）的食草动物拒绝进食。Bug：6240</li></ul>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanical logic - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Mechanical_logic" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Mechanical_logic__page31937.html">英文原页</a></nav>
+<h1>Mechanical logic<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 319547（2026-09-06T06:14:14Z）· <a href="https://dwarffortresswiki.org/index.php/Mechanical_logic" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_migrant_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文迁自 <a href="https://dwarffortresswiki.org/index.php/DF2014:Mechanical_logic" title="DF2014:Mechanical logic">DF2014:Mechanical logic</a>，对当前版本 DF（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="padding:.2em; border:1px solid #f00; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; background:#ffccaa;text-decoration:none; color:#ff0000">!!UNKNOWN!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="vertical-navbox nowraplinks" cellspacing="5" cellpadding="0" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><td class="" style=";padding-top:0.4em;line-height:1.2em;">系列的一部分
+      </tr><tr><th class="" style=";padding:0.2em 0.4em 0.2em;padding-top:0;font-size:145%;line-height:1.2em;"><a href="Computing.html" title="Computing">Computing</a></th>
+      </tr><tr><td class="" style="padding:0.2em 0 0.4em;"><div class="center"><div class="floatnone"><span class="img-ph">🖼 7x191.PNG</span></div></div></td>
+      </tr><tr>
+<td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;;">
+<b><a href="https://dwarffortresswiki.org/index.php/Category:Logic" title="Category:Logic">Logic</a></b>（逻辑）: <a href="Animal_logic.html" title="Animal logic">Animal</a> • <a href="Creature_logic.html" title="Creature logic">Creature</a> • <a href="Fluid_logic.html" title="Fluid logic">Fluid</a> • <a class="mw-selflink selflink">Mechanical</a> • <a href="Minecart_logic.html" title="Minecart logic">Minecart</a></td>
+</tr><tr>
+<td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;;">
+<b><a href="https://dwarffortresswiki.org/index.php/Category:Computing" title="Category:Computing">Components</a></b>（组件）: <a href="Adder_(Computing).html" title="Adder (Computing)">Adder</a> • <a href="Memory_(computing).html" title="Memory (computing)">Memory</a> • <a href="Repeater.html" title="Repeater">Repeater</a></td>
+</tr><tr><td style="text-align:right;font-size:115%;"><div class="noprint plainlinks hlist navbar mini" style="text-transform:uppercase; font-size:80%;"><div><span class="nv-view"><a href="https://dwarffortresswiki.org/index.php/Template:V50_computing" title="Template:V50 computing"><span title="View this template" style="">v</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-talk"><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_computing" class="new" title="Template talk:V50 computing (page does not exist)"><span title="Discuss this template" style="">t</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-edit"><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_computing"><span title="Edit this template" style="">e</span></a></span></div></div></td></tr>
+</tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Mechanical_logic" title="DF2014:Mechanical logic"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><b>机械逻辑</b>（<a href="../pages/Mechanical_Logic.html">Mechanical logic</a>）是<a href="Computing.html" title="Computing">计算</a>的一个学科，使用机械<a href="Power.html" title="Power">动力</a>（<a href="../pages/Power.html">power</a>）执行逻辑运算。此处通电与断电的<a href="Machine_component.html" title="Machine component">机器组件</a>（<a href="../pages/Machine_components.html">machine components</a>）代表二进制信息。
+</p><p>机械逻辑的原理很简单。连接到<a href="Lever.html" title="Lever">拉杆</a>（levers）或<a href="Pressure_Plate.html" title="Pressure plate">压力板</a>（<a href="../pages/Pressure_plates.html">pressure plates</a>）的<a href="Gear_assembly.html" title="Gear assembly">齿轮组</a>（<a href="../pages/Gear_assemblies.html">Gear assemblies</a>）会在收到开/关信号时在脱开与啮合之间切换。如此，你便可从<a href="Windmill.html" title="Windmill">风车</a>（windmills）或<a href="Water_wheel.html" title="Water wheel">水轮</a>（<a href="../pages/Water.html">water</a> wheels）条件性地把动力源接到特意排列的齿轮上，构建逻辑门。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Mechanical_logic_compared_with_other_logic_disciplines">1 机械逻辑与其他逻辑学科对比</a><ul><li><a href="#Advantages">1.1 优势</a></li><li><a href="#Disadvantages">1.2 劣势</a></li></ul></li><li><a href="#General_concepts">2 一般概念</a><ul><li><a href="#Load_based">2.1 基于负载</a></li><li><a href="#Toggle_based">2.2 基于切换</a></li><li><a href="#Example">2.3 示例</a></li></ul></li><li><a href="#Power_to_signal_converter">3 动力转信号转换器</a></li><li><a href="#Load_based_Mechanical_signal-input_power-output_gates">4 基于负载的机械信号输入动力输出门</a><ul><li><a href="#Legend">4.1 图例</a></li><li><a href="#Mechanical_identity_gate">4.2 机械恒等门</a></li><li><a href="#Mechanical_NOT_gate">4.3 机械 NOT 门</a></li><li><a href="#Mechanical_NAND_gate">4.4 机械 NAND 门</a></li><li><a href="#Mechanical_AND_gate">4.5 机械 AND 门</a></li><li><a href="#Mechanical_OR_gate">4.6 机械 OR 门</a></li><li><a href="#Mechanical_NOR_gate">4.7 机械 NOR 门</a></li><li><a href="#Mechanical_XOR_gate">4.8 机械 XOR 门</a></li><li><a href="#Mechanical_XNOR_gate">4.9 机械 XNOR 门</a></li></ul></li></ul></details>
+<h2><span class="mw-headline" id="Mechanical_logic_compared_with_other_logic_disciplines">机械逻辑与其他逻辑学科对比</span></h2>
+<h3><span class="mw-headline" id="Advantages">优势</span></h3>
+<ul><li>机械逻辑非常快。齿轮没有<a href="Fluid_logic.html" title="Fluid logic">流体逻辑</a>中许多组件那样的反应延迟。若齿轮被切换，动力流向立即改变，不会有由生物、流体或矿车移动带来的额外延迟。</li>
+<li>机械逻辑非常灵活。齿轮可以切换，所以反转信号很容易，你不必处理不同的机器组件。</li>
+<li>机械逻辑非常易于重新配置。改动任何东西前，你不必应付<a href="Creature.html" title="Creature">生物</a>或流体。</li></ul>
+<h3><span class="mw-headline" id="Disadvantages">劣势</span></h3>
+<ul><li>机械逻辑需要大量木材来产生和传输动力。</li>
+<li>机械逻辑仍需要转换器来触发机器组件以外的东西，无论是通过<a href="Minecart_logic.html" title="Minecart logic">矿车逻辑</a>（<a href="../pages/Minecart_logic.html">minecart logic</a>）还是使用<a href="Water.html" title="Water">流体</a>（<a href="../pages/Fluid.html">fluid</a>）。</li>
+<li>机械逻辑需要大量机构，尤其是若你坚持用<a href="Mechanical_Logic.html#Load_based" title="Mechanical logic">基于负载的机械逻辑</a>（load based mechanical <a href="../pages/Logic.html">logic</a>）时。</li></ul>
+<h2><span class="mw-headline" id="General_concepts">一般概念</span></h2>
+<p>这里有两种一般概念。较旧、较不常用的是所谓的基于负载的机械逻辑（load-based mechanical logic）。另一种是所谓的基于切换的机械逻辑（toggle-based mechanical logic）。不过请注意，两者可以整合。
+</p>
+<h3><span class="mw-headline" id="Load_based">基于负载</span></h3>
+<p>基于负载的机械逻辑使用带一定量动力的逻辑门。它们以机构或其他机器组件的形式带有额外负载量，接通后消耗全部动力。门的设计方式是输出为真时断开负载，输出为假时接通负载。每个电路都必须有自己的动力源。紧凑的复杂电路非常难以设计，因为必须为每个电路控制动力和负载，且电路中每个门都要连到与之交互的其他门。不过，优势是基于负载的机械逻辑瞬时计算。
+</p>
+<h3><span class="mw-headline" id="Toggle_based">基于切换</span></h3>
+<p>基于切换的机械逻辑更像<a href="Fluid_logic.html" title="Fluid logic">流体逻辑</a>，控制的不是流体流向而是动力的流向。它利用的事实是：齿轮在收到开或关信号时没有定义状态，而是无论信号类型如何，都在啮合与脱开之间切换。它通常使用中央动力源。用它很容易做出有多路输出信号的非常复杂的门，例如二转十进制转换器（binary to decimal converter）。不过，这种易用性与设计便利的代价是，基于切换的电路不仅在输出时需要转换，有时为了进一步处理也需要转换。
+</p>
+<h3><span class="mw-headline" id="Example">示例</span></h3>
+<p>第一个例子展示一个基于负载的 XOR 门。它取两个不同触发器的输入信号。其输出齿轮（<span style="color:#FFFF44">O</span>）在两个输入触发器恰好一个开、另一个关时通电。做法如下：<br />动力将连到带 <span style="color:#44FF44">P</span> 的齿轮（来自图的底部或另一个 <a href="../pages/Z-level.html">z-level</a>）。一个输入连到齿轮 <span style="color:#FF44FF">1</span>，另一个连到齿轮 <span style="color:#FF44FF">2</span>。如此，若任一输入信号为关，动力便会从 <span style="color:#44FF44">P</span> 流向 <span style="color:#FFFF44">O</span>。动力输入直接连到负载 <span style="color:#FF4444">L</span>，必须精确校准，使所供动力能带动输出、负载和<i>一个</i>输入切换齿轮，但不能带动<i>两者</i>。你可把此门建在本页所示的<a href="Mechanical_Logic.html#Power_to_signal_converter" title="Mechanical logic">动力转信号转换器</a>（power to signal converter）之上。<br />如你所见，此门建造复杂。你需要四个齿轮，再加四个连接输入，还不算转换器和负载所需的一切组件，而且你的负载组件必须精确校准，且只能用于此电路。若使用公共负载（与其他电路共享），此门必须通过串联在一条线上的两个信号驱动齿轮连到它。这会使零件数增加两个已装齿轮和四个连接齿轮。
+</p>
+<pre>load based XOR
+██████
+██*1*O██
+█L*P*2██</pre>
+<p><br />基于切换的 XOR 门看起来简单得多：
+</p>
+<pre>toggle based XOR
+██████
+███*██
+██████</pre>
+<p>与基于负载的 XOR 形成鲜明对比，它只由一个齿轮组成。虽然需要动力源和输出，但它可接受来自轴的动力，并本身充当输出齿轮。原理如下：<br />将它连到你的动力源，再连到一个输入触发器。在任意位置建一个临时拉杆，也连上。拉动拉杆一次。现在可以拆掉临时拉杆了。此时齿轮脱开，再把第二个输入触发器连到它。由于齿轮会切换，每当你的触发器改变状态并发送信号，齿轮便改变状态。初始时两个触发器都关，齿轮脱开。当一个触发器改变状态，它会激活齿轮。无论下一个改变的是哪个触发器，之后两者状态相同，齿轮再次脱开。所以，当两个输入触发器处于不同状态时，齿轮输送动力：XOR。你可把此门建在本页所示的<a href="Mechanical_Logic.html#Power_to_signal_converter" title="Mechanical logic">动力转信号转换器</a>之上。<br />如你所见，你无需多少机构就能建此门。齿轮 1 个，连接输入 4 个，拆掉临时拉杆时会丢失 1 个（那需要临时 3 个）。当然你还需要转换器的全部组件，但无需负载。<br />
+</p><p><b>toggle based XNOR</b>
+</p>
+<ul><li>用与 XOR 相同的单个齿轮，但省略临时拉杆步骤。</li></ul>
+<p><b>toggle based NOR</b>
+</p>
+<ul><li>多个齿轮串联，每个齿轮连一个（且仅一个）输入。任意单个 ON（信号）输入都会产生 OFF（动力）输出。</li>
+<li>可在输出端加一个反相器，转换为 OR。</li>
+<li>无需临时拉杆，所以用机构更少。</li></ul>
+<p><b>toggle based AND</b>
+</p>
+<ul><li>与 NOR 相同，只是用临时拉杆预切换每个输入齿轮。对于大型逻辑阵列，最好把你的布尔方程转换为 NOR 逻辑，因为它实现起来最快、最简单、机构成本最低。额外好处是所有机构都可以从齿轮上回收。</li></ul>
+<p><b>toggle based NAND</b>
+</p>
+<ul><li>每个输入一个 3x1 齿轮组。输入去往中央（信号）齿轮。动力去往其余齿轮之一（动力齿轮），输出是另一个外侧齿轮（输出齿轮）。可通过并联添加更多 3x1 阵列无限扩展（即 2 输入为 3x2，5 输入为 3x5）。原理是动力在所有动力齿轮间传输（它们彼此并联相连）。任意单个处于 OFF 状态（齿轮啮合）的信号齿轮，都会允许动力通过到输出齿轮。必须每个输入齿轮都脱开（ON 信号），才能产生 OFF（无动力）输出。</li></ul>
+<p><b>toggle based OR</b>
+</p>
+<ul><li>与 NAND 相同，只是预切换每个信号齿轮。</li></ul>
+<h2><span class="mw-headline" id="Power_to_signal_converter">动力转信号转换器</span></h2>
+<p>当你处理机械逻辑时，你最终会想要或必须触发机器组件以外的东西，如门或桥（或在基于切换的机械逻辑中，另一个齿轮组）。目前，矮人要塞中不存在对机器组件工作状态——即动力有无——作出反应的触发器。传统的解决方法是使用水力机械动力转信号转换器，它与水力机械<a href="Memory_(computing).html" title="Memory (computing)">存储器</a>（<a href="../pages/Memory.html">memory</a>）非常相似。
+</p>
+<pre>Z 0
+██████
+█·÷►►·█
+██████</pre>
+<pre>Z-1
+██████
+█^7██7█7█7█
+██████</pre>
+<p><br />
+泵接通动力后，它会吸走压力板上的水并向右泵送。压力板上的水位将降到 0。压力板可设为对 0…3 水作出反应。你可反转它，设为 4…7 以得到关信号。两种情况下，<i>关信号</i>都会有约 100 步的延迟。此门保流体（fluid conserving）。
+</p><p>然而，矿车的引入创造了更紧凑、无需水的替代方案，在很大程度上使水力机械 PTS 设备过时。下文的矿车 PTS 转换器快速、易建、异常紧凑：
+</p><p><span class="img-ph">🖼 2x2pts.png</span>
+</p><p>DF 论坛上 <a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=114923.0">Bloodbeard's Minecart Dwarfputing Ideas thread</a>（Bloodbeard 的矿车矮人计算点子帖）有其他基于矿车的 PTS 示例。
+</p><p>通过延长轨道，也可能做出一个电路，在矿车返回复位位置前忽略多余信号。
+</p>
+<h2><span class="mw-headline" id="Load_based_Mechanical_signal-input_power-output_gates">基于负载的机械信号输入动力输出门</span></h2>
+<ul><li>这些门可通过添加动力-&gt;连接信号转换器（也称“rotation sensor（旋转传感器）”）使用，或直接用于控制泵，如在其他逻辑门中所用（无源流体逻辑门便使用这些）。传统的“rotation sensor”由一台门 OUTPUT 齿轮供能的泵组成，把无限供应的水泵到装有无限排水的感水压力板上。</li>
+<li>有几件事对所有门都重要：</li>
+<li>每个门都有一个 OUTPUT 齿轮，将放在门要控制的泵旁。</li>
+<li>图示中，OUTPUT 齿轮在‘O’齿轮下方，通过齿轮或竖轴与之相连。P 指示你应在哪里接动力，L 指示在哪里接负载（无水源的齿轮或泵），¦ 和 - 是水平轴。各种 I 是连到输入的齿轮（有些门有一个输入，但大多数有两个）。</li>
+<li>含 NOT 的门会让动力网络从‘O’齿轮分支，并把一串耗电物连到输入齿轮；而未含 NOT 的门则把动力连到输入齿轮。普通门背后的原理是：当输入为 ON 时，动力接通。NOT 门背后的原理是：动力始终接通，但当输入为 ON 时，连上足够大的动力需求，使需求超过动力供应，从而关停系统。</li>
+<li>若你的风车不产电，你得想办法用水轮替代供能。</li>
+<li>你应只建足够为系统供能的风车（或水轮），且不要把一门网络连到另一门网络，因为负载会关停一切或什么都不关。</li>
+<li>较复杂门各 P 与 L 需要多少负载和动力，门的说明会解释。</li></ul>
+<h3><span class="mw-headline" id="Legend">图例</span></h3>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>符号
+</th>
+<th>含义
+</th></tr>
+<tr>
+<td><code>O</code>
+</td>
+<td>连到你的 OUTPUT 齿轮的齿轮，门产生 ON 输出时它输出动力。
+</td></tr>
+<tr>
+<td><code>I</code>
+</td>
+<td>连到某个 INPUT 的齿轮。大多数门你会有两个 I，各连一个不同的输入。
+</td></tr>
+<tr>
+<td><code>-</code> 与 <code>¦</code>
+</td>
+<td>水平轴
+</td></tr>
+<tr>
+<td><code>P</code>
+</td>
+<td>动力从这里进入
+</td></tr>
+<tr>
+<td><code>i</code>
+</td>
+<td>另外两个齿轮，各连两个不同的输入。
+</td></tr>
+<tr>
+<td><code>L</code>
+</td>
+<td>一串齿轮或泵，用于给系统加负载，接通时通常将其关停。
+</td></tr>
+<tr>
+<td><code>*</code>
+</td>
+<td>未连任何输入或输出、只用于传递动力之类的齿轮。
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Mechanical_identity_gate">机械恒等门</span></h3>
+<pre>O I - - P</pre>
+<ul><li>它取一个已连的输入信号，不作改变地转换为动力。</li>
+<li>连到输入齿轮、使其只在输入齿轮收到 ON 信号时才连到系统的是顶部装有风车的齿轮。只建足够为门 OUTPUT 齿轮所连设备（及齿轮/轴）供能的风车数。</li>
+<li>当 INPUT 为 ON，INPUT 齿轮激活，网络为 OUTPUT 供能。当 INPUT 为 OFF，它不为 OUTPUT 供能。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_NOT_gate">机械 NOT 门</span></h3>
+<pre>O I L
+¦
+¦
+P</pre>
+<ul><li>当 INPUT 为 ON，INPUT 齿轮激活，网络所需动力应多于可用量。连到 OUTPUT 的设备应关停。当 INPUT 为 OFF，INPUT 齿轮断开，设备应有动力。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_NAND_gate">机械 NAND 门</span></h3>
+<pre>O I I L
+¦
+¦
+P</pre>
+<ul><li>这就像 NOT 门，只是改为两个输入，且必须两者都激活（而非一个）才关停系统。确保当其中一个输入齿轮激活时，你有足够动力运行系统。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_AND_gate">机械 AND 门</span></h3>
+<pre>O I I P</pre>
+<ul><li>这就像恒等门，只是改为两个输入，且两者都激活系统才得动力。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_OR_gate">机械 OR 门</span></h3>
+<pre>O I
+I * P</pre>
+<ul><li>这就像恒等门，只是改为两个输入，任一激活系统便得动力。请注意整个动力网络都连到两个输入，所以任一输入激活时整个动力网络为系统供能。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_NOR_gate">机械 NOR 门</span></h3>
+<pre>I * L
+O I
+¦
+¦
+P</pre>
+<ul><li>这就像 NOT 门，只是改为两个输入，任一激活，‘L’所表示的齿轮列或泵塔便会连到系统。你需要有足够负载，使动力需求超过动力源所产动力，从而关停系统。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_XOR_gate">机械 XOR 门</span></h3>
+<pre>O I
+I * - P
+. i
+. i
+. L</pre>
+<p><br />
+</p>
+<ul><li>除‘i’与‘L’外，此门与 OR 门完全相同。额外组件为门加入了 XOR 的“exclusive（排他）”部分。</li>
+<li>‘i’是连到你各输入的额外齿轮，L 是额外负载（当然要足够大，能停下系统）。</li></ul>
+<h3><span class="mw-headline" id="Mechanical_XNOR_gate">机械 XNOR 门</span></h3>
+<pre>. . I * L
+. . O I
+. . ¦
+P - *
+. . i
+. . i
+. . P</pre>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th>
+<th>耗电（Drain）
+</th>
+<th>动力（Power）
+</th>
+<th>额外动力（Extra Power）
+</th>
+<th>结果（Result）
+</th></tr>
+<tr>
+<td>0
+</td>
+<td>0
+</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+<td>1
+</td></tr>
+<tr>
+<td>0
+</td>
+<td>1
+</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>0
+</td></tr>
+<tr>
+<td>1
+</td>
+<td>0
+</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>0
+</td></tr>
+<tr>
+<td>1
+</td>
+<td>1
+</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>1
+</td></tr></tbody></table>
+<ul><li>XNOR 门是相等门：两输入相等时输出 ON，不等时输出 OFF。</li>
+<li>此门建造可能<b>比 XOR 门更复杂</b>！</li>
+<li>首先，你的‘i’同样是连到两个输入的齿轮。它们下方的额外 P 是额外动力源，理想情况只有一台风车。</li>
+<li>复杂之处在此。负载必须足够，在额外动力源断开时关停系统。不过，当两个输入都开时，需要额外 P 有足够动力把系统重新带上线。</li>
+<li>如此，我们的门便如其所应：当 A 与 B 同为 0 或同为 1、但不相等时不产生那样的结果时，产生足够动力使 OUTPUT 齿轮为 ON。</li></ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syndrome - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Syndrome" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Syndrome.html">英文原页</a></nav>
+<h1>Syndrome<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 324453（2026-11-01T22:54:02Z）· <a href="https://dwarffortresswiki.org/index.php/Syndrome" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="padding:0.2em; border:1px solid #9df; border-radius: 2px; background:#cce4ff; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="padding:0.2em; border:1px solid #bd8; border-radius: 2px; background:#E2FDCE; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Syndrome" title="DF2014:Syndrome"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="floatright"><a href="https://dwarffortresswiki.org/index.php/File:Syndrome_statuses_anim.gif" class="image"><span class="img-ph">🖼 Syndrome statuses anim.gif</span></a></div><p>在 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中，<b>syndrome（综合征）</b>可理解为一种给染上它的<a href="Creature.html" title="Creature">生物</a>施加一组<a href="Syndrome.html#Creature_Effect_Tokens" title="Syndrome">效果</a>的病症。综合征催生了游戏里若干<a href="Fun.html" class="mw-redirect" title="Fun">最有趣的</a><a href="Health_Care.html" title="Health care">医疗</a>困境，如<a href="Alcohol.html" title="Alcohol">酒精</a>醉意、毒蛇咬伤，以及某些<a href="Forgotten_beast.html" title="Forgotten beast">不速之客</a>烂脑分泌物。话虽如此，综合征系统在功能上并不只限于模拟疾病——游戏的许多<a href="Syndrome.html#Special_Effects" title="Syndrome">超自然</a>特色，如<a href="Werewolf.html" class="mw-redirect" title="Werewolf">狼人</a>、<a href="Vampire.html" title="Vampire">吸血鬼</a>、<a href="Necromancer.html" title="Necromancer">死灵术士</a>、<a href="Mummy.html" title="Mummy">木乃伊诅咒</a>和<a href="Animated_dead.html" title="Animated dead">复活亡者</a>，实际上都通过综合征给生物施加各种特殊效果而产生。
+</p><p>图形上，带超自然综合征的<a href="Dwarf.html" title="Dwarf">矮人</a>、<a href="Human.html" title="Human">人类</a>、<a href="Elf.html" title="Elf">精灵</a>、<a href="Goblin.html" title="Goblin">哥布林</a>和<a href="Kobold.html" title="Kobold">狗头人</a>皮肤颜色会不同，如右下图。其他生物会原样显示、不作改变，除非它们是不死生物，此时会以靛蓝/蓝色色调、黑眼白瞳显示，因为每种生物都有独一无二的不死精灵图（包括某些生物的儿童、婴儿版）。
+</p><p><i>“嗯，这我知道了。我是在找<a href="Syndrome_examples.html" title="Syndrome examples">模组示例</a>……”</i>
+</p>
+<div class="thumb tright"><div class="thumbinner" style="width:212px;"><a href="https://dwarffortresswiki.org/index.php/File:Skin_color_preview.png" class="image"><span class="img-ph">🖼 Skin_color_preview.png</span></a>  <div class="thumbcaption"><div class="magnify"><a href="https://dwarffortresswiki.org/index.php/File:Skin_color_preview.png" class="internal" title="Enlarge"></a></div>不同不死/不朽生物肤色含义，它们也都是综合征。</div></div></div>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#List_of_syndromes"><span class="tocnumber">1</span> <span class="toctext">综合征列表</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#The_anatomy_of_a_syndrome"><span class="tocnumber">2</span> <span class="toctext">综合征的构造</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Basic_syndrome_tokens"><span class="tocnumber">3</span> <span class="toctext">基础综合征标记</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Creature_Effect_Tokens"><span class="tocnumber">4</span> <span class="toctext">生物效果标记</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Symptomatic_Effects"><span class="tocnumber">4.1</span> <span class="toctext">症状类效果</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Healing_Effects"><span class="tocnumber">4.2</span> <span class="toctext">治疗类效果</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Special_Effects"><span class="tocnumber">4.3</span> <span class="toctext">特殊效果</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Periodic_Triggers"><span class="tocnumber">4.4</span> <span class="toctext">周期触发器</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Counter_Triggers"><span class="tocnumber">4.5</span> <span class="toctext">计数触发器</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-10"><a href="#Inorganic_syndromes_and_you.21"><span class="tocnumber">5</span> <span class="toctext">无机综合征与你！</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#Spreading_diseases"><span class="tocnumber">6</span> <span class="toctext">传播性疾病</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Multi-caste.2Fmulti-creature_body_transformations"><span class="tocnumber">7</span> <span class="toctext">多阶层/多生物身体变形</span></a></li>
+<li class="toclevel-1 tocsection-13"><a href="#See_also"><span class="tocnumber">8</span> <span class="toctext">另见</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="List_of_syndromes">综合征列表</span></h2>
+<p>未模组化的游戏中，综合征通常按传递它们的动物、物质或效果命名。它们可在短到长不等时长内造成不愉快、有时致命的<a href="Symptom.html" title="Symptom">症状</a>，但有些会随时间消退，或在<a href="Doctor.html" title="Doctor">医生</a>协助下消退。可治疗者需<a href="Health_Care.html" title="Health care">医院</a>才能诊断并可能治疗。请注意，在有<a href="Dragon.html" title="Dragon">龙</a>与<a href="Giant_elephant.html" title="Giant elephant">巨象</a>的世界里，就本文讨论而言，矮人（及精灵、人类）归入“小型生物”一类。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="#dddddd"><th>综合征</th><th>毒液/介质</th><th>获得方式</th><th>短期症状</th><th>长期症状</th><th>慢性症状</th></tr>
+<tr><td><a href="../pages/Adder.html">Adder</a> bite</td><td><a href="Adder.html">adder</a> <a href="../pages/Venom.html">venom</a>（注入）</td><td>被 <a href="Adder.html" title="Adder">adder</a>、<a href="Giant_adder.html" title="Giant adder">giant adder</a> 或 <a href="Adder_man.html" title="Adder man">adder man</a> 咬伤</td><td>强烈的疼痛</td><td>肿胀<br />水疱<br />恶心</td><td>无</td></tr>
+<tr><td><a href="../pages/Bark_scorpion.html">Bark scorpion</a> sting</td><td><a href="Bark_scorpion.html">bark scorpion</a> venom（注入）</td><td>被 <a href="Bark_scorpion.html" title="Bark scorpion">bark scorpion</a>、<a href="Giant_bark_scorpion.html" title="Giant bark scorpion">giant bark scorpion</a> 或 <a href="Bark_scorpion_man.html" title="Bark scorpion man">bark scorpion man</a> 蜇伤</td><td>强烈的疼痛</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Black_mamba.html">Black mamba</a> bite</td><td>black mamba venom（注入）</td><td>被 <a href="Black_mamba.html" title="Black mamba">black mamba</a>、<a href="Giant_black_mamba.html" title="Giant black mamba">giant black mamba</a> 或 <a href="Black_mamba_man.html" title="Black mamba man">black mamba man</a> 咬伤</td><td>眩晕<br />嗜睡<br />强烈的疼痛<br />发烧<br />昏迷<br />完全瘫痪<sup>1</sup></td><td>无</td><td>无</td></tr>
+<tr><td>Blob blisters</td><td><a href="../pages/Cave_blob.html">cave blob</a> <a href="../pages/Fluid.html">fluid</a>（接触或摄入）</td><td>触碰 <a href="Cave_blob.html" title="Cave blob">cave blob</a></td><td>轻微疼痛<br />轻微水疱</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Brown_recluse_spider.html">Brown recluse spider</a> bite</td><td>brown recluse <a href="../pages/Spider.html">spider</a> venom（注入）</td><td>被 <a href="Brown_recluse_spider.html" title="Brown recluse spider">brown recluse spider</a>、<a href="Giant_brown_recluse_spider.html" title="Giant brown recluse spider">giant brown recluse spider</a> 或 <a href="Brown_recluse_spider_man.html" title="Brown recluse spider man">brown recluse spider man</a> 咬伤</td><td>恶心<br />发烧<br />疼痛</td><td>严重的局部坏死</td><td>无</td></tr>
+<tr><td><a href="../pages/Bumblebee.html">Bumblebee</a> sting</td><td>bumblebee venom（注入）</td><td>被 <a href="Bumblebee.html" title="Bumblebee">bumblebee</a> 工蜂蜇伤</td><td>疼痛<br />强烈肿胀</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Bushmaster.html">Bushmaster</a> bite</td><td>bushmaster venom（注入）</td><td>被 <a href="Bushmaster.html" title="Bushmaster">bushmaster</a>、<a href="Giant_bushmaster.html" title="Giant bushmaster">giant bushmaster</a> 或 <a href="Bushmaster_man.html" title="Bushmaster man">bushmaster man</a> 咬伤</td><td>强烈的疼痛<br />轻微出血<br />眩晕<br />恶心<br />昏迷<br />完全瘫痪<sup>1</sup></td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Cave_floater.html">Cave floater</a> sickness</td><td>cave floater gas（吸入或摄入）</td><td><a href="Cave_floater.html" title="Cave floater">cave floater</a> 排出物</td><td>轻微恶心</td><td>发烧<br />强烈嗜睡（延迟）<br />强烈眩晕（延迟）</td><td>无</td></tr>
+<tr><td><a href="../pages/Cave_spider.html">Cave spider</a> bite</td><td>cave spider venom（注入）</td><td>被 <a href="Cave_spider.html" title="Cave spider">cave spider</a> 咬伤</td><td>无</td><td>无</td><td>极轻微眩晕</td></tr>
+<tr><td><a href="../pages/Copperhead_snake.html">Copperhead snake</a> bite</td><td>copperhead <a href="../pages/Snake.html">snake</a> venom（注入）</td><td>被 <a href="Copperhead_snake.html" title="Copperhead snake">copperhead snake</a>、<a href="Giant_copperhead_snake.html" title="Giant copperhead snake">giant copperhead snake</a> 或 <a href="Copperhead_snake_man.html" title="Copperhead snake man">copperhead snake man</a> 咬伤</td><td>疼痛<br />肿胀<br />恶心</td><td>无</td><td>无</td></tr>
+<tr><td><a href="Giant_cave_spider.html">Giant cave spider</a> bite</td><td>giant cave spider venom（注入）</td><td>被 <a href="Giant_cave_spider.html" title="Giant cave spider">giant cave spider</a> 咬伤</td><td>依体型而定的瘫痪。</td><td>对小型目标窒息而死。大型目标通常不受影响……除非你把被巨型洞穴蜘蛛吃掉的高概率也算作阻碍。</td><td>无，其实也无所谓了。</td></tr>
+<tr><td><a href="../pages/Gila_monster.html">Gila monster</a> bite</td><td>gila monster venom（注入）</td><td>被 <a href="Gila_monster.html" title="Gila monster">gila monster</a>、<a href="Giant_gila_monster.html" title="Giant gila monster">giant gila monster</a> 或 <a href="Gila_monster_man.html" title="Gila monster man">gila monster man</a> 咬伤</td><td>疼痛<br />轻微肿胀</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Gnomeblight.html">Gnomeblight</a></td><td><a href="Gnomeblight.html" title="Gnomeblight">gnomeblight</a>（接触、吸入、注入或摄入）</td><td>有意暴露于其提取物。仅影响 <a href="Mountain_gnome.html" title="Mountain gnome">mountain gnomes</a> 与 <a href="Dark_gnome.html" title="Dark gnome">dark gnomes</a>。</td><td>无</td><td>严重全身性坏死<sup>2</sup></td><td>无</td></tr>
+<tr><td><a href="Giant_desert_scorpion.html">Giant desert scorpion</a> sting</td><td><a href="../pages/Giant.html">giant</a> <a href="../pages/Desert.html">desert</a> scorpion venom（注入）</td><td>被 <a href="Giant_desert_scorpion.html" title="Giant desert scorpion">giant desert scorpion</a> 蜇伤</td><td>脑与神经系统坏死</td><td><b>必死无疑</b></td><td>无，其实也无所谓了。</td></tr>
+<tr><td><a href="../pages/Helmet_snake.html">Helmet snake</a> bite</td><td>helmet snake venom（注入）</td><td>被 <a href="Helmet_snake.html" title="Helmet snake">helmet snake</a> 咬伤</td><td>轻微出血</td><td>发烧<br />恶心<br />眩晕<br />局部肿胀<br />局部渗出<br />局部瘀伤<br />强烈的疼痛<br />剧烈局部坏死<br />可能失去肢体</td><td>无</td></tr>
+<tr><td><a href="../pages/Honey_bee.html">Honey bee</a> sting</td><td><a href="../pages/Honey.html">honey</a> <a href="../pages/Bee.html">bee</a> venom（注入）</td><td>被 <a href="Honey_bee.html" title="Honey bee">honey bee</a> 工蜂蜇伤</td><td>疼痛<br />强烈肿胀</td><td>无</td><td>无</td></tr>
+<tr><td>Inebriation</td><td><a href="Alcohol.html" title="Alcohol">Alcohol</a>（饮用/注入）</td><td>饮用酒精饮料</td><td>恶心<br />眩晕<br />昏迷<br />人格改变<br />欣快感<br />行为怪异<br />呼吸困难</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Iron_man.html">Iron man</a> cough</td><td><a href="../pages/Iron.html">iron</a> <a href="../pages/Man.html">man</a> gas（吸入）</td><td><a href="Iron_man.html" title="Iron man">iron man</a> 排出物</td><td>咳血</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/King_cobra.html">King cobra</a> bite</td><td>king cobra venom（注入）</td><td>被 <a href="King_cobra.html" title="King cobra">king cobra</a> 咬伤</td><td>完全瘫痪<sup>1</sup><br />疼痛、眩晕、嗜睡</td><td>无</td><td>无</td></tr>
+<tr><td><a href="../pages/Phantom_spider.html">Phantom spider</a> bite</td><td>phantom spider venom（注入）</td><td>被 <a href="Phantom_spider.html" title="Phantom spider">phantom spider</a> 咬伤</td><td>无</td><td>麻木与轻微眩晕</td><td>无</td></tr>
+<tr><td><a href="../pages/Platypus.html">Platypus</a> sting</td><td>platypus venom（注入）</td><td>被 <a href="Platypus.html" title="Platypus">platypus</a>、<a href="Giant_platypus.html" title="Giant platypus">giant platypus</a> 或 <a href="Platypus_man.html" title="Platypus man">platypus man</a> 踢伤（刺）</td><td>疼痛与肿胀</td><td>剧烈疼痛，肿胀可能至坏死程度</td><td>无</td></tr>
+<tr><td><a href="../pages/Rattlesnake.html">Rattlesnake</a> bite</td><td>rattlesnake venom（注入）</td><td>被 <a href="Rattlesnake.html" title="Rattlesnake">rattlesnake</a>、<a href="Giant_rattlesnake.html" title="Giant rattlesnake">giant rattlesnake</a> 或 <a href="Rattlesnake_man.html" title="Rattlesnake man">rattlesnake man</a> 咬伤</td><td>疼痛、恶心、水疱、肿胀、瘀伤</td><td>严重的局部坏死</td><td>无</td></tr>
+<tr><td><a href="../pages/Serpent_man.html">Serpent man</a> bite</td><td>serpent man venom（注入）</td><td>被 <a href="Serpent_man.html" title="Serpent man">serpent man</a> 咬伤</td><td>完全瘫痪<sup>1</sup></td><td>无</td><td>无</td></tr>
+<tr><td>Mummy's curse</td><td><a href="Mummy.html" title="Mummy">Disturbance interaction（扰动互动）</a>。</td><td>在盗墓时被 <a href="Mummy.html" title="Mummy">mummy</a> 诅咒</td><td>无</td><td>无</td><td>任何技能判定都有 20% 概率失败，无论技能水平。</td></tr>
+<tr><td>Vampirism</td><td><a href="Deity.html" title="Deity">Divine（神圣）</a>诅咒</td><td>饮下 <a href="Vampire.html" title="Vampire">vampire</a> 的血。推倒神龛与神殿中的雕像（随机概率）、太频繁地掷占卜骰。</td><td>无</td><td>无</td><td>受害者变成 <a href="Vampire.html" title="Vampire">vampire</a>。</td></tr>
+<tr><td><a href="../pages/Werebeast.html">Werebeast</a> curse</td><td><a href="Deity.html" title="Deity">Divine（神圣）</a>诅咒</td><td>被 <a href="Werebeast.html" title="Werebeast">werebeast</a> 咬伤，推倒神龛与神殿中的雕像（随机概率）、太频繁地掷占卜骰。</td><td>无</td><td>无</td><td>受害者变成 <a href="Werebeast.html" title="Werebeast">werebeast</a>。</td></tr>
+<tr><td><a href="../pages/Necromancy.html">Necromancy</a></td><td><a href="../pages/Secret.html">Secret</a>（秘术）</td><td>阅读一本/片含有生死秘密的书/石板。</td><td>无</td><td>无</td><td>阅读者变成 <a href="Necromancer.html" title="Necromancer">necromancer</a>。</td></tr>
+<tr><td><a href="../pages/Evil.html">evil</a> <a href="../pages/Rain.html">rain</a> sickness<sup>3</sup></td><td rowspan="7">随机</td><td>在邪恶<a href="Biome.html" title="Biome">生物群系</a>中身陷<a href="Weather.html#Evil_weather" title="Weather">异象天气</a></td><td rowspan="7">随机</td><td rowspan="7">随机</td><td rowspan="7">随机</td></tr>
+<tr><td>evil <a href="../pages/Cloud.html">cloud</a> sickness<sup>4</sup></td><td>在邪恶<a href="Biome.html" title="Biome">生物群系</a>中身陷<a href="Weather.html#Evil_weather" title="Weather">爬行云</a></td></tr>
+<tr><td>beast sickness<sup>5</sup></td><td>遭遇<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a></td></tr>
+<tr><td><a href="../pages/Titan.html">titan</a> sickness<sup>5</sup></td><td>遭遇<a href="Titan.html" title="Titan">巨像</a></td></tr>
+<tr><td>night sickness<sup>5</sup></td><td>遭遇<a href="Nightmare.html" title="Nightmare">噩梦生物</a>或<a href="Experiment.html" title="Experiment">实验体</a></td></tr>
+<tr><td><a href="Demon.html">demon</a> sickness<sup>5</sup></td><td>遭遇<a href="Demon.html" title="Demon">恶魔</a></td></tr>
+<tr><td>divine sickness<sup>5</sup></td><td>遭遇<a href="Angel.html" title="Angel">天使</a></td></tr></tbody></table>
+<dl><dd>1. 对人类、矮人等小型生物，瘫痪往往导致窒息。</dd>
+<dd>2. 脑坏死最终在大脑完全腐烂时导致死亡。</dd>
+<dd>3. 邪恶雨通常只引起轻微症状，如水疱、瘀伤、咳血、眩晕、发烧、恶心、渗出和疼痛。</dd>
+<dd>4. 邪恶云要么引起严重症状（如 beast/titan/demon 疾病），要么把生物永久变成类似僵尸的形态。</dd>
+<dd>5. <a href="Titan.html" title="Titan">巨像</a>、<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a>、<a href="Nightmare.html" title="Nightmare">噩梦生物</a>、<a href="Experiment.html" title="Experiment">实验体</a>、<a href="Demon.html" title="Demon">恶魔</a>和<a href="Angel.html" title="Angel">天使</a>有概率带一种随机综合征。范围从轻微危险（如吸入沸血引起的轻微<a href="Symptom.html#Blisters" title="Symptom">水疱</a>）到瞬间致命（由附呼吸武器/血构成生物的接触毒引起的严重坏死）。</dd></dl>
+<h2><span class="mw-headline" id="The_anatomy_of_a_syndrome">综合征的构造</span></h2>
+<p>重申一下，综合征是给染上它的生物施加效果的“疾病”。机制上，它们由一堆不同的综合征标记组成，详述<a href="Syndrome.html#Basic_syndrome_tokens" title="Syndrome">如何运作</a>与<a href="Syndrome.html#Creature_effect_tokens" title="Syndrome">有何作用</a>。综合征的获得可归结为两个主途径：(1) 通过材料，(2) 通过互动。与游戏大多数物体不同，综合征不在自己单独的 <a href="../pages/RAW.html">raw</a> 文件中定义；它们是在与其绑定的材料或互动效果的 raw 定义内构建的，如下所述。
+</p>
+<table class="vertical-navbox nowraplinks" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><th style="font-size:145%;"><a href="Modding.html" title="Modding">模组导航（Modding）</a><hr /></th></tr>
+<tr><th><a href="../pages/Tokens.html">Tokens</a>（标记）</th></tr><tr><td style="font-size:12px;">标记组：<a href="Audio.html" title="Audio">Audio</a> · <a href="Biome_token.html" title="Biome token">Biome</a> · <a href="Graphics_token.html" title="Graphics token">Graphics</a> · <a href="Graphics.html#Tile_Page" title="Graphics">Tile page</a> · <a href="Interaction_token.html" title="Interaction token">Interaction</a> · <a href="Mod_info_token.html" title="Mod info token">Mod info</a> · <a href="Plant_token.html" title="Plant token">Plant</a> · <a href="Speech_file.html" title="Speech file">Speech</a> · <a href="Sphere.html#Sphere_tokens" title="Sphere">Sphere</a> · <a href="Syndrome.html#The_anatomy_of_a_syndrome" title="Syndrome">Syndrome</a> · <a href="World_token.html" title="World token">World</a></td></tr>
+<tr><th><a href="../pages/Body_Tokens.html">Body tokens</a>（身体标记）</th></tr><tr><td style="font-size:12px;"><a href="Body_token.html" title="Body token">Body</a> · <a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan</a> · <a href="Bodygloss.html" title="Bodygloss">Bodygloss</a> · <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue</a></td></tr>
+<tr><th><a href="../pages/Creature_Tokens.html">Creature tokens</a>（生物标记）</th></tr><tr><td style="font-size:12px;"><a href="Creature_Token.html" title="Creature token">Creature</a> · <a href="Creature_mannerism_token.html" title="Creature mannerism token">Creature mannerism</a> · <a href="Personality_facet.html" title="Personality facet">Personality facet</a> · <a href="Creature_variation_token.html" title="Creature variation token">Creature variation</a> · <a href="Procedural_graphics_layer.html" title="Procedural graphics layer">Procedural graphics layer</a></td></tr>
+<tr><th>Descriptor tokens（描述标记）</th></tr><tr><td style="font-size:12px;"><a href="Descriptor_color_token.html" title="Descriptor color token">Descriptor color</a> · <a href="Color.html" title="Color">Color</a> · <a href="Descriptor_pattern_token.html" title="Descriptor pattern token">Descriptor pattern</a> · <a href="Descriptor_shape_token.html" title="Descriptor shape token">Descriptor shape</a></td></tr>
+<tr><th><a href="../pages/Entity_tokens.html">Entity tokens</a>（实体标记）</th></tr><tr><td style="font-size:12px;"><a href="Entity_token.html" title="Entity token">Entity</a> · <a href="Ethic.html" title="Ethic">Ethic</a> · <a href="Language_token.html" title="Language token">Language</a> · <a href="Personality_value.html" title="Personality value">Value</a> · <a href="Position_token.html" title="Position token">Position</a>（<a href="Variable_positions.html" title="Variable positions">Variable positions</a>）</td></tr>
+<tr><th><a href="../pages/Job.html">Job</a> tokens（工作标记）</th></tr><tr><td style="font-size:12px;"><a href="Building_token.html" title="Building token">Building</a> · <a href="Labor_token.html" title="Labor token">Labor</a> · <a href="Reaction.html" title="Reaction">Reaction</a> · <a href="Skill_token.html" title="Skill token">Skill</a> · <a href="Unit_type_token.html" title="Unit type token">Unit type</a></td></tr>
+<tr><th><a href="../pages/Item_tokens.html">Item tokens</a>（物品标记）</th></tr><tr><td style="font-size:12px;"><a href="Item_token.html" title="Item token">Item type</a> · <a href="Item_definition_token.html" title="Item definition token">Item definition</a> · <a href="Ammo_token.html" title="Ammo token">Ammo</a> · <a href="Armor_token.html" title="Armor token">Armor</a> · <a href="Instrument_token.html" title="Instrument token">Instrument</a> · <a href="Tool_token.html" title="Tool token">Tool</a> · <a href="Trap_component_token.html" title="Trap component token">Trap component</a> · <a href="Weapon_token.html" title="Weapon token">Weapon</a></td></tr>
+<tr><th><a href="../pages/Material_tokens.html">Material tokens</a>（材料标记）</th></tr><tr><td style="font-size:12px;"><a href="Material_token.html" title="Material token">Material type</a> · <a href="Material_definition_token.html" title="Material definition token">Material definition</a> · <a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">Inorganic material definition</a></td></tr>
+<tr><th><hr /><big><a href="../pages/Lua.html">Lua</a></big></th></tr><tr><td style="font-size:12px;"><a href="Lua_scripting.html" title="Lua scripting">Scripting</a> · <a href="Lua_script_examples.html" title="Lua script examples">Examples</a> · <a href="Lua_functions.html" title="Lua functions">Functions</a></td></tr>
+</tbody></table>
+<p><br />
+<b>1) 通过材料传播</b>
+任何材料（无论是<a href="Material_token.html#INORGANIC" title="Material token">无机</a>的、<a href="Material_token.html#CREATURE_MAT" title="Material token">生物来源</a>的还是<a href="Material_token.html#PLANT_MAT" title="Material token">植物来源</a>的），都可通过在该材料自身的 raw 定义中定义综合征，给它加上一或多种综合征。综合征中加入某些标记（详见<a href="Syndrome.html#SYN_CONTACT" title="Syndrome">下文</a>）决定必须如何处理该材料才能把综合征传给生物；目前的传播方式如下：与材料的<a href="Syndrome.html#SYN_CONTACT" title="Syndrome">身体接触</a>、<a href="Syndrome.html#SYN_INGESTED" title="Syndrome">摄入</a>或<a href="Syndrome.html#SYN_INHALED" title="Syndrome">吸入</a>该材料，或把材料<a href="Syndrome.html#SYN_INJECTED" title="Syndrome">注入</a>血液。每种综合征可指定任意传播方式组合。
+</p><p><br />
+以下以 <a href="Giant_cave_spider.html" title="Giant cave spider">giant cave spider</a> 毒液及其关联综合征的材料定义为例：
+</p><p><i>（完整生物 raw 见<a href="Giant_cave_spider_raw.html" title="Giant cave spider/raw">这里</a>。）</i>
+</p>
+<pre>   [USE_MATERIAL_TEMPLATE:POISON:CREATURE_EXTRACT_TEMPLATE]
+        [STATE_NAME:ALL_SOLID:frozen giant cave spider venom]
+        [STATE_ADJ:ALL_SOLID:frozen giant cave spider venom]
+        [STATE_NAME:LIQUID:giant cave spider venom]
+        [STATE_ADJ:LIQUID:giant cave spider venom]
+        [STATE_NAME:GAS:boiling giant cave spider venom]
+        [STATE_ADJ:GAS:boiling giant cave spider venom]
+        [PREFIX:NONE]
+        [ENTERS_BLOOD]
+        <b>[SYNDROME]</b>
+            <b>[SYN_NAME:giant cave spider bite]</b>
+            <b>[SYN_AFFECTED_CLASS:GENERAL_POISON]</b>
+            <b>[SYN_IMMUNE_CREATURE:SPIDER_CAVE_GIANT:ALL]</b>
+            <b>[SYN_INJECTED]</b>
+            <b>[CE_PARALYSIS:SEV:100:PROB:100:RESISTABLE:SIZE_DILUTES:START:5:PEAK:10:END:20]</b>
+</pre>
+<p>上文非粗体部分是定义和定制该毒液材料的各种<a href="Material_definition_token.html" title="Material definition token">材料定义标记</a>。（USE_MATERIAL_TEMPLATE 定义一种名为 ‘<a href="../pages/Poison.html">POISON</a>’ 的材料，并用模板 ‘CREATURE_EXTRACT_TEMPLATE’ 为基础创建它，然后用其下其他标记修改。关于这些标记更多信息见 <a href="Material_definition_token.html#STATE_NAME" title="Material definition token">STATE_NAME</a>、<a href="Material_definition_token.html#STATE_ADJ" title="Material definition token">STATE_ADJ</a> 和 <a href="Material_definition_token.html#PREFIX" title="Material definition token">PREFIX</a>）。<a href="Material_definition_token.html#ENTERS_BLOOD" title="Material definition token">ENTERS_BLOOD</a> 在此语境中的意义见下文。
+</p><p>粗体部分是综合征定义，以 <a href="Syndrome.html#SYNDROME" title="Syndrome">[SYNDROME]</a> 标记开启。其后的标记（下文详述）充实了该综合征——此例中它们命名为 “giant cave spider bite”、让它仅对属于 ‘GENERAL_POISON’ <a href="Creature_Token.html#CREATURE_CLASS" title="Creature token">生物类别</a>的生物起作用、让巨型洞穴蜘蛛对它免疫，并让毒液被注入生物时生物染上它。最底部的生物效果让综合征在短暂延迟后对受害者施加渐进完全瘫痪，这本是相对短暂一段时间，要不是大多数小型生物往往在效果消退前先窒息的话（那、或被造成此事的巨型洞穴蜘蛛吃掉）。
+</p><p>很好，那么如何把这种致命毒液弄进生物血液来传播综合征呢？巨型洞穴蜘蛛通过附加到其咬击上的 <a href="Creature_Token.html#SPECIALATTACK_INJECT_EXTRACT" title="Creature token">SPECIALATTACK_INJECT_EXTRACT</a> 标记做到，如下：
+</p>
+<pre>   [SPECIALATTACK_INJECT_EXTRACT:LOCAL_CREATURE_MAT:POISON:LIQUID:100:100]
+</pre>
+<p>这让其咬击注入 100 单位液体状态的 ‘POISON’ 材料。请注意，‘<a href="Material_token.html#LOCAL_CREATURE_MAT" title="Material token">LOCAL_CREATURE_MAT</a>:POISON’ 表示 ‘POISON’ 材料定义在详细描述该攻击的同一生物 <a href="../pages/Raws.html">raws</a> 中，即 SPIDER_CAVE_GIANT 生物定义内；我们也可以写 ‘<a href="Material_token.html#CREATURE_MAT" title="Material token">CREATURE_MAT</a>:SPIDER_CAVE_GIANT:POISON’ 得到相同结果。另请注意，我们可让攻击注入任何想要的材料，不仅限于生物关联材料。（想让你的蜘蛛注入熔化的<a href="Gold.html" title="Gold">金</a>到受害者体内、由内而外熔化它们，而不是去弄综合征？把 ‘LOCAL_CREATURE_MAT:POISON:<a href="../pages/Liquid.html">LIQUID</a>’ 换成 ‘<a href="Material_token.html#INORGANIC" title="Material token">INORGANIC</a>:<a href="Gold.html">GOLD</a>:LIQUID’ 即可）。
+</p><p>请注意，要让使用该材料的注入攻击正常运作，材料定义必须加 [ENTERS_BLOOD]。没有该标记，材料只会<a href="Contaminant.html" title="Contaminant">溅</a>到受攻击的身体部位上，而不是进入血液，所以上面那个仅靠<a href="Syndrome.html#SYN_INJECTED" title="Syndrome">可注入</a>传播途径的综合征不会被染上。当然，[ENTERS_BLOOD] 也可故意省略，若目的是用一种<a href="Syndrome.html#SYN_CONTACT" title="Syndrome">接触传播</a>综合征的材料覆盖生物。请记住，钝击攻击时、攻击到没有 <a href="Tissue_definition_token.html#VASCULAR" title="Tissue definition token">VASCULAR</a> 组织的身体部位上、以及攻击<a href="Creature_Token.html#BLOOD" title="Creature token">无血</a>受害者时（包括已被 <a href="Syndrome.html#CE_REMOVE_TAG" title="Syndrome">CE_REMOVE_TAG:HAS_BLOOD</a> 移除血液的生物），也会发生以溅代注。
+</p><p>普通生物毒液的一个有趣变体是，给生物的<a href="Creature_Token.html#BLOOD" title="Creature token">血液</a>材料加一种<a href="Syndrome.html#SYN_CONTACT" title="Syndrome">接触传播</a>综合征——任何选择攻击它们的捕食者往往下场很惨。
+</p><p><br />
+<b>2) 通过互动传播</b>
+</p><p><a href="Interaction_token.html" title="Interaction token">互动</a>系统可通过某些互动效果直接给生物添加综合征，最著名的是 <a href="Interaction_token.html#I_EFFECT" title="Interaction token">I_EFFECT:ADD_SYNDROME</a>。在互动定义中放上这个 I_EFFECT 后，在其下用与上述材料绑定综合征完全相同的方式定义要添加的综合征。（请注意，与此 I_EFFECT 一起用的任何 <a href="Interaction_token.html#IE_TARGET" title="Interaction token">IE_ 标记</a>可放在综合征定义之前或之后；顺序无关紧要）。<a href="Interaction_token.html#I_EFFECT" title="Interaction token">ANIMATE</a> 与 <a href="Interaction_token.html#I_EFFECT" title="Interaction token">RESURRECT</a> 互动效果同样允许以相同方式绑定综合征；此时综合征在目标生物被动画化或复活后分别施加到它身上。
+</p><p>传播综合征的互动示例见<a href="Syndrome.html#Spreading_diseases" title="Syndrome">下文</a>。
+</p>
+<h2><span class="mw-headline" id="Basic_syndrome_tokens">基础综合征标记</span></h2>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>标记</th><th>参数</th><th>说明</th></tr>
+<tr><td><span id="SYNDROME" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYNDROME">SYNDROME</a></span></td><td></td><td>用于开始定义一个新的综合征。</td></tr>
+<tr><td><span id="SYN_NAME" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_NAME">SYN_NAME</a></span></td><td>&lt;your text&gt;</td><td>用于指定综合征在游戏内显示的名称。名称不必唯一；多个综合征同名完全可以。例如，[<a href="Syndrome.html#CE_FEEL_EMOTION" title="Syndrome">CE_FEEL_EMOTION:&lt;...&gt;</a>] 引起情绪反应时显示此名称：<span style="color: #A0A0A0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Urist.html">Urist</a> is </span><span style="color: #D79B2D; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">&lt;<a href="../pages/Emotion.html">emotion</a>&gt;</span><span style="color: #A0A0A0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"> due to &lt;your_syn_name&gt;.</span></td></tr>
+<tr><td><span id="SYN_CLASS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_CLASS">SYN_CLASS</a></span></td><td>&lt;your text&gt;</td><td>可包含以创建综合征类别并把综合征指派到该类别，供 <a href="Interaction_token.html#IT_CANNOT_HAVE_SYNDROME_CLASS" title="Interaction token">IT_CANNOT_HAVE_SYNDROME_CLASS</a> 互动标记使用。可指定多次把综合征指派到多个类别。其他综合征也可指派到同类别。</td></tr>
+<tr><td><span id="SYN_CONTACT" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_CONTACT">SYN_CONTACT</a></span></td><td></td><td>若综合征绑定到一种材料，综合征定义中包含该标记时，与该材料接触的生物将染上综合征。接触传播发生在生物身体被该材料<a href="Contaminant.html" title="Contaminant">污染</a>时（查看生物库存时显示为身体部位上的 [材料名] ‘smear’（涂抹）、‘dusting’（尘覆）或 ‘covering’（覆盖））。请注意，接触由诱发综合征材料制成的<a href="Item.html" title="Item">物品</a>目前不会导致传播。
+<p>把材料污染物弄到生物身上的方法包括：</p>
+<ul><li><a href="Creature_Token.html#SECRETION" title="Creature token">分泌物</a></li>
+<li><a href="Interaction_token.html#LIQUID_GLOB" title="Interaction token">液体投射物</a>（若暴露则污染击中部位）</li>
+<li><a href="Interaction_token.html#TRAILING_VAPOR_FLOW" title="Interaction token">蒸气</a>与<a href="Interaction_token.html#TRAILING_DUST_FLOW" title="Interaction token">尘云</a>（污染所有外部身体部位，哪怕被遮盖）</li>
+<li><a href="Interaction_token.html#SPATTER_LIQUID" title="Interaction token">水洼</a>与<a href="Interaction_token.html#SPATTER_POWDER" title="Interaction token">尘堆</a>（生物<a href="Clothing.html" title="Clothing">赤脚</a>踩入时 <a href="Body_token.html#STANCE" title="Body token">STANCE</a> 身体部位被污染，生物<a href="Status_icon.html#Non-flashing" title="Status icon">趴倒</a>时所有未遮盖的外部身体部位被污染）</li>
+<li><a href="Interaction_token.html#WEATHER_FALLING_MATERIAL" title="Interaction token">异象雨</a>（生物在室外时污染所有外部身体部位，哪怕被遮盖）</li>
+<li>与受污染生物的无保护身体接触（包括进行或承受身体部位攻击如拳打与<a href="Wrestling.html" title="Wrestling">摔跤</a>招式、生物碰撞，以及<a href="Interaction_token.html#I_EFFECT" title="Interaction token">CONTACT</a> 互动效果，若涉及身体部位暴露）</li>
+<li>装备或搬运时物品<a href="Material_definition_token.html#MELTING_POINT" title="Material definition token">熔化</a>（若暴露则污染持有它们的身体部位）</li>
+<li>用受污染物品击打生物身体（见下文）</li></ul>
+<p>此标记可用于意图通过毒武器施加的综合征（但也看 <a href="Syndrome.html#SYN_INJECTED" title="Syndrome">SYN_INJECTED</a>）。当生物身体被一件沾有接触诱发综合征材料的物品击中时，哪怕攻击未刺穿血肉，综合征也会传给被击中的生物。此语境中的综合征传播常在身体上没有可见污染物时发生。
+</p><p>接触传播似乎只发生在污染的瞬间（即新的身体溅附产生时）。若综合征结束（其所有<a href="Syndrome.html#Creature_effect_tokens" title="Syndrome">生物效果</a>到达 END 点、生物身上被移除），原始诱发综合征的污染物（假定尚未被清洗）<i>不会</i>重新施加；生物需重新被致病材料污染才会再次染上。（请注意，<a href="Creature_Token.html#SECRETION" title="Creature token">分泌物</a>情形，分泌的污染物会持续重新施加到分泌身体部位，所以任何允许目标分泌生物的短时接触综合征，都可能按分泌速率重新施加；这在<a href="Adventurer_mode.html" title="Adventurer mode">冒险者模式</a>中的运作可能不同）。
+</p></td></tr>
+<tr><td><span id="SYN_INGESTED" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_INGESTED">SYN_INGESTED</a></span></td><td></td><td>若综合征绑定到一种材料，综合征定义中包含该标记时，<a href="Food.html" title="Food">吃</a>或喝下由、含有或被该材料<a href="Contaminant.html" title="Contaminant">污染</a>的物质的生物将染上综合征。这包括任何一种成分原料含有该材料的<a href="Kitchen.html" title="Kitchen">成品餐</a>。
+<p>这也适用于恰好啃食一种草的<a href="Creature_Token.html#GRAZER" title="Creature token">食草</a>生物，若该草的任何组成材料绑定了摄入触发综合征。
+</p></td></tr>
+<tr><td><span id="SYN_INHALED" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_INHALED">SYN_INHALED</a></span></td><td></td><td>若综合征绑定到一种材料，综合征定义中包含该标记时，吸入该材料的生物将染上综合征。材料只能在<a href="Material_definition_token.html#BOILING_POINT" title="Material definition token">气态</a>时被吸入，可通过<a href="Temperature.html" title="Temperature">烧开</a>达到，或以 <a href="Interaction_token.html#TRAILING_GAS_FLOW" title="Interaction token">TRAILING_GAS_FLOW</a>、<a href="Interaction_token.html#UNDIRECTED_GAS" title="Interaction token">UNDIRECTED_GAS</a> 或 <a href="Interaction_token.html#WEATHER_CREEPING_GAS" title="Interaction token">WEATHER_CREEPING_GAS</a> 形式存在。生物也可被做成受伤时<a href="Tissue_definition_token.html#TISSUE_LEAKS" title="Tissue definition token">泄漏</a><a href="Tissue_definition_token.html#TISSUE_MAT_STATE" title="Tissue definition token">气态组织</a>。
+<p>请注意，<code><a href="Creature_Token.html#AQUATIC" title="Creature token">[AQUATIC]</a></code> 生物永远不会吸入气态材料，会呼吸空气的生物短时间暴露于气体时也不保证吸入。与预期相反，带 <code><a href="Creature_Token.html#NOBREATHE" title="Creature token">[NOBREATHE]</a></code> 的生物事实上能染上吸入综合征；这推测为一处 <a href="../pages/Bug.html">bug</a>。
+</p></td></tr>
+<tr><td><span id="SYN_INJECTED" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_INJECTED">SYN_INJECTED</a></span></td><td></td><td>若综合征绑定到一种材料，综合征定义中包含该标记时，把该材料注入生物血液将使其染上综合征。注入可通过生物攻击的 <a href="Creature_Token.html#SPECIALATTACK_INJECT_EXTRACT" title="Creature token">SPECIALATTACK_INJECT_EXTRACT</a> 进行，或用一件被该材料<a href="Contaminant.html" title="Contaminant">污染</a>的<a href="Item.html" title="Item">物品</a>刺穿生物血肉进行。因此，此标记可作意图用毒武器施加的综合征的比 <a href="Syndrome.html#SYN_CONTACT" title="Syndrome">SYN_CONTACT</a> 更具体的替代。
+<p>注入要生效，材料定义必须包含 <a href="Material_definition_token.html#ENTERS_BLOOD" title="Material definition token">ENTERS_BLOOD</a>，被攻击身体部位需有 <a href="Tissue_definition_token.html#VASCULAR" title="Tissue definition token">VASCULAR</a> 组织，且意在受害者必须有 <a href="Creature_Token.html#BLOOD" title="Creature token">BLOOD</a>（所以对带 <a href="Syndrome.html#CE_REMOVE_TAG" title="Syndrome">CE_REMOVE_TAG:HAS_BLOOD</a> 综合征效果的生物无效）。武器“卡进伤口”不是要求。
+</p></td></tr>
+<tr><td><span id="SYN_AFFECTED_CLASS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_AFFECTED_CLASS">SYN_AFFECTED_CLASS</a></span></td><td>&lt;<a href="Creature_Token.html#CREATURE_CLASS" title="Creature token">creature class</a>&gt;</td><td>若包含此标记，只有属于指定<a href="Creature_Token.html#CREATURE_CLASS" title="Creature token">生物类别</a>的生物（以及若包含 <a href="Syndrome.html#SYN_AFFECTED_CREATURE" title="Syndrome">SYN_AFFECTED_CREATURE</a> 则通过该检查的生物）才能染上综合征。此标记每综合征可指定多次，此时具有至少一个匹配类别的生物被视为易感。若包含 <a href="Syndrome.html#SYN_IMMUNE_CLASS" title="Syndrome">SYN_IMMUNE_CLASS</a> 和/或 <a href="Syndrome.html#SYN_IMMUNE_CREATURE" title="Syndrome">SYN_IMMUNE_CREATURE</a>，未通过这些检查的生物哪怕通过类别检查也不能染上综合征。</td></tr>
+<tr><td><span id="SYN_IMMUNE_CLASS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_IMMUNE_CLASS">SYN_IMMUNE_CLASS</a></span></td><td>&lt;<a href="Creature_Token.html#CREATURE_CLASS" title="Creature token">creature class</a>&gt;</td><td>若包含此标记，属于指定<a href="Creature_Token.html#CREATURE_CLASS" title="Creature token">生物类别</a>的生物无法染上综合征。此标记每综合征可指定多次，此时具有至少一个匹配类别的生物被视为免疫（除非被 <a href="Syndrome.html#SYN_AFFECTED_CREATURE" title="Syndrome">SYN_AFFECTED_CREATURE</a> 覆盖）。</td></tr>
+<tr><td><span id="SYN_AFFECTED_CREATURE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_AFFECTED_CREATURE">SYN_AFFECTED_CREATURE</a></span></td><td>&lt;<a href="Creature.html">creature</a>&gt;:&lt;<a href="Creature_Token.html#CASTE" title="Creature token">caste</a>&gt;</td><td>若包含此标记，只有指定生物（且若包含 <a href="Syndrome.html#SYN_AFFECTED_CLASS" title="Syndrome">SYN_AFFECTED_CLASS</a>，也包括通过该检查的生物，如上）才能染上综合征。此标记每综合征可多次使用。若与 <a href="Syndrome.html#SYN_IMMUNE_CLASS" title="Syndrome">SYN_IMMUNE_CLASS</a> 一起用，指定生物无论类别检查如何都能染上综合征。
+<p><a href="Dwarf.html">DWARF</a>:<a href="../pages/Female.html">FEMALE</a> 是合法 &lt;creature&gt;:&lt;<a href="../pages/Caste.html">caste</a>&gt; 组合的一个例子；“ALL” 可代替特定阶层，表示适用于指定生物的所有阶层。
+</p></td></tr>
+<tr><td><span id="SYN_IMMUNE_CREATURE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_IMMUNE_CREATURE">SYN_IMMUNE_CREATURE</a></span></td><td>&lt;creature&gt;:&lt;<a href="Creature_Token.html#CASTE" title="Creature token">caste</a>&gt;</td><td>若包含此标记，指定生物无法染上综合征（哪怕匹配 <a href="Syndrome.html#SYN_AFFECTED_CLASS" title="Syndrome">SYN_AFFECTED_CLASS</a>）。此标记每综合征可指定多次。如上，“ALL” 可代替特定阶层。</td></tr>
+<tr><td><span id="SYN_NO_HOSPITAL" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_NO_HOSPITAL">SYN_NO_HOSPITAL</a></span></td><td></td><td>阻止生物因综合征效果直接导致的问题被收入<a href="Health_Care.html" title="Health care">医院</a>，无论问题多严重。</td></tr>
+<tr><td><span id="SYN_IDENTIFIER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_IDENTIFIER">SYN_IDENTIFIER</a></span></td><td>&lt;your text&gt;</td><td>此标记可包含，给综合征一个可在多个综合征间共享的标识符。每综合征只能指定一个标识符。
+<p>综合征标识符可结合 <a href="Creature_Token.html#SYNDROME_DILUTION_FACTOR" title="Creature token">SYNDROME_DILUTION_FACTOR</a> 生物标记使用，以改变生物对具指定标识符的任何综合征的相关<a href="Syndrome.html#Symptomatic_effects" title="Syndrome">效果</a>的先天抗性。例如，未模组化游戏中每种<a href="Alcohol.html" title="Alcohol">酒精饮料</a>都自带一份致 intoxicating 综合征的副本，每份都带 <code>[SYN_IDENTIFIER:INEBRIATION]</code> 标记。所有<a href="Dwarf.html" title="Dwarf">矮人</a>都有 <code>[SYNDROME_DILUTION_FACTOR:INEBRIATION:150]</code>，降低带 INEBRIATION 标识符综合征任何效果的严重程度，从而让他们更好地处理各种酒精。
+</p><p>生物获得一个带相同 SYN_IDENTIFIER 的新综合征时，它会把新综合征的效果并入旧综合征里，把任何重叠综合征效果重置到 <a href="../pages/Peak.html">PEAK</a> 时刻。若新综合征带 <a href="Syndrome.html#SYN_CONCENTRATION_ADDED" title="Syndrome">SYN_CONCENTRATION_ADDED</a> 标记，它还会如下调整第一综合征在任何重叠效果上的浓度。再举上例，清醒矮人喝下第一杯酒精饮料，会暴露于 INEBRIATION 综合征，染上它并正常显现其效果。若矮人在这一综合征全部效果消退（达 <a href="Syndrome.html#Creature_effect_tokens" title="Syndrome">END</a> 点）之前又喝一杯，暴露于第二份 INEBRIATION 综合征会增加原综合征效果的严重程度，使矮人逐渐更醉，并把醉意计时器重置到 PEAK。
+</p></td></tr>
+<tr><td><span id="SYN_CONCENTRATION_ADDED" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SYN_CONCENTRATION_ADDED">SYN_CONCENTRATION_ADDED</a></span></td><td>&lt;amount&gt;:&lt;max&gt;</td><td>综合征浓度本质上是影响综合征相关<a href="Syndrome.html#Symptomatic_effects" title="Syndrome">效果</a>严重程度的量。综合征浓度越高，严重程度越大。综合征被染上时，&lt;amount&gt; 指定值是其初始浓度等级。
+<p>如上所述，若生物已持有带某特定 <a href="Syndrome.html#SYN_IDENTIFIER" title="Syndrome">SYN_IDENTIFIER</a> 的活跃综合征，此时暴露于带同一标识符的综合征，则该后来的综合征不会被染上，而是按其 SYN_CONCENTRATION_ADDED 标记（若有）为原综合征浓度添砖。每次生物暴露于它时，该综合征会把原综合征浓度增加 &lt;amount&gt;，直至原综合征达到其指定 &lt;max&gt; 浓度，此时后续暴露于此特定综合征便无作用（即直到原综合征结束，此时可重新正常染上新综合征）。若生物暴露于带同一标识符、&lt;max&gt; 值更高的不同综合征，浓度当然会进一步增加。
+</p><p>例如，原版游戏中所有形式的<a href="Alcohol.html" title="Alcohol">酒精</a>都有一个综合征，带 <code>[SYN_IDENTIFIER:INEBRIATION]</code> 与 <code>[SYN_CONCENTRATION_ADDED:100:1000]</code>。酒精第一次被喝时，生物以 100 浓度等级染上相关致醉综合征。之后每一杯都会再把这一首综合征浓度增加 100、强化其效果，直至在浓度 1000 触顶。一旦原综合征全部效果结束，循环便可重新开始（假定饮酒者还没酒精中毒而死的话）。据 <a href="../pages/Toady.html">Toady</a> 说：“Each 100 of &lt;amount&gt; will contribute SEV in <a href="../pages/General.html">general</a> to each effect (before dilution), &lt;max&gt; goes up to 1000. The <a href="../pages/Concentration.html">concentration</a> does not decrease, but will stay at the maximum attained until the syndrome wears off.”（在稀释之前，&lt;amount&gt; 每 100 一般为每个效果贡献 SEV，&lt;max&gt; 上限 1000。浓度不会下降，而是保持所达到的最大值直至综合征消退。）
+</p><p>某些生成的互动衍生综合征带 <code>[SYN_CONCENTRATION_ADDED:1000:0]</code>。据 Toady 说，这“was a precaution after I had one <a href="Bug.html">bug</a> with effects not fully manifesting due to low levels. It may not be necessary, but I decided to give everybody a full dose of the juice until I could get a closer look at it.”（是我曾有个 bug、因等级太低效果未完全显现后采取的预防措施。可能并不必要，但我决定先给每个人足量的‘果汁’，等我能仔细看过它为止。）<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8083872#msg8083872">[1]</a>
+</p></td></tr></tbody></table>
+<h2><span class="mw-headline" id="Creature_Effect_Tokens">生物效果标记</span></h2>
+<p>每个综合征都有若干生物效果标记，以 CE_X 表示——这些可爱的小家伙精确决定那个正受综合征之苦的可怜生物如何受到影响。一个 CE 标记示例如下：
+</p>
+<pre> [CE_NECROSIS:SEV:100:PROB:100:LOCALIZED:VASCULAR_ONLY:RESISTABLE:START:50:PEAK:1000:END:2000]
+</pre>
+<p>此例中，我们有一个效果，将永远在它触及的任何身体部位引起严重坏死，前提是该部位为血管型、且生物无法以某种方式抗拒。该效果在综合征染上后不久开始，1000 个<a href="Time.html" title="Time">时间单位</a>后达到峰值，再1000 个时间单位后最终停止。
+</p><p>一般经验法则：只要 CE_X 开头、START/(PEAK/END) 结尾，中间标记的顺序无关紧要。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>标记</th><th>参数</th><th>说明</th></tr>
+<tr><td><span id="CE_X" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_X">CE_X</a></span></td><td></td><td>效果类型。可以是若干不同的标记，详见随后各表。</td></tr>
+<tr><td><span id="SEV" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SEV">SEV</a></span></td><td>&lt;amount&gt;</td><td>效果严重程度。数值越高似乎越糟，SEV:1000 的 CE_NECROSIS 让部位近乎瞬间腐烂。可高达 2147483647，可为负。</td></tr>
+<tr><td><span id="PROB" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#PROB">PROB</a></span></td><td>&lt;amount&gt;</td><td>效果实际显现在受害者身上的概率，以百分比计。100 表示总是，1 表示 1/100 概率。</td></tr>
+<tr><td><span id="BP" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#BP">BP</a></span></td><td>&lt;<a href="../pages/Body_part.html">body part</a>&gt;:&lt;tissue&gt;</td><td>（可选；被 <a href="Syndrome.html#LOCALIZED" title="Syndrome">LOCALIZED</a> 覆盖）指定效果施加到哪些身体部位与组织。并非每种效果都需要目标！
+<p>&lt;body part&gt; 可为 BY_CATEGORY:X，目标带匹配 [CATEGORY:X] <a href="Body_token.html" title="Body token">身体标记</a>的身体部位（或 ALL 影响一切）、BY_TYPE:X 目标具特定类型（UPPERBODY、LOWERBODY、<a href="../pages/Head.html">HEAD</a>、GRASP 或 STANCE）的身体部位、或 BY_TOKEN:X 按 [BP] 标记所定 ID 目标单个身体部位。例如若你想目标生物的肺，用 BP:BY_CATEGORY:<a href="../pages/Lung.html">LUNG</a>:ALL。该效果将作用于生物内带 CATEGORY 标签 LUNG 的所有身体部位，并影响所有组织层。另一个例子：若想让皮肤从生物身上腐烂，可用 BP:BY_CATEGORY:ALL:<a href="../pages/Skin.html">SKIN</a>，目标所有身体部位上的 SKIN 组织。一个效果中连放多个 BP 标记可给多个目标。这是综合征系统最强大有用的方面之一，因为它让你可选择性地针对与传染相关的身体部位，如煤尘吸入的肺、或酸性气体暴露的眼睛。
+</p></td></tr>
+<tr><td><span id="LOCALIZED" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#LOCALIZED">LOCALIZED</a></span></td><td></td><td>（可选；覆盖 <a href="Syndrome.html#BP" title="Syndrome">BP</a> 标记）此标记让效果无视所有 BP 标记，然后迫使游戏尝试把效果施加到接触传染源的肢体——即被注入综合征材料的生物咬到的部位、或被接触传染溅到的部位。若效果无法施加到接触肢体（如非器官上的 IMPAIR_FUNCTION），此标记让效果什么都不做。此标记还让吸入综合征无效果。</td></tr>
+<tr><td><span id="VASCULAR_ONLY" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#VASCULAR_ONLY">VASCULAR_ONLY</a></span></td><td></td><td>（可选）此效果只影响带 VASCULAR 标记的组织层。</td></tr>
+<tr><td><span id="MUSCULAR_ONLY" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#MUSCULAR_ONLY">MUSCULAR_ONLY</a></span></td><td></td><td>（可选）此效果只影响带 MUSCULAR 标记的组织层。</td></tr>
+<tr><td><span id="SIZE_DILUTES" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SIZE_DILUTES">SIZE_DILUTES</a></span></td><td></td><td>（可选）此标记推测让效果严重程度随生物体型与所受传染剂量大小之比缩放，但尚未广泛测试。</td></tr>
+<tr><td><span id="SIZE_DELAYS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#SIZE_DELAYS">SIZE_DELAYS</a></span></td><td></td><td>（可选）同上，此标记尚未测试，但推测按受害者体型延迟效果发作。</td></tr>
+<tr><td><span id="CAN_BE_HIDDEN" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CAN_BE_HIDDEN">CAN_BE_HIDDEN</a></span></td><td></td><td>（可选）单位假扮秘密身份（如<a href="Vampire.html" title="Vampire">吸血鬼</a>）时可被隐藏。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Syndrome" title="Talk:Syndrome"><span title="此标记附近的页面内容可能不准确或不实">Verify</span></a>&#93;</sup></td></tr>
+<tr><td><span id="RESISTABLE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#RESISTABLE">RESISTABLE</a></span> (sic)</td><td></td><td>（可选）综合征是否可通过暴露建立耐受。若有此标记，每次施加综合征都会让后续施加变弱。这似乎是不会随时间消退的永久效果。（是的，拼写就是错的）</td></tr>
+<tr><td><span id="DWF_STRETCH" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#DWF_STRETCH">DWF_STRETCH</a></span></td><td>&lt;amount&gt;</td><td>（可选）在要塞模式中，把效果持续数值按指定量乘以倍数。</td></tr>
+<tr><td><span id="ABRUPT_START" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#ABRUPT_START">ABRUPT_START</a></span></td><td></td><td>（可选）让效果立即开始，而非渐进爬升。</td></tr>
+<tr><td><span id="ABRUPT_END" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#ABRUPT_END">ABRUPT_END</a></span></td><td></td><td>（可选）让效果立即结束，而非渐进消退。</td></tr>
+<tr><td><span id="ABRUPT" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#ABRUPT">ABRUPT</a></span></td><td></td><td>（可选）ABRUPT_START 与 ABRUPT_END 的组合。</td></tr>
+<tr><td><span id="START" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#START">START</a></span></td><td>&lt;<a href="../pages/Time.html">time</a>&gt;</td><td>决定暴露后以 ticks 计、效果开始的时间。所有效果必需。</td></tr>
+<tr><td><span id="PEAK" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#PEAK">PEAK</a></span></td><td>&lt;time&gt;</td><td>（可选）决定暴露后以 ticks 计、效果达到峰值强度的时间。</td></tr>
+<tr><td><span id="END" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#END">END</a></span></td><td>&lt;time&gt;</td><td>（可选）决定暴露后以 ticks 计、效果结束的时间。</td></tr></tbody></table>
+<p>须注意：诸如<a href="Syndrome.html#CE_BRUISING" title="Syndrome">瘀伤</a>等伤害性综合征效果，<b>每 <a href="Time.html" title="Time">tick</a></b> 造成一定量伤害（基于效果 SEV 及其他修正），伤害随时间累积。因此，哪怕最低严重程度的瘀伤效果，<b>也会</b>在持续足够长时最终导致受影响身体部位被毁。同样，<a href="Syndrome.html#Healing_Effects" title="Syndrome">治疗类效果</a>在持续期间每 <a href="../pages/Tick.html">tick</a> 抵消特定量伤害。
+</p>
+<h3><span class="mw-headline" id="Symptomatic_Effects">症状类效果</span></h3>
+<p>下表包含引起纯医疗<a href="Symptom.html" title="Symptom">症状</a>的<a href="Syndrome.html#Creature_effect_tokens" title="Syndrome">生物效果标记</a>。
+</p><p>非定向效果将无视任何 BP 标记与 LOCALIZED 标记。
+</p><p>本表细节仍在由模组作者推敲中，若你有要补充的，欢迎点击编辑按钮！
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>标记</th><th>接受目标</th><th>说明</th></tr>
+<tr><td><span id="CE_BRUISING" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BRUISING">CE_BRUISING</a></span></td><td>是</td><td>让目标身体部位瘀伤。</td></tr>
+<tr><td><span id="CE_BLISTERS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BLISTERS">CE_BLISTERS</a></span></td><td>是</td><td>让目标身体部位遍布水疱。</td></tr>
+<tr><td><span id="CE_OOZING" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_OOZING">CE_OOZING</a></span></td><td>是</td><td>让受影响身体部位渗出脓液。</td></tr>
+<tr><td><span id="CE_BLEEDING" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BLEEDING">CE_BLEEDING</a></span></td><td>是</td><td>让目标身体部位开始出血，出血足够重可致患者死亡。某些病症似乎无论多弱都致命。</td></tr>
+<tr><td><span id="CE_SWELLING" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_SWELLING">CE_SWELLING</a></span></td><td>是</td><td>让目标身体部位肿胀。极端肿胀可能导致坏死。</td></tr>
+<tr><td><span id="CE_NECROSIS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_NECROSIS">CE_NECROSIS</a></span></td><td>是</td><td>让目标身体部位腐烂，并伴组织损伤、散发瘴气与出血。伤口不治疗时受害者会慢慢流血至死。严重坏死的肢体需要截肢。</td></tr>
+<tr><td><span id="CE_NUMBNESS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_NUMBNESS">CE_NUMBNESS</a></span></td><td>可选</td><td>让受影响身体部位麻木，阻断疼痛。极端麻木可能导致感觉神经损伤。若不指定目标，适用于所有身体部位。</td></tr>
+<tr><td><span id="CE_PAIN" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_PAIN">CE_PAIN</a></span></td><td>可选</td><td>让目标身体部位剧烈疼痛。若不指定目标，适用于所有身体部位。</td></tr>
+<tr><td><span id="CE_PARALYSIS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_PARALYSIS">CE_PARALYSIS</a></span></td><td>可选</td><td>让受影响身体部位完全瘫痪。肢体瘫痪可能导致运动神经损伤。若不指定目标，造成全身瘫痪，可导致小型生物窒息。</td></tr>
+<tr><td><span id="CE_IMPAIR_FUNCTION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_IMPAIR_FUNCTION">CE_IMPAIR_FUNCTION</a></span></td><td>是</td><td>受此效果影响的器官变得不能运作——例如两肺都受损时生物无法呼吸、会窒息。此标记只影响器官，不影响肢体。注意此效果目前有 bug，不会“关掉”，直至生物受到一处伤口让其身体部位更新为止。</td></tr>
+<tr><td><span id="CE_DIZZINESS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_DIZZINESS">CE_DIZZINESS</a></span></td><td>否</td><td>施加眩晕状态，偶尔昏厥，并普遍减慢移动与工作速度。</td></tr>
+<tr><td><span id="CE_DROWSINESS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_DROWSINESS">CE_DROWSINESS</a></span></td><td>否</td><td>引起嗜睡状态。</td></tr>
+<tr><td><span id="CE_UNCONSCIOUSNESS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_UNCONSCIOUSNESS">CE_UNCONSCIOUSNESS</a></span></td><td>否</td><td>让生物昏迷。</td></tr>
+<tr><td><span id="CE_FEVER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_FEVER">CE_FEVER</a></span></td><td>否</td><td>引起发烧状态。</td></tr>
+<tr><td><span id="CE_NAUSEA" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_NAUSEA">CE_NAUSEA</a></span></td><td>否</td><td>引起恶心状态，并剧烈呕吐。可最终导致脱水与死亡。</td></tr>
+<tr><td><span id="CE_COUGH_BLOOD" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_COUGH_BLOOD">CE_COUGH_BLOOD</a></span></td><td>否</td><td>此效果让患者周期性咳血，血迹染上所在格，需清理。似乎不致命，但可能造成轻微出血损伤。</td></tr>
+<tr><td><span id="CE_VOMIT_BLOOD" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_VOMIT_BLOOD">CE_VOMIT_BLOOD</a></span></td><td>否</td><td>此效果让患者周期性吐血，血迹染上所在格，需清理。似乎不致命，但可能造成轻微出血损伤。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Healing_Effects">治疗类效果</span></h3>
+<p>上文<a href="Syndrome.html#Symptomatic_Effects" title="Syndrome">大多数效果</a>都有对应物，用于缓解<a href="Symptom.html" title="Symptom">症状</a>、治疗身体损伤：
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>标记</th><th>接受目标</th><th>说明</th></tr>
+<tr><td><span id="CE_REDUCE_PAIN" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REDUCE_PAIN">CE_REDUCE_PAIN</a></span></td><td>是</td><td>降低目标身体部位由伤口或综合征效果产生的疼痛严重程度。SEV 值大概控制疼痛降低多少。</td></tr>
+<tr><td><span id="CE_REDUCE_SWELLING" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REDUCE_SWELLING">CE_REDUCE_SWELLING</a></span></td><td>是</td><td>降低目标身体部位肿胀严重程度。</td></tr>
+<tr><td><span id="CE_REDUCE_PARALYSIS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REDUCE_PARALYSIS">CE_REDUCE_PARALYSIS</a></span></td><td>是</td><td>降低目标身体部位任何瘫痪效果严重程度。</td></tr>
+<tr><td><span id="CE_REDUCE_DIZZINESS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REDUCE_DIZZINESS">CE_REDUCE_DIZZINESS</a></span></td><td>否</td><td>降低生物任何眩晕严重程度。</td></tr>
+<tr><td><span id="CE_REDUCE_NAUSEA" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REDUCE_NAUSEA">CE_REDUCE_NAUSEA</a></span></td><td>否</td><td>降低生物任何恶心严重程度。</td></tr>
+<tr><td><span id="CE_REDUCE_FEVER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REDUCE_FEVER">CE_REDUCE_FEVER</a></span></td><td>否</td><td>降低生物任何发烧严重程度。</td></tr>
+<tr><td><span id="CE_STOP_BLEEDING" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_STOP_BLEEDING">CE_STOP_BLEEDING</a></span></td><td>是</td><td>降低目标身体部位任何伤口或综合征效果出血严重程度。SEV 值大概控制出血降低多少。</td></tr>
+<tr><td><span id="CE_CLOSE_OPEN_WOUNDS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_CLOSE_OPEN_WOUNDS">CE_CLOSE_OPEN_WOUNDS</a></span></td><td>是</td><td>以依 SEV 值速度闭合目标身体部位上任何伤口。</td></tr>
+<tr><td><span id="CE_CURE_INFECTION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_CURE_INFECTION">CE_CURE_INFECTION</a></span></td><td>是？</td><td>大概随时间降低感染伤口感染严重程度。</td></tr>
+<tr><td><span id="CE_HEAL_TISSUES" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_HEAL_TISSUES">CE_HEAL_TISSUES</a></span></td><td>是</td><td>以依 SEV 值速度治疗目标身体部位组织。</td></tr>
+<tr><td><span id="CE_HEAL_NERVES" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_HEAL_NERVES">CE_HEAL_NERVES</a></span></td><td>是</td><td>以依 SEV 值速度治疗目标身体部位神经。</td></tr>
+<tr><td><span id="CE_REGROW_PARTS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REGROW_PARTS">CE_REGROW_PARTS</a></span></td><td>是</td><td>让缺失身体部位重新长出。SEV 控制部位重长速度。冒险模式中，旅行或等待/睡觉后部位可能再次丢失<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=0011396">0011396</a></sup></span>。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Special_Effects">特殊效果</span></h3>
+<p>几种特殊综合征效果的参数与上文不同。它们用于未模组化游戏中的生成互动，但也可用于任何自定义物质或互动。这些之中只有 CE_FEEL_EMOTION 接受 SEV。
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>标记</th><th>接受目标</th><th>参数</th><th>说明</th></tr>
+<tr><td><span id="CE_ADD_TAG" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_ADD_TAG">CE_ADD_TAG</a></span></td><td>否</td><td>&lt;tag 1&gt;:&lt;tag 2&gt;:etc</td><td>给受影响生物添加指定标记。单个效果标记内可依次指定多个标记。有效标记：
+<p><b>特殊标记：</b></p>
+<ul><li>NO_AGING</li></ul>
+<p>停止生物衰老进程，并阻止<a href="Creature_Token.html#MAXAGE" title="Creature token">老死</a>。</p>
+<ul><li>STERILE</li></ul>
+<p>让生物无法产生<a href="Children.html" title="Children">后代</a>。</p>
+<ul><li>HAS_BLOOD</li><li>MORTAL</li><li>FIT_FOR_ANIMATION</li><li>FIT_FOR_RESURRECTION</li></ul>
+<p>给生物添加这些标记似乎什么都不做。</p><p><b>生物标记：</b></p>
+<ul><li><a href="Creature_Token.html#BLOODSUCKER" title="Creature token">BLOODSUCKER</a></li><li><a href="Creature_Token.html#CAN_LEARN" title="Creature token">CAN_LEARN</a></li><li><a href="Creature_Token.html#CAN_SPEAK" title="Creature token">CAN_SPEAK</a></li><li><a href="Creature_Token.html#CRAZED" title="Creature token">CRAZED</a></li><li><a href="Creature_Token.html#EXTRAVISION" title="Creature token">EXTRAVISION</a></li><li><a href="Creature_Token.html#MISCHIEVOUS" title="Creature token">MISCHIEVOUS</a>（或 <a href="Creature_Token.html#MISCHIEVIOUS" title="Creature token">MISCHIEVIOUS</a>）</li><li><a href="Creature_Token.html#NO_CONNECTIONS_FOR_MOVEMENT" title="Creature token">NO_CONNECTIONS_FOR_MOVEMENT</a></li><li><a href="Creature_Token.html#NO_DIZZINESS" title="Creature token">NO_DIZZINESS</a></li><li><a href="Creature_Token.html#NO_DRINK" title="Creature token">NO_DRINK</a></li><li><a href="Creature_Token.html#NO_EAT" title="Creature token">NO_EAT</a></li><li><a href="Creature_Token.html#NO_FEVERS" title="Creature token">NO_FEVERS</a></li><li><a href="Creature_Token.html#NO_PHYS_ATT_GAIN" title="Creature token">NO_PHYS_ATT_GAIN</a></li><li><a href="Creature_Token.html#NO_PHYS_ATT_RUST" title="Creature token">NO_PHYS_ATT_RUST</a></li><li><a href="Creature_Token.html#NO_SLEEP" title="Creature token">NO_SLEEP</a></li><li><a href="Creature_Token.html#NO_THOUGHT_CENTER_FOR_MOVEMENT" title="Creature token">NO_THOUGHT_CENTER_FOR_MOVEMENT</a></li><li><a href="Creature_Token.html#NOBREATHE" title="Creature token">NOBREATHE</a></li><li><a href="Creature_Token.html#NOEMOTION" title="Creature token">NOEMOTION</a></li><li><a href="Creature_Token.html#NOEXERT" title="Creature token">NOEXERT</a></li><li><a href="Creature_Token.html#NOFEAR" title="Creature token">NOFEAR</a></li><li><a href="Creature_Token.html#NONAUSEA" title="Creature token">NONAUSEA</a></li><li><a href="Creature_Token.html#NOPAIN" title="Creature token">NOPAIN</a></li><li><a href="Creature_Token.html#NOSTUN" title="Creature token">NOSTUN</a></li><li><a href="Creature_Token.html#NOT_LIVING" title="Creature token">NOT_LIVING</a></li><li><a href="Creature_Token.html#NOTHOUGHT" title="Creature token">NOTHOUGHT</a></li><li><a href="Creature_Token.html#OPPOSED_TO_LIFE" title="Creature token">OPPOSED_TO_LIFE</a></li><li><a href="Creature_Token.html#PARALYZEIMMUNE" title="Creature token">PARALYZEIMMUNE</a></li><li><a href="Creature_Token.html#SUPERNATURAL" title="Creature token">SUPERNATURAL</a></li><li><a href="Creature_Token.html#TRANCES" title="Creature token">TRANCES</a></li><li><a href="Creature_Token.html#UTTERANCES" title="Creature token">UTTERANCES</a></li><li><a href="Creature_Token.html#NIGHT_CREATURE_EXPERIMENTER" title="Creature token">NIGHT_CREATURE_EXPERIMENTER</a></li></ul>
+<p>添加标记会让生物通过/未通过任何相关的 <code><a href="Interaction_token.html#IT_REQUIRES" title="Interaction token">IT_REQUIRES</a></code>/<code><a href="Interaction_token.html#IT_FORBIDDEN" title="Interaction token">IT_FORBIDDEN</a></code> 检查（明显例外为 FIT_FOR_ANIMATION 与 FIT_FOR_RESURRECTION）。请注意，<a href="Syndrome.html#CE_REMOVE_TAG" title="Syndrome">CE_REMOVE_TAG</a> 会覆盖此效果。</p>
+</td></tr>
+<tr><td><span id="CE_REMOVE_TAG" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_REMOVE_TAG">CE_REMOVE_TAG</a></span></td><td>否</td><td>&lt;tag 1&gt;:&lt;tag 2&gt;:etc</td><td>从受影响生物移除指定标记。单个效果标记内可依次指定多个标记。<a href="Syndrome.html#CE_ADD_TAG" title="Syndrome">上文列出</a>的标记都可通过此效果移除。
+<p>若某标记同时被 CE_REMOVE_TAG 与 <a href="Syndrome.html#CE_ADD_TAG" title="Syndrome">CE_ADD_TAG</a> 针对、且两者同时活跃，CE_REMOVE_TAG 优先（即 CE_REMOVE_TAG 保持活跃期间整体效果为移除该标记）。效果激活顺序不影响此结果，哪怕 CE_ADD_TAG 在不同综合征中较晚/较早加入也是如此。
+</p><p>移除标记会让生物未通过/通过任何相关的 <code><a href="Interaction_token.html#IT_REQUIRES" title="Interaction token">IT_REQUIRES</a></code>/<code><a href="Interaction_token.html#IT_FORBIDDEN" title="Interaction token">IT_FORBIDDEN</a></code> 检查（明显例外为 FIT_FOR_ANIMATION 与 FIT_FOR_RESURRECTION）。
+</p><p><b>特殊标记：</b></p>
+<ul><li>HAS_BLOOD</li></ul>
+<p>若移除此标记，生物表现得如同没有<a href="Creature_Token.html#BLOOD" title="Creature token">血</a>；<a href="Tissue_definition_token.html#VASCULAR" title="Tissue definition token">VASCULAR</a> 组织受损时不流血（因而不会因失血而死），物质也不能被<a href="Syndrome.html#SYN_INJECTED" title="Syndrome">注入</a>它体内。
+</p>
+<ul><li>NO_AGING</li><li>STERILE</li></ul>
+<p>除非这些标记先通过 <a href="Syndrome.html#CE_ADD_TAG" title="Syndrome">CE_ADD_TAG</a> 加给生物，否则移除它们似乎什么都不做；若已添加，其效果会如上被抵消。
+</p>
+<ul><li>MORTAL</li><li>FIT_FOR_ANIMATION</li><li>FIT_FOR_RESURRECTION</li></ul>
+<p>移除这些标记似乎什么都不做。
+</p></td></tr>
+<tr><td><span id="CE_DISPLAY_NAME" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_DISPLAY_NAME">CE_DISPLAY_NAME</a></span></td><td>否</td><td><a href="../pages/Name.html">NAME</a>:singular:plural:adjective</td><td>把指定名称附加到生物的常规名称上。</td></tr>
+<tr><td><span id="CE_DISPLAY_TILE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_DISPLAY_TILE">CE_DISPLAY_TILE</a></span></td><td>否</td><td><a href="../pages/Tile.html">TILE</a>:&lt;tile <a href="../pages/Value.html">value</a> or character&gt;:&lt;foreground <a href="Color.html">color</a>&gt;:&lt;background color&gt;:&lt;foreground brightness&gt;</td><td>让生物显示指定格子，代替其常规格子。</td></tr>
+<tr><td><span id="CE_FLASH_TILE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_FLASH_TILE">CE_FLASH_TILE</a></span></td><td>否</td><td>TILE:&lt;tile <a href="Value.html">value</a> or character&gt;:&lt;foreground color&gt;:&lt;background color&gt;:&lt;foreground brightness&gt;:FREQUENCY:&lt;frames default tile&gt;:&lt;frames syndrome tile&gt;</td><td>让生物在其常规格子与此处指定的格子之间闪烁。</td></tr>
+<tr><td><span id="CE_PHYS_ATT_CHANGE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_PHYS_ATT_CHANGE">CE_PHYS_ATT_CHANGE</a></span></td><td>否</td><td><a href="Attribute.html" title="Attribute">Attribute</a>:percentage:fixed boost(?)</td><td>改变生物指定的<a href="Attribute.html#Body_attributes" title="Attribute">身体属性</a>。</td></tr>
+<tr><td><span id="CE_MENT_ATT_CHANGE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_MENT_ATT_CHANGE">CE_MENT_ATT_CHANGE</a></span></td><td>否</td><td><a href="Attribute.html" title="Attribute">Attribute</a>:percentage:fixed boost(?)</td><td>改变生物指定的<a href="Attribute.html#Soul_attributes" title="Attribute">精神属性</a>。</td></tr>
+<tr><td><span id="CE_SPEED_CHANGE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_SPEED_CHANGE">CE_SPEED_CHANGE</a></span></td><td>否</td><td><a href="../pages/Speed.html">speed</a> modifier:number</td><td>改变生物的速度。
+<p>速度修正包含以下一者或两者：</p>
+<ul><li>SPEED_PERC:percentage（修正生物游戏内速度，所以数值越大越快）</li>
+<li>SPEED_ADD:number（修正生物的 [SPEED:<a href="../pages/Xx.html">XX</a>] 标记，所以数值越大越慢。接受负数，不过只会把生物速度降至零）</li></ul>
+<p>CE_SPEED_CHANGE 能造出的最小与最大速度分别为 99 与 10,000。
+</p></td></tr>
+<tr><td><span id="CE_SKILL_ROLL_ADJUST" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_SKILL_ROLL_ADJUST">CE_SKILL_ROLL_ADJUST</a></span></td><td>否</td><td>PERC:percentage:PERC_ON:percentage</td><td>改变生物作出的所有<a href="Skill.html#Skills_in_use" title="Skill">技能判定</a>结果，把它们乘以 <code>PERC / 100</code>。<code>PERC_ON</code> 值指定该效果在某次判定时生效的概率。
+<p>例如，这让任何技能判定以 20% 概率为 0（用 0/100 乘以当前技能等级），而非正常结果</p>
+<pre>[CE_SKILL_ROLL_ADJUST:PROB:100:PERC:0:PERC_ON:20:START:0]
+</pre></td></tr>
+<tr><td><span id="CE_BODY_APPEARANCE_MODIFIER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BODY_APPEARANCE_MODIFIER">CE_BODY_APPEARANCE_MODIFIER</a></span></td><td>否</td><td>APPEARANCE_MODIFIER:HEIGHT/LENGTH/BROADNESS:percentage(?)</td><td>改变生物体型。</td></tr>
+<tr><td><span id="CE_BP_APPEARANCE_MODIFIER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BP_APPEARANCE_MODIFIER">CE_BP_APPEARANCE_MODIFIER</a></span></td><td>是</td><td>body part:APPEARANCE_MODIFIER:<a href="Attribute.html">attribute</a>:number</td><td>改变身体部位特性（高、宽等）。此处 “body part” 可为 BP，后跟常规 BY_CATEGORY 等；或 TL，后跟 SELECT_TISSUE_LAYER 的常规选择。</td></tr>
+<tr><td><span id="CE_BODY_TRANSFORMATION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BODY_TRANSFORMATION">CE_BODY_TRANSFORMATION</a></span></td><td>否</td><td></td><td>让受影响单位变形为另一种生物。目标生物可直接由其后的 CE:CREATURE 标记指定，或以下列附加标记设为随机选择（可指定多个）。
+<p>注意，进出目标形态的变形会让生物丢掉库存中所有物品，并立即治愈其全部伤口。若一块被<a href="Animated_dead.html" title="Animated dead">动画化</a>肢体发生变形，其整个身体会在变回来时再生。</p>
+<p>变形还会把生物年龄重掷到新形态成年年龄范围内的某处。这防止 70 岁的矮人一变成蝙蝠（<a href="Creature_Token.html#MAXAGE" title="Creature token">最大年龄</a> 3）就死。若它连续（至多）三年陷在蝙蝠形态，会先以蝙蝠之姿老死，然后综合征才有机会消退。</p>
+<p>变形生物一般保留其先前的群体与文明成员身份（除非它变成例如 <a href="Creature_Token.html#OPPOSED_TO_LIFE" title="Creature token">OPPOSED_TO_LIFE</a>）。变形矮人仍是你塞成员（还可能持有或获得<a href="Noble.html" title="Noble">职位</a>），变形商人会待在贸易站、最终随同行商人离去，变形哥布林会继续与同伴围攻你的要塞。</p>
+<p>变形外交官（如贸易联络官或探险队领袖）哪怕不再能 <a href="Creature_Token.html#CAN_SPEAK" title="Creature token">CAN_SPEAK</a>，仍能进行外交会面。</p>
+<p>变形生物可按常规规则被训练和领养。但注意，若变形生物是你塞成员，<a href="Animal_Training.html" class="mw-redirect" title="Animal Training">动物训练师</a>不会试图训练它。</p>
+<p>变形生物可与它变形所成物种的生物产后代，并遵循该生物的正常繁殖规则。</p>
+<p><a href="Butcher.html#Butchering" title="Butcher">屠宰</a>变形生物可能产出奇怪的混合产品。例如 Urist 矮人变成一头<a href="Cow.html" title="Cow">公牛</a>、被牵到屠宰台屠宰时，结果产品会含一些公牛生物部位，如 “Urist's <a href="../pages/Horn.html">horn</a>”、“Urist's <a href="../pages/Hoof.html">hoof</a>” 和 “Urist's skin”（<a href="Tanner.html" title="Tanner">鞣制</a>后变 “<a href="../pages/Cow.html">cow</a> <a href="../pages/Leather.html">leather</a>”），但也会含一些矮人生物部位，如 “dwarf <a href="../pages/Meat.html">meat</a>”、“dwarf <a href="../pages/Eye.html">eye</a>” 和 “dwarf <a href="../pages/Brain.html">brain</a>”。</p>
+<p><b>特定变形：</b></p>
+<ul><li><b>CE:CREATURE:</b>&lt;creature&gt;:&lt;caste&gt;<br /></li></ul>
+<p>可用来指定要变形的目标生物（如 [CE:CREATURE:DWARF:FEMALE]）。<b>ALL</b> 或 <b>ANY</b> 可代替特定阶层以便每次变形时随机化。请注意，变形阶层用 <b>ALL</b> 或 <b>ANY</b> 会让生物按 <b>START</b> 标记决定的间隔反复变形。这可能导致无止境的变形循环。<a href="Syndrome.html#looping_problem" title="Syndrome">不过有办法绕过它。</a></p>
+<p><b>随机变形：</b></p>
+<ul><li><b>CE:CREATURE_FLAG:</b>&lt;creature flag&gt;<br /></li></ul>
+<p>把选择缩小到带指定<a href="Interaction_token.html#Creature_and_Caste_Flags" title="Interaction token">生物标记</a>的生物。每变形效果可多次使用；缺少任何所指标记的生物永不会被选为变形目标。</p>
+<ul><li><b>CE:FORBIDDEN_CREATURE_FLAG:</b>&lt;creature flag&gt;<br /></li></ul>
+<p>把带指定<a href="Interaction_token.html#Creature_and_Caste_Flags" title="Interaction token">生物标记</a>的生物从随机抽选池中排除。每变形效果可多次使用；带有任何所指标记的生物永不会被选为变形目标。</p>
+<ul><li><b>CE:CREATURE_CASTE_FLAG:</b>&lt;caste flag&gt;<br /></li></ul>
+<p>把选择缩小到带指定<a href="Interaction_token.html#Creature_and_Caste_Flags" title="Interaction token">阶层标记</a>的生物。每变形效果可多次使用；缺少任何所指标记的生物永不会被选为变形目标。</p>
+<ul><li><b>CE:FORBIDDEN_CREATURE_CASTE_FLAG:</b>&lt;caste flag&gt;<br /></li></ul>
+<p>把带指定<a href="Interaction_token.html#Creature_and_Caste_Flags" title="Interaction token">阶层标记</a>的任何生物从随机抽选池中排除。每变形效果可多次使用；带有任何所指标记的生物永不会被选为变形目标。</p>
+<ul><li><b>CE:HAVE_FAST_EFFORTLESS_GAIT_SPEED:</b>&lt;minimum <a href="../pages/Gait.html">gait</a> speed&gt;<br /></li></ul>
+<p>把选择缩小到至少有一项 <a href="Gait.html" title="Gait">步态</a>、其 <a href="Creature_Token.html#GAIT" title="Creature token">&lt;energy expenditure&gt;</a> 为 0 且 <a href="Creature_Token.html#GAIT" title="Creature token">&lt;max speed&gt;</a> 小于或等于指定 &lt;minimum gait speed&gt; 的生物（“小于”是因为在<a href="Gait.html#Speed" title="Gait">步态速度</a>所用尺度中越小越快）。这用于生成的<a href="Die.html#Adventurer_Mode" title="Die">占卜诅咒</a>，以防玩家变成一种玩起来慢得令人沮丧的生物。<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8243222#msg8243222">[2]</a></p>
+<ul><li><b>CE:ALL_SLOW_EFFORTLESS_GAIT_SPEED:</b>&lt;maximum gait speed&gt;<br /></li></ul>
+<p>排除任何至少有一项<a href="Gait.html" title="Gait">步态</a>、其 <a href="Creature_Token.html#GAIT" title="Creature token">&lt;energy expenditure&gt;</a> 为 0 且 <a href="Creature_Token.html#GAIT" title="Creature token">&lt;max speed&gt;</a> 值小于或等于指定 &lt;maximum gait speed&gt; 的生物（注意在<a href="Gait.html#Speed" title="Gait">步态速度</a>尺度中较大的值较慢）。<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8243222#msg8243222">[3]</a></p>
+</td></tr>
+<tr><td><span id="CE_MATERIAL_FORCE_MULTIPLIER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_MATERIAL_FORCE_MULTIPLIER">CE_MATERIAL_FORCE_MULTIPLIER</a></span></td><td>否</td><td>MAT_MULT:&lt;<a href="../pages/Material_token.html">material token</a>&gt;:&lt;value A&gt;:&lt;value B&gt;</td><td>受影响生物被指定材料制成的武器击中时，施加力量乘以 A/B，从而让生物对这种材料或更易感或更不敏感。例如若 A 为 2、B 为 1，定义材料的施加力量翻倍。若 A 为 1、B 为 2，则减半。<b>NONE:NONE</b> 可代替特定材料标记，让效果适用于所有材料。请注意，此综合征效果等同于 <a href="Creature_Token.html#MATERIAL_FORCE_MULTIPLIER" title="Creature token">MATERIAL_FORCE_MULTIPLIER</a> 生物标记。</td></tr>
+<tr><td><span id="CE_CAN_DO_INTERACTION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_CAN_DO_INTERACTION">CE_CAN_DO_INTERACTION</a></span></td><td>否</td><td></td><td>让生物能进行一次<a href="Interaction_token.html" title="Interaction token">互动</a>。在此效果标记后跟 <a href="Interaction_token.html#INTERACTION" title="Interaction token">[CDI:INTERACTION:&lt;interaction name&gt;]</a> 以指定想要的互动，并按需加其他 <a href="Interaction_token.html#Usage" title="Interaction token">CDI 标记</a>。</td></tr>
+<tr><td><span id="CE_SPECIAL_ATTACK_INTERACTION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_SPECIAL_ATTACK_INTERACTION">CE_SPECIAL_ATTACK_INTERACTION</a></span></td><td>是</td><td><a href="../pages/Interaction.html">INTERACTION</a>:&lt;interaction name&gt;:BP:&lt;selection criteria&gt;:&lt;name of category,type, or <a href="Token.html">token</a> of designated part/parts&gt;</td><td>让生物在用指定身体部位攻击时能进行一次互动。示例见<a href="#In_0.47.01">下文</a></td></tr>
+<tr><td><span id="CE_BODY_MAT_INTERACTION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_BODY_MAT_INTERACTION">CE_BODY_MAT_INTERACTION</a></span></td><td>否</td><td>MAT_TOKEN:&lt;<a href="../pages/Body.html">body</a> material token&gt;</td><td>用来把一次<a href="Interaction_token.html" title="Interaction token">互动</a>绑定到生物的一种身体材料。生成的<a href="Vampire.html" title="Vampire">吸血鬼</a>综合征用此效果让吸血鬼血液在被饮用时传递吸血鬼诅咒。
+<p>目标身体材料由在生物 raws 中定义的其 ID 指定。例如，当没有单位获得带 “CE_BODY_MAT_INTERACTION:MAT_TOKEN:<a href="../pages/Sweat.html">SWEAT</a>” 的综合征时，该效果将适用于该单位生物 raws 中定义为 “SWEAT” 的任何材料，前提是该材料存在。
+<b>RESERVED_BLOOD</b> 是特殊身体材料标记，可用来指定任何生物的 <a href="Creature_Token.html#BLOOD" title="Creature token">[BLOOD]</a> 材料，无论该材料的实际 ID 为何。
+</p><p>此效果之后应放置以下标记：</p>
+<ul><li><b>CE:SYNDROME_TAG:</b>&lt;transmission method&gt; 用来指定必须如何处理身体材料才能触发互动。把 “&lt;transmission method&gt;” 换成 <b><a href="Syndrome.html#SYN_INGESTED" title="Syndrome">SYN_INGESTED</a>、<a href="Syndrome.html#SYN_INJECTED" title="Syndrome">SYN_INJECTED</a>、<a href="Syndrome.html#SYN_CONTACT" title="Syndrome">SYN_CONTACT</a>、<a href="Syndrome.html#SYN_INHALED" title="Syndrome">SYN_INHALED</a></b> 中任何一个。此标记可多次使用以指定不同有效传播途径。<i>不过，SYN_INGESTED 似乎是目前唯一有效的。</i></li>
+<li><b>CE:INTERACTION:</b>&lt;interaction ID&gt; 用来指定要运行哪个互动（把 “&lt;interaction ID&gt;” 换成想要互动的名称）。带生物目标的适当互动效果（如 <a href="Interaction_token.html#I_EFFECT" title="Interaction token">ADD_SYNDROME</a>）将施加到与该身体材料按上法互动的单位上。请注意，关联互动必须带 <a href="Interaction_token.html#I_SOURCE" title="Interaction token">[I_SOURCE:INGESTION]</a> 标记才能起作用。</li></ul>
+<p>这目前只对从历史人物得到的材料有效。即材料必须带有源单位的名字，如 “Urist McVampire's dwarf <a href="../pages/Blood.html">blood</a>”，而非单纯的 “dwarf <a href="Blood.html">blood</a>”。
+</p></td></tr>
+<tr><td><span id="CE_SENSE_CREATURE_CLASS" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_SENSE_CREATURE_CLASS">CE_SENSE_CREATURE_CLASS</a></span></td><td>否</td><td>CLASS:&lt;creature class&gt;:&lt;tile value or character&gt;:&lt;foreground color&gt;:&lt;background color&gt;:&lt;foreground brightness&gt;</td><td>提供即使这类生物远在视线之外、隔墙隔地板也能感知道属指定<a href="Creature_Token.html#CREATURE_CLASS" title="Creature token">生物类别</a>的生物的能力。它似乎还能减少或抵消<a href="Wound.html#Blindness" title="Wound">失明</a>单位在与可感知生物战斗时的战斗惩罚。在<a href="Adventure_mode.html" class="mw-redirect" title="Adventure mode">冒险模式</a>中，当感知到的生物无法直接被看见时，会用指定格子代表它们。</td></tr>
+<tr><td><span id="CE_FEEL_EMOTION" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_FEEL_EMOTION">CE_FEEL_EMOTION</a></span></td><td>否</td><td><a href="Emotion.html">EMOTION</a>:&lt;emotion&gt;</td><td>让生物感受到一种特定的<a href="Emotion.html" title="Emotion">情绪</a>。该效果的 SEV 值决定情绪强度。生物还会得到一条如下格式的<a href="Thought.html" title="Thought">想法</a>：“[creature] feels [emotion] due to [syndrome name]”。有效情绪列表见<a href="Emotion.html" title="Emotion">情绪</a>。</td></tr>
+<tr><td><span id="CE_CHANGE_PERSONALITY" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_CHANGE_PERSONALITY">CE_CHANGE_PERSONALITY</a></span></td><td>否</td><td><a href="../pages/Facet.html">FACET</a>:&lt;<a href="Personality_facet.html">personality facet</a>&gt;:&lt;amount&gt;</td><td>按给定量改变一个<a href="Personality_facet.html" title="Personality facet">人格面向</a>。可使用多组 FACET:&lt;facet&gt;:&lt;amount&gt;，&lt;amount&gt; 可为负。例如，生成的<a href="Necromancer.html" title="Necromancer">死灵术士</a>综合征带以下效果：<br />
+<p><code>[CE_CHANGE_PERSONALITY:FACET:ANXIETY_PROPENSITY:50:FACET:TRUST:-50:START:0:ABRUPT]</code></p><p>据 Toady，CE_CHANGE_PERSONALITY 效果可让生物在世界生成中重新评估其<a href="Personality_goal.html" title="Personality goal">目标</a>；给死灵术士增加焦虑、降低信任，会让他们更可能发展出<a href="Personality_goal.html#RULE_THE_WORLD" title="Personality goal">统治世界</a>的目标。<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8275328#msg8275328">[4]</a></p></td></tr>
+<tr><td><span id="CE_ERRATIC_BEHAVIOR" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CE_ERRATIC_BEHAVIOR">CE_ERRATIC_BEHAVIOR</a></span></td><td>否</td><td></td><td>引起行为怪异，即：“<a href="Personality_facet.html#VIOLENT" title="Personality facet">好斗的人</a>有机会和附近任何成年人打起斗殴级别的架来。”<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf//index.php?topic=159164.msg7632503#msg7632503">-Toady</a></td></tr></tbody></table>
+<p><b>所有</b>生物效果标记都接受 START、END 与 PROB 数值，后面可跟 [CE:PERIODIC] 和/或 [CE:COUNTER_TRIGGER] 以限制其实际生效时间。
+</p>
+<h3><span class="mw-headline" id="Periodic_Triggers">周期触发器</span></h3>
+<p><b>[CE:<span id="PERIODIC" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#PERIODIC">PERIODIC</a></span>:&lt;period_type&gt;:&lt;min_value&gt;:&lt;max_value&gt;]</b>
+</p><p>此标记放在综合征效果之后，将阻止该效果工作，除非处于指定周期范围内。
+</p><p>例如，生成的<a href="Werebeast.html" title="Werebeast">兽人化者</a>综合征有带 <code>[CE:PERIODIC:<a href="Syndrome.html#MOON_PHASE" title="Syndrome">MOON_PHASE</a>:27:0]</code> 的<a href="Syndrome.html#CE_BODY_TRANSFORMATION" title="Syndrome">身体变形效果</a>，让变形只在月相 27 到 0（满月期间）活跃。月相从 0 变到 1 后，变形将结束并保持不活跃，直至再次达到相位 27（除非该效果有在它发生前就达到的 END 时间。顺带一提，请记住效果的 START 时间必须已达到才能激活）。
+</p><p>每个效果目前只能指定一个周期触发器。<a href="Syndrome.html#Counter_Triggers" title="Syndrome">计数触发器</a>也可为同一效果指定，此时周期触发器与至少一个计数触发器都须满足条件效果才可工作。
+</p><p>MOON_PHASE 是目前唯一有效的周期类型：
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>周期</th><th>说明</th></tr>
+<tr><td><span id="MOON_PHASE" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#MOON_PHASE">MOON_PHASE</a></span></td><td><i>Dwarf <a href="../pages/Fortress.html">Fortress</a></i> 的月相周期由 28 段组成（每段略短于一<a href="Time.html" title="Time">天</a>），每段用 0 到 27 的值表示。对应月相如下：
+<ul><li><b>0</b> = 满月</li>
+<li><b>1-4</b> = 残凸月</li>
+<li><b>5-8</b> = 残半月</li>
+<li><b>9-12</b> = 残眉月</li>
+<li><b>13-14</b> = 新月</li>
+<li><b>15-18</b> = 娥眉月</li>
+<li><b>19-22</b> = 上弦月</li>
+<li><b>23-26</b> = 盈凸月</li>
+<li><b>27</b> = 满月</li></ul>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Counter_Triggers">计数触发器</span></h3>
+<p><b>[CE:<span id="COUNTER_TRIGGER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#COUNTER_TRIGGER">COUNTER_TRIGGER</a></span>:&lt;counter_name&gt;:&lt;min_value&gt;:&lt;max_value&gt;:REQUIRED]</b>
+</p><p><i>Dwarf Fortress</i> 中的生物有内部计数器，记录其各种活动与状态。此标记放在综合征效果之后，将阻止该效果工作，除非受影响生物有所指计数器、且其值位于指定范围内。
+</p><p>例如，生成的<a href="Vampire.html" title="Vampire">吸血鬼</a>综合征用 <code>[CE:COUNTER_TRIGGER:<a href="Syndrome.html#DRINKING_BLOOD" title="Syndrome">DRINKING_BLOOD</a>:1:NONE:REQUIRED]</code> 配一<a href="Syndrome.html#CE_BP_APPEARANCE_MODIFIER" title="Syndrome">外观修正</a>，让吸血鬼的牙在吸血时临时变长。
+</p><p>请注意，<code>NONE</code> 可代替 &lt;max_value&gt; 表示高于 &lt;min_value&gt; 的任何值都有效。<code>NONE</code> 也可代替 &lt;min_value&gt;，等同于计数器可达到的最低值。
+</p><p><code>REQUIRED</code> 意味着若计数器存在但不在所给范围内，效果不会继续。然而，它其实是冗余的，因为 COUNTER_TRIGGER 总是同时检查这两条件<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=169696.msg8173424#msg8173424">[5]</a>；把它换成 <code>NONE</code> 不改变触发器运作方式，不过该槽若留空则<i>会</i>无法工作。
+</p><p>如下详述，大多数计数器只临时存在，所以它们作触发器的用途比直觉所想更受限。例如，为 <a href="Syndrome.html#CAVE_ADAPT" title="Syndrome">CAVE_ADAPT</a> 触发指定 <code>0</code> 或 <code>NONE</code> 作 &lt;min_value&gt;，不会让效果在受影响生物在室外时工作，因为该计数器在值降过 1 时便从单位上移除。同样，<a href="Syndrome.html#MILK_COUNTER" title="Syndrome">MILK_COUNTER</a> 只在生物被挤奶<i>后</i>存在一段时间。
+</p><p>每效果可指定多个计数触发器，此时若至少一个触发条件满足，效果便可工作。同一效果也可指定一个<a href="Syndrome.html#Periodic_Triggers" title="Syndrome">周期触发器</a>，此时周期触发器与至少一个计数触发器都须满足条件效果才可工作。
+</p><p>以下为有效计数器类型列表，包括几个值得注意的值：
+</p>
+<table class="prettytable anchortable" border="1" cellpadding="4" cellspacing="0" style="margin: 1em 1em 1em 0; background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse;">
+<tbody><tr bgcolor="Bisque"><th>计数器</th><th>说明</th></tr>
+<tr><td><span id="ALCOHOLIC" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#ALCOHOLIC">ALCOHOLIC</a></span></td><td>对 <code><a href="Creature_Token.html#ALCOHOL_DEPENDENT" title="Creature token">[ALCOHOL_DEPENDENT]</a></code> 生物，此计数器每 <a href="Time.html" title="Time">tick</a> 增加 1，当生物喝<a href="Alcohol.html" title="Alcohol">酒</a>时重置为 0。计数器达到指定值时，生物描述中 “<a href="../pages/Needs.html">needs</a> <a href="Alcohol.html">alcohol</a> to get through the working day”（需要酒精才能熬过工作日）后加上以下信息：
+<ul><li>100800（3 个月）= and is starting to work slowly due to its scarcity（因稀缺开始干活变慢）</li>
+<li>201600（6 个月）= and really wants a <a href="../pages/Drink.html">drink</a>（非常想喝一杯）</li>
+<li>302400（9 个月）= and has gone without a drink for far, far too long（太久太久没喝了）</li>
+<li>403200（1 年）= and can't even remember the last time (<a href="../pages/%s.html">s</a>)he had some（连上次喝是什么时候都不记得了）</li></ul>
+</td></tr>
+<tr><td><span id="CAVE_ADAPT" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#CAVE_ADAPT">CAVE_ADAPT</a></span></td><td>对带 <code><a href="Creature_Token.html#CAVE_ADAPT" title="Creature token">[CAVE_ADAPT]</a></code> 标记的生物，此计数器在生物处于<span style="color: #A0A0A0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Dark.html">Dark</a></span>（黑暗）时创建、每 <a href="Time.html" title="Time">tick</a> 增加 1，矮人走到室外并<a href="Vomit.html" title="Vomit">呕吐</a>时被删。更多信息见<a href="Cave_adaptation.html" title="Cave adaptation">洞穴适应</a>。
+<ul><li>403200（1 年）= going <a href="../pages/Outside.html">outside</a> causes irritation（出门引起不适）</li>
+<li>604800（1.5 年）= going outside causes nausea（出门引起恶心）</li></ul>
+</td></tr>
+<tr><td><span id="MILK_COUNTER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#MILK_COUNTER">MILK_COUNTER</a></span></td><td>生物被挤奶时，此计数器被创建并设为生物的 <code><a href="Creature_Token.html#MILKABLE" title="Creature token">[MILKABLE]</a></code> 标记中指定的频率值，随后每 <a href="Time.html" title="Time">tick</a> 减 1，直至达 0，此时立即移除，让生物可再次被挤奶。</td></tr>
+<tr><td><span id="EGG_SPENT" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#EGG_SPENT">EGG_SPENT</a></span></td><td>生物<a href="Creature_Token.html#LAYS_EGGS" title="Creature token">下蛋</a>时，此计数器被创建并设为 100800（要塞模式 3 个月 <a href="Time.html" title="Time">ticks</a>），此后每 tick 减 1，直至达 0，此时移除、生物恢复下蛋能力。</td></tr>
+<tr><td><span id="GROUNDED_ANIMAL_ANGER" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#GROUNDED_ANIMAL_ANGER">GROUNDED_ANIMAL_ANGER</a></span></td><td>当一个单位躺在地上、且没有 [CAN_LEARN] 时，此计数器被添加并增加 200。随后每 <a href="Time.html" title="Time">tick</a> 减 1，有 1% 概率增加 200。计数器降至 0 时被移除。若计数器大于 45000，该单位将向附近一个随机单位发作，计数器重置为 40000。这是该计数器唯一的效果。</td></tr>
+<tr><td><span id="TIME_SINCE_SUCKED_BLOOD" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#TIME_SINCE_SUCKED_BLOOD">TIME_SINCE_SUCKED_BLOOD</a></span></td><td>带 <code><a href="Creature_Token.html#BLOODSUCKER" title="Creature token">[BLOODSUCKER]</a></code> 标记的生物，此计数器每 <a href="Time.html" title="Time">tick</a> 增加 1。当它升得足够高（一般约 100800；要塞模式 3 个月）时，那生物会去找一个<a href="Sleep.html" title="Sleep">昏迷</a>被害者吸血。吸血让计数器下降，并持续至受害者死亡或计数器达 0。请注意，此计数器达 0 时不被移除。
+<p>在<a href="Adventure_mode.html" class="mw-redirect" title="Adventure mode">冒险模式</a>中当吸血鬼游玩时，此计数器达指定值时显示以下渴血指示（原文色标保留）：
+</p>
+<ul><li>172800（冒险模式时间 1 天）= <span style="color: #FF113A; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000"><a href="../pages/Thirsty.html">Thirsty</a></span></li>
+<li>1209600（1 周）= <span style="color: #FF7111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Thirsty!</span></li>
+<li>2419200（2 周）= <span style="color: #E811FF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Thirsty!</span></li></ul>
+<p>渴血度增加时施加各种惩罚，见<a href="Vampire.html" title="Vampire">吸血鬼</a>页更多信息。
+</p></td></tr>
+<tr><td><span id="DRINKING_BLOOD" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#DRINKING_BLOOD">DRINKING_BLOOD</a></span></td><td>此计数器似乎在生物吸血时被创建并设为固定值 20，吸血停止后（如<a href="Syndrome.html#TIME_SINCE_SUCKED_BLOOD" title="Syndrome">上所述</a>）开始每 <a href="Time.html" title="Time">tick</a> 减 1，直至达 0，此时计数器被移除。</td></tr></tbody></table>
+<table class="metadata plainlinks ambox ambox-notice" style="border-left: 10px solid #50b076;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px; margin: 0 40px 0 20px;"><a href="https://dwarffortresswiki.org/index.php/File:Mod_icon.png" class="image"><span class="img-ph">🖼 Mod</span></a></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本页包含 <b><a href="https://dwarffortresswiki.org/index.php/Category:Mods" title="Category:Mods">mods（模组）</a></b>。其内容不属于正式发布的原版 DF。改动游戏文件有时会造成意料之外的结果，应始终谨慎小心地进行。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table>
+<h2><span id="Inorganic_syndromes_and_you!"></span><span class="mw-headline" id="Inorganic_syndromes_and_you.21">无机综合征与你！</span></h2>
+<p>给一种岩石或金属加一种讨厌的综合征完全可行——而且很简单——直接像给材料定义加综合征标记那样，把综合征标记加到该材料的定义中即可。唯一的麻烦是，由于倒霉矮人平时只会以金属、宝石或砾石形式遇到该材料，你必须动点创造力，才能真正让它进入你的公民体内——即你需要让它在被开采或生产的一刻“爆炸沸腾”。这有悲伤副作用：毁掉实际物品本身——抱歉，本版没有高放射性铀。
+</p><p>最容易做到的方法是给该材料设一个低沸点，通常略低于室温，并确保其温度固定在沸点之上。
+</p>
+<pre> [MELTING_POINT:NONE]
+  [BOILING_POINT:10000]
+  [MAT_FIXED_TEMP:10001]
+  [SPEC_HEAT:1]
+</pre>
+<p>现在，该物质一接触到开阔空气——通过在自定义工坊被开采、冶炼或反应生产出来——就会EXPLOSIVELY BOIL（爆炸沸腾），把一小片区域淹没在美味、富含综合征的气体中。吸入该气体的生物会立刻中上你早先体贴地附到材料定义上的<a href="Syndrome.html#SYN_INHALED" title="Syndrome">SYN_INHALED</a>综合征！注意生物不必每 tick 吸入，所以气体有在感染任何特定生物前消散的机会。
+</p><p>还有许多其他标记可用来控制你的综合征材料的颜色与命名惯例，称为<a href="Material_definition_token.html" title="Material definition token">材料定义标记</a>。
+</p>
+<h2><span class="mw-headline" id="Spreading_diseases">传播性疾病</span></h2>
+<p>完全可以做一种讨厌的疾病，能从一个感染矮人传给其他人，尽管这还需要一些模组<a href="Interaction_token.html" title="Interaction token">互动</a>的功力。以下是一个施加瘟疫的互动示例：
+</p>
+<pre> [INTERACTION:PLAGUE]
+  	[I_TARGET:A:CREATURE]
+  		[IT_LOCATION:CONTEXT_CREATURE]
+  		[IT_FORBIDDEN:NOT_LIVING]
+  		[IT_AFFECTED_CLASS:GENERAL_POISON]
+  		[IT_MANUAL_INPUT:creatures]
+  	[I_EFFECT:ADD_SYNDROME]
+  		[IE_TARGET:A]
+  		[IE_IMMEDIATE]
+  		[SYNDROME]
+  			[SYN_NAME:the plague]
+  			[SYN_AFFECTED_CLASS:GENERAL_POISON]
+  			[CE_FEVER:SEV:250:PROB:100:START:250:PEAK:1500:END:25000]
+  			[CE_BLISTERS:SEV:325:PROB:100:BP:BY_CATEGORY:ALL:SKIN:START:250:PEAK:1500:END:25000]
+  			[CE_NECROSIS:SEV:300:PROB:100:BP:BY_CATEGORY:ALL:ALL:VASCULAR_ONLY:START:22500:PEAK:23750:END:25000]
+  			[CE_CAN_DO_INTERACTION:START:1500:END:25000]
+  				[CDI:ADV_NAME:Spread the plague]
+  				[CDI:INTERACTION:PLAGUE]
+  				[CDI:TARGET:A:LINE_OF_SIGHT]
+  				[CDI:TARGET_RANGE:A:10]
+  				[CDI:WAIT_PERIOD:30]
+</pre>
+<p>如你所见，这里综合征施加水疱、发烧，并在约一个月后，全身坏死——那时感染生物会开始死去。但在此之前，CE_CAN_DO_INTERACTION 让它们能进一步传播瘟疫。
+</p><p>你还需要一个疾病载体，把瘟疫直接送到你的要塞。（提示：用各种<a href="Large_rat.html" title="Large rat">大鼠</a><a href="Rat_man.html" title="Rat man">种类</a>——它们正合适）。以下代码加到一种生物的 raws 中，确保该生物会感染它遇到的任何人：
+</p>
+<pre> [CAN_DO_INTERACTION:PLAGUE]
+  	[CDI:ADV_NAME:Spread the plague]
+  	[CDI:TARGET:A:LINE_OF_SIGHT]
+  	[CDI:TARGET_RANGE:A:10]
+  	[CDI:WAIT_PERIOD:30]
+</pre>
+<p>那生物一被你的矮人惊动，<a href="Fun.html" class="mw-redirect" title="Fun">乐子</a>便开始了。
+</p><p>也可利用生物既定的攻击方式来传播疾病。
+</p><p>用上面那个瘟疫的借用示例。这次瘟疫通过咬伤传播，用以下综合征代码：
+</p>
+<pre> [INTERACTION:PLAGUE]
+  	[I_TARGET:A:CREATURE]
+  		[IT_LOCATION:CONTEXT_CREATURE]
+  		[IT_FORBIDDEN:NOT_LIVING]
+  		[IT_AFFECTED_CLASS:GENERAL_POISON]
+  		[IT_MANUAL_INPUT:creatures]
+  	[I_EFFECT:ADD_SYNDROME]
+  		[IE_TARGET:A]
+  		[IE_IMMEDIATE]
+  		[SYNDROME]
+  			[SYN_NAME:the plague]
+  			[SYN_AFFECTED_CLASS:GENERAL_POISON]
+  			[CE_FEVER:SEV:250:PROB:100:START:250:PEAK:1500:END:25000]
+  			[CE_BLISTERS:SEV:325:PROB:100:BP:BY_CATEGORY:ALL:SKIN:START:250:PEAK:1500:END:25000]
+  			[CE_NECROSIS:SEV:300:PROB:100:BP:BY_CATEGORY:ALL:ALL:VASCULAR_ONLY:START:22500:PEAK:23750:END:25000]
+  			[CE_SPECIAL_ATTACK_INTERACTION:INTERACTION:PLAGUE:BP:BY_CATEGORY:TOOTH:START:0:ABRUPT]
+</pre>
+<p><br />
+[CE_SPECIAL_ATTACK_INTERACTION:INTERACTION:BITE_PLAGUE:BP:BY_CATEGORY:MOUTH:BP:BY_CATEGORY:<a href="../pages/Tooth.html">TOOTH</a>:START:0:ABRUPT] 这一行让任何带使用口或牙类别身体部位攻击的感染生物，能立即通过该攻击传播疾病。攻击受害者随后若能用所需身体部位攻击，便可再传播疾病。
+</p>
+<h2><span id="Multi-caste/multi-creature_body_transformations"></span><span class="mw-headline" id="Multi-caste.2Fmulti-creature_body_transformations">多阶层/多生物身体变形</span></h2>
+<p>这是绕过在 <a href="Syndrome.html#CE_BODY_TRANSFORMATION" title="Syndrome">CE_BODY_TRANSFORMATION</a> 中对变形使用 ANY 或 ALL 阶层、且不限定于单一生物变形时遇到的 <span id="looping_problem" class="text-anchor-id">&#160;</span><span class="text-anchor"><a href="#looping_problem">循环问题</a></span> 的办法。如示例代码所示，这是一个极其简单的解决方案：
+</p>
+<div class="code-raw mw-highlight mw-highlight-lang-bbcode mw-content-ltr" style="border-left: 6px solid #a4a4a4;" dir="ltr"><pre><span></span><span class="k">[SYNDROME]</span>
+	<span class="k">[SYN_NAME</span><span class="err">:draconic</span> <span class="err">curse</span><span class="k">]</span>
+	<span class="k">[SYN_CLASS</span><span class="err">:DRACONIC_CURSE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:25:START:0</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:HYDRA:MALE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:33:START:0</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:DRAGON:MALE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:50:START:0</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:HYDRA:FEMALE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:100:START:0</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:DRAGON:FEMALE</span><span class="k">]</span>
+</pre></div>
+<p>这段代码会把一种生物变成雌/雄<a href="Hydra.html" title="Hydra">九头蛇</a>或雌/雄<a href="Dragon.html" title="Dragon">龙</a>中的一种。
+</p><p>对于每个你希望<i>受害者</i>变形的阶层/生物，你加一个附带 [PROB] 标记的 [CE_BODY_TRANSFORMATION] 标记。每项变形的 PROB 设为 <code>100 / number_of_remaining_transformations</code>（或不同数字以便几率不均），最后一项变形 PROB 为 100，确保总至少一项变形会被选中。生物任一时刻只能有一个活跃变形，所以若任何较低 PROB 的变形发生，PROB 100 的变形便不能发生。
+</p><p>若你想让一<i>系列</i>变形依次发生，那么你需要确保一项变形结束的那 tick 正是下一项开始时：
+</p>
+<div class="code-raw mw-highlight mw-highlight-lang-bbcode mw-content-ltr" style="border-left: 6px solid #a4a4a4;" dir="ltr"><pre><span></span><span class="k">[SYNDROME]</span>
+	<span class="k">[SYN_NAME</span><span class="err">:draconic</span> <span class="err">sequence</span> <span class="err">curse</span><span class="k">]</span>
+	<span class="k">[SYN_CLASS</span><span class="err">:DRACONIC_SEQUENCE_CURSE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:100:START:0:END:10</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:HYDRA:MALE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:100:START:10:END:20</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:DRAGON:MALE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:100:START:20:END:30</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:HYDRA:FEMALE</span><span class="k">]</span>
+	<span class="k">[CE_BODY_TRANSFORMATION</span><span class="err">:PROB:100:START:30:END:40</span><span class="k">]</span>
+			<span class="k">[CE</span><span class="err">:CREATURE:DRAGON:FEMALE</span><span class="k">]</span>
+</pre></div>
+<h2><span class="mw-headline" id="See_also">另见</span></h2>
+<ul><li><a href="Syndrome_examples.html" title="Syndrome examples">Syndrome examples</a></li>
+<li><a href="Interaction_token.html" title="Interaction token">Interaction token</a></li>
+<li><a href="Modding.html" title="Modding">Modding</a></li></ul>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

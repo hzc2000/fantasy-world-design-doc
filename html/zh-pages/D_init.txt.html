@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D_init.txt - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/D_init.txt" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/D_init.txt.html">英文原页</a></nav>
+<h1>D_init.txt<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 311453（2025-11-10T09:03:58Z）· <a href="https://dwarffortresswiki.org/index.php/D_init.txt" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fontress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:D_init.txt" title="DF2014:D_init.txt"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress_Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><span class="img-ph">🖼 <a href="../pages/Giant_mosquito.html">Giant mosquito</a> sprite.png</span> <span class="img-ph">🖼 Folder.svg</span> <span class="img-ph">🖼 Text-x-generic.svg</span></p>
+<p>这些设置大多可在游戏内 <a href="../pages/Settings.html">settings</a>（设置）中更改，当前设置存于文件 prefs/d_init.txt，默认设置连同每项说明在 data/<a href="../pages/Init.html">init</a>/d_init_default.txt；prefs 文件夹位置取决于 portable mode（便携模式）设置（那里也有 data 文件夹，但把 data/init/d_init_default.txt 放那里不会被读）。直接改这些文件下次运行 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 生效、且适用于全部 worlds（世界）。data/init/ 与 prefs/ 两处文件启动时按此顺序读取，选项以最后读到的值为准。</p>
+<h2><span class="mw-headline" id="Default_settings">默认设置</span></h2>
+<p>默认 d_init_default.txt 内容如下（参数名与数值原样，注释译中）：</p>
+<pre>WARNING: Do NOT copy over the d_init.txt from an earlier version of DF.
+Always read the file carefully, including the comments.</pre>
+<p>警告：切勿用旧版 DF 的 d_init.txt 覆盖。务必仔细阅读本文件含注释<a href="../pages/General.html">General</a>（一般）：可从旧版复制存档与 <a href="../pages/Mods.html">mods</a>，但其他任何文件不可复制。任何情况下都不要在旧版上解压新 DF。</p>
+<p>用以下控制 <a href="../pages/Dwarf_Fortress_Mode.html">dwarf fortress mode</a> 自动存档行为。<a href="../pages/Autosave.html">AUTOSAVE</a> 可设 NONE、SEASONAL、SEMIANNUAL 或 YEARLY，按此间隔更新存档，system instability（系统不稳）时保留部分进展。Autosaves 轮换 3 slots，想保留永久存档请用手动存档。AUTOSAVE_PAUSE 设 YES 则每次自动存档暂停。</p>
+<pre>[AUTOSAVE:SEMIANNUAL]
+[AUTOSAVE_PAUSE:NO]</pre>
+<p>设 YES 则新建要塞时存档。若上 AUTOBACKUP？原文 AUTOBACKUP 设 YES，此处记 INITIAL_SAVE：设 YES 则开新要塞时存档，若 AUTOBACKUP 为 YES 也复制此新档。</p>
+<pre>[INITIAL_SAVE:NO]</pre>
+<p>设 NO 则载入进行中游戏时保持已存暂停状态。</p>
+<pre>[PAUSE_ON_LOAD:YES]</pre>
+<p>设 YES 则即使无问题也显示出发选址警告窗（确认选择用）。</p>
+<pre>[EMBARK_WARNING_ALWAYS:NO]</pre>
+<p>此项控制选矮人与装备后出发选择是否带确认窗。可选 ALWAYS、IF_POINTS_REMAIN、NO。</p>
+<pre>[POST_PREPARE_EMBARK_CONFIRMATION:IF_POINTS_REMAIN]</pre>
+<p>下项可改 ALWAYS 与 NO。更严格的 <a href="../pages/World.html">world</a> 参数设置覆盖此项。ALWAYS 让你出发时在 Local view 看特征，NO 阻止在 <a href="../pages/Site_finder.html">site finder</a> 里看特征（不过若真想停 <a href="../pages/Finder.html">finder</a>，不如生成完全限制此特性的世界，则此处无须改）。</p>
+<pre>[SHOW_EMBARK_TUNNEL:FINDER]</pre>
+<p>用以下从游戏移除特征。允许值 YES、NO。移除 <a href="Temperature.html">temperature</a> 与 <a href="../pages/Weather.html">weather</a> 或可加速。</p>
+<pre>[TEMPERATURE:YES]
+[WEATHER:YES]
+[CAVEINS:YES]
+[ARTIFACTS:YES]
+[TESTING_ARENA:YES]
+[WALKING_SPREADS_SPATTER_DWF:NO]
+[WALKING_SPREADS_SPATTER_ADV:YES]
+[KEYBOARD_CURSOR:NO]</pre>
+<p>改 YES 则 world map rejection（世界地图拒绝）原因输出到文件。</p>
+<pre>[LOG_MAP_REJECTS:NO]</pre>
+<p>改这些数字使 <a href="Embark.html">embark</a> rectangle（出发矩形）以不同尺寸开始。格式 (EMBARK_RECTANGLE:&lt;width&gt;:&lt;height&gt;)。数字 2 至 16。地图尺寸警告按此数字。</p>
+<pre>[EMBARK_RECTANGLE:4:4]</pre>
+<p>改这些数字设 <a href="../pages/Traffic.html">traffic</a> <a href="../pages/Designations.html">designations</a>（交通指定）默认权重。后数过大 <a href="../pages/Pathfinding.html">pathfinding</a> might <a href="../pages/Lag.html">lag</a>（寻路可能卡）。格式 (PATH_COST:&lt;high&gt;:&lt;normal&gt;:&lt;low&gt;:&lt;restricted&gt;)。</p>
+<pre>[PATH_COST:1:2:5:25]</pre>
+<p>改这些 control 矮人多积极地把物体放入已有同类物品的 <a href="../pages/Container.html">container</a>（而非空容器）。默认非常积极。STORE_DIST_ITEM_DECREASE 控制其考虑的 <a href="Cap.html">cap</a>（上限）——容器中每找到一件物体，从其到矮人的 apparent distance（表观距离）减 1 格，直至此 cap。其余控制每种 combination type 对任意匹配减多少格。例如 ITEM_DECREASE 20、SEED_COMBINE 100 时，携带种子的矮人把含 15 种子的 <a href="Seed.html">seed</a> <a href="Bag.html">bag</a>（种子袋）看作近 115 格（实际更远，从而 pass up any empties within that distance，跳过此距离内空袋），而含 30 种子的 seed bag 则看作近 120 格（因 hit ITEM_DECREASE cap）。允许值 2 至 1000。这些 init 选项之前，行为大约 ITEM_DECREASE 2、SEED_COMBINE 2、其余 1000。</p>
+<pre>[STORE_DIST_ITEM_DECREASE:20]
+[STORE_DIST_SEED_COMBINE:1000]
+[STORE_DIST_BUCKET_COMBINE:1000]
+[STORE_DIST_BARREL_COMBINE:1000]
+[STORE_DIST_BIN_COMBINE:1000]</pre>
+<p>此处设要塞 maximum <a href="../pages/Population.html">population</a>。注意人口须至少 80 才得 <a href="Monarch.html">monarch</a>、100 才得当前游戏特征。Strict cap 还 stop <a href="../pages/Fort.html">fort</a> births（停要塞出生）。两 cap 均可被少数特殊情况 violation（突破），如合格时 monarch 到达。</p>
+<pre>[POPULATION_CAP:200]
+[STRICT_POPULATION_CAP:220]</pre>
+<p>控制要塞 <a href="../pages/Babies.html">babies</a>+<a href="Children.html">children</a>（婴儿+儿童）数。第一数为其 absolute cap（绝对上限）。第二数为当前 adults（成人）数百分比（默认 essentially meaningless 1000%）。取较低数作 cap。Cap 只防 further pregnancies（进一步怀孕），所以 <a href="../pages/Migrant.html">migrant</a> children（移民儿童）、multiple births（多胎）与 old saves（旧存档）已有怀孕仍可 <a href="../pages/Push.html">push</a> over cap（推过上限）。任一数设零则 disallow pregnancies（禁止怀孕）。</p>
+<pre>[BABY_CHILD_CAP:100:1000]</pre>
+<p>此处设到访要塞 maximum number <a href="../pages/Visitors.html">visitors</a>。不含 <a href="../pages/Merchants.html">merchants</a>、diplomats、<a href="../pages/Animals.html">animals</a> 或 <a href="../pages/Invaders.html">invaders</a>，只含临时来 <a href="../pages/Tavern.html">tavern</a>、<a href="Library.html">library</a> 或 <a href="../pages/Temple.html">temple</a> 走访、或寻求 permanent employment（永久雇用）者。一旦接受访客 <a href="../pages/Petition.html">petition</a>（请愿）留要塞，他们不再计入 cap，哪怕永不成为 full <a href="../pages/Citizen.html">citizen</a>（全公民）。某些 traveling groups（如 <a href="../pages/Quester.html">quester</a> <a href="../pages/Parties.html">parties</a> 探险队）may also push slightly over cap（也可能略超）。</p>
+<pre>[VISITOR_CAP:100]</pre>
+<p>用 specific seed cap 设每种一般允许 maximum seeds（种子上限）。用 <a href="../pages/Fortress.html">fortress</a> seed cap 控制 overall seeds（种子总量）。超 global cap 种子的 periodic removed（定期移除），starting with oldest and most worthless seeds（从最老最无价值种子起）。</p>
+<pre>[SPECIFIC_SEED_CAP:200]
+[FORTRESS_SEED_CAP:3000]</pre>
+<p>若想 <a href="../pages/Engravings.html">engravings</a>（雕刻）起初看起来一样（后可 individual toggle，逐个切换），设 YES。</p>
+<pre>[ENGRAVINGS_START_OBSCURED:NO]</pre>
+<p>若烦见 *&lt;*<a href="../pages/Sword.html">sword</a>*&gt;* 一类物品，可把外层 ** 设 NO 去掉。</p>
+<pre>[SHOW_IMP_QUALITY:YES]</pre>
+<p>设 YES 则以数字显示 fluids 深度。</p>
+<pre>[SHOW_FLOW_AMOUNTS:NO]</pre>
+<p>设 YES 则在当前 <a href="../pages/Elevation.html">elevation</a>（层高）显示 <a href="../pages/Ramps.html">ramps</a>（斜坡）上下箭头。</p>
+<pre>[SHOW_RAMP_ARROWS:NO]</pre>
+<p>此数（0 至 8）决定 current elevation 以下显示多少 elevations（层）。</p>
+<pre>[NUMBER_OF_LOWER_ELEVATIONS_SHOWN:8]</pre>
+<p>若愿把每处 <a href="Engraving.html">engraving</a> 背后 <a href="../pages/History.html">history</a> 留给 adventurers（冒险者）发现，设 NO。</p>
+<pre>[SHOW_ALL_HISTORY_IN_DWARF_MODE:YES]</pre>
+<p>用以下说 nicknames（昵称）在各模式的显示。选项 REPLACE_FIRST、CENTRALIZE（<a href="../pages/First.html">first</a> 与 last 之间）、REPLACE_ALL。</p>
+<pre>[NICKNAME_DWARF:REPLACE_FIRST]
+[NICKNAME_ADVENTURE:REPLACE_FIRST]
+[NICKNAME_LEGENDS:REPLACE_FIRST]</pre>
+<p>设此数 <a href="../pages/Scale.html">scale</a>（缩放）<a href="../pages/Grazing.html">grazing</a> animals（食草动物）需吃频率。数越大所需食物越少。Metabolism 总按 <a href="../pages/Size.html">size</a> 的 3/4 <a href="../pages/Power.html">power</a>（3/4 次方）设定。</p>
+<pre>[GRAZE_COEFFICIENT:100]</pre>
+<p>此要塞模式 embark <a href="Site.html">site</a>最大尺寸。可高至 16，但须大量 <a href="../pages/Memory.html">memory</a> 方行，自行改险。</p>
+<pre>[MAXIMUM_EMBARK_DIM:6]</pre>
+<p>季节更替时，游戏检查是否有 certain number units in play（在场单位）。若高于此量，移除至少两年前死、无关紧要死者 units（单位）。</p>
+<pre>[CULL_DEAD_UNITS_AT:1000]</pre>
+<p>设 YES 开启 multithreading（多线程）特性。可能 small increase to <a href="../pages/FPS.html">FPS</a>（小幅提高帧率）。</p>
+<pre>[MULTITHREADING:YES]</pre>
+<p>Certain <a href="../pages/Creatures.html">creatures</a>（某些生物）穿的 worn <a href="Clothing.html">clothing</a> 可用 <a href="Dye.html">dye</a> <a href="Color.html">color</a>（染料色）显示、或 indicate <a href="../pages/Profession.html">profession</a>（指示职业）。默认 <a href="../pages/Fortress_mode.html">fortress mode</a> 显示职业、<a href="../pages/Adventure_mode.html">adventure mode</a> 显示染料。</p>
+<pre>[DISPLAY_CLOTHING_WITH_DYES_IN_FORT_MODE:YES]
+[DISPLAY_CLOTHING_WITH_DYES_IN_ADV_MODE:YES]</pre>
+<p><a href="../pages/Classic.html">Classic</a> ASCII mode 中，rough <a href="../pages/Ground.html">ground</a> tiles 在 ,.'` 中选。若下项设 NO，只用 period（点号）。</p>
+<pre>[CLASSIC_VARIED_GROUND_TILES:YES]</pre>
+<p>拖矩形时显示其 dimensions（尺寸）。</p>
+<pre>[SHOW_RECTANGLE_DIMENSIONS:YES]</pre>
+<p>设键盘 <a href="../pages/Scroll.html">scroll</a> speeds（滚动速度）。</p>
+<pre>[HORIZONTAL_SCROLL_SPEED:10]
+[HORIZONTAL_SCROLL_SPEED_FAST:20]
+[VERTICAL_SCROLL_SPEED:10]
+[VERTICAL_SCROLL_SPEED_FAST:20]
+[HORIZONTAL_SCROLL_SPEED_WORLD:10]
+[HORIZONTAL_SCROLL_SPEED_WORLD_FAST:20]
+[VERTICAL_SCROLL_SPEED_WORLD:10]
+[VERTICAL_SCROLL_SPEED_WORLD_FAST:20]</pre>
+<h2><span class="mw-headline" id="Bugs">已知问题</span></h2>
+<ul><li>文件文字说需人口 80 得 monarch，但实际需 110，且技术上那是成为 <a href="../pages/City.html">city</a>（城市）所需——monarch 正需要它。</li></ul>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #ddd;"><div style="font-size: 114%; margin: 0 6em;"><a href="Modding.html" title="Modding">模组导航</a></div></th></tr>
+<tr><th scope="row" style="background-color:#ddd;">配置文件（Init <a href="../pages/Files.html">files</a>）</th><td>d_init.txt · d_init_default.txt · prefs/ · data/init/</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

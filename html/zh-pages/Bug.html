@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bug - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Bug" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Bug.html">英文原页</a></nav>
+<h1>Bug<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 268453（2022-12-20T03:11:48Z）· <a href="https://dwarffortresswiki.org/index.php/Bug" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（2 节）</summary><ul><li style="margin-left:16px"><a href="#Reporting_new_bugs">报告新漏洞</a></li><li style="margin-left:16px"><a href="#Major_bugs_with_workarounds">带变通办法的重大漏洞</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Known_bugs_and_issues">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p><i>“<a href="../pages/Bugs.html">Bugs</a>”重定向至此。如需昆虫，见 <a href="Vermin.html">Vermin</a>（害虫）与 <a href="Creature.html">Creature</a>（生物）。</i></p>
+<p><span class="img-ph">🖼 Bugs preview.png</span> <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 是一个 constant work-in-progress（持续开发中）的作品，因此满是 <b>bugs</b>（漏洞）。所有漏洞及其开发状态的官方汇总可在 <a href="https://dwarffortressbugtracker.com">Dwarf Fortress Bug Tracker</a>（矮人要塞漏洞追踪器）找到。漏洞追踪器中的搜索结果有时排序不直观，所以搜索漏洞时请务必滚动到第一页结果的底部。要对任何漏洞评论，你可 "Login anonymously"（以匿名登录）并添加一条备注。</p>
+<h2 id="Reporting_new_bugs">报告新漏洞</h2>
+<p>请<b>不要</b>在此报告新漏洞；要报告新漏洞，请遵循 <a href="https://kitfoxgames.notion.site/How-to-Report-Bugs-in-Dwarf-Fortress-b5e2ca19dabe408897d1c2669599b7a2">How to Report Bugs in Dwarf Fortress</a>（如何报告矮人要塞漏洞）的说明。关于新旧漏洞的其它讨论，请访问 <a href="https://discord.com/invite/kitfoxgames">Official Kitfox Discord</a>（官方 Kitfox 游戏 Discord）上的 <code>#bug-discussion</code> 频道。</p>
+<p>报告漏洞时：</p>
+<ul><li>记下你使用的任何 <a href="../pages/Mods.html">mods</a>（模组）。若 <a href="../pages/Mod.html">mod</a> 是你自己做的，附上任何相关物体的 <a href="../pages/Raws.html">raws</a>（原始文件）。</li><li>若游戏 crashing（崩溃）或拒绝打开，附上任何出现的错误信息连同你的电脑规格与操作系统。</li><li>若你有一份能 reliably reproduces the bug（可靠重现该漏洞）的存档，把该存档上传到 <a href="https://dffd.bay12games.com/category.php?id=20">DF File Depot - Bugged Saves</a>（DF 文件库-有漏洞的存档）或另一个文件托管网站可能有帮助。</li></ul>
+<h2 id="Major_bugs_with_workarounds">带变通办法的重大漏洞</h2>
+<p><span class="img-ph">🖼 Catback.png</span> View the related category（查看相关分类）</p>
+<p>这是一份对大多数玩家了解有用的、带 workarounds（变通办法）的重大漏洞清单。加入此清单的漏洞应：1) 在当前版本对大多数玩家有显著影响，且 2) 有某种值得分享的变通办法。请链接任何已发布变通办法的来源。</p>
+<ul>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=0012008">Bug 0012008</a>：<a href="../pages/Dwarves.html">Dwarves</a> 不会装备 <a href="../pages/Ammunition.html">ammunition</a>（弹药）。创建一支 <a href="../pages/Squad.html">squad</a>（小队）时，它会记下要塞中的弹药数量，但从不更新这一数字。
+<ul><li>变通办法：Set up（设置）一套包含 ranged <a href="Weapon.html">weapon</a>（远程武器）的 <a href="../pages/Uniform.html">uniform</a>（制服）。用该制服组建一支新 squad，这会更新该 squad 对可用弹药数量的了解。把目标矮人们分配给该 squad。把他们设为按你选定的 <a href="../pages/Schedule.html">schedule</a>（日程表）训练。矮人们应装备上弹药。（注意：<a href="Ambusher.html">Hunter</a>（猎人）矮人每人 "reserve"（预留）约 100 到 200 支 <a href="../pages/Bolts.html">bolts</a>（弩箭）。你的 <a href="../pages/Ammo.html">ammo</a> <a href="Stockpile.html">stockpile</a> 必须包含比 200 x 猎人数更多的 bolts。多余的这些弹药会被你的 <a href="../pages/Marksdwarves.html">marksdwarves</a>（神射手）使用。或者，若没有 hunters，在 <a href="Labor.html">Labor</a> <a href="Menu.html">menu</a>（劳务菜单）中移除这些多余的 bolts。）（<a href="https://www.reddit.com/r/dwarffortress/comments/10mwqtw/dwarves_not_equipping_boltsarrows_learn_from_my/">Source</a>（来源））</li></ul></li>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=11985">Bug 11985</a>（<b><a href="../pages/Healthcare.html">Healthcare</a> labors bug</b>（医疗劳务漏洞））：被分配到 doctoring occupations（医疗职业）的 dwarves 不执行 <a href="../pages/Doctor.html">doctor</a> labors（医生劳务）。
+<ul><li>变通办法：在 work details page（工作明细页面）上做任意更改，如向某个 <a href="../pages/Work_detail.html">work detail</a> 添加并移除一名矮人。这会使 labors 按 occupations 正确更新。（<a href="https://www.youtube.com/watch?v=79J3X8ulER0&t=1765s">source</a>（来源））</li></ul></li>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=349">Bug 349</a>：<a href="Animal_Care.html">Animal care</a>（动物照料）劳务毫无作用。
+<ul><li>变通办法：使用 <a href="../pages/DFHack.html">DFHack</a> 的 <a href="https://docs.dfhack.org/en/0.47.04-r2/docs/Plugins.html#dwarfvet">dwarfvet plugin</a>（兽医插件）。</li></ul></li>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=1451">Bug 1451</a>：<a href="Miner.html">miners</a>（矿工）、<a href="Hunter.html">hunters</a>（猎人）与 <a href="Woodcutter.html">woodcutters</a>（伐木工）做其工作所需的装备与 <a href="Military.html">military</a> <a href="../pages/Uniforms.html">uniforms</a>（军用制服）冲突。
+<ul><li>变通办法：绝不要把这三项 labors 分配给 military dwarves（军人矮人）。</li></ul></li>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=9653">Bug 9653</a>：<a href="../pages/Tavern_keeper.html">Tavern keeper</a>/performers（酒馆管理员／表演者）反复供酒，直到 patrons（顾客）喝死自己
+<ul><li>变通办法：不要分配 <a href="../pages/Tavern.html">tavern</a> keepers 或 performers，或不要在 tavern <a href="../pages/Zone.html">zone</a>（酒馆区域）内放任何 <a href="Alcohol.html">alcohol</a>（酒）</li></ul></li>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=9004">Bug 9004</a>：<a href="../pages/Containers.html">Containers</a> 内的物品在矮人正往容器里 <a href="Hauling.html">hauling</a> 另一件物品存放时 "unavailable"（不可用）
+<ul><li>变通办法：<a href="Storage.html">storage</a> <a href="../pages/Path.html">path</a> cost <a href="../pages/Settings.html">settings</a>（储存寻路成本设置）可调整此行为。</li><li>变通办法：clever stockpile designs（巧妙的堆放区设计）可减少影响</li><li>变通办法：避免使用 containers（改用 <a href="Exploit.html">quantum stockpiles</a>（量子堆放区）、<a href="Minecart.html">minecart</a>（矿车）堆放区，或不用堆放区）</li></ul></li>
+<li>Game always starts in <a href="Graphics.html">Graphics</a> Mode.（游戏总是以图形模式启动。）
+<ul><li>变通办法：在 <a href="Init.txt.html">init.txt</a> 中把 PRINT_MODE 改为 2D 或 SOFTWARE。</li></ul></li>
+<li><a href="https://dwarffortressbugtracker.com/view.php?id=2712">Bug 2712</a>：Whips（长鞭）的物理坏掉，使它们成为游戏中 most powerful <a href="../pages/Weapons.html">weapons</a>（最强武器）。它们 easily slice through <a href="Steel.html">steel</a>（轻易切开钢铁）。
+<ul><li>变通办法：改 <code>/data/vanilla/vanilla_items/objects/item_weapon.txt</code> 文件中的数值。搜索 "WEAPON_WHIP" 找到恰当区段。建议改动以粗体标示：</li></ul>
+<p><code>[SIZE:<b>100</b>]</code></p>
+<p><code>[ATTACK:BLUNT:<b>10</b>:10:lash:lashes:NO_SUB:5000]</code></p>
+<p>Unarmored opponents（无甲对手）仍会在不久内被长鞭杀死。Armored ones（有甲者）只会受瘀伤与偶尔的骨折。</p></li>
+</ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

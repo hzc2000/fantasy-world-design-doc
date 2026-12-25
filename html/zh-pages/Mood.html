@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mood - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Mood" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Mood.html">英文原页</a></nav>
+<h1>Mood<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Mood" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（11 节）</summary><ul><li style="margin-left:0px"><a href="#Overview">1 总览</a></li><li style="margin-left:16px"><a href="#In_fortress_mode">1.1 要塞模式中</a></li><li style="margin-left:16px"><a href="#In_world_generation">1.2 世界生成中</a></li><li style="margin-left:0px"><a href="#Skills_and_workshops">2 技能与作坊</a></li><li style="margin-left:16px"><a href="#Best_skills">2.1 “最佳”技能</a></li><li style="margin-left:16px"><a href="#Matching_moodable_skills_to_dwarves">2.2 将可怪心情技能匹配给矮人</a></li><li style="margin-left:0px"><a href="#Types_of_moods">3 心情类型</a></li><li style="margin-left:0px"><a href="#Demands">4 需求</a></li><li style="margin-left:0px"><a href="#The_mechanics_of_moods">5 心情机制</a></li><li style="margin-left:0px"><a href="#Artifacts_created">6 生成的神器</a></li><li style="margin-left:0px"><a href="#Bugs">7 错误</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.18</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Mood">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。🖼 <span class="fname"><a href="../pages/File.html">File</a>:Announce_monster_icon.png</span>——此功能有未修复错误，见 <a href="../pages/Bugs.html">Bugs</a> 节。🖼 <span class="fname">File:Strange_mood_prev.png</span>——本文或本节含轻微剧透，你可能想避开阅读。</p>
+<p><i>一名矮人失去心智所有权。Artwork by Zippy（Zippy 绘）。</i></p>
+<p><figure>🖼 <span class="fname">File:Strange_mood_prev.png</span></figure>周期性地，个别矮人会被一件传奇神器（<a href="Legendary_artifact.html">legendary artifact</a>）的想法击中，进入怪心情（<a href="Strange_mood.html">strange mood</a>）。进入怪心情的矮人会停下手头一切，专心制作该神器——不吃不喝不睡；几乎唯一能让“怪心情”矮人停下的事是分娩，之后他们会立即回到制作神器。若数月内无法开始制作，他们将发疯，不久后（以某种方式）死去。</p>
+<p>任何带 [STRANGE_MOODS] 令牌的生物都能在历史（<a href="../pages/History.html">history</a>）和要塞模式中进入怪心情，不过默认这一能力专属于矮人。</p>
+<h2 id="Overview">1 总览（Overview）</h2>
+<h3 id="In_fortress_mode">1.1 要塞模式中（In <a href="../pages/Fortress_mode.html">fortress mode</a>）</h3>
+<p>🖼 <span class="fname">File:Mood_announce_v50_x2.png</span>、🖼 <span class="fname">File:Workshop_claimed_sample.png</span>——来自被强行认领作坊的信息。</p>
+<p>要塞至少有 20 名矮人后，偶尔其中一人会被“怪心情”击中。这些大致随机的事件会以公告显示，但不会暂停游戏。</p>
+<p>被击中的矮人会寻找合适的作坊，立即认领它整个心情期间使用，试图收集制造其选定神器所需的材料，材料齐备后着手制作。视具体心情类型（见下文“心情类型”），作坊与神器都基于该矮人最高的“可怪心情技能”（<a href="../pages/Moodable_skill.html">moodable skill</a>）（见下文“技能与作坊”）。</p>
+<p>此过程结束时，若成功，该矮人通常会在一项技能上获得大量经验，然后恢复正常生活，但通常技能已大得多。“<a href="../pages/Possessed.html">possessed</a>”（附身）心情是例外，完成后不授予任何经验。</p>
+<p>矮人一生只能被击中一次怪心情。</p>
+<p>游戏会宣布该矮人进入五种怪心情之一（类型列于下文）。心情期间，矮人头上显示闪烁的感叹号（见状态图标，<a href="../pages/Status_icons.html">status icons</a>）。</p>
+<p>心情期间，矮人会认领与受影响技能相关的作坊（不是所有技能都符合资格），踢走正在用它的任何矮人（中止当前工作），并使该作坊在心情结束前不可用。若心情矮人不认领作坊，是因为合适的作坊不存在或无法抵达（例如因在指派藏身区之外，或只因锁门后）。（所需作坊见下文技能与作坊。）心情矮人不会自己建所需作坊；须有相应劳动指定的另一名矮人代建。熔炉（<a href="../pages/Furnaces.html">Furnaces</a>）也计入……</p>
+<p>认领作坊后，矮人开始收集神器所需材料（若被指派到活跃藏身区，会遵守藏身区限制）。若矮人留在作坊内闲置，是因为找不到正确材料。参考需求节确定所需。重要提示：他们只按所需顺序收集材料。换言之，你须确定他们在所需材料列表中的位置，然后提供下一个，他们才会继续收集其它材料。</p>
+<p>全部材料齐备后，游戏再次暂停并居中，心情矮人开始建造。完成后，矮人会造出一件与受影响技能相关的半随机神器，并在该技能上获得数级（除非是 possessed 类型）。哪些技能可获得见技能与作坊，神器本身细节见生成神器节。</p>
+<p>你对矮人使用的技能有一定控制（因而对神器类型有较少控制，对所用材料经努力也可控制），但你无法控制哪个矮人被击中、击中他们的是哪种心情、以及所造神器的具体类型。</p>
+<p>怪心情出现的必要条件已因游戏反汇编而完全明了；确切机制见下文。</p>
+<h3 id="In_world_generation">1.2 世界生成中（In <a href="World_generation.html">world generation</a>）</h3>
+<p>在你七名矮人出发冒险之前很久，非玩家矮人也可能在世界生成中被怪心情击中，只是处理更为抽象。这些怪心情也可能失败，不产出神器并留下疯了的矮人。成功时，这些事件是世界生成结束时散布于世的神器的主要来源。它们与你的要塞能造的神器性质与品质相同，也能像任何其它非玩家神器一样被偷或被掠夺（见 <a href="../pages/Mission.html">Mission</a> 任务）。</p>
+<h2 id="Skills_and_workshops">2 技能与作坊（<a href="../pages/Skills.html">Skills</a> and <a href="../pages/Workshops.html">workshops</a>）</h2>
+<p>若被 <a href="../pages/Fey.html">Fey</a>、Secretive 或 Possessed 心情击中，作坊与神器将基于该矮人最高的“<a href="../pages/Moodable.html">moodable</a> <a href="Skill.html">skill</a>”（可怪心情技能）。并非所有技能都可怪心情。Fell 与 Macabre 心情则或认领屠宰店（<a href="../pages/Butcher&#x27;s_Shop.html">butcher's shop</a>）用骨雕（<a href="../pages/Bonecarving.html">Bonecarving</a>），或认领制革店（<a href="../pages/Tanner&#x27;s_Shop.html">tanner's shop</a>）用制革（<a href="../pages/Tanning.html">Tanning</a>）（见下文“心情类型”）。</p>
+<table class="wt"><tr><th>最高技能（Highest skill）</th><th>所需作坊（<a href="../pages/Workshop.html">Workshop</a> required）</th></tr>
+<tr><td><a href="Armorsmith.html">Armorsmith</a>（护甲匠）</td><td><a href="../pages/Metalsmith&#x27;s_forge.html">Metalsmith's forge</a>（金属锻炉）（或 <a href="../pages/Magma_Forge.html">Magma forge</a> 岩浆锻炉）</td></tr>
+<tr><td><a href="../pages/Bone_carver.html">Bone carver</a>（骨雕匠）</td><td><a href="../pages/Craftsdwarf&#x27;s_Workshop.html">Craftsdwarf's workshop</a>（工艺矮人作坊）</td></tr>
+<tr><td><a href="../pages/Bowyer.html">Bowyer</a>（弓匠）</td><td><a href="../pages/Bowyer&#x27;s_Workshop.html">Bowyer's workshop</a>（弓匠作坊）</td></tr>
+<tr><td><a href="Carpenter.html">Carpenter</a>（木匠）</td><td><a href="../pages/Carpenter&#x27;s_Workshop.html">Carpenter's workshop</a>（木匠作坊）</td></tr>
+<tr><td><a href="../pages/Clothier.html">Clothier</a>（制衣匠）</td><td><a href="../pages/Clothier&#x27;s_shop.html">Clothier's shop</a>（裁缝店）</td></tr>
+<tr><td><a href="../pages/Engraver.html">Engraver</a>（雕刻匠）</td><td><a href="../pages/Craftsdwarf&#x27;s_Workshop.html">Craftsdwarf's workshop</a>（工艺矮人作坊）</td></tr>
+<tr><td><a href="Gem_cutter.html">Gem cutter</a>（宝石切割匠）</td><td><a href="../pages/Jeweler&#x27;s_Workshop.html">Jeweler's workshop</a>（珠宝作坊）</td></tr>
+<tr><td><a href="Gem_setter.html">Gem setter</a>（宝石镶嵌匠）</td><td><a href="../pages/Jeweler&#x27;s_Workshop.html">Jeweler's workshop</a>（珠宝作坊）</td></tr>
+<tr><td><a href="Glassmaker.html">Glassmaker</a>（玻璃匠）</td><td><a href="Glass_furnace.html">Glass furnace</a>（玻璃熔炉）（或 <a href="../pages/Magma_Glass_Furnace.html">Magma glass furnace</a> 岩浆玻璃熔炉）</td></tr>
+<tr><td><a href="Leatherworker.html">Leatherworker</a>（皮匠）</td><td><a href="../pages/Leather_works.html">Leather works</a>（制革所）</td></tr>
+<tr><td><a href="Mason.html">Mason</a>（石匠）</td><td><a href="../pages/Stoneworker&#x27;s_workshop.html">Stoneworker's workshop</a>（石匠作坊）</td></tr>
+<tr><td><a href="../pages/Mechanic.html">Mechanic</a>（机械师）</td><td><a href="../pages/Mechanic&#x27;s_Workshop.html">Mechanic's workshop</a>（机械师作坊）</td></tr>
+<tr><td><a href="../pages/Metal_crafter.html">Metal crafter</a>（金属工艺匠）</td><td>Metalsmith's <a href="../pages/Forge.html">forge</a>（金属锻炉）（或 Magma forge）</td></tr>
+<tr><td><a href="../pages/Metalsmith.html">Metalsmith</a>（金属匠）</td><td><a href="../pages/Metalsmith&#x27;s_forge.html">Metalsmith's forge</a>（金属锻炉）（或 Magma forge）</td></tr>
+<tr><td><a href="../pages/Miner.html">Miner</a>（矿工）</td><td><a href="../pages/Stoneworker&#x27;s_workshop.html">Stoneworker's workshop</a>（石匠作坊）</td></tr>
+<tr><td><a href="../pages/Stone_carver.html">Stone carver</a>（石雕匠）</td><td>Stoneworker's workshop（石匠作坊）</td></tr>
+<tr><td><a href="../pages/Stone_crafter.html">Stone crafter</a>（石工艺匠）</td><td>Craftsdwarf's workshop（工艺矮人作坊）</td></tr>
+<tr><td><a href="../pages/Stonecutter.html">Stonecutter</a>（石匠（切石））</td><td>Stoneworker's workshop（石匠作坊）</td></tr>
+<tr><td><a href="../pages/Tanner.html">Tanner</a>（制革匠）</td><td>Leather works（制革所）</td></tr>
+<tr><td><a href="../pages/Weaponsmith.html">Weaponsmith</a>（武器匠）</td><td>Metalsmith's forge（金属锻炉）（或 Magma forge）</td></tr>
+<tr><td><a href="../pages/Weaver.html">Weaver</a>（织工）</td><td>Clothier's <a href="../pages/Shop.html">shop</a>（裁缝店）</td></tr>
+<tr><td><a href="../pages/Wood_crafter.html">Wood crafter</a>（木工艺匠）</td><td>Craftsdwarf's workshop（工艺矮人作坊）</td></tr>
+<tr><td>&lt;none&gt;（无）</td><td>Craftsdwarf's workshop（工艺矮人作坊）</td></tr></table>
+<p>矮人按其最高适用技能认领作坊。若不是 possessed，神器完成后授予该技能 20,000 经验。这会把此前无技能的矮人变成 <a href="../pages/Legendary.html">Legendary</a>（传奇）状态。右表列出全部适用技能及其潜在作坊要求——只有 20 项技能决定作坊并可受心情影响（有时称 <a href="../pages/Moodable.html">moodable</a> skills）。若矮人没有……（原文续接：无可怪心情技能时走工艺品列表）。</p>
+<p>选定心情技能时，只检查等级本身；若最高等级为多项共享，则随机选一项。</p>
+<p>这一点可用来最大化得到你想要特定技能的矮人的可能性：由于非 moodable 技能被忽略，尽可能确保每名矮人的最高 moodable 技能是你想要的那些。让所有农民、非专业军人及其它无 moodable 技能的矮人，在你最想要的技能上各做一项工作；若“<a href="../pages/Dabbling.html">dabbling</a>”（略懂）技能是他们最高的 moodable 技能，那就是将被使用的技能。与 moodable 技能相关的 guildhalls（行会大厅）可能既帮忙又碍事，因为演示（demonstrations）会在无实际工作时提升技能等级。</p>
+<p>学者（<a href="../pages/Scholars.html">Scholars</a>）工作时可能讨论 <a href="../pages/Mechanics.html">mechanics</a>（机械学）并获得少量经验。这是学者讨论的唯一 moodable 技能。</p>
+<h3 id="Best_skills">2.1 “最佳”技能（"Best" skills）</h3>
+<p>有些技能产出普遍有用且有价值的物品，另一些只产出小饰品或首饰。何谓“best”（最佳）非常主观，moodable 技能可按相对效用分档，基于可能产出的神器及要塞的需要与目标。</p>
+<p>注意，除神器外，心情会把矮人提升到所选技能 Legendary（possessed 除外）；实际上，这高技能等级往往（从实用角度）远比所产神器更有价值，所以你可考虑推动训练不足的矮人走向你需要的 moodable 技能，盼他们被心情击中。</p>
+<ul><li><b>Weaponsmith（武器匠）</b>——怪心情的两个“最佳”技能之一。心情矮人可能造出可疑的铅矛（<a href="../pages/Lead.html">lead</a> <a href="../pages/Spear.html">spear</a>）或轻质铝锤（<a href="Aluminum.html">aluminum</a> <a href="../pages/Mace.html">mace</a>），稍加操纵至少可确保物品为武器级材料。通常，一名 Legendary weaponsmith 就能产出要塞所需全部大师武器（<a href="../pages/Masterwork.html">masterwork</a> <a href="../pages/Weapons.html">weapons</a>）。</li>
+<li><b>Armorsmith（护甲匠）</b>——另一个“顶级”技能，造出对军事（或至少其中一人）有非凡价值之物的机会不错。然而，单个 legendary weaponsmith 能快速装备一小队，护甲却每名军事矮人需要 5-8* 件物品，需多名 armorsmiths 才能在合理时间内完成。类似武器，此技能需操纵可用材料，避免柔软无用的铜（<a href="../pages/Copper.html">copper</a>）、金（<a href="Gold.html">gold</a>）或铅（<a href="Lead.html">lead</a>）护甲件。此外，神器靴子与铠手是单件制作，而非寻常成对。祝好运。</li>
+<li>（* 终局“一套”完整护甲包括：头盔 <a href="../pages/Helm.html">helm</a> (1)、锁子衬衫 <a href="../pages/Chain.html">chain</a> shirt 加胸甲 <a href="../pages/Breastplate.html">breastplate</a> (2,3)、铠手 <a href="../pages/Gauntlets.html">gauntlets</a> (4)、锁子护腿 <a href="Chain.html">chain</a> <a href="../pages/Leggings.html">leggings</a> 加护胫 <a href="../pages/Greaves.html">greaves</a> (5,6)、高筒靴 high boots (7)，以及（近战）金属盾 <a href="Metal.html">metal</a> <a href="../pages/Shield.html">shield</a>（兼耐用与额外撞击伤害）(8)。若早期钢不够，就得来不止一次替换早期青铜/铁套装。）</li>
+<li><b>Mechanic（机械师）</b>——所造神器机制与 legendary 技能的可靠性与效用上紧追顶级——机制的品质直接影响陷阱命中目标的几率，神器拉杆或陷阱能使房间价值飙升（哪怕未链接！）。注意，尽管广为流传，神器机制造的陷阱在直接杀死生物时仍有 50% 几率卡住 [1]。</li>
+<li><b>家具制作技能</b>（即 Mason、Miner、Carpenter、<a href="../pages/Blacksmith.html">Blacksmith</a>、Glassmaker）——神器家具不可被建筑破坏者（<a href="../pages/Building_destroyers.html">building destroyers</a>）破坏，并提供其它不可能的要塞防御选项。例如，偏好门（<a href="../pages/Doors.html">doors</a>）、舱口（hatches）或水闸（floodgates）的矮人总是把该物品作为其神器，随后可锁上抵挡许多敌人，否则它们会被突破。类似机制，它能大幅提升房间价值，把神器物品放在众人可路过观赏处，有助于普遍士气。木匠与锻匠有（低）几率产出水桶（buckets），可用于各种工位或水井。玻璃匠可产出陷阱部件，它……</li></ul>
+<p>注意 Miner 与 Mason 同等对待，两者都产出岩石家具（这是“Mason”曾为现行 Stone Carver 职业名称时的遗迹）。还要注意，Stonecutters 与 Engravers 在心情时只产出（相对无用）工艺品（见下文）。</p>
+<p>其余技能产出真正有用的东西的几率相当低，尽管（单一的？）legendary 技能在大多数要塞仍是很好的配备。它们多半产出只能展示或供一名矮人穿戴的物品，造出真正有用且有价值物品的几率很小。</p>
+<ul><li><b><a href="Bowyer.html">Bowyer</a>（弓匠）</b>——只能造神器木十字弩（wooden <a href="../pages/Crossbows.html">crossbows</a>），虽轻便，近战很差（若你的 <a href="../pages/Marksdwarf.html">marksdwarf</a>（神射手）需如此自卫），所以该技能远低于金属对应 weaponsmith。</li>
+<li><b>Metal crafter、Gem cutter、Gem setter（金属工艺匠、宝石切割匠、宝石镶嵌匠）</b>——Metal Crafters 可产出链条（<a href="../pages/Chains.html">chains</a>），可用于水井，或用来做高价值牢房。<a href="Gem.html">Gem</a> Cutters 与 Setters 可产出纯宝石家具，否则不可能。然而，这些技能大多会造工艺品（Gem Cutters 与 Setters 尤其有 50% 几率造出完美宝石（perfect gem）而非其它任何东西）。</li>
+<li><b>其它“护甲匠”</b>（即 Leatherworker、Tanner、Bone carver）——<a href="../pages/Leatherworkers.html">Leatherworkers</a> 或 Tanners 可制盾牌，所列技能都可造神器皮/骨护甲件，这对 <a href="../pages/Marksdwarves.html">Marksdwarves</a>（通常避开近战）或更好对 Hunters（猎人）可能更合适。然而，两者通常造普通衣物（见下）。还注意，legendary Tanner 只工作更快，因为鞣制皮无品质（<a href="../pages/Quality.html">quality</a>）附着。</li>
+<li><b>Clothier、Weaver（制衣匠、织工）</b>——虽可能造神器绳索（<a href="../pages/Rope.html">rope</a>），对水井或牢房有用，但远更可能造只能供一名矮人穿戴的衣物（且无重大操纵时是随机的那名）。然而 <a href="Adamantine.html">Adamantine</a>（精金）衣物非凡有用（尤其斗篷 cloaks）。这类衣物提供有意义的防护，可指派给军队，并且（与普通 Adamantine 衣物不同）因神器身份免于磨损。</li>
+<li><b>工艺生产者</b>（即 <a href="Engraver.html">Engraver</a>、Stone Crafter、Stonecutter、Wood Crafter）——这些技能完全没有其它工艺技能（具体指 Metal crafter、Glassmaker、Bone carver、Gem cutter、Gem setter）所具的产出重要有用神器的机会，只产出工艺品，令人惊讶地有价值的小饰品形式：护身符、图腾、戒指、小雕像，或（至多？）王冠，至少听起来响亮。然而，哪怕这些也可放在展示柜（<a href="../pages/Display_case.html">display case</a>）提升房间价值，所以（依你的看法）可能不完全是损失。</li>
+<li><b>农民（<a href="../pages/Peasants.html">Peasants</a>）</b>，此处定义为无 moodable 技能者，总是从工艺品列表产出。因此，总让每个刚抵达的“<a href="../pages/Peasant.html">peasant</a>”（看着你，<a href="../pages/Urist.html">Urist</a> McPotashMaker！）至少在你选择的 moodable 技能上造一件，是个好主意，避免矮人手艺如此悲惨的浪费。</li></ul>
+<h3 id="Matching_moodable_skills_to_dwarves">2.2 将可怪心情技能匹配给矮人（Matching moodable skills to <a href="../pages/Dwarves.html">dwarves</a>）</h3>
+<p>当无 moodable 技能的矮人（见上）被随机击中时，他们只产出工艺品——戒指、小雕像之类，价值相对低（就神器而言）且用处小（除可能提升房间价值外）。他们会成为 Legendary <a href="../pages/Craftsdwarf.html">Craftsdwarf</a>，这本身相当无用（除非你决定只贸易工艺品——祝好运）。然而，命令那名 peasant 在一项 moodable 技能上完成哪怕一项任务，那项现“dabbling”技能就使他们就心情目的而言具备该技能。如前一节所述，有些技能远好于其它（且几乎任何技能都胜过“crafting”）。</p>
+<p>但该给某矮人指派哪项技能？这可能漫长且可争论，但基本只有几项考虑。</p>
+<p>第一是时间与享受。你可跳过额外麻烦与微操，简单地给 peasant 指派你觉得需要的 moodable 技能，叠加几率（并向 RNG 之神祈祷），盼其中一人被心情带走，而非最后一个移民潮漂进来的那名 Legendary tanner。这没什么错，基本层面上能把工作做完。</p>
+<p>其它考虑涉及花时间看你全部矮人的偏好*，并将技能与互补偏好匹配，既提升最终产品的常规生产品质，也可能操纵心情所产的神器。有时常规物品比潜在神器更重要，有时反之，有时 legendary 技能最重要——每座要塞和玩家的游戏风格都不同，且理应不同！</p>
+<p>（* 诸如 <a href="../pages/Dwarf_Therapist.html">Dwarf Therapist</a> 等粉丝工具对这种深入分析可极有帮助、省时。）</p>
+<p>就后者（神器本身）而言，很大程度上是寻找期望的物品偏好（如特定武器、护甲件或家具），而非材料偏好（如某石料或金属）。心情矮人（几乎？）总是从偏好列表产出神器，前提是与其最高 moodable 技能相称。所以，选偏好战斧（battle axes）的 Weaponsmith 会产出比偏好矛（<a href="../pages/Spears.html">spears</a>）者好得多的神器。而偏好矛与桌子的 Stone Carver 会造家具而非武器（无桌子偏好者至少会造随机一件神器家具！）——以此类推。</p>
+<p>此外，就常规物品生产而言，已观察到偏好大致相当于约四（4）级技能水平——上下浮动。所以，例如无技能 peasant 偏好 maces（钉头锤），会造出任何 mace，如同 <a href="../pages/Level.html">Level</a> 4 weaponsmith。偏好 <a href="Iron.html">iron</a>（铁）的 peasant 同理造出任何 iron 物品，如同 Level 4 weaponsmith、armorsmith、<a href="Blacksmith.html">blacksmith</a> 或 metal crafter（视所产物品）。既偏好 iron 又偏好 maces 的 peasant，会造铁器或 mace 如 Level 4 水平，会造 iron maces 如 Level 8 水平——这意味着几乎必然的 *iron mace*（或 b……原文续接以原页为准）。</p>
+<p>这种谨慎匹配在三个层面有意义。第一，为“dabbling”技能等级产出的那一件物品，有不错几率好于“no quality”（无品质）——这本身不是必胜局，但仍是好事。若它是武装矮人用“<a href="Battle_axe.html">battle axe</a>”而非“+battle <a href="Axe.html">axe</a>+”的差别，那很容易是矮人生死第一战的胜负之别——所以，行，且谢谢！</p>
+<p>更进一步，若你让该矮人追求该技能与偏好，产出十几到几十件后，你会开始在最佳中挑，+<a href="../pages/Items.html">items</a>+（以及几件 *items*！）会快速累积，远快于无偏好。最后，伴随心情与传奇技能，顶级 ☼Masterful Items☼ 将成为预期而非偶然，尤其护甲、武器、床与某些家具等。这就是目标。</p>
+<p>因此，像 <a href="../pages/Steel.html">steel</a>（钢）、常见石料、甚至本地纺织品的材料偏好，若与幸运 moodable 技能匹配，可变得非常显著。偏好的武器或护甲件等物品偏好也是。神器家具无法被 building destroyers 移除，使神器门、舱口、水闸有特殊战略价值。神器物品收藏越大，对要塞健康与成功的影响越大。</p>
+<p>你也可以用足够努力把当前 moodable 技能换成更可取的。有时决定容易——若移民矮人偏好“<a href="Steel.html">steel</a> + breastplates”（钢+胸甲），以 Level 1 <a href="../pages/Weaving.html">Weaving</a>（编织）抵达，那么……是的！，强推 19 次 armorsmithing（护甲锻造）任务（可能造 steel breastplates？），换取 Level 2 经验，可能值得努力。</p>
+<p>同样重要的是，然后不要让那些矮人在另一 moodable 技能上获得“太多”经验。务必关掉（不要开启）任何此类次要劳动（under labors）。行会出现后，小心可能通过演示教授 moodable 技能的行会；考虑用广布藏身区（wide-spread <a href="../pages/Burrows.html">burrows</a>）把特定矮人挡在外面（或里面，若那些技能是你想让他们学的！）。</p>
+<p>当然，这还要与你这要塞当前技能、矮人中每种当前 moodable 技能数量等权衡。这不适合每个人，但若你愿意投入时间，在技能与神器上可带来大差别。</p>
+<h2 id="Types_of_moods">3 心情类型（Types of <a href="../pages/Moods.html">moods</a>）</h2>
+<p>每种心情的第一条信息是心情如何宣布；第二条出现在矮人的档案（<a href="../pages/Profile.html">profile</a>）中。所有心情矮人都会把“Strange Mood”列为当前任务，且“quite <a href="../pages/Content.html">content</a>”（相当满足），无论他们近期有过什么想法。</p>
+<h3 id="Fey">3.1 Fey（精灵心情）</h3>
+<p>“&lt;<a href="Dwarf.html">dwarf</a>&gt; is taken by a <a href="../pages/Fey_Mood.html">fey mood</a>!”（矮人被精灵心情附体！）——档案：“Has the aspect of one fey!”（具有精灵之相！）这是最基本的怪心情。Fey 矮人在所处作坊被查看时，会清楚陈述其需求（<a href="../pages/Demands.html">demands</a>）。</p>
+<p>🖼 <span class="fname">File:Status_feymood_icon.png</span></p>
+<h3 id="Secretive">3.2 Secretive（神秘心情）</h3>
+<p>“&lt;dwarf&gt; withdraws from society...”（矮人远离社会……）Secretive 心情与 fey 相同，区别是 secretive 矮人在找不到所需时，会勾画其所需材料的图片，而非清楚陈述需求。所有这类 secretive 需求只能通过查看心情矮人认领的作坊、且仅当矮人在内等待时看到。“图片”多于一张是可能的；任一不可用时它们会自动轮播整个列表。（因材料按顺序收集，很可能漫长列表中只需一项即可让心情矮人继续项目。若矮人已收集部分材料（在作坊查看时显示为“tasked”），则……原文续接以原页为准。）</p>
+<p>🖼 <span class="fname">File:Status_secretive_icon.png</span></p>
+<h3 id="Possessed">3.3 Possessed（附身心情）</h3>
+<p>“&lt;dwarf&gt; has been possessed!”（矮人已被附身！）——档案：“Possessed by <a href="../pages/Unknown.html">unknown</a> forces!”（被未知力量附身！）Possessed 矮人的材料请求含糊难懂，且不幸地，成功造神器时不获得任何经验。没有可控情形能导向 possessed 而非更可取的 fey 或 secretive，纯凭运气。Possessed 矮人在齐备所需材料后，会喃喃其正在制作的神器的名字（在某些情形下，那可能最终是他们自己的名字）。</p>
+<p>附身是唯一不带来经验跳升的心情。显示“keeps muttering &lt;<a href="../pages/Name.html">name</a> of the <a href="../pages/Artifact.html">artifact</a>&gt;...”的 possessed 矮人，已集齐所需一切。</p>
+<p>🖼 <span class="fname">File:Status_possessed_icon.png</span></p>
+<h3 id="Fell">3.4 Fell（凶煞心情）</h3>
+<p>“&lt;dwarf&gt; looses a roaring laughter, fell and terrible!”（矮人发出怒吼般的笑声，凶煞而恐怖！）进入 fell 心情的矮人会试图接管屠宰店或制革店。两者都不可用时，改用任何其它作坊。矮人随后接近并谋杀最近的矮人，把尸体拖进店里，用矮人皮或骨制成某种物件。不幸的目标对当场被杀毫无防御——无伏击无战斗，只是走近、杀死、拖尸回作坊，成交。神器（骨工艺品或皮衣物/物件）完成后，fell 矮人成为高技能骨雕匠或皮匠。</p>
+<p>只有高度紧张的矮人才可能进入 fell 心情，所以普遍满足的要塞不必担心此严峻前景。</p>
+<p>若无人目睹谋杀，Urist McEmo 决定屠杀的矮人会在死后一段时间被报告失踪。不会找到尸体，所以须采取措施避免幽灵（<a href="Ghost.html">ghost</a>）。若谋杀被目睹（或心情矮人有点愚蠢地自首），心情矮人将受矮人司法处置（似乎恐怖神器这一显著线索还不够破案）。</p>
+<p>由于唯一材料（矮人）充裕，fell 心情只会在 fell 矮人与其它矮人完全隔离、或合适作坊不存在时失败。</p>
+<p>把 fell 矮人锁进所选作坊、征召一名选中受害者并驻守该门外、再解锁作坊，可避免更随机的选择过程。当然，简单把心情准凶手锁在里面可完全避免整个过程，但那矮人会发疯，那又可能是自身的问题。</p>
+<p>有趣的是，fell 矮人似乎也能谋杀幽灵。若如此，他们也会谋杀生矮人，因为幽灵显然不产出可屠宰的尸体。<a href="../pages/Bug.html">Bug</a>：4681</p>
+<p>fell 心情的“特殊材料”实际上并不限于矮人。事实上，任何智能生物都可能受害于那些恐怖大笑矮人的创造想象。传说称兽化者攻击曾被及时出现的 fell 矮人阻止。甚至有耳语称 fell 心情矮人把马戏团的小丑走私进要塞，用于其怪异技艺。若某种由呕吐物等材料制成的异常智能生物恰好成为 fell 矮人暴行的猎物，所造物件将从可造壳（<a href="../pages/Shell.html">shell</a>）物品列表随机选取，但以受害者的主要材料代替壳制成。</p>
+<h3 id="Macabre">3.5 Macabre（阴森心情）</h3>
+<p>“&lt;dwarf&gt; begins to stalk and brood...”（矮人开始潜行与沉思……）Macabre 心情类似 fell，但矮人不会谋杀同胞矮人。Macabre 矮人可能要求骨头、头骨或害虫残骸；若你恰好没有，须造一些，如屠宰动物和/或让猫去狩猎，或者让心情矮人发疯。与 fell 一样，只有高度紧张的矮人能进入 macabre 心情。</p>
+<p>🖼 <span class="fname">File:Status_macabre_icon.png</span></p>
+<h2 id="Caveats">注意事项（Caveats）</h2>
+<p>壳（<a href="../pages/Shells.html">Shells</a>）也许是怪心情最难获得的材料，不过有好几种生物产壳。其中一些，如犰狳和普通拟鳄龟，可屠宰。钓鱼得来的害虫是最容易且最可再生的壳来源。池塘龟在许多浑浊水塘出发地常见，但通常数量少、易灭绝。溪流或河流几乎保证功能上取之不竭的贻贝供应。鹦鹉螺经渔业作坊清理后也可作壳来源。尽管如此，壳稀有且难得。目前贸易获得壳的唯一方法，是指望精灵商队带来一些已驯服的大型产壳生物。</p>
+<p>所有布（<a href="../pages/Cloth.html">cloth</a>）需求都是针对特定通用类型（植物、丝绸或纱线）。制衣匠与织工若有精金布可用，会要求它；否则类型为该矮人第一个布偏好的通用形式，或若矮人无偏好则随机选一种（若布是用于装饰而非主要材料也是如此）。要塞未生产过的布类型不被排除，所以最好各留几卷每种布备用。</p>
+<p>若认领作坊是岩浆锻炉并因下方岩浆不足失去动力，心情将立即失败，矮人发疯。若锻炉有失动力危险，应在被认领前禁用它，等可靠供能后再启。岩浆锻炉建成后，至少一些矮人将不再满足普通锻炉。同样，若被认领作坊被解构、毁坏或推倒，心情立即失败，矮人发疯。</p>
+<p>若认领作坊的某块建筑材料被选中并切换为禁用，也会使心情立即失败，矮人发疯。</p>
+<p>心情的主要材料在矮人的请求中只提一次，哪怕矮人想要多于一单位。[2]</p>
+<p>所造神器的物品类型直到心情结束的那一刻才决定。保存（哪怕在矮人开始收集材料后）再读档，结果可能不同神器（除非心情矮人的偏好强制特定物品类型）。若想要神器铂金战锤，务必备有铂金在旁，和/或阻断其它材料通道。</p>
+<p>你甚至可以在矮人已收集大部分组件后重启造神器过程，方法是禁用已认领物品（点击查看作坊内容，选中不需要的材料，按禁用）。若该类型有其它物品可用，矮人会立即切换到它们。</p>
+<p>每个骨头请求实际上是对任意种类骨堆的请求，而非单根骨头。若请求骨头多于一次，则需要那么多堆。任何大小的堆都行，整堆将被使用。骨头来自屠宰，腐烂的动物尸体不算，哪怕是骨骼。驯服动物尸体，无论是宠物还是流浪动物，只能作为屠宰任务的结果屠宰；以其它方式死去的驯服动物不能屠宰。屠宰一只幼犬吧。[3]</p>
+<h2 id="Demands">4 需求（Demands）</h2>
+<p>作坊认领后，矮人开始收集材料。每个神器需要 1-3 件基础物品，另加至多 7 件装饰物。矮人可能需要同种材料的多件！</p>
+<p>若心情矮人闲置，说明所需材料不可用。禁用物品须先重新启用（按 i 再 F）才能使用，但心情矮人会无视经济石设定。点击作坊可得一系列关于矮人所需的线索。持续超过 2 秒的提示意味着需要多件该材料；每条单独需求显示 2 秒，所以若“<a href="../pages/Gems.html">gems</a>... shining”显示 6 秒，就是要 3 颗宝石。但心情的主要材料总是只显示 2 秒，哪怕需要多于一件。材料总是按顺序取来的，所以若至少一件已被取到（物品会显示已任务化），便能确定下一个所需并先提供它。</p>
+<p>若想让矮人用有价值材料而非手边无用之物造神器，可通过库存界面选择性禁用材料类型，使只有你想他们用的材料可用；这可能干扰要塞正常制作，但扰动通常短暂（只要事后记得解禁！）。你甚至可禁用心情矮人正携带着的某物；矮人会把它搬完到作坊，但随后立即去找另一件。</p>
+<p>藏身区能对心情矮人的材料使用提供更好控制。只需在认领作坊周围建一个藏身区、并在期望材料上方再建一部分，心情矮人即可在不禁用要塞每块石头的情况下受控。心情矮人会像普通工人一样遵守藏身区定义，但注意他们不会离开藏身区去取藏身区外的材料。当心情矮人指派了藏身区、却需要藏身区外垃圾仓库的骨头时，可能出问题。</p>
+<p>心情矮人还可在认领作坊前被指派到一个活跃藏身区（并从其它藏身区取消指派），心情矮人起初可能去藏身区外的作坊（甚至进入作坊中心图块），随后会回到藏身区并在那里认领作坊（假设藏身区有所需类型作坊）。所以藏身区里放有高质量材料的仓库和可能的 moodable 作坊可预先备好，怪心情发生时几乎零麻烦地使用。</p>
+<p>各种需求译文如下。措辞模板：Fey 时矮人喊叫“I must have &lt;<a href="../pages/Demand.html">demand</a>&gt;!”、Macabre 时沉思“Yes. I <a href="../pages/Need.html">need</a> &lt;<a href="Demand.html">demand</a>&gt;.”、Secretive 时勾画 &lt;demand&gt; 的图片、Possessed 时喃喃“&lt;artifact&gt; <a href="../pages/Needs.html">needs</a> &lt;demand&gt;...”。</p>
+<table class="wt"><tr><th>材料（<a href="Material.html">Material</a>）</th><th>Fey</th><th>Macabre</th><th>Secretive</th><th>Possessed</th></tr>
+<tr><td><a href="../pages/Stone.html">Stone</a>（石料）</td><td><a href="../pages/Rock.html">rock</a></td><td>a quarry</td><td><a href="Stone.html">stone</a>... <a href="Rock.html">rock</a></td><td></td></tr>
+<tr><td>Stone/metal <a href="../pages/Blocks.html">blocks</a>（石/金属块）</td><td>rock blocks</td><td>square blocks</td><td>blocks... bricks</td><td></td></tr>
+<tr><td><a href="Wood.html">Wood</a>（木材）</td><td>wood <a href="../pages/Logs.html">logs</a></td><td>a <a href="Forest.html">forest</a></td><td><a href="Tree.html">tree</a>... life</td><td></td></tr>
+<tr><td><a href="../pages/Metal_bar.html">Metal bar</a>（金属锭）</td><td><a href="../pages/Metal_bars.html">metal bars</a></td><td>shining <a href="Bars.html">bars</a> of metal</td><td>bars... metal</td><td></td></tr>
+<tr><td>Gems (cut)（切割宝石）</td><td>cut gems</td><td>gems... shining</td><td></td><td></td></tr>
+<tr><td>Gems (<a href="../pages/RAW.html">raw</a>)（粗宝石）</td><td>rough gems</td><td>rough... <a href="Color.html">color</a></td><td></td><td></td></tr>
+<tr><td><a href="../pages/Green_Glass.html">Green glass</a>（绿玻璃）</td><td>raw green <a href="../pages/Glass.html">glass</a></td><td><a href="Glass.html">glass</a></td><td>raw... green</td><td></td></tr>
+<tr><td><a href="../pages/Clear_glass.html">Clear glass</a>（清透玻璃）</td><td>raw clear glass [<a href="../pages/Verify.html">Verify</a>]</td><td>glass and burning wood</td><td>raw... clear</td><td></td></tr>
+<tr><td><a href="../pages/Crystal_glass.html">Crystal glass</a>（水晶玻璃）</td><td>raw crystal glass [Verify]</td><td>rough gems and glass</td><td>raw... crystal</td><td></td></tr>
+<tr><td><a href="Bone.html">Bone</a> <a href="../pages/Stack.html">stack</a>（骨堆）</td><td><a href="../pages/Bones.html">bones</a></td><td>skeletons</td><td>bones... yes</td><td></td></tr>
+<tr><td>Shell [1]（壳）</td><td>shells</td><td>a shell...</td><td></td><td></td></tr>
+<tr><td><a href="Leather.html">Leather</a>（皮革）</td><td>tanned hides</td><td>stacked leather</td><td>leather... <a href="../pages/Skin.html">skin</a></td><td></td></tr>
+<tr><td><a href="Cloth.html">Cloth</a> (<a href="../pages/Plant_fiber.html">plant fiber</a>)（布，植物纤维）</td><td><a href="Plant.html">plant</a> cloth</td><td>stacked cloth</td><td>cloth... <a href="../pages/Thread.html">thread</a></td><td></td></tr>
+<tr><td>Cloth (<a href="../pages/Silk.html">silk</a>)（布，丝绸）</td><td><a href="Silk.html">silk</a> cloth</td><td>stacked cloth</td><td>cloth... thread</td><td></td></tr>
+<tr><td>Cloth (<a href="../pages/Yarn.html">yarn</a>)（布，纱线）</td><td>yarn cloth</td><td>stacked cloth</td><td>cloth... thread</td><td></td></tr>
+<tr><td><a href="../pages/Skull.html">Skull</a> [Verify]（头骨）</td><td><a href="../pages/Body_parts.html">body parts</a></td><td><a href="../pages/Death.html">death</a></td><td>a <a href="../pages/Corpse.html">corpse</a></td><td></td></tr></table>
+<h2 id="The_mechanics_of_moods">5 心情机制（The mechanics of moods）</h2>
+<h3 id="Frequency">5.1 频率（Frequency）</h3>
+<p>要塞开启时，内部计数器设为 1000。每 100 帧（每天 12 次），计数器减 1，约 3 个月降到零。当本该减而计数器已为零时，有 1/500 几率发生怪心情。这意味着，条件全满足且时钟滴答时，每天约有 2.4% 几率发生怪心情，每月约 52% 至少发生一次怪心情，但无法保证何时发生——可能更早，可能（几乎）永不。计数器在心情开始时重置为 1000，心情进行中继续倒数，若心情结束前归零再次重置。</p>
+<h3 id="Conditions">5.2 条件（Conditions）</h3>
+<p>矮人被怪心情击中需满足三个条件：当前无活跃怪心情；神器最大数量未达；至少有 20 名合格生物（见下，含已造神器者）。三条件全真时，游戏按频率可能触发怪心情。</p>
+<h3 id="Maximum_number_of_artifacts">5.2.1 神器最大数量（Maximum number of <a href="../pages/Artifacts.html">artifacts</a>）</h3>
+<p>任一要塞神器最大数量受以下两项的较低值限制：已造物品数除以 100（挖出的岩石算一件，但不清楚弩箭或单位饮料是否逐个计数）；已揭示地下图块数除以 2304（相当于 48x48 方块面积）。一旦探索洞穴与岩浆海，此限制基本无关紧要，用 <a href="../pages/Reveal.html">reveal</a> 工具可完全消除，不过把区域条带式挖空并暴露地表会对此计数不利。</p>
+<h3 id="Eligibility">5.3 资格（Eligibility）</h3>
+<p>首先，只有带 [STRANGE_MOODS] 令牌的生物能进入怪心情。此外，须是你这要塞的永久居民——访客除外。</p>
+<p>资格的决定因素是矮人的实际职业。（注意“custom professions”自定义职业对此无影响！）因此，只要职业可接受，矮人无论有什么技能都能进入怪心情。已造神器的矮人不再有资格再造，且每个心情都以神器或死亡告终，所以每名矮人至多进入一次心情。已无神器获得一项或多项传奇技能者可进入怪心情，简单变得更传奇。在役且军事职业非 <a href="../pages/Recruit.html">Recruit</a> 的值勤矮人不能进入心情。附带军事技能无关紧要——资格（及权重）纯按当时列出的实际职业（小队长例外，其值勤与非值勤头衔相同）。士兵下勤时仍能进入心情，但你不必担心斧矮人在战斗中突发灵感，然后溜去造最高品质工艺矮人辉长岩权杖，装饰着带尖刺的牛骨戒指和仓鼠人形象，而巨魔正在劫掠你的聚落。</p>
+<p>儿童可进入心情，婴儿不会。进入怪心情的儿童通常试图造适合骨雕匠、木工艺匠或石工艺匠的神器。完成神器他们也会获得经验，正如成人矮人——除非是 possessed 心情，那样他们不获得。</p>
+<p>注意，具体而言，为避免先前误解，<a href="../pages/Strand_extractor.html">Strand extractor</a>（丝提取工）、<a href="../pages/Clerk.html">Clerk</a>/<a href="Administrator.html">Administrator</a>/<a href="../pages/Trader.html">Trader</a>（文员/管理者/商人）、<a href="../pages/Doctor.html">Doctor</a>（及相关）、Recruit（新兵）与 <a href="../pages/Child.html">Child</a>（儿童）都是 moodable 职业。</p>
+<p>还有若干附加因素会阻止矮人进入心情：无法拾取物品（cannot grasp，无法抓握）；被另一单位拖拽/拖拽另一单位（去坐牢/引牲口去笼子、链条、牧场、坑/池区，或去屠宰店或农夫作坊）。</p>
+<h3 id="Chance">5.4 几率（Chance）</h3>
+<p>决定谁有怪心情时，每名合格矮人被放入加权抽奖，选中几率基于矮人职业。大多数职业得 6 张“tickets”（彩票），有些得更多以提高几率。</p>
+<table class="wt"><tr><th>权重（Weighting）</th><th>职业（Professions）</th></tr>
+<tr><td>21</td><td>Armorer、Blacksmith、Bone Carver、Clothier、<a href="Craftsdwarf.html">Craftsdwarf</a>、<a href="../pages/Jeweler.html">Jeweler</a>、Gem Cutter、Gem Setter、Glassmaker、Leatherworker、<a href="../pages/Metalcrafter.html">Metalcrafter</a>、Metalsmith、<a href="../pages/Stonecrafter.html">Stonecrafter</a>、Weaponsmith、Weaver、<a href="../pages/Woodcrafter.html">Woodcrafter</a>（专名保留英文）</td></tr>
+<tr><td>11</td><td>Bowyer、Carpenter、<a href="../pages/Stoneworker.html">Stoneworker</a>、Stone Carver、<a href="../pages/Woodworker.html">Woodworker</a></td></tr>
+<tr><td>6</td><td>Engraver、Mechanic、Miner、Tanner，及所有其它职业（包括 Peasant）</td></tr></table>
+<p>例：若你有 21 名矮人，由 20 名合格农夫、熔炉工、矿工、伐木工等（各 6 几率）加一名 Armorer（21 几率）组成，那名 Armorer 有 21/141 几率被击中（20×6=120 加 21 的总几率）。约 1/7，而其余 20 人各有 6/141 几率，约 1/24。Armorer 几率仍不占优，但远好于任何其它单个矮人。</p>
+<p>注意，并非每个职业都有 moodable 技能。<a href="../pages/Soaper.html">Soaper</a>（肥皂匠）、<a href="../pages/Furnace_Operator.html">Furnace Operator</a>（熔炉工）或 Strand Extractor 可被心情击中，但那不会提升那些技能，他们也不会造出肥皂锭、金属锭或精金薄片神器。心情矮人认领的作坊、因而所造神器，总是基于其最高 moodable 技能，而非决定其职业的最高技能。</p>
+<h3 id="Timing">5.5 时机（Timing）</h3>
+<p>矮人在等待需求物品时，恰好 50000 ticks 后发疯（以每天 1200 ticks 计，为 41.66 天，近一个半月）。然而：每当他们把一件物品带到作坊，发疯倒计时重置。它在矮人外出取物、从事建造、或去认领作坊路上时不运行。只在缺少所需作坊或所需物品而闲置的时间里，他们才向疯狂螺旋。当前处于怪心情的矮人不需食物、饮料或睡眠。</p>
+<h3 id="Fuel">5.6 燃料（<a href="../pages/Fuel.html">Fuel</a>）</h3>
+<p>🖼 <span class="fname">File:Icon_permanent_part.png</span>、🖼 <span class="fname">File:Button_forbid.png</span>（图标）</p>
+<p>🖼 <span class="fname">File:D4Dwarf.png</span>——本节已评 <a href="../pages/D_for_dwarf.html">D for Dwarf</a>，可能含机智幽默、不那么机智的幽默、糟糕幽默、内部梗、流行文化引用与对 Bay12 <a href="../pages/Forums.html">forums</a> 的引用。不要相信读到的一切，错过一些引用也别担心。这在所难免。</p>
+<p>好奇的是，处于怪心情的金属匠似乎完成金属神器时不需要任何燃料。据信他们被艺术激情吞没，用自己的胡子给锻炉供燃料，用力扇动燃烧着的胡发，同时往炉里再喂胡子。此牺牲是矮人自己的胡子，只有神器才值得剃掉。只有神器完成才能抚慰其创造者的耻辱；无法完成此伟大追求的矮人发疯，不是因为它失败，而是因为无法忍受必然的羞辱。</p>
+<p>传说世界第一个精灵曾试图锻造世界上最强大的神器，注入控制所有矮人的魔法。但因他忍受不了砍树作燃料，而无法做到。无替代办法，他以酒——对最初矮人而言是陌生饮料——诱惑每个矮人，绑架了七位古代矮人。然后他强行给他们剃须，用他们的胡子造木炭。</p>
+<p>矮人怒于所失，出发去找精灵位于世界第一棵树的家。惊醒了沉浸于造器中的精灵，他只带一把树的未生子女逃走。夺回胡须木炭后，矮人们放火烧了这棵树。火焰比太阳还热，树燃成被认为是世界上最热的火——热得树根熔化了大地内部，造出全球岩浆海。精灵看着这火，誓报复矮人。</p>
+<p>意识到胡子无法从焦炭状态恢复后，矮人们同意把木炭洒在地上，作为给未来矮人的礼物与提醒。如此，他们造出了世界的烟煤矿藏。随后数年他们寻找复制所赐饮料的方法。发现新饮料途中，矮人最终完善了酿造酒的秘密技艺，并传给后世。</p>
+<h2 id="Artifacts_created">6 生成的神器（Artifacts created）</h2>
+<p>所造神器类型取决于心情类型、矮人最高 moodable 技能与基础材料。<a href="../pages/Masons.html">Masons</a> 与 miners 总是造某种石家具；bone carvers 造骨或壳物件（含家具）；carpenters 造木家具；engravers 与 stone crafters 造石工艺品；metalworkers 按金属匠子类型不同造金属工艺品、武器或护甲；weavers 与 <a href="../pages/Clothiers.html">clothiers</a> 造衣物；tanners 与 leatherworkers 造皮护甲或物件。若矮人无 moodable 技能，他们会随机选 stone crafting、wood crafting 或 <a href="../pages/Bone_carving.html">bone carving</a> 作为心情技能，并据此造神器。所造工艺品的确切类型通常有些随机，但受偏好影响。</p>
+<p>矮人抓到的第一件东西是基础材料；所有其它材料用作装饰。例如若矮人抓一块白垩造雕像，它会是“<a href="../pages/Chalk.html">chalk</a> <a href="../pages/Statue.html">statue</a>”（白垩雕像），但一件神器可同时含骨、布、宝石、皮、金属、壳、石、木装饰。在某些情形下，心情矮人会产出正常不能用该材料做的物品，导致黑曜石床、红宝石水闸或龟壳笼等怪异构造。但每种心情类型可用的实际物品类型仍很受限（例如只有 glassmaker 或 <a href="Jeweler.html">jeweler</a> 能做窗，clothier 心情不能造寻常衣物不能造的物品）。</p>
+<table class="wt"><tr><th>心情 / 技能（Mood / Skill）</th><th>神器类型（Artifact type）</th></tr>
+<tr><td>Armorsmith</td><td>每件带 [METAL] 的装备（mail shirt 锁子衬衫、breastplate 胸甲、leggings 护腿、greaves 护胫、<a href="../pages/Gauntlet.html">gauntlet</a> 铠手、<a href="../pages/Low_boot.html">low boot</a> 低筒靴、<a href="../pages/High_boot.html">high boot</a> 高筒靴、<a href="../pages/Cap.html">cap</a> 无檐帽、helm 头盔），每面盾（shield 盾牌、<a href="../pages/Buckler.html">buckler</a> 小圆盾）</td></tr>
+<tr><td>Bone carver (bone)</td><td>每件带 [BARRED] 的装备（leggings、greaves、gauntlet、helm），每面盾，乐器、玩具、门、床、椅、桌、雕像、箱子、大箱、护甲架、武器架、柜子、棺材、水闸、舱口盖、栅格、链条、笼子、动物陷阱、小雕像、护身符、权杖、王冠、戒指、耳环、手镯、任意武器、任意陷阱部件 †</td></tr>
+<tr><td>Bone carver (shell)</td><td>每件带 [SCALED] 的装备（leggings、gauntlet、helm），小雕像、护身符、王冠、戒指、耳环、手镯、链条、笼子、动物陷阱、乐器、玩具</td></tr>
+<tr><td>Bowyer</td><td>每件远程武器（<a href="../pages/Crossbow.html">crossbow</a> 十字弩）</td></tr>
+<tr><td>Carpenter</td><td>门、床、椅、桌、雕像、箱子、大箱、护甲架、武器架、柜子、棺材、水闸、舱口盖、栅格、笼子、木桶、水桶、动物陷阱、夹板、拐杖</td></tr>
+<tr><td>Clothier</td><td>每件带 [SOFT] 的装备（dress 连衣裙、shirt 衬衫、tunic 束腰衣、toga 托加袍、vest 背心、<a href="../pages/Robe.html">robe</a> 长袍、<a href="../pages/Coat.html">coat</a> 外套、<a href="../pages/Cloak.html">cloak</a> 斗篷、<a href="../pages/Trousers.html">trousers</a> 裤子、loincloth 腰布、<a href="../pages/Braies.html">braies</a> 内裤、glove 手套、<a href="../pages/Mitten.html">mitten</a> 连指手套、<a href="../pages/Sock.html">sock</a> 袜子、<a href="../pages/Shoe.html">shoe</a> 鞋、<a href="Cap.html">cap</a> 无檐帽、hood 风帽），袋子、绳索</td></tr>
+<tr><td>Engraver</td><td>小雕像、护身符、权杖、王冠、戒指、耳环、手镯、高脚杯、乐器、玩具</td></tr>
+<tr><td><a href="Fell_mood.html">Fell Mood</a></td><td>每件带 [LEATHER] 的装备（dress、shirt、tunic、toga、vest、robe、coat、cloak、<a href="Armor.html">armor</a>、trousers、loincloth、braies、leggings、glove、mitten、sock、shoe、low <a href="../pages/Boot.html">boot</a>、high boot、cap、hood），每面盾，袋子、背包、箭袋、乐器</td></tr>
+<tr><td>Gem cutter</td><td>完美宝石 ‡、门、床、椅、桌、雕像、盒子、护甲架、武器架、柜子、棺材、水闸、舱口盖、栅格、小雕像、护身符、权杖、王冠、戒指、耳环、手镯、链条、烧瓶、高脚杯、笼子、木桶、水桶、动物陷阱、窗、乐器、玩具</td></tr>
+<tr><td>Macabre Mood (<a href="../pages/Vermin.html">vermin</a> <a href="../pages/Remains.html">remains</a>)</td><td>护身符、手镯、耳环</td></tr>
+<tr><td>Mason</td><td>门、床、椅、桌、雕像、手磨、磨石、小柜、护甲架、武器架、柜子、棺材、水闸、舱口盖、栅格</td></tr>
+<tr><td>Mechanic</td><td>机制装置（<a href="../pages/Mechanism.html">Mechanism</a>）</td></tr>
+<tr><td>Metal crafter</td><td>小雕像、护身符、权杖、王冠、戒指、耳环、手镯、链条、烧瓶、高脚杯、乐器、玩具</td></tr>
+<tr><td>Metalsmith</td><td>门、床、椅、桌、雕像、箱子、护甲架、武器架、柜子、铁砧、棺材、水闸、舱口盖、栅格、笼子、木桶、水桶、动物陷阱、管节 †、夹板、拐杖</td></tr>
+<tr><td>Weaponsmith</td><td>每件近战武器（battle axe 战斧、<a href="../pages/War_hammer.html">war hammer</a> 战锤、<a href="../pages/Short_sword.html">short sword</a> 短剑、spear 矛、mace 钉头锤），任意陷阱部件 †</td></tr>
+<tr><td>Wood crafter</td><td>小雕像、护身符、权杖、王冠、戒指、耳环、手镯、高脚杯、乐器、玩具</td></tr></table>
+<h3 id="Success">6.1 成功（Success）</h3>
+<p>造好后，大多数神器可像其类型正常物品一样使用。神器护甲与武器战斗中获额外加成，神器衣物免于磨损。装在武器陷阱中的神器机制能提升攻击掷骰。神器家具可提升贵族房间价值。神器机制、陷阱部件或武器装在武器陷阱中也可大幅提升房间价值。其它可用于建筑的神器（如木桶、水桶、铁砧）可同样使用。神器门与舱口免于建筑破坏者，神器笼甚至能关住啃咬害虫。所有神器都可放在展示柜或基座上展示，或贸易。</p>
+<p>成功造神器授予非常强烈的幸福想法（足以显著降低其未来数月的压力），并授予创造者部分疯狂豁免——哪怕要塞境况糟糕，任何已造神器的矮人都不会因长期压力发疯。该矮人还可能哭，眼上找到一层矮人眼泪涂层。</p>
+<h3 id="Failure">6.2 失败（Failure）</h3>
+<p>若数月内不能提供期望作坊与全部所需材料，矮人将发疯，心情与神器取消。更糟的是，任何发疯矮人很快会以某种方式死去。</p>
+<p>狂怒疯、忧郁或僵直的矮人对他人无害（直到死后引发发脾气螺旋），但狂暴矮人会攻击所见一切。你可能想在矮人旁驻一小队或指派几只军犬，以防其暴起。若作坊建在有门的封闭房间里，你也可把心情矮人锁在房里直到饿死。极端情形，在敞开作坊周围建一堵墙是最好的预防。</p>
+<h2 id="Bugs">7 错误（Bugs）</h2>
+<p>关于心情矮人报告了许多 <a href="Bug.html">bug</a>。如 40d 中一样，大多数被证明是玩家未能理解造神器机制与需求的失败。（Bug <a href="../pages/Tracker.html">tracker</a> 错误追踪器）</p>
+<ul><li>若矮人因未能完成神器而死，纪念碑会写该矮人确已造出它，尽管失败，且会列出那件从未诞生的神器的名字。Bug：3640</li>
+<li>产出正常成对物品（手套、靴子等）时，只造一件神器。</li>
+<li>用民兵攻击失败心情的矮人可能引发“内战”（<a href="../pages/Civil_war.html">civil war</a>），导致矮人互斗。Bug：7107</li>
+<li>若心情主要部件在工作中被禁用、而怪心情仍有其它物品已任务化，结果是铁神器。Bug：5625</li>
+<li>若矮人开始建造神器时被敌对生物吓跑，完成前可能卡住。Bug：9833。移除其周围地板，再往其身上掉一件物品，应使其闪避、坠落，并返回作坊。[2]</li>
+<li>作坊若在地点内，可能使已收集物品失效，致其收集更多的。Bug：12240</li></ul>
+<h2 id="Troubleshooting">8 疑难排查（<a href="Troubleshooting.html">Troubleshooting</a>）</h2>
+<p><b>问题：心情矮人不认领作坊。</b>解决：查其最高 moodable 技能并建造对应作坊。若无 moodable 技能，建工艺矮人作坊。一旦建有岩浆锻炉，一些矮人可能要求在岩浆供动锻炉工作，另一些可能仍坚持燃煤锻炉。若需 forge，确保建的是 forge 而非 <a href="../pages/Smelter.html">smelter</a>（冶炼炉）。注意禁用的作坊无法被认领。核查矮人是否被指派到藏身区和/或平民警报是否设为某藏身区。若是，核查该藏身区是否允许进入所求作坊。</p>
+<p><b>问题：心情矮人在认领作坊中等着。</b>解决：期望材料不可用。确定下一步请求的是哪种材料（材料按矮人请求列表显示的顺序收集），尽可能造一些可用的。注意有些列表含重复项，每一项都需要一份单独的堆可用。注意有偏好倾向的矮人可能要求特定类型材料（如黄铜锭或纱线布）。禁用与无法抵达的材料不能收集，藏身区外的材料也不能。</p>
+<p><b>问题：长时间无矮人进入心情。</b>解决：怪心情需要至少 20 名矮人；若你已达此数，多半碰到两个上限之一。探索洞穴可很快增加已揭示图块数，造高脚杯可很快提升物品计数；探索性采矿同时计入两上限，同时揭示图块并产出巨石，不过比探索或制作慢。把挖过的地形暴露于天空适得其反，因为上限只计已揭示地下图块，这会降低神器上限。</p>
+<p><b>问题：心情矮人想要成堆布，但所有类型都可用却不动。</b>解决：矮人不会从活跃医院取物。若医院外没有布可用，试禁用或暂时移除其区域的医院指定。他们随后会拿新物品，哪怕不会立刻去取那布。期望的布也可能已被部分消耗去做伤口敷料。</p>
+<p><b>问题：心情矮人不断收集大量布。</b>解决：作坊在某地点（如医院或行会大厅）边界内。游戏正把每堆新收集的布转移到该地点，且不让心情使用。重新指定地点所依据房间，使之不含作坊（或完全删除该房间），心情矮人便能继续。</p>
+<h2 id="Trivia">9 冷知识（Trivia）</h2>
+<p>《<a href="../pages/Strange_Moods.html">Strange Moods</a>》（怪心情，Dabu 作）是 <a href="../pages/Premium.html">Premium</a> 原声带第一卷第四曲，要塞模式中偶尔播放。</p>
+<p>🖼 <span class="fname">File:D4Dwarf.png</span>——本节已评 D for Dwarf，可能含机智幽默、不那么机智的幽默、糟糕幽默、内部梗、流行文化引用与对 Bay12 forums 的引用。不要相信读到的一切，错过一些引用也别担心。这在所难免。</p>
+<p>广泛传言 <a href="../pages/Tarn_adams.html">Tarn Adams</a> 已被 fey 心情握住已经有两十年了，我们在玩他的神器。然而人类与巨型蟾蜍都不能进入怪心情，所以这必定是笑话。</p>
+<p>🖼 <span class="fname">File:Ui_i.png</span>、🖼 <span class="fname">File:Ui_iF.png</span>、🖼 <span class="fname">File:Icon_tasked.png</span>（图标，原文各处）</p>
+</main>
+</body></html>

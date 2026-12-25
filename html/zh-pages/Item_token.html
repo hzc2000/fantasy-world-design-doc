@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Item token - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Item_token" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Item_token.html">英文原页</a></nav>
+<h1>Item token<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Item_token" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（4 节）</summary><ul><li style="margin-left:0px"><a href="#Standard_item_tokens">1 标准物品令牌</a></li><li style="margin-left:0px"><a href="#Special_use_item_tokens">2 特殊用途物品令牌</a></li><li style="margin-left:0px"><a href="#Related_tokens">3 相关令牌</a></li><li style="margin-left:0px"><a href="#See_also">4 参见</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Item_token">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。（<a href="Modding.html">Modding</a> 导航框：<a href="../pages/Tokens.html">Tokens</a> 分组含 <a href="../pages/Audio.html">Audio</a>、<a href="Biome.html">Biome</a>、<a href="../pages/Building.html">Building</a>、<a href="Labor.html">Labor</a>、<a href="Reaction.html">Reaction</a>、<a href="Skill.html">Skill</a>、Unit type；<a href="../pages/Item_tokens.html">Item tokens</a> 分组含 <a href="../pages/Item.html">Item</a> type、Item definition、<a href="../pages/Ammo.html">Ammo</a>、<a href="Armor.html">Armor</a>、<a href="Instrument.html">Instrument</a>、<a href="../pages/Tool.html">Tool</a>、<a href="../pages/Trap_component.html">Trap component</a>、<a href="Weapon.html">Weapon</a>；<a href="../pages/Material_tokens.html">Material tokens</a> 分组含 <a href="Material.html">Material</a> type、Material definition、Inorganic material definition；<a href="Lua_scripting.html">Lua 分组含 Scripting</a>、Examples、Functions。）</p>
+<p>Item tokens 是在 <a href="Reaction.html">反应（reactions）</a> 中定义目标物品的第一部分，包含物品类型与子类型。它们决定物品最基础的形态，再由 <a href="Material_token.html">material tokens（材料令牌）</a> 使其更具体。大多数 item tokens 没有子类型；对这些，<b>必须</b>指定 <code>NO_SUBTYPE</code> 或 <code>NONE</code>。</p>
+<p>几乎所有物品都由一种 <a href="Material_token.html">material（材料）</a> 制成，不过有几种类型需要 CREATURE_ID 与 CASTE_ID（如 <a href="../pages/Ant.html">ANT</a>:<a href="../pages/Soldier.html">SOLDIER</a>），而非材料。</p>
+<p>在物品 <a href="../pages/Raws.html">raws</a> 中实际定义一个物品，使用 <a href="Item_definition_token.html">item definition tokens（物品定义令牌）</a>。</p>
+<h2 id="Standard_item_tokens">1 标准物品令牌（Standard item tokens）</h2>
+<table class="wt"><tr><th>#</th><th>令牌（<a href="Token.html">Token</a>）</th><th>子类型（Subtype）</th><th>描述（Description）</th></tr>
+<tr><td>0</td><td><code>BAR</code></td><td>NONE</td><td>锭类，如金属、燃料或肥皂。标准尺寸 = 150。</td></tr>
+<tr><td>1</td><td><code>SMALLGEM</code></td><td>NONE</td><td>珠宝店（<a href="../pages/Jeweler&#x27;s_Workshop.html">jeweler's workshop</a>）可用的切割宝石。</td></tr>
+<tr><td>2</td><td><code>BLOCKS</code></td><td>NONE</td><td>任意种类的砖块。</td></tr>
+<tr><td>3</td><td><code>ROUGH</code></td><td>NONE</td><td>粗宝石或原玻璃。</td></tr>
+<tr><td>4</td><td><code>BOULDER</code> / <code>STONE</code></td><td>NONE</td><td>刚开采的原石。</td></tr>
+<tr><td>5</td><td><code>WOOD</code></td><td>NONE</td><td>木原木。</td></tr>
+<tr><td>6</td><td><code>DOOR</code></td><td>NONE</td><td>门与玻璃传送门。</td></tr>
+<tr><td>7</td><td><code>FLOODGATE</code></td><td>NONE</td><td>水闸。</td></tr>
+<tr><td>8</td><td><code>BED</code></td><td>NONE</td><td>床。</td></tr>
+<tr><td>9</td><td><code>CHAIR</code></td><td>NONE</td><td>椅子与王座。</td></tr>
+<tr><td>10</td><td><code>CHAIN</code></td><td>NONE</td><td>链条与绳索。</td></tr>
+<tr><td>11</td><td><code>FLASK</code></td><td>NONE</td><td>烧瓶、小瓶与水袋。</td></tr>
+<tr><td>12</td><td><code>GOBLET</code></td><td>NONE</td><td>高脚杯、马克杯与杯子。</td></tr>
+<tr><td>13</td><td><code>INSTRUMENT</code></td><td>item_instrument.txt</td><td>乐器。没有原版 item_instrument.txt，因为所有原版乐器都是生成的。</td></tr>
+<tr><td>14</td><td><code>TOY</code></td><td>item_toy.txt</td><td>玩具。</td></tr>
+<tr><td>15</td><td><code>WINDOW</code></td><td>NONE</td><td>玻璃窗。</td></tr>
+<tr><td>16</td><td><code>CAGE</code></td><td>NONE</td><td>笼子与玻璃缸。</td></tr>
+<tr><td>17</td><td><code>BARREL</code></td><td>NONE</td><td>木桶。</td></tr>
+<tr><td>18</td><td><code>BUCKET</code></td><td>NONE</td><td>水桶。</td></tr>
+<tr><td>19</td><td><code>ANIMALTRAP</code></td><td>NONE</td><td>动物陷阱。</td></tr>
+<tr><td>20</td><td><code>TABLE</code></td><td>NONE</td><td>桌子。</td></tr>
+<tr><td>21</td><td><code>COFFIN</code></td><td>NONE</td><td>棺材、匣子与石棺。</td></tr>
+<tr><td>22</td><td><code>STATUE</code></td><td>NONE</td><td>雕像。</td></tr>
+<tr><td>23</td><td><code>CORPSE</code></td><td>NONE</td><td>尸体。没有可在反应中指定的材料，但 GET_MATERIAL_FROM_REAGENT 会返回“主导”材料（通常是 flesh 肉）。</td></tr>
+<tr><td>24</td><td><code>WEAPON</code></td><td>item_weapon.txt</td><td>武器。</td></tr>
+<tr><td>25</td><td><code>ARMOR</code></td><td>item_armor.txt</td><td>穿在上半身的护甲与衣物。</td></tr>
+<tr><td>26</td><td><code>SHOES</code></td><td>item_shoes.txt</td><td>穿在脚上的护甲与衣物。</td></tr>
+<tr><td>27</td><td><code>SHIELD</code></td><td>item_shield.txt</td><td>盾牌与小圆盾（<a href="../pages/Bucklers.html">bucklers</a>）。</td></tr>
+<tr><td>28</td><td><code>HELM</code></td><td>item_helm.txt</td><td>穿在头上的护甲与衣物。</td></tr>
+<tr><td>29</td><td><code>GLOVES</code></td><td>item_gloves.txt</td><td>穿在手上的护甲与衣物。</td></tr>
+<tr><td>30</td><td><code>BOX</code></td><td>NONE</td><td>箱子（木制，默认）、小柜（石制）与盒子（玻璃制）。</td></tr>
+<tr><td>31</td><td><code>BAG</code></td><td>NONE</td><td>袋子（植物布、丝绸或皮革）。</td></tr>
+<tr><td>32</td><td><code>BIN</code></td><td>NONE</td><td>大箱。</td></tr>
+<tr><td>33</td><td><code>ARMORSTAND</code></td><td>NONE</td><td>护甲架。</td></tr>
+<tr><td>34</td><td><code>WEAPONRACK</code></td><td>NONE</td><td>武器架。</td></tr>
+<tr><td>35</td><td><code>CABINET</code></td><td>NONE</td><td>柜子。</td></tr>
+<tr><td>36</td><td><code>FIGURINE</code></td><td>NONE</td><td>小雕像。</td></tr>
+<tr><td>37</td><td><code>AMULET</code></td><td>NONE</td><td>护身符。</td></tr>
+<tr><td>38</td><td><code>SCEPTER</code></td><td>NONE</td><td>权杖。</td></tr>
+<tr><td>39</td><td><code>AMMO</code></td><td>item_ammo.txt</td><td>手持武器的弹药。</td></tr>
+<tr><td>40</td><td><code>CROWN</code></td><td>NONE</td><td>王冠。</td></tr>
+<tr><td>41</td><td><code>RING</code></td><td>NONE</td><td>戒指。</td></tr>
+<tr><td>42</td><td><code>EARRING</code></td><td>NONE</td><td>耳环。</td></tr>
+<tr><td>43</td><td><code>BRACELET</code></td><td>NONE</td><td>手镯。</td></tr>
+<tr><td>44</td><td><code>GEM</code></td><td>NONE</td><td>大宝石。</td></tr>
+<tr><td>45</td><td><code>ANVIL</code></td><td>NONE</td><td>铁砧。</td></tr>
+<tr><td>46</td><td><code>CORPSEPIECE</code></td><td>NONE</td><td>身体部位。没有可在反应中指定的材料，但 GET_MATERIAL_FROM_REAGENT 会返回“主导”材料。</td></tr>
+<tr><td>47</td><td><code>REMAINS</code></td><td>NONE</td><td>死害虫尸体。材料为 CREATURE_ID:<a href="../pages/Caste.html">CASTE</a>。</td></tr>
+<tr><td>48</td><td><code>MEAT</code></td><td>NONE</td><td>屠宰肉。</td></tr>
+<tr><td>49</td><td><code>FISH</code></td><td>NONE</td><td>处理好的鱼。材料为 CREATURE_ID:CASTE。</td></tr>
+<tr><td>50</td><td><code>FISH_RAW</code></td><td>NONE</td><td>刚捕的鱼。材料为 CREATURE_ID:CASTE。</td></tr>
+<tr><td>51</td><td><code>VERMIN</code></td><td>NONE</td><td>活害虫。材料为 CREATURE_ID:CASTE。</td></tr>
+<tr><td>52</td><td><code>PET</code></td><td>NONE</td><td>驯服害虫。材料为 CREATURE_ID:CASTE。</td></tr>
+<tr><td>53</td><td><code>SEEDS</code></td><td>NONE</td><td>植物种子。</td></tr>
+<tr><td>54</td><td><code>PLANT</code></td><td>NONE</td><td>植物。</td></tr>
+<tr><td>55</td><td><code>SKIN_TANNED</code></td><td>NONE</td><td>皮革。</td></tr>
+<tr><td>56</td><td><code>PLANT_GROWTH</code></td><td>growth ID（生长 ID）</td><td>植物生长物。子类型是植物 raws 中该 GROWTH 的标识符（如大多数树木的“<a href="../pages/Leaves.html">LEAVES</a>”或“FLOWERS”）。</td></tr>
+<tr><td>57</td><td><code>THREAD</code></td><td>NONE</td><td>农民作坊（<a href="../pages/Farmer&#x27;s_Workshop.html">farmer's workshop</a>）制的线、收集或未扰动的蛛网、以及从合适石头中提取的丝。标准尺寸 = 15000。</td></tr>
+<tr><td>58</td><td><code>CLOTH</code></td><td>NONE</td><td>织机（<a href="../pages/Loom.html">loom</a>）制的布。标准尺寸 = 10000。</td></tr>
+<tr><td>59</td><td><code>TOTEM</code></td><td>NONE</td><td>头骨图腾。</td></tr>
+<tr><td>60</td><td><code>PANTS</code></td><td>item_pants.txt</td><td>穿在腿上的护甲与衣物。</td></tr>
+<tr><td>61</td><td><code>BACKPACK</code></td><td>NONE</td><td>背包。</td></tr>
+<tr><td>62</td><td><code>QUIVER</code></td><td>NONE</td><td>箭袋。</td></tr>
+<tr><td>63</td><td><code>CATAPULTPARTS</code></td><td>NONE</td><td>投石车部件。</td></tr>
+<tr><td>64</td><td><code>BALLISTAPARTS</code></td><td>NONE</td><td>弩炮部件。</td></tr>
+<tr><td>65</td><td><code>SIEGEAMMO</code></td><td>item_siegeammo.txt</td><td>攻城器械弹药。</td></tr>
+<tr><td>66</td><td><code>BALLISTAARROWHEAD</code></td><td>NONE</td><td>弩炮箭头。</td></tr>
+<tr><td>67</td><td><code>TRAPPARTS</code></td><td>NONE</td><td>机械装置（<a href="../pages/Mechanisms.html">Mechanisms</a>）。</td></tr>
+<tr><td>68</td><td><code>TRAPCOMP</code></td><td>item_trapcomp.txt</td><td>陷阱部件。</td></tr>
+<tr><td>69</td><td><code>DRINK</code></td><td>NONE</td><td>酒精饮料。标准尺寸 = 150。</td></tr>
+<tr><td>70</td><td><code>POWDER_MISC</code></td><td>NONE</td><td>粉末类，如面粉、染料、沙子或石膏灰泥。标准尺寸 = 150。</td></tr>
+<tr><td>71</td><td><code>CHEESE</code></td><td>NONE</td><td>奶酪块。</td></tr>
+<tr><td>72</td><td><code>FOOD</code></td><td>item_food.txt</td><td>制备好的餐食。</td></tr>
+<tr><td>73</td><td><code>LIQUID_MISC</code></td><td>NONE</td><td>液体类，如水、碱液与萃取物。标准尺寸 = 150。</td></tr>
+<tr><td>74</td><td><code>COIN</code></td><td>NONE</td><td>硬币。</td></tr>
+<tr><td>75</td><td><code>GLOB</code></td><td>NONE</td><td>脂肪、牛脂、膏糊/压制物，以及少量熔融岩石/金属。标准尺寸 = 150。</td></tr>
+<tr><td>76</td><td><code>ROCK</code></td><td>NONE</td><td>小石头（通常在冒险模式中被磨尖和/或投掷）。</td></tr>
+<tr><td>77</td><td><code>PIPE_SECTION</code></td><td>NONE</td><td>管道节与玻璃管。</td></tr>
+<tr><td>78</td><td><code>HATCH_COVER</code></td><td>NONE</td><td>舱口盖。</td></tr>
+<tr><td>79</td><td><code>GRATE</code></td><td>NONE</td><td>栅格。</td></tr>
+<tr><td>80</td><td><code>QUERN</code></td><td>NONE</td><td>手磨。</td></tr>
+<tr><td>81</td><td><code>MILLSTONE</code></td><td>NONE</td><td>磨石。</td></tr>
+<tr><td>82</td><td><code>SPLINT</code></td><td>NONE</td><td>夹板。</td></tr>
+<tr><td>83</td><td><code>CRUTCH</code></td><td>NONE</td><td>拐杖。</td></tr>
+<tr><td>84</td><td><code>TRACTION_BENCH</code></td><td>NONE</td><td>牵引床。</td></tr>
+<tr><td>85</td><td><code>ORTHOPEDIC_CAST</code></td><td>NONE</td><td>石膏铸件。</td></tr>
+<tr><td>86</td><td><code>TOOL</code></td><td>item_tool.txt</td><td>工具。</td></tr>
+<tr><td>87</td><td><code>SLAB</code></td><td>NONE</td><td>石板、纪念碑与商店招牌。</td></tr>
+<tr><td>88</td><td><code>EGG</code></td><td>NONE</td><td>蛋。材料为 CREATURE_ID:CASTE；在反应中目前可在 PRODUCT 中工作，但不能在 <a href="../pages/Reagent.html">REAGENT</a> 中工作。</td></tr>
+<tr><td>89</td><td><code>BOOK</code></td><td>NONE</td><td>书。</td></tr>
+<tr><td>90</td><td><code>SHEET</code></td><td>NONE</td><td>纸张类。纸、莎草纸或羊皮纸。用于制作帖（quires）与卷轴（scrolls）。</td></tr>
+<tr><td>91</td><td><code>BRANCH</code></td><td>NONE</td><td>从树上摘下的树枝，用于冒险模式制作石斧。</td></tr>
+<tr><td>92</td><td><code>BOLT_THROWER_PARTS</code></td><td>NONE</td><td>弩箭投掷器部件。v53.01</td></tr></table>
+<h2 id="Special_use_item_tokens">2 特殊用途物品令牌（Special use item tokens）</h2>
+<p>在几个特定位置，下表的值可替代物品类型与子类型（并可直接跟在材料令牌之后）。</p>
+<table class="wt"><tr><th>令牌（Token）</th><th>子类型（Subtype）</th><th>有效用途（Valid Uses）</th><th>描述（Description）</th></tr>
+<tr><td><code>ANY_CRAFT</code></td><td>NONE</td><td>反应 [REAGENT]</td><td>匹配 <a href="../pages/Figurine.html">FIGURINE</a>、<a href="../pages/Amulet.html">AMULET</a>、<a href="../pages/Scepter.html">SCEPTER</a>、<a href="../pages/Crown.html">CROWN</a>、<a href="../pages/Ring.html">RING</a>、<a href="../pages/Earring.html">EARRING</a> 或 <a href="../pages/Bracelet.html">BRACELET</a>。</td></tr>
+<tr><td><code>ANY_RAW_MATERIAL</code></td><td>NONE</td><td>反应 [REAGENT]</td><td>匹配 POWDER_MISC、<a href="../pages/Bar.html">BAR</a>、<a href="../pages/Boulder.html">BOULDER</a> 或 <a href="../pages/Glob.html">GLOB</a>。</td></tr>
+<tr><td><code>CRAFTS</code></td><td>NONE</td><td>反应 [PRODUCT]</td><td>以指定材料生产 1-3 件任何可能的类型，通常是 FIGURINE、AMULET、SCEPTER、CROWN、RING、EARRING 或 BRACELET，不过某些材料也可能产出 <a href="Gem.html">GEM</a>，且可能有其它结果。输出完全取决于所用材料，极其异常的材料甚至可能什么都不产出，不过大多数原版材料至少会产出 GEM。</td></tr></table>
+<h2 id="Related_tokens">3 相关令牌（Related tokens）</h2>
+<p>这些令牌根本不是 Item Tokens，但在某些情形下可替代它们。</p>
+<table class="wt"><tr><th>令牌（Token）</th><th>子类型（Subtype）</th><th>有效用途（Valid Uses）</th><th>描述（Description）</th></tr>
+<tr><td><code>METAL_ORE</code></td><td><a href="Metal.html">Metal</a>（金属）</td><td>反应 [REAGENT]</td><td>匹配由带有 [METAL_ORE:&lt;Metal&gt;:###] 的材料制成的 <a href="Boulder.html">BOULDER</a> 物品。</td></tr></table>
+<h2 id="See_also">4 参见（See also）</h2>
+<ul><li><a href="Material_token.html">Material token（材料令牌）</a></li>
+<li><a href="Reactions.html">Reactions（反应）</a></li></ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

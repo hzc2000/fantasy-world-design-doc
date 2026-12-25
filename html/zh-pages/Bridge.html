@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Bridge" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Bridge.html">英文原页</a></nav>
+<h1>Bridge<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 316387（2026-06-27T20:42:42Z）· <a href="https://dwarffortresswiki.org/index.php/Bridge" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Bridge" title="DF2014:Bridge"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="thumb tright"><div class="thumbinner" style="width:132px;"><span class="img-ph">🖼 Icon_bridge.png</span></div></div>
+<p><b>桥梁（<a href="../pages/Bridges.html">bridges</a>）</b>是建筑，提供临时可走地板，可经连接机关或被移除（“收缩桥” retracting bridges）、或变成墙（“升降桥” raising bridges）。桥梁对跨越空地和危险地形有用，在要塞防御中起重要作用，并有许多附带用途。例如，用一座大桥控制流体，可省下大量机关和时间，尤其当所涉流体需要宽开口时，不必替换防洪闸。</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Building_bridges"><span class="tocnumber">1</span> <span class="toctext">建造桥梁</span></a><ul><li class="toclevel-2 tocsection-2"><a href="#Placement_requirements"><span class="tocnumber">1.1</span> <span class="toctext">放置要求</span></a></li><li class="toclevel-2 tocsection-3"><a href="#Materials"><span class="tocnumber">1.2</span> <span class="toctext">材料</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-4"><a href="#Raising_and_retracting_bridges"><span class="tocnumber">2</span> <span class="toctext">升降与收缩桥</span></a><ul><li class="toclevel-2 tocsection-5"><a href="#And_levers"><span class="tocnumber">2.1</span> <span class="toctext">与拉杆</span></a></li><li class="toclevel-2 tocsection-6"><a href="#Notes"><span class="tocnumber">2.2</span> <span class="toctext">备注</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-7"><a href="#Uses"><span class="tocnumber">3</span> <span class="toctext">用途</span></a><ul>
+<li class="toclevel-2 tocsection-8"><a href="#Remote_controlled_gateways"><span class="tocnumber">3.1</span> <span class="toctext">遥控门径</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Floodgates"><span class="tocnumber">3.2</span> <span class="toctext">防洪闸</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Waste_disposal"><span class="tocnumber">3.3</span> <span class="toctext">废弃物处理</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Minecart_routing"><span class="tocnumber">3.4</span> <span class="toctext">矿车布线</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Improvised_ceilings"><span class="tocnumber">3.5</span> <span class="toctext">临时天花板</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Improvised_walls"><span class="tocnumber">3.6</span> <span class="toctext">临时墙</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Ocean_drains"><span class="tocnumber">3.7</span> <span class="toctext">海洋排水</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Caravan_exits"><span class="tocnumber">3.8</span> <span class="toctext">商队出口</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Stops_on_the_elevator"><span class="tocnumber">3.9</span> <span class="toctext">电梯站</span></a></li>
+<li class="toclevel-2 tocsection-17"><a href="#Single_lever_airlock"><span class="tocnumber">3.10</span> <span class="toctext">单拉杆气闸</span></a></li>
+<li class="toclevel-2 tocsection-18"><a href="#Decorations"><span class="tocnumber">3.11</span> <span class="toctext">装饰</span></a></li>
+<li class="toclevel-2 tocsection-19"><a href="#Coinstar_training"><span class="tocnumber">3.12</span> <span class="toctext">Coinstar 训练</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-20"><a href="#Bugs"><span class="tocnumber">4</span> <span class="toctext">缺陷</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Building_bridges">建造桥梁</span></h2>
+<p>最初建成时，任何桥都只是静态走道，通常（但未必）跨在空地上。它们可直接使用，比同用途建造地板用量更少。若你想让它们升降，必须把它们连到触发器（见下）。</p>
+<p>桥可用 <span class="img-ph">🖼 Ui_b.png</span> <kbd>b</kbd> <span class="img-ph">🖼 Ui_bn.png</span> <kbd>n</kbd> <span class="img-ph">🖼 Ui_bnb.png</span> <kbd>b</kbd> 由金属、石头或木头建造。它们由使用材料领域的专职工人设计建造*（如石桥由石匠 <a href="Mason.html">mason</a> 等）。桥大小可用鼠标从放置时最初选中点扩开改变，每方向最大 31 格（31×31）**。</p>
+<p>(* 见下文“核心材料（core <a href="Material.html">material</a>）”备注)</p>
+<p>(** 可在旁并排再放桥、使其无限宽。也可在宽壕沟另一侧放第二座桥、跨至多 60 格。再多需要实心锚点再提供每方向 30 格上限。）</p>
+<p>升降桥必须在“升起”边锚到实心表面。放置升降桥前，务必选相应图标确保桥从你想要方向升起。<span class="img-ph">🖼 Bridge-to-south_button.png</span> <span class="img-ph">🖼 Bridge-to-west_button.png</span> <span class="img-ph">🖼 Bridge-to-north_button.png</span> <span class="img-ph">🖼 Bridge-to-east_button.png</span> 该方向指向桥的哪一边（升起时那一边会成墙）。</p>
+<p>因收缩桥会完全消失，方向不重要。收缩桥是默认，但若你误选了“升降（raising）”，右侧另有收缩桥选项。</p>
+<h3><span class="mw-headline" id="Placement_requirements">放置要求</span></h3>
+<p>错误信息 ‘<a href="../pages/Needs.html">Needs</a> walkable perimeter’（须可走周长）暗示需要绕桥全周可达，其实只需一格可达的相邻方格。放置桥还要求其占用的所有方格在建造时水位不超过 1/7。桥可放在预先建好的地板上，但地板（或其他任何建筑）不能建在桥落下之处。</p>
+<h3><span class="mw-headline" id="Materials">材料</span></h3>
+<p>桥需要石、原木和/或砌块——可混用——实际建造时砌块放置显著更快。所需建材数量公式：桥方格数除以四、向下取整、加一，即 {<a href="../pages/Size.html">size</a>/4 向下取整}+1。</p>
+<ul><li>3 格桥（或更小）：{3/4 -> 0}+1 = 1 件建材。</li>
+<li>4 格桥：{4/4 = 1}+1 = 2。</li>
+<li>7 格桥：{7/4 = 1 3/4 -> 1}+1 = 2。</li>
+<li>2×5 桥（10 格）：{10/4 = 2 1/2 -> 2}+1 = 3。</li>
+<li>5×10 桥（50 格）：{50/4 = 12 1/2 -> 12}+1 = 13（以此类推）。</li></ul>
+<p>桥的“核心（core）”材料是任意所需材料中（1）单个最旧的个别建材（即要塞中创造或进入地图的第一件）。[1] 此单一核心材料决定桥的颜色、风格、描述和价值，也决定建造所需劳作（混合不同金属/石/木/玻璃/黏土材料时）。</p>
+<p>选将暴露于火或岩浆的桥的材料时须小心：任何非耐岩浆材料建的桥，若中心方格（中心不落单格时偏西北）被岩浆覆盖或暴露于火，会加热最终熔化，无论桥升起、落下甚至收缩时。桥耐热能力受卷入物中最不耐火者限制——一单块不耐岩浆建材或机关，就足让整桥暴露于足够热时解体。龙焰几乎立刻熔化几乎所有桥（<a href="Slade.html">slade</a> 精金石是首要例外）。</p>
+<h2><span class="mw-headline" id="Raising_and_retracting_bridges">升降与收缩桥</span></h2>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:452px;"><span class="img-ph">🖼 DFwikiBridgeAndLever.png</span>  <div class="thumbcaption">一座桥与连它的拉杆</div></div></div></div>
+<p>指定建造桥时，你可选择作“收缩（retracting）”或“升降（raising）”（默认）。收缩桥“向上”时消失、变得不可见，升降桥是“吊桥（<a href="Drawbridge.html">drawbridge</a>）”，向上时成可见墙。那“墙”总是仅 1 个 <a href="../pages/Z.html">z</a> 层高 × 1 格厚（与桥等宽），无论“吊桥”落下时有多长。升降桥指定建造时选升起方向。日后不能更改，要改须拆旧桥重建新桥。</p>
+<h3><span class="mw-headline" id="And_levers">与拉杆</span></h3>
+<p>所有桥都可经机关连到触发器而升起或收缩——需启用机械学劳作的矮人。触发器（拉杆或压力板）就位后，点该触发器选 “<a href="../pages/Link.html">Link</a> <a href="Lever.html">lever</a>”/“Link <a href="../pages/Plate.html">plate</a>”（连杆/连板）。在地图上找想连的已建桥点它，再选要用来连桥的具体机关。机关品质对桥升降及安装机关时间无影响。</p>
+<p>任意收缩或升降桥、任意大小，在信号发出 100 ticks 后响应触发信号。可把多座桥连同同一触发器，它们将同时响应。</p>
+<p>若桥设定为触发激活时收缩（点 <span class="img-ph">🖼 Bridge_retractable_button.png</span>），桥本质上消失，把桥上任何东西（友、敌或物体）抛到下面任何东西上。显然这可用来把敌人抛到岩石/水/火致死之处（或任何你能想到的更有创意的死法！）。注意生物和物体被 “tossed”（抛掷），带半随机初速度；这会降低坑陷阱致死性（撞墙弹跳的生物损失了否则会在底部摔成无法存活的肉饼的宝贵动量）、干扰 dwarfven !!<a href="../pages/‼SCIENCE‼.html">SCIENCE</a>!!（矮人科学）可重复性，并可被利用为 coinstar 训练的关键机制。</p>
+<p>若桥设定为拉杆拉动时升起，桥会沿放置时按钮选的边成墙。激活时，桥“升起”非常快，把桥上任何东西抛向空中，附带不愉快若非总致命的副作用。所得墙总是 1 z 层高、防水的、对建筑破坏者无敌。升降“吊桥”可用来挡要塞入口和走廊。落下时，桥会摧毁其下方方格上几乎任何东西。所谓“摧毁”，是指矮人、敌人和物品会整个从游戏中消失，这罕见事件催生了 dwarfven <a href="../pages/Atom_smasher.html">atom smasher</a>（矮人原子粉碎机）一词。</p>
+<p>升降桥移动的水无论两侧或上方开阔空间有多少都将被摧毁。收缩桥上的水在桥收缩后直落而下。</p>
+<p>注意，依设计，收缩与升降桥可对 “open”（开）信号给出相反反应。发出 “open” 信号时，两桥都从视野“消失”——收缩桥完全消失，升降桥成 1 格高、1 格厚墙。但这意味着升降桥在同一层用它造的墙在 “open” 信号时封住通道。依设计，这可用来在 “open” 信号时造“开”通道或“闭”通道。</p>
+<p>当然，这对桥与压力板也成立。</p>
+<h3><span class="mw-headline" id="Notes">备注</span></h3>
+<p>桥上任何生物体型 1,200,000 或以上时，桥将不运行。此重量限不累积——一百个哥布林站上面桥仍可收缩，但一名 <a href="../pages/Rutherer.html">rutherer</a>（鲁瑟兽）伴随那些哥布林就会阻止桥运行。试图把吊桥落到该生物上（以便原子粉碎它）将使桥本身解体。试图在该生物处于桥任意方格时“取消收缩”桥，同样使桥解体。此尺寸限不适用于笼中生物。</p>
+<p>桥正下方、无论升起与否的石头都不可能开渠。桥下挖斜坡也不会去掉地板格。要去掉这些地板格，必须拆桥。注意黑曜石浇筑可在桥下造新地板格，随后行为如上。</p>
+<p>大桥建成可花数周甚至数月。开建前把材料运到现场、并用砌块而非石块可缩短工时。因砌块更轻，集料时间略短，实际建造对砌块快三倍。</p>
+<p><b>警告</b>：桥不提供结构支撑，但游戏仍允许在它们旁下达建造单。任何仅附在桥上完成时就会立刻塌方（<a href="Cave-in.html">cave-in</a>），常把不幸的石匠抛下边缘、摔死给旁观者极大的娱乐。然而，建造完成时连上已有受支撑建造的单——哪怕也挨桥——不会塌方。要在桥旁安全建造，确保所有挨桥的未建单也挨已完成的建造。建大型建造时，可能有用：邻接桥邻居单完成前，暂停所有挨桥的方格。</p>
+<table class="wikitable">
+<tbody><tr><th>侧面图</th><th>塌方会发生</th><th>不会塌方</th></tr>
+<tr><td><pre>###F###
+^^#####^^
+3333333</pre></td><td><pre>###F#W#
+^^#####^^
+3333333</pre></td><td><pre>#####F#
+^^#####^^
+3333333</pre></td></tr></tbody></table>
+<p>说明：F = 地板，# = 岩石，W = 墙（建造物），^ = 斜坡，3 = 支撑层。左侧：桥 F 仅由地板支撑？中间：墙 W 仅附桥 F 上，完成后塌方。右侧：F 也连到大片岩石，安全不塌。</p>
+<p>拆桥可能危险，因为矮人不像对待建造和挖掘那样谨慎，不会确保拆桥前无人站在桥上。</p>
+<p>升起的桥无法从内部连到拉杆——机械工必须能在桥落下时抵达桥的中心方格。</p>
+<p>ASCII 模式中，仅 1 格厚的桥升起与落下外貌完全一样。若不确定该桥状态，试在桥上建一件家具，如雕像——若提示 “blocked”（堵塞）则桥升起，若提示 “<a href="Building.html">building</a> present”（建筑已存在）则落下。你也可把另一座（更长）吊桥连同一拉杆，用作另一桥状态的可视指示。因额外耗时与机关，最好留到特别重要的是立刻知道该桥是否正挡东西时。</p>
+<p>或者，<a href="../pages/DFHack.html">DFHack</a> 提供 <a href="../pages/Tweak.html">tweak</a> drawbridge-tiles 工具，让升起桥有 distinct 外貌。</p>
+<h2><span class="mw-headline" id="Uses">用途</span></h2>
+<p>也许最直接的用途是跨空地或危险地形。桥只需建造地板约 25% 的材料，也可相对快速建成。此处桥跨开阔空间上限 20 格；更大距离需柱子或其他支撑。（“悬浮”收缩桥可建长于 20 格的跨度，但支撑检查时将解体。<a href="Bug.html">Bug</a>：9946）</p>
+<h3><span class="mw-headline" id="Remote_controlled_gateways">遥控门径</span></h3>
+<p>拉杆控制的桥是控制通行最安全方式之一。它们对建筑破坏者免疫，但须小心避免在体型异常大的生物在场时操作。若岩浆可能流过桥，建造应用耐岩浆材料。收缩桥若盖在斜坡或楼梯顶部，从下方永不会被毁。</p>
+<h3><span class="mw-headline" id="Floodgates">防洪闸</span></h3>
+<p>升降桥可很好替代大多数防洪闸用途（如流量与通行控制）。它们的优势是不易卡住：开关时它们抛飞或原子粉碎其方格上所有物品和除最大敌人外一切，而防洪闸或门会因一只丢弃的袜子卡在里面而卡死。此外，桥不会被建筑破坏者毁，而防洪闸会。一座桥还可宽至十格，潜在替代十道防洪闸、省许多机关与工作。与防洪闸比桥只有一个小缺点：经典模式中，宽 1 的桥升起与落下看起来一样，容易混淆是否关闭。<a href="../pages/Steam.html">Steam</a> 版不是这样。若不确定桥状态，查控制拉杆（多数 <a href="../pages/Tilesets.html">tilesets</a> 右边表示关闭），或试在桥顶建家具看警告信息（“blocked” 意为升起，“building present” 意为落下）。</p>
+<h3><span class="mw-headline" id="Waste_disposal">废弃物处理</span></h3>
+<p>主文章：<a href="Dwarven_atom_smasher.html" title="Dwarven atom smasher">Dwarven atom smasher（矮人原子粉碎机）</a>。桥落下时摧毁下方任何东西的倾向可被利用，造成简单而有效的垃圾压榨机。如此，落下升降桥可用于处理不受欢迎的石头、垃圾、哥布林（死活）、传奇奶酪匠和贵族等。哪怕流体也会被摧毁。注意把吊桥落到体型足够大的生物（如遗忘兽）上，会直接使桥解体。矮人也会被原子粉碎，用时须小心。</p>
+<h3><span class="mw-headline" id="Minecart_routing">矿车布线</span></h3>
+<p>走廊两端用两座桥，可通过把敌人墙在中间、造一个非常大而简单的陷阱。或者……若两桥面对面升起、中间无空隙，把他们砸成碎片。加效果：在两端放压力板，踩上时升桥、把单位抛飞。若上方直接有地板，他们会被震晕。若桥下有地板、且无人踩在压力板上，他们会在桥落回时可能被砸扁。若上方无物，他们会落到很远处。让他们落到特别恶辣地点加分。若桥下无地板，他们会掉落，有时掉进非常非常糟的东西里。</p>
+<p>落下/展开的桥“覆盖”下方建造或凿出的矿车轨道拐角，让车直行通过。这可让你拉拉杆改变矿车路线。</p>
+<h3><span class="mw-headline" id="Improvised_ceilings">临时天花板</span></h3>
+<p>因桥不支撑相邻岩石，可设塌方使尘埃上不来、矮人掉不下去、飞生物在你触发前无法从塌方下上来。桥在岩浆活塞应用中也起关键作用。</p>
+<p>建室外结构，如射箭塔（<a href="Archery_tower.html">Archery tower</a>）需相当费用和时间。材料需求减少使桥成为逐格封顶的可行替代。它虽仍对建筑破坏者免疫，但若预期暴露极端温度，适当建造的天花板更优。</p>
+<h3><span class="mw-headline" id="Improvised_walls">临时墙</span></h3>
+<p>地面上地图边缘不能建墙，但升降桥可以。因这些桥可升起作墙，可用来控制野兽、敌人和商队在地图边缘的生成处。</p>
+<p>类似技术可防止飞生物在地面上方生成，但需每 z 层都建桥。这需相当努力，因每座桥须矮人可达、且每桥需支撑。在桥上工作的矮人附近突然生成危险生物（尤其邪恶生物群系）也有些风险。注意此技术完成后，也会阻止飞生物离开地图。</p>
+<h3><span class="mw-headline" id="Ocean_drains">海洋排水</span></h3>
+<p>在海洋下第 2 层指定斜坡。在斜坡正上方（紧在海洋下方）建一座收缩桥、保留斜坡，并连到触发器。要建桥（并连它）你需抵达桥所在层。现封住该入口（下图中的建造墙），使桥上方舱室防水密封。桥就位后，在邻接桥处指定通向海洋的斜坡。有权抵达桥下层的挖掘者可从桥层向上挖那些斜坡，让海洋灌满舱室；哪怕斜坡格在水下，他们仍可挖出……只要他们在你拉拉杆前撤出，一滴水也不会沾到他们。</p>
+<p>下图为在桥旁指定斜坡前后的 2x1 桥（任意大小桥可用）。Z2 上的楼梯和通道满足 ‘Needs walkable perimeter’ 要求，并提供抵达桥顶连触发器的通道。通道随后用墙封住以防水密封。</p>
+<pre>Before breaking through          After
+side X   side Y                   side X   side Y
+Z3 ≥≥≥≥≥≥≥≥ ≥≥≥≥≥≥≥≥≥≥ ≥≥&gt;≥&gt;≥≥≥ ≥≥≥≥≥≥≥≥≥≥
+Z2 ###B### ##Z_X_BB##            ##^B^## ##Z_X_BB##
+Z1 ###^### Z ^^##                 ###^### Z ^^##
+Z0 ####### ##########              ####### ##########
+
+≥ = Water with floor    &gt; = Water without floor   Z = Stairs
+^ = Ramp      # = Solid Rock    X = Constructed Wall   _ = Floor (not constructed)</pre>
+<h3><span class="mw-headline" id="Caravan_exits">商队出口</span></h3>
+<p>一座通向虚无的桥，建在地图边缘远高于地面的地方，有时可在要塞被围攻时，作为商队和外交官方便的出口。</p>
+<h3><span class="mw-headline" id="Stops_on_the_elevator">电梯站</span></h3>
+<p>在竖井顶部指定倾倒区或设防洪闸；用多座遥控桥决定东西、水、岩浆等在哪层下车。（额外好处：在桥一端用水冲落另一端丢下的东西，无需手动劳作）</p>
+<h3><span class="mw-headline" id="Single_lever_airlock">单拉杆气闸</span></h3>
+<p>同一拉杆控制的升降桥与收缩桥将处于相反开闭状态。一座关闭（升起）时另一座开启（收缩），反之亦然。此事实可用来建气闸，如不受建筑破坏者或拉杆时机不当拉动影响的：</p>
+<pre>Side View:
+Z1 XXXXXXR____      D = Raising drawbridge   / = Ramp   _ = Floor
+Z0 D_____/XXXX      R = Retracting bridge    X = Solid Rock or Constructed Wall</pre>
+<p>若两桥间距足够长，控制拉杆可放在气闸内，并通过设置拉杆配置（<a href="../pages/Profile.html">profile</a>），特定矮人可在隔离区之间移动。</p>
+<h3><span class="mw-headline" id="Decorations">装饰</span></h3>
+<p>桥受益于建造者技能，该乘数也应用于任何附着机关。高质量桥能唤起矮人的幸福想法，并帮助满足房间价值需求。桥也可用来形成马赛克甚至动画。</p>
+<h3><span class="mw-headline" id="Coinstar_training">Coinstar 训练</span></h3>
+<p>收缩桥的机械“抛掷（tossing）”动作可用来训练盔甲使用者（<a href="../pages/Armor_user.html">armor user</a>）及相关特质，方法是一遍遍把小物品抛向受训者。更多信息见 <a href="Danger_room.html">Danger room</a>（危险屋）。或者，此设计可用作陷阱：锁闭房内收缩桥顶上的入侵者会被到处抛掷，并可选地被房间里放的石头或武器等“弹药（<a href="../pages/Ammunition.html">ammunition</a>）”殴打。</p>
+<h2><span class="mw-headline" id="Bugs">缺陷</span></h2>
+<p>启用任何 “<a href="../pages/Metalsmith.html">metalsmith</a>”（金属匠）技能的矮人都可建金属桥，然而决定品质用的是建造者的 <a href="Blacksmith.html">blacksmith</a>（锻造）技能。Bug：4899</p>
+<p>树木会穿桥生长，可能使桥无法使用。Bug：7872</p>
+<p>收缩桥可在无支撑下建成，但支撑检查时会解体。Bug：9946</p>
+<div style="clear:both;"></div>
+<table class="wikitable floatright" style="text-align:center;">
+<tbody><tr>
+<td>其他<a href="Language.html" title="Language"><b>语言</b></a>中的“Bridge”（桥）<span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table style="text-align:left;">
+<tbody><tr><th><b><a href="Dwarven_language.html" title="Dwarven language">Dwarven</a></b>:</th><td>roled</td></tr>
+<tr><th><b><a href="Elven_language.html" title="Elven language">Elven</a></b>:</th><td>imira</td></tr>
+<tr><th><b><a href="Goblin_language.html" title="Goblin language">Goblin</a></b>:</th><td>smoz</td></tr>
+<tr><th><b><a href="Human_language.html" title="Human language">Human</a></b>:</th><td>dakost</td></tr></tbody></table>
+</td></tr></tbody></table>
+<div style="clear:both;"></div>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_buildings" title="Template:V50 buildings"><span title="View this template">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_buildings" class="new" title="Template talk:V50 buildings (page does not exist)"><span title="Discuss this template">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_buildings"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Building.html" title="Building">建筑</a> • 工坊 • 熔炉</div></th></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">家具</th><td><div style="padding: 0em 0.25em"><a href="../pages/Animal_Trap.html">Animal trap</a> • <a href="Anvil.html">Anvil</a> • <a href="../pages/Armor_Stand.html">Armor stand</a> • <a href="Bed.html">Bed</a> • <a href="../pages/Blocks.html">Blocks</a> • <a href="Box.html">Box</a> (<a href="Chest.html">chest</a> • <a href="../pages/Coffer.html">coffer</a>) • <a href="Bucket.html">Bucket</a> • <a href="Cabinet.html">Cabinet</a> • <a href="Cage.html">Cage</a> (<a href="../pages/Aquarium.html">aquarium</a> • <a href="../pages/Terrarium.html">terrarium</a>) • <a href="Coffin.html">Coffin</a> (<a href="../pages/Casket.html">casket</a> • <a href="../pages/Sarcophagus.html">sarcophagus</a>) • <a href="../pages/Restraint.html">Restraint</a> • <a href="../pages/Slab.html">Slab</a> • <a href="../pages/Statue.html">Statue</a> • <a href="../pages/Table.html">Table</a> • <a href="../pages/Throne.html">Throne</a> (<a href="Chair.html">chair</a>) • <a href="../pages/Weapon_rack.html">Weapon rack</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">工具</th><td><div style="padding: 0em 0.25em"><a href="Altar.html">Altar</a> • <a href="Bookcase.html">Bookcase</a> • Display (<a href="../pages/Display_case.html">display case</a> • <a href="../pages/Pedestal.html">pedestal</a>) • <a href="../pages/Hive.html">Hive</a> • <a href="../pages/Nest_box.html">Nest box</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">通道</th><td><div style="padding: 0em 0.25em"><a href="Bars.html">Bars</a> • Bridge • <a href="Door.html">Door</a> (<a href="../pages/Portal.html">portal</a>) • <a href="Floodgate.html">Floodgate</a> • <a href="../pages/Grate.html">Grate</a> • <a href="../pages/Hatch.html">Hatch</a> • <a href="../pages/Road.html">Road</a> • <a href="../pages/Window.html">Window</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">建造物</th><td><div style="padding: 0em 0.25em"><a href="Floor.html">Floor</a> • <a href="../pages/Fortification.html">Fortification</a> • <a href="../pages/Ramp.html">Ramp</a> • <a href="../pages/Stairs.html">Stairs</a> • <a href="Wall.html">Wall</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">机械与陷阱部件</th><td><div style="padding: 0em 0.25em"><a href="Axle.html">Axle</a> • <a href="../pages/Gear_assembly.html">Gear assembly</a> • Lever • <a href="../pages/Mechanism.html">Mechanism</a> • <a href="Millstone.html">Millstone</a> • <a href="../pages/Pipe_Section.html">Pipe section</a> • <a href="../pages/Pressure_Plate.html">Pressure plate</a> • <a href="../pages/Roller.html">Roller</a> • <a href="Screw_pump.html">Screw pump</a> • <a href="../pages/Support.html">Support</a> • <a href="Trap.html">Trap</a> • <a href="../pages/Water_wheel.html">Water wheel</a> • <a href="../pages/Windmill.html">Windmill</a></div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">其他建筑</th><td><div style="padding: 0em 0.25em"><a href="Archery_target.html">Archery target</a> • <a href="../pages/Vermin_catcher&#x27;s_shop.html">Vermin catcher's shop</a> • <a href="Siege_engine.html">Siege engine</a> • <a href="../pages/Trade_Depot.html">Trade depot</a> • <a href="Wagon.html">Wagon</a> • <a href="../pages/Well.html">Well</a> • <a href="../pages/Nest.html">Nest</a></div></td></tr>
+<tr><td colspan="2" style="background: transparent; padding: 0; text-align: center;"><hr /></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">相关文章</th><td><div style="padding: 0em 0.25em"><a href="../pages/Design_Strategies.html">Design strategies</a> • <a href="../pages/Bedroom_Design.html">Bedroom design</a> • <a href="../pages/Furniture_Industry.html">Furniture industry</a></div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creature examples - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Creature_examples" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Creature_examples.html">英文原页</a></nav>
+<h1>Creature examples<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 324185（2026-11-04T05:23:23Z）· <a href="https://dwarffortresswiki.org/index.php/Creature_examples" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><table>
+<tbody><tr>
+<td><span class="img-ph">🖼 Announce migrant icon.png</span>
+</td>
+<td>本文从 DF2014:Creature examples 迁移而来，对当前版本 DF（v53.17）可能不准确。更多信息见<a href="../pages/Version_migration.html" title="Version migration">此页</a>。
+</td></tr></tbody></table>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Creature_examples" title="DF2014:Creature examples"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p>本页旨在帮助想创建新生物的人。熟悉生物 raws 的人可自由往以下列表加 helpful/obscure（有用/冷僻）信息，帮助社区经验较浅者做生物。
+</p>
+<h2><span class="mw-headline" id="Dummy_creatures">虚拟生物</span></h2>
+<p>不 intended 用于一般游戏、而作参考或用于互动（后者大多可在https://dwarffortresswiki.org/index.php/Interaction_examples 找到）的生物。
+</p>
+<h3><span class="mw-headline" id="Material_Resource_Creature">材质资源生物</span></h3>
+<p>有时，你想在与特定生物或石材无关的互动中使用自定义材质。把它做成加 [SPECIAL] tag 的无机材质会阻止它几乎在所有地方出现，然而有些情形你需要用虚拟生物储存特殊材质，并改为引用该生物。
+</p>
+<table class="collapsible collapsed infobox gamedata">
+<tbody><tr><th scope="col"><div>Material Resource Creature</div></th></tr>
+<tr><td><div style="overflow: auto;"><pre>[CREATURE:MATERIALS]
+	[NAME:creature:creatures:creature]
+	[CASTE_NAME:creature:creatures:creature]
+	[DESCRIPTION:A living being of unknown description.]
+	[ARENA_RESTRICTED]
+	[DOES_NOT_EXIST]
+	[USE_MATERIAL_TEMPLATE:BLOOD:BLOOD_TEMPLATE][PREFIX:NONE]
+	[USE_MATERIAL_TEMPLATE:BURNING:STONE_TEMPLATE][PREFIX:NONE][STATE_NAME_ADJ:SOLID:flame magic][MELTING_POINT:0][BOILING_POINT:1][MAT_FIXED_TEMP:35000][DISPLAY_COLOR:6:0:1]
+	[USE_MATERIAL_TEMPLATE:BURNING_STRONG:STONE_TEMPLATE][PREFIX:NONE][STATE_NAME_ADJ:SOLID:flame magic][MELTING_POINT:0][BOILING_POINT:1][MAT_FIXED_TEMP:90000][DISPLAY_COLOR:6:0:1]
+	[USE_MATERIAL_TEMPLATE:FREEZING:SWEAT_TEMPLATE][STATE_NAME:ALL:ice magic][STATE_ADJ:ALL:frigid][ENTERS_BLOOD][PREFIX:NONE][STATE_COLOR:ALL:WHITE][DISPLAY_COLOR:7:0:1][EVAPORATES][MELTING_POINT:NONE][BOILING_POINT:4000][HEATDAM_POINT:4001][SPEC_HEAT:1]</pre></div></td></tr></tbody></table>
+<h3><span class="mw-headline" id="Instantly-evaporating_creature">瞬间蒸发生物</span></h3>
+<p>要让生物瞬间“poof”（噗）成细雾，你可把它转化成这个。
+</p>
+<table class="collapsible collapsed infobox gamedata">
+<tbody><tr><th scope="col"><div>Instantly evaporating creature</div></th></tr>
+<tr><td><div style="overflow: auto;"><pre>[CREATURE:POOF]
+	[ARENA_RESTRICTED]
+	[DOES_NOT_EXIST]
+	[DESCRIPTION:A creature that has evaporated.]
+	[NAME:fine mist:fine mists:fine mist]
+	[CASTE_NAME:fine mist:fine mists:fine mist]
+	[CREATURE_TILE:250][COLOR:0:0:0]
+	[NOT_BUTCHERABLE]
+	[BODY:BASIC_1PARTBODY]
+	[USE_MATERIAL_TEMPLATE:BREAK:CREATURE_EXTRACT_TEMPLATE]
+		[STATE_NAME:ALL:mist]
+		[STATE_COLOR:ALL:BLACK]
+		[MELTING_POINT:0]
+		[BOILING_POINT:1]
+		[HEATDAM_POINT:NONE]
+		[COLDDAM_POINT:NONE]
+		[PREFIX:NONE]
+	[TISSUE:BREAK]
+		[TISSUE_NAME:mist:NP]
+		[TISSUE_MATERIAL:LOCAL_CREATURE_MAT:BREAK]
+		[CONNECTS]
+		[FUNCTIONAL]
+		[STRUCTURAL]
+		[TISSUE_MAT_STATE:SOLID]
+		[TISSUE_SHAPE:LAYER]
+		[VASCULAR:50]
+	[TISSUE_LAYER:BY_CATEGORY:ALL:BREAK]
+	[BLOOD:LOCAL_CREATURE_MAT:BREAK:LIQUID]
+	[IMMOBILE]
+	[BODY_SIZE:0:0:1]</pre></div></td></tr></tbody></table>
+<p>你还可给它 ITEMCORPSE，若你想让它留下一件物品。
+</p>
+<h3><span class="mw-headline" id="Easily_Damaged_Creature">易受损生物</span></h3>
+<p>此生物可被任何伤害毁掉。你还可轻松改值，若想调查特定伤害类型。
+</p>
+<table class="collapsible collapsed infobox gamedata">
+<tbody><tr><th scope="col"><div>Easily damaged creature</div></th></tr>
+<tr><td><div style="overflow: auto;"><pre>[CREATURE:BREAKS_ON_ANY_HIT]
+	[DESCRIPTION:Something that breaks easily.]
+	[NAME:break:breaks:break]
+	[CASTE_NAME:break:breaks:break]
+	[CREATURE_TILE:'A'][COLOR:4:0:1]
+	[NO_THOUGHT_CENTER_FOR_MOVEMENT]
+	[PREFSTRING:breaking]
+	[BODY:BASIC_1PARTBODY]
+	[USE_MATERIAL_TEMPLATE:MUSCLE:MUSCLE_TEMPLATE]
+		[IMPACT_YIELD:1]
+		[IMPACT_FRACTURE:1]
+		[COMPRESSIVE_YIELD:1]
+		[COMPRESSIVE_FRACTURE:1]
+		[TENSILE_YIELD:1]
+		[TENSILE_FRACTURE:1]
+		[TORSION_YIELD:1]
+		[TORSION_FRACTURE:1]
+		[SHEAR_YIELD:1]
+		[SHEAR_FRACTURE:1]
+		[BENDING_YIELD:1]
+		[BENDING_FRACTURE:1]
+	[TISSUE:SILK]
+		[TISSUE_NAME:flesh:NP]
+		[TISSUE_MATERIAL:LOCAL_CREATURE_MAT:MUSCLE]
+		[MUSCULAR]
+		[FUNCTIONAL]
+		[STRUCTURAL]
+		[RELATIVE_THICKNESS:1]
+		[CONNECTS]
+		[TISSUE_SHAPE:LAYER]
+	[TISSUE_LAYER:BY_CATEGORY:BODY:SILK]
+	[BODY_SIZE:0:0:4000]
+	[IMMOBILE]</pre></div></td></tr></tbody></table>
+<h2><span class="mw-headline" id="Creatures_with_unusual_physiologies">生理异常生物</span></h2>
+<h3><span class="mw-headline" id="Creature_made_of_plants">植物构成生物</span></h3>
+<p>除植物生理外，此生物还有身体部件在屠宰时转化为真实植物。本例用两种组织。你可轻松用不同种类植物制整只生物，较大身体部件会产出更多植物。这非常有用，因植物在不同种互动中用，与动物部件不同。例如，你可用此诀从动物身体部件得酒或线。本例需生物 raw 文件和植物 raw 文件两件才能行。
+</p>
+<table class="collapsible collapsed infobox gamedata">
+<tbody><tr><th scope="col"><div>Plant-based creature (Creature raw)</div></th></tr>
+<tr><td><div style="overflow: auto;"><pre>[CREATURE:FLEURBERRI_AMT]
+	[DESCRIPTION:A large, sun-loving creature, made up of a mixture of plant and animal tissues.  Its heart is a valuable berry.]
+	[NAME:fleurberri:fleurberris:fleurberri]
+	[CASTE_NAME:fleurberri:fleurberris:fleurberri]
+	[CREATURE_TILE:'F'][COLOR:2:0:1]
+	[LARGE_ROAMING]
+	[NOBONES]
+	[NATURAL][BENIGN]
+	[MEANDERER]
+	[BIOME:GRASSLAND_TEMPERATE]
+	[BIOME:SHRUBLAND_TEMPERATE]
+	[BIOME:SAVANNA_TEMPERATE]
+	[POPULATION_NUMBER:15:30]
+	[CLUSTER_NUMBER:3:5]
+	[FREQUENCY:50]
+	[PREFSTRING:juicy berries]
+	[BODY:QUADRUPED:BRAIN:SPINE:2EYES:MOUTH:HEART]
+	[BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS]
+	[BODY_DETAIL_PLAN:STANDARD_MATERIALS]
+	[BODY_DETAIL_PLAN:STANDARD_TISSUES]
+	[USE_MATERIAL_TEMPLATE:WOOD:WOOD_TEMPLATE]
+		[BUTCHER_SPECIAL:WOOD:NONE] &lt;--This will cause the wood body parts to become logs when butchered.
+	[TISSUE:CORTEX]
+		[TISSUE_NAME:cortex:NP]
+		[THICKENS_ON_ENERGY_STORAGE]
+		[SCARS]
+		[TISSUE_MATERIAL:PLANT_MAT:FLEURBERRI_PLANT_AMT:STRUCTURAL] &lt;--This is the line to make the body part out of plant.  The plant must also have a BUTCHER_SPECIAL:PLANT:NONE tag for this to work.
+		[RELATIVE_THICKNESS:1]
+		[HEALING_RATE:100]
+		[VASCULAR:3]
+		[PAIN_RECEPTORS:5]
+		[CONNECTS]
+		[TISSUE_SHAPE:LAYER]
+		[SETTABLE]
+		[SPLINTABLE]
+	[TISSUE:PLANT]
+		[TISSUE_NAME:vascular tissue:NP]
+		[THICKENS_ON_ENERGY_STORAGE]
+		[SCARS]
+		[TISSUE_MATERIAL:PLANT_MAT:FLEURBERRI_PLANT_AMT:STRUCTURAL]
+		[RELATIVE_THICKNESS:1]
+		[HEALING_RATE:100]
+		[VASCULAR:3]
+		[PAIN_RECEPTORS:5]
+		[CONNECTS]
+		[TISSUE_SHAPE:LAYER]
+		[SETTABLE]
+		[SPLINTABLE]
+	[TISSUE:PITH]
+		[TISSUE_NAME:pith:NP]
+		[ARTERIES]
+		[FUNCTIONAL]
+		[TISSUE_MATERIAL:LOCAL_CREATURE_MAT:WOOD]
+		[RELATIVE_THICKNESS:2]
+		[VASCULAR:5]
+		[PAIN_RECEPTORS:50]
+		[CONNECTS]
+		[TISSUE_SHAPE:LAYER]
+	[TISSUE:BERRY] &lt;--Define the plant-based tissue here.
+		[TISSUE_NAME:berry:NP]
+		[FUNCTIONAL]
+		[STRUCTURAL]
+		[SCARS]
+		[TISSUE_MATERIAL:PLANT_MAT:FLEURBERRI_BERRY_AMT:STRUCTURAL] &lt;-- A different kind of plant. Use as many types as you want.
+		[RELATIVE_THICKNESS:1]
+		[HEALING_RATE:100]
+		[VASCULAR:10]
+		[PAIN_RECEPTORS:5]
+		[CONNECTS]
+		[TISSUE_SHAPE:LAYER]
+	[BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:CORTEX:NONE:PLANT:PITH:NONE]
+	[SELECT_TISSUE_LAYER:ALL:BY_CATEGORY:HEART]
+		[SET_LAYER_TISSUE:BERRY] &lt;--This will set the selected layer or layers as the plant-based tissue.
+		[TL_MAJOR_ARTERIES]
+	[USE_MATERIAL_TEMPLATE:SAP:PLANT_EXTRACT_TEMPLATE]
+		[STATE_NAME_ADJ:ALL:sap]
+	[BLOOD:LOCAL_CREATURE_MAT:SAP:LIQUID]
+	[CREATURE_CLASS:PLANT]
+	[BODY_SIZE:0:0:50000]
+	[BODY_SIZE:1:0:100000]
+	[BODY_SIZE:2:0:400000]
+	[BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]
+	[BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110]
+	[APPLY_CREATURE_VARIATION:MOUTH_BITE_ATTACK]
+	[APPLY_CREATURE_VARIATION:KICK_ATTACK]
+	[MAXAGE:10:20]
+	[DIURNAL]
+	[CASTE:FEMALE]
+	[FEMALE]
+	[MULTIPLE_LITTER_RARE]
+	[CASTE:MALE]
+	[MALE]
+	[SET_TL_GROUP:BY_CATEGORY:ALL:CORTEX]
+		[TL_COLOR_MODIFIER:PINK:1:GREEN:5]
+			[TLCM_NOUN:body:SINGULAR]</pre></div></td></tr></tbody></table>
+<table class="collapsible collapsed infobox gamedata">
+<tbody><tr><th scope="col"><div>Plant based creature (Plant raw)</div></th></tr>
+<tr><td><div style="overflow: auto;"><pre>Fleurberri plants and berries: Found inside a FLEURBERRI_AMT creature.
+They work exactly like regular plants, the only difference is that their structural materials have a BUTCHER_SPECIAL tag.
+You can make a creature entirely out of plants.  You can even give the plants meat-like names and make them out of meat to get brewable 'meat'.  (They will still be stockpiled as plants though.)
+
+[PLANT:FLEURBERRI_PLANT_AMT]
+	[NAME:fleurberri strip]
+	[NAME_PLURAL:fleurberri strips]
+	[ADJ:fleur berry]
+	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+		[MATERIAL_VALUE:1]
+		[EDIBLE_VERMIN]
+		[EDIBLE_RAW]
+		[EDIBLE_COOKED]
+		[BUTCHER_SPECIAL:PLANT:NONE] &lt;-- This is the important part!
+	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+	[PICKED_TILE:21]
+	[PICKED_COLOR:2:0:1]
+	[USE_MATERIAL_TEMPLATE:MILL:PLANT_POWDER_TEMPLATE]
+		[STATE_NAME_ADJ:ALL_SOLID:fleurberri flour]
+		[STATE_COLOR:ALL_SOLID:GREEN]
+		[DISPLAY_COLOR:2:0:1]
+		[MATERIAL_VALUE:20]
+		[EDIBLE_VERMIN]
+		[EDIBLE_COOKED]
+		[PREFIX:NONE]
+	[MILL:LOCAL_PLANT_MAT:MILL]
+	[WET]
+	[DRY]
+	[VALUE:5]
+	[PREFSTRING:crunch]
+
+[PLANT:FLEURBERRI_BERRY_AMT]
+	[NAME:fleur berry]
+	[NAME_PLURAL:fleur berries]
+	[ADJ:fleur berry]
+	[USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+		[MATERIAL_VALUE:10]
+		[EDIBLE_VERMIN]
+		[EDIBLE_RAW]
+		[EDIBLE_COOKED]
+		[BUTCHER_SPECIAL:PLANT:NONE] &lt;-- This is the important part!
+	[BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+	[PICKED_TILE:58]
+	[PICKED_COLOR:4:0:1]
+	[WET]
+	[DRY]
+	[VALUE:15]
+	[USE_MATERIAL_TEMPLATE:DRINK:PLANT_ALCOHOL_TEMPLATE]
+		[STATE_NAME_ADJ:ALL_SOLID:frozen fleurberri wine]
+		[STATE_NAME_ADJ:LIQUID:fleurberri wine]
+		[STATE_NAME_ADJ:GAS:boiling fleurberri wine]
+		[MATERIAL_VALUE:15]
+		[DISPLAY_COLOR:4:0:1]
+		[EDIBLE_RAW]
+		[EDIBLE_COOKED]
+		[PREFIX:NONE]
+	[DRINK:LOCAL_PLANT_MAT:DRINK]
+	[PREFSTRING:rarity]</pre></div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

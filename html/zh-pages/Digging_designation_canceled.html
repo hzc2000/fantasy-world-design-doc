@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digging designation canceled - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Digging_designation_canceled" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Digging_designation_canceled.html">英文原页</a></nav>
+<h1>Digging designation canceled<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 316387（2026-06-27T20:42:42Z）· <a href="https://dwarffortresswiki.org/index.php/Digging_designation_canceled" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Digging_designation_canceled" title="DF2014:Digging designation canceled"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><b>挖掘指定取消：发现潮湿地/温湿地（damp stone located）。</b></p>
+<p>此错误信息暂停游戏并缩放到温暖或潮湿石头所在位置，可在劳动菜单 Standing orders 选项卡 Other 选项卡禁用。v53.12 起。</p>
+<p>温暖或潮湿石头可能非常危险，因为它表明附近有岩浆或水。然而，石头可能因岩浆/水在方格旁、直接上方或直接下方而温暖/潮湿——大多数时候你并不知道是哪种。只有靠近表面、发现潮湿石头位于已知浑浊池或河流下方时你才知道。</p>
+<p>在此例中，围绕屠夫的房间挖掘被取消，因为最后一格（右下）位于池底之下。池已知，因为它在表面。注意上层潮湿地的黏土下方仍可挖掘。最安全的做法是后退几格、向上挖一 z 层再接近，重复直到浮出岩浆/水表面。注意向上挖楼梯时你不会收到警告。若计划挖楼梯到更高 z 层，务必确认途中无重型含水层或岩浆！</p>
+<p>侧视剖面：</p>
+<pre>Below tile / Beside tile / Above tile / Key
+#######
+↑ __o #   # ## ### ## ## ### ## ## #  Warm stone
+z ## #~~# # _o # ~~# # ## #~~# # #    Square that was just canceled
+axis ## #~~# # ## #~~# # ## #~~# # ~  Magma
+↓ ### ## ## ### ## ## __o # # ## _    Floor of the tunnel
+####### ####### ####### o Miner
+# Unmined stone</pre>
+<p>仅中间情形挖掉刚取消的方格不安全：第一与最后情形之间，你的矿工与流体间有地板。</p>
+<p>若潮湿石头由含水层引起，潮湿石头旁的空方格会充满水，轻含水层慢、重型含水层快。</p>
+<p>公告可改以添加重新居中与暂停，或在设置中，或编辑 announcements.txt。</p>
+<p>若你装有 DFHack，可启用 “Damp dig” 或 “Warm dig” 模式。若你不想取消挖掘指定，例如从轻含水层挖矿石，可在指定方格时启用相应模式。点工具栏图标设所需模式。</p>
+<p>截图中，上行无特殊模式指定；第二行启用 damp dig；第三行启用 warm dig；第四行同时启用 damp 与 warm dig。</p>
+<p>ASCII 模式中，以 warm 和/或 damp dig 模式指定的方格会以适当颜色闪烁。</p>
+<p>还有选项可为 z 层上现有指定追溯启用 damp 或 warm dig 模式。</p>
+<h2><span class="mw-headline" id="Error_Messages_FAQ">错误信息常见问题</span></h2>
+<ul><li>Dwarf cancels task: Could not find path（矮人取消任务：无法找到路径）</li>
+<li>Dwarf cancels task: Dropoff inaccessible（矮人取消任务：投放点不可达）</li>
+<li>Dwarf cancels task: Dangerous terrain（矮人取消任务：危险地形）</li>
+<li>Dwarf cancels task: Forbidden area（矮人取消任务：禁止区域）</li>
+<li>Dwarf cancels task: Handling dangerous creature（矮人取消任务：处理危险生物）</li>
+<li>Dwarf cancels task: Hunting vermin for food（矮人取消任务：猎取害虫作食物）</li>
+<li>Dwarf cancels task: Interrupted（矮人取消任务：被打断）</li>
+<li>Dwarf cancels task: Job item lost or destroyed（矮人取消任务：工作物品丢失或毁坏）</li>
+<li>Dwarf cancels Store Item: Job item misplaced（矮人取消存放物品：工作物品放错）</li>
+<li>Dwarf cancels Store Item: Item inaccessible（矮人取消存放物品：物品不可达）</li>
+<li>Dwarf cancels task: Too injured（矮人取消任务：受伤过重）</li>
+<li>Dwarf cancels Butcher an animal: Needs butcherable unrotten nearby item.（矮人取消屠宰动物：需要可屠宰的未腐烂近邻物品）</li>
+<li>Dwarf cancels Construct Building: cannot reach site（矮人取消建造建筑：无法抵达工地）</li>
+<li>Dwarf cancels Construct Building: Item blocking site（矮人取消建造建筑：物品阻塞工地）</li>
+<li>Dwarf cancels construction of Wall: Creature occupying site（矮人取消建墙：生物占用工地）</li>
+<li>Dwarf cancels Decorate: Needs improvable item（矮人取消装饰：需要可改善物品）</li>
+<li>Dwarf cancels Make rock object: Needs non-economic rock（矮人取消制造石制品：需要非经济石）</li>
+<li>Dwarf cancels Make rock short sword: Needs sharpenable rock（矮人取消制造石短剑：需要可磨利的石）</li>
+<li>Dwarf cancels Pickup Equipment: Equipment mismatch（矮人取消拾取装备：装备不匹配）</li>
+<li>Dwarf cancels fill pond: Inappropriate building（矮人取消注池：不合适建筑）</li>
+<li>Miner cancels dig: Inappropriate dig square（矿工取消挖掘：不合适挖掘方格）</li>
+<li>Digging designation canceled: Warm / Damp stone located（挖掘指定取消：发现温暖/潮湿石头）</li>
+<li>Cat cancels Store Item in Stockpile: Too injured（猫取消存放物品：受伤过重）</li>
+<li>Troll cancels task: In custody（巨魔取消任务：被拘押）</li>
+<li>Diplomacy Stymied - A diplomat has left unhappy（外交受阻——外交官不悦离开）</li>
+<li>Their wagons have bypassed your inaccessible site（他们的马车绕过了不可达地点）</li></ul>
+<p><a href="https://dwarffortresswiki.org/index.php/FAQ" title="FAQ">Add a question to this FAQ（向此 FAQ 添加问题）</a></p>
+<p><a href="https://dwarffortresswiki.org/index.php/FAQ" title="FAQ">Back to the Main FAQ（返回主 FAQ）</a></p>
+<h3><span class="mw-headline" id="Water_FAQ">水 FAQ</span></h3>
+<ul><li>How do I move water up levels?（如何把水移上层？）</li>
+<li>How do I stop water moving up levels?（如何阻止水向上层移动？）</li>
+<li>Can dwarves swim to the surface for air?（矮人能游到水面呼吸吗？）</li>
+<li>How long does it take for a dwarf/goblin/creature to drown?（矮人/哥布林/生物溺死需多久？）</li>
+<li>How deep is the water?（水有多深？）</li>
+<li>Is it possible to melt ice?（可以融化冰吗？）</li>
+<li>How do I build a well?（如何建井？）</li>
+<li>How do I channel a path for water?（如何给水开渠？）</li>
+<li>Will water push items around?（水会推动物品吗？）</li>
+<li>Can I build a dam to stop the water?（可建水坝挡水吗？）</li>
+<li>Digging designation canceled: Damp stone located（挖掘指定取消：发现潮湿石头）</li>
+<li>What is the best way to proceed on a map with no rivers? Will my dwarves die of thirst?（无河地图最佳进行方式？矮人会渴死吗？）</li>
+<li>How can I divert a river to allow safe(ish) indoor fishing?（如何改道河流以安全室内捕鱼？）</li>
+<li>How can I dig through an aquifer?（如何挖穿含水层？）</li>
+<li>How do I purify my water?（如何净化水？）</li></ul>
+<p><a href="https://dwarffortresswiki.org/index.php/FAQ" title="FAQ">Add a question to this FAQ</a></p>
+<p><a href="https://dwarffortresswiki.org/index.php/FAQ" title="FAQ">Back to the Main FAQ</a></p>
+<h3><span class="mw-headline" id="Magma_FAQ">岩浆 FAQ</span></h3>
+<ul><li>Practically everything Magma related（几乎一切岩浆相关）</li>
+<li>What can I use to make magma-proof items?（可用来制耐岩浆物品的材料？）</li>
+<li>How do I channel magma?（如何开渠岩浆？）</li>
+<li>Digging designation canceled: Warm stone located（挖掘指定取消：发现温暖石头）</li>
+<li>Where can I find magma?（哪里找岩浆？）</li>
+<li>Can magma cremate dead dwarves instead of burying them?（岩浆可焚尸而非埋葬吗？）</li></ul>
+<p><a href="https://dwarffortresswiki.org/index.php/FAQ" title="FAQ">Add a question to this FAQ</a></p>
+<p><a href="https://dwarffortresswiki.org/index.php/FAQ" title="FAQ">Back to the Main FAQ</a></p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

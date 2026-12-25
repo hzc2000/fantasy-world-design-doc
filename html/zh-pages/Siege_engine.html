@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siege engine - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Siege_engine" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Siege_engine.html">英文原页</a></nav>
+<h1>Siege engine<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Siege_engine" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（9 节）</summary><ul><li style="margin-left:0px"><a href="#Building_Siege_Engines">1 建造攻城器械</a></li><li style="margin-left:0px"><a href="#Using_Siege_Engines_simple">2 使用攻城器械（简单）</a></li><li style="margin-left:0px"><a href="#Special_considerations">3 特别注意事项</a></li><li style="margin-left:0px"><a href="#Safety_Warning">4 安全警告</a></li><li style="margin-left:0px"><a href="#Using_Siege_Engines_advanced">5 使用攻城器械（进阶）</a></li><li style="margin-left:16px"><a href="#Placement">5.1 部署</a></li><li style="margin-left:16px"><a href="#Skill_and_Quality">5.2 技能与品质</a></li><li style="margin-left:16px"><a href="#In_Battle">5.3 实战</a></li><li style="margin-left:16px"><a href="#Ballista_battery">5.4 弩炮阵列</a></li><li style="margin-left:0px"><a href="#Catapults_as_stone_movers">6 投石车作搬石机</a></li><li style="margin-left:0px"><a href="#Gatling_Catapults">7 加特林投石车</a></li><li style="margin-left:0px"><a href="#Bugs">8 错误</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Siege_engine">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。🖼 <span class="fname"><a href="../pages/File.html">File</a>:Giant_mosquito_sprite.png</span>——此功能有未修复错误，见 <a href="../pages/Bugs.html">Bugs</a> 节。</p>
+<p><figure>🖼 <span class="fname">File:<a href="../pages/Catapult.html">Catapult</a>.png</span>；🖼 <span class="fname">File:<a href="../pages/Ballista.html">Ballista</a>.png</span>；🖼 <span class="fname">File:Bolt_thrower.png</span></figure>《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》中的攻城器械（siege engine）是半建筑、半重型武器，包括投石车（catapult）、弩炮（ballista）和弩箭投掷器（<a href="../pages/Bolt_thrower.html">bolt thrower</a>）。三者都能以巨大射程发射危险抛射物（超过一屏宽，投石车约 80 到 100 图块，弩炮 130 到 200 图块之间，弩箭投掷器约 60 图块）。弩炮箭（<a href="Ballista_arrow.html">ballista arrow</a>）可杀伤其路径上每个生物，无论敌友；投石车巨石爆炸成危险破片，可伤附近任何人；弩箭投掷器可在速射时改变方向，取决于目标位置。</p>
+<p>与名称暗示相反，攻城器械只防御部署，没有围攻会用它们打你（尽管将来版本计划用攻城器械打你的要塞）。</p>
+<p>建造攻城设备与器械本体都需要指定了“<a href="../pages/Siege_Engineering.html">Siege engineering</a>”（攻城工程）劳动的矮人，使用“<a href="../pages/Siege_engineer.html">Siege engineer</a>”（攻城工程师）技能。</p>
+<p>玩家决定每台器械何时（或是否）主动射击；激活时，一台器械由一名攻城操作员（<a href="../pages/Siege_operator.html">siege operator</a>）操控。</p>
+<p>弩炮需要专用弹药——弩炮箭，由木原木在攻城作坊（<a href="../pages/Siege_Workshop.html">siege workshop</a>）制成（可选地尖上装金属弩炮箭头，由武器匠（<a href="../pages/Weaponsmith.html">weaponsmith</a>）在锻炉制成），而投石车用简单石料作弹药。投石车遵从经济石限制，且完全不能发射黏土（<a href="Clay.html">clay</a>）。弩箭投掷器需要——顾名思义——弩箭（<a href="../pages/Bolts.html">bolts</a>），与十字弩所用相同。</p>
+<h2 id="Building_Siege_Engines">1 建造攻城器械（<a href="Building.html">Building</a> <a href="../pages/Siege_Engines.html">Siege Engines</a>）</h2>
+<p>要建一台攻城器械，你首先需在攻城作坊至少生产三件投石车、弩炮或弩箭投掷器部件；投石车由任意 3 件投石车部件制成，弩炮由任意 3 件弩炮部件制成。弩箭投掷器由 1 件弩箭投掷器部件、一个大箱（<a href="Bin.html">bin</a>）、一根绳（<a href="../pages/Rope.html">rope</a>）或链（<a href="Chain.html">chain</a>）和一个机制装置（<a href="../pages/Mechanism.html">mechanism</a>）制成。所有部件由任意木材在攻城作坊制成。除此之外，“部件”是通用的——不存在特定“子类型”，除三种器械类型部件的区别外。部件品质对器械运转无影响，所以除非为提升要塞建筑价值，无需产出高品质部件。</p>
+<p>有了部件后，你便可像建其它建筑一样建对应器械，选择想用来造该器械的部件。组装好的投石车或弩炮本质上是 3×3 建筑，不能移动，除非拆下再在新工地重装。不过投石车和弩炮不阻挡移动，所以不用担心在走廊里建它们。</p>
+<p>弩箭投掷器略有不同。它们只有 1×1，但操作时矮人必须站在相邻方格、背向射击方向。所以若弩箭投掷器要向所有方向射击，需用建造时高亮的全部 3×3 方格。与其它攻城器械不同，矮人不会穿过弩箭投掷器本身。</p>
+<h2 id="Using_Siege_Engines_simple">2 使用攻城器械（简单）（Using Siege Engines (simple)）</h2>
+<p>安置攻城器械时，你选择其朝向。可以是 8 个基本方向（8 <a href="Cardinal.html">cardinal</a> directions）。</p>
+<p>投石车与弩炮将永远保持建造朝向。弩箭投掷器可任意重新定向。</p>
+<p>在攻城器械菜单中，你可改变模式：</p>
+<ul><li><kbd>-</kbd>（Not in use，未使用）。此器械将无人看管。若已装载，不会卸载。</li>
+<li><kbd>L</kbd>oaded（已装载）：一名攻城操作员会装载此器械，之后无人看管。</li>
+<li><kbd>P</kbd>repare to <a href="Fire.html">fire</a>（准备射击）：攻城操作员会装载器械并留守等待进一步命令。</li>
+<li><kbd>T</kbd>raining（训练）：攻城操作员会持续射击与重装，若有射箭靶（<a href="Archery_target.html">archery target</a>）或敌人则射之。</li>
+<li><kbd>F</kbd>ire at enemies（向敌射击）：攻城操作员会装载器械、等待敌人出现、出现时射击。</li></ul>
+<p>这些设定也可从 🖼 <span class="fname">File:Ui_P.png</span> P（<a href="../pages/Places.html">places</a>）菜单的“Siege engines”（攻城器械）标签页为所有器械一并更改。</p>
+<p>一旦器械被下令射击（或准备射击），指定了攻城操作劳动的矮人会响应并报到器械处。矮人会（重新）装载任何当前未装载的攻城器械；除非对所有矮人禁用此劳动、或禁用每件弹药（或以其它方式阻断通往它的路，如锁门或用藏身区（<a href="Burrow.html">burrow</a>）），没有办法阻止此事。</p>
+<p>弹药落地即毁坏，除非它落下一 <a href="../pages/Z.html">Z</a> 层，随后无害落下（见下文）。</p>
+<pre> ########
+ ▒▒▒..._#
+ ◘═╡..._#
+ ▒▒▒..._#
+ ########</pre>
+<p>此射击场末端的沟道（<a href="Channel.html">channel</a>）能保存石料。对投石车，通常余石多到不需要此法，但可用于快速运石，或 simply（仅）立一个自包含训练区。在户外崎岖地面上射投石车时，有时也能观察到相似效果。</p>
+<p>此设计可用吊桥（<a href="Drawbridge.html">drawbridge</a>）代替墙进一步改进：吊桥升起时像墙一样偏转石料落入下方沟道。要塞遇袭时，可放下吊桥让投石车射击。</p>
+<pre> ####################
+ ▒▒▒..._╥............
+ ◘═╡..._║............
+ ▒▒▒..._╨............
+ ####################</pre>
+<p>Drawbridge raised deflecting <a href="../pages/Stones.html">stones</a> into channel.（吊桥升起，偏转石料入沟。）</p>
+<pre> ####################
+ ▒▒▒...╔╗...........
+ ◘═╡...║║...........
+ ▒▒▒...╚╝...........
+ ####################</pre>
+<p>Drawbridge lowered allowing catapult to shoot down the corridor.（吊桥放下，让投石车沿走廊射击。）</p>
+<h2 id="Special_considerations">3 特别注意事项（Special considerations）</h2>
+<p>投石车与弩炮射界窄，横约 19 度。早期版本只能向基本方向直射，但 53.01 及以后版本可瞄准射弧内任何目标。</p>
+<p>投石车与弩炮都只沿至多 4 个 Z 层瞄准射击（据近期 !!<a href="../pages/‼SCIENCE‼.html">science</a>!! 实验）。</p>
+<p>投石车发射的巨石撞击时会爆炸成 ☼Sharp☼（锋利）岩石碎片。</p>
+<p>投石车最小射程约为每差一 Z 层 4 个水平图块，巨石才会在此距离后爆炸成碎片，尽管据 BlindIRL 在此范围内也可不开爆炸射击。</p>
+<p>与弩炮箭一样，投石车巨石能且会对其穿过的任何单位造成伤害。</p>
+<p>弩炮从俯卧（prone）生物上方射过，不会命中它们。</p>
+<p>三者都会透过防御墙（<a href="../pages/Fortifications.html">fortifications</a>）射击。</p>
+<p>攻城操作员是平民，因此敌单位攻击他们时会吓跑。然而，53.01 及以后版本中，他们比大多数平民更少这样。</p>
+<p>至于实际偏差量，攻城器械瞄准正好 60 图块远处、左右至多 10 图块（若该射击“unskilled”（不熟练）），合成为 19 度散布（每侧 9.5 度）。游戏生成 0 到 14 的 3 个随机数，检查任一是否小于该单位的有效攻城操作员技能等级（其中 <a href="../pages/Dabbling.html">Dabbling</a>（略懂）为 0，<a href="../pages/Legendary.html">Legendary</a>（传奇）为 15，Nausea/Winded/Stunned/Fever 等状态异常各可把等级降低至多 50%），以决定横向漂移是否应消除。由此得到如下几率：</p>
+<table class="wt"><tr><th>等级（<a href="Skill.html">Skill</a> <a href="../pages/Level.html">level</a>）</th><th>消除漂移几率</th></tr>
+<tr><td>Adequate（合格）</td><td>34.9%</td></tr>
+<tr><td>Competent（熟练）</td><td>48.8%</td></tr>
+<tr><td><a href="../pages/Proficient.html">Proficient</a>（精通）</td><td>70.4%</td></tr>
+<tr><td>Talented（天才）</td><td>78.4%</td></tr>
+<tr><td>Professional（专业）</td><td>93.6%</td></tr>
+<tr><td>Accomplished（ accomplished，老练）</td><td>96.3%</td></tr>
+<tr><td>High <a href="../pages/Master.html">Master</a>（高级大师）</td><td>99.76%</td></tr>
+<tr><td><a href="../pages/Grand_master.html">Grand Master</a>（宗师）</td><td>99.97%</td></tr>
+<tr><td>Legendary（传奇）</td><td>100%</td></tr></table>
+<h2 id="Safety_Warning">4 安全警告（Safety Warning）</h2>
+<p>弩炮能且会杀死路径上的一切！弩炮箭可命中箭头穿过方格中的任何单位。它们是中度危险的武器，火锥（cone of fire）中任何位置都绝不能有友军，包括箭头在器械上装载所占空间。务必沿射弧指定大片限制交通区（restricted <a href="../pages/Traffic_area.html">traffic area</a>）并让矮人远离该区，或更好，在其前方以防御墙（fortifications）围挡一切，防止所有友军交通，或两者皆做。射击似乎会一直飞行直到撞墙或飞出屏幕；普通弩炮最大射程约 150 图块。若弩箭穿过树的任何部分，树将消失，大概被削成牙签。[1]</p>
+<p>同样，投石车石料可命中并伤及路径上的矮人，撞击产生的破片也可造成伤害。</p>
+<p>在开阔地用投石车射击可能提供一些肉：如上所述，操作员若有动物会以之为目标。然而，杀死一些大象它们不会善罢甘休。若你的矮人或商队护卫恰在猎同一动物（因而靠近它），你还有轻微杀死他们的风险。</p>
+<p>攻城武器设为“Practice fire”（练习射击）会反复射击，可能浪费大量弹药——设为“Fire at enemies”（向敌射击）则无目标后停火。</p>
+<h2 id="Using_Siege_Engines_advanced">5 使用攻城器械（进阶）（Using Siege Engines (advanced)）</h2>
+<h3 id="Placement">5.1 部署（Placement）</h3>
+<p>攻城器械可瞄准的偏差很小，因为射界约 10-20 度宽（<a href="Siege.html">Siege</a> 更新后改变）。由于巨大的盲区，建议备好位置，使敌人被 channel（引导）穿过射界。</p>
+<p>攻城操作员是平民！敌人来攻击他们时，他们可能停火逃跑。因此应把器械放在壕沟（<a href="../pages/Moat.html">moat</a>）后或防御墙后，或以其它方式遮蔽其位置入口。</p>
+<p>攻城器械可透过防御墙射击，如同任何抛射武器。由于防御墙似乎对来袭弩箭与箭支提供一些防护，通常用此保护器械是好主意。攻城器械可透过任意厚度的防御墙射击。射击路径上更远的防御墙也不会阻碍它。</p>
+<p>操控弩炮的操作员站在武器侧面，而非后面，其视线偏离射线。若墙挡住其到目标的视线，他们不会射击。这在试图沿 1 宽狭窄走廊射击时最显著；用防御墙建墙可让矮人操作员透过墙看见并更自由地向目标射击。投石车与弩箭投掷器从后面操作，不受此影响。</p>
+<h3 id="Skill_and_Quality">5.2 技能与品质（Skill and <a href="../pages/Quality.html">Quality</a>）</h3>
+<p>攻城器械造成的伤害完全基于所用弹药的材料与品质——器械所用部件的品质完全无影响。</p>
+<p>若你想要高质量攻城器械部件（如提升要塞建筑价值），唯一方法是让受训工程师（<a href="Engineer.html">engineer</a>）制作，唯一训练工程师的方法是造部件或弹药。组装与拆卸攻城器械不训练 siege engineer 技能。矮人在远未达 Legendary 前偶尔会产出杰作，但准备好浪费数百根原木，直到你有三件杰作部件。把工程师练到 Proficient（新要塞能买到的最高等级）约需 120 根原木。成为 Legendary 需 600 根原木。</p>
+<p>操作员技能影响重装时间与精准度。不熟练矮人装一台投石车要花整整一个月；Legendary 操作员且弹药在旁，能对奔跑敌人多发数次。</p>
+<p>操作员最好通过向附近的坑（<a href="../pages/Pit.html">pit</a>）射击训练（省弹药并确保弹药留在器械附近）。建议每台器械有多名熟练操作员，因为作为平民，他们决定休息时无法强制行动。已提升力量（<a href="../pages/Strength.html">strength</a>）统计的矮人装载器械远快于他人，是操作员职位的很好候选（有经验操作员可交叉训练力量）。应及早开始训练：一名操作员成 Proficient 可花一年，再两年才终至 Legendary；届时他已消耗 300 发。</p>
+<p>装载弩炮箭似乎比装投石车快得多，大概因抛射物轻得多。</p>
+<p>另一方法是交叉训练任何当前无用事可做的高技能矮人。力量与敏捷（<a href="../pages/Agility.html">agility</a>）各几级、一台空闲攻城器械、附近充足弹药，一名矮人至多几个季节就可成 Legendary siege <a href="../pages/Operator.html">operator</a>（传奇攻城操作员），防御更灵活，该幸运矮人也多几级。轮换传奇矿工去攻城操作再去搬石，可建立高效循环。</p>
+<h3 id="In_Battle">5.3 实战（In Battle）</h3>
+<p>投石车在战斗情形下一般不如弩炮有效。发射的岩石常从锁甲（mail <a href="Armor.html">armor</a>）上 glancing off（滑开），使其杀哥布林都不合适；而且非常不准。弹药易于补充，使其理想作靶子练习且制作使用非常便宜。</p>
+<p>尖上装较软材料（如木）的弩炮箭可从普通衣物上滑开，使箭头的选择变得重要。然而，箭一次发射可命中多个目标。这使弩炮比投石车效率高出许多倍，后者以弧线射击每发只命中几个图块，对任何比小而无甲之敌更大的目标几乎无用。穿过太多相继目标的弩炮箭将丢失或损毁；上限似乎是命中约 5-6 个哥布林大小目标后箭即丢失。在箭轨迹末端加一条沟，待攻击者清除后可回收昂贵的弩箭。</p>
+<p>弩箭投掷器使用与十字弩相同的弩箭（bolts），但内部储存大量弹药，而非逐支装载。尽管如此，速射很快耗光弹药，备用弩箭储存应放在附近。金属弩箭更佳，但仅凭射击量，哪怕木弩箭也可找到未覆盖弱点，或在弹药充足时硬穿透较弱护甲。</p>
+<p>你想真正用于防御的攻城器械不应设为自由射击，因为这很可能意味着你真正需要时它未装载待命。应在其它器械上训练操作员。可在一组投石车上训练操作员，用一组弩炮防要塞。</p>
+<p>时机到来时，关掉所有训练器械，把要用的都设为准备射击，使操作员就位；若部分器械当前未装载，指定拆卸它们，防止操作员装训练武器而非射击真武器。或者，用藏身区限制的平民警报等级，确保训练投石车不在任何允许的藏身区内。</p>
+<p>记住，操作员是平民。他们不在乎要塞存亡：饥渴、睡眠与休息永远优先。训练的操作员多于器械数是明智的，危急时禁用他们的一切其它工作。确保操作员不逃跑的最有效方法，是在关键时刻把他们与攻城器械锁在一起。</p>
+<h3 id="Ballista_battery">5.4 弩炮阵列（Ballista battery）</h3>
+<p>若把弩炮放得足够近，你可完全覆盖两到三图块宽走廊。由于攻城器械是 3×3，需错开（staggered），每台都经前方那台的边缘射击。这对操作员可能危险。为最小化风险，放防御墙防止矮人走太远，且只设一个通往弩炮室的入口。哪怕无理由，矮人仍可能有走入火线的风险。</p>
+<pre>三图块宽走廊（炮阵室 5 图块宽）
+                          ╗═══
+══════════════════════════╦══╦══╝▐▀\
+Entrance++++++++++++++▼     ╬  ╬▐▀\◄═«  (~ammo~)
+Entrance++++++++++++++▼     ╬▐▀\◄═«▐▄/      (~ammo~)
+Entrance++++++++++++++▼     ╬◄═«▐▄/  (~ammo~) 
+══════════════════════════╣▐▄/  (~ammo~)  
+                          ╚═══════════        </pre>
+<p>图例：· - channel（沟道，又称本层“empty space”空地）。</p>
+<p>由于罕见的野射（wild shot），错位应始终从一侧到另一侧，不要把一台弩炮远远放在与之重叠的那台前方，因为这可能增加友军误伤事故。</p>
+<p>弹药储存可同层，也可经楼梯或斜坡在另一 Z 层。按需扩建房间以便更多储存。还要注意，弩炮箭存放在家具仓库（<a href="Furniture.html">furniture</a> <a href="../pages/StockPiles.html">stockpiles</a>），而非弹药仓库（<a href="../pages/Ammo.html">ammo</a> stockpiles）。</p>
+<p>另一策略可在 3×3 走廊中央放水闸（<a href="Floodgate.html">floodgate</a>）或可收缩桥（retracting <a href="Bridge.html">bridge</a>），危机时激活，迫使哥布林在两条分开的 1x1 走廊而非单条 3x3 走廊中战斗。若走廊再衬以尖刺陷阱（<a href="../pages/Spike.html">spike</a> <a href="../pages/Traps.html">traps</a>）与武器陷阱（<a href="Weapon.html">weapon</a> traps），此综合防御可确保矮人相信任何 assault your base（突袭你基地）的企图都将非常、非常血腥。</p>
+<p>吊桥可与挖沟区结合提供练习区，如上所述。沟道可经楼梯自炮阵区抵达，使矮人始终位于火线之下/之后。</p>
+<h2 id="Catapults_as_stone_movers">6 投石车作搬石机（Catapults as <a href="Stone.html">stone</a> movers）</h2>
+<p>投石车掷石时，石料落地即毁，除非它落下一 Z 层，那样无害落下。这意味着若能安排弹药命中墙（或门、或升起的桥），且正下方紧邻为空地，石料会抵达该点。若弹药达最大射程，同样无害落下。哪怕用单台无品质投石车与未受训组员，此法也远快于徒手搬石。撞到楼梯的弹药会被毁，哪怕它能落下一 Z 层。落下一 Z 层到下方为空地的地板上的石料也会被毁；务必在弹药最终落点图块下方有墙。</p>
+<h2 id="Gatling_Catapults">7 加特林投石车（Gatling Catapults）</h2>
+<p>此法涉及一台投石车、一个垃圾场活动区（<a href="../pages/Garbage_dump.html">garbage dump</a> <a href="../pages/Activity_zone.html">activity zone</a>）和一名传奇攻城操作员。在希望使用处建投石车，然后在投石车中间放一垃圾场区，往里倾足够数量石料。用 d-b-c 回收弹药（确保你没有许可所用石料的石料仓库），即可开工。凭借足够强/敏的攻城操作员（且无干扰），每台投石车可轻松做到 2-3 石同时飞行。</p>
+<p>🖼 <span class="fname">File:Siege-engines.jpg</span>——Three types of common siege engines.（三种常见攻城器械。）</p>
+<h2 id="Bugs">8 错误（Bugs）</h2>
+<ul><li>攻城抛射物意外地不致命。<a href="Bug.html">Bug</a>：818</li>
+<li>联络官/儿童不会避开站在正射击的弩炮前方。Bug：4486</li></ul>
+<p>🖼 <span class="fname">File:D4Dwarf.png</span>——本节已评 <a href="../pages/D_for_dwarf.html">D for Dwarf</a>，可能含机智幽默、不那么机智的幽默、糟糕幽默、内部梗、流行文化引用与对 Bay12 <a href="../pages/Forums.html">forums</a> 的引用。不要相信读到的一切，错过一些引用也别担心。这在所难免。</p>
+<p>攻城器械的发明可追溯到早期的吊桥式投掷原型机，部署用于处理数量压倒性过多的猫（<a href="../pages/Cats.html">cats</a>），“cat-a-pult”（投石车）一词由此而来。后来，该装置被改造为向猫本身投掷巨石或高速毛茸茸的 wamblers（流浪者，原文 fluffy wamblers），因为被掷向精灵之地（那里才是猫的归属）的猫已被精灵商人走私回要塞，而且如往常，矮人平民无法抗拒此等 fantastically fertile fabously fuzzy furballs（奇妙多产的极其毛茸茸小球）魔鬼化身的魅力。</p>
+<p><b><a href="../pages/Buildings.html">Buildings</a>（建筑）导航框</b>：<a href="../pages/Workshops.html">Workshops</a>（作坊）· <a href="../pages/Furnaces.html">Furnaces</a>（熔炉）；Furniture（家具）：<a href="../pages/Animal_Trap.html">Animal trap</a> · <a href="Anvil.html">Anvil</a> · <a href="../pages/Armor_Stand.html">Armor stand</a> · <a href="Bed.html">Bed</a> · <a href="../pages/Blocks.html">Blocks</a> · <a href="Box.html">Box</a>（<a href="Chest.html">chest</a> · <a href="../pages/Coffer.html">coffer</a>）· <a href="Bucket.html">Bucket</a> · <a href="Cabinet.html">Cabinet</a> · <a href="Cage.html">Cage</a>（<a href="../pages/Aquarium.html">aquarium</a> · <a href="../pages/Terrarium.html">terrarium</a>）· <a href="Coffin.html">Coffin</a>（<a href="../pages/Casket.html">casket</a> · <a href="../pages/Sarcophagus.html">sarcophagus</a>）· <a href="../pages/Restraint.html">Restraint</a> · <a href="../pages/Slab.html">Slab</a> · <a href="../pages/Statue.html">Statue</a> · <a href="../pages/Table.html">Table</a> · <a href="../pages/Throne.html">Throne</a>（<a href="Chair.html">chair</a>）· <a href="../pages/Weapon_rack.html">Weapon rack</a>；<a href="../pages/Tools.html">Tools</a>（工具）：<a href="Altar.html">Altar</a> · <a href="Bookcase.html">Bookcase</a> · Display（<a href="../pages/Display_case.html">display case</a> · <a href="../pages/Pedestal.html">pedestal</a>）· <a href="../pages/Hive.html">Hive</a> · <a href="../pages/Nest_box.html">Nest box</a>；Access（通道）：<a href="Bars.html">Bars</a> · Bridge · <a href="Door.html">Door</a>（<a href="../pages/Portal.html">portal</a>）· Floodgate · <a href="../pages/Grate.html">Grate</a> · <a href="../pages/Hatch.html">Hatch</a> · <a href="../pages/Road.html">Road</a> · <a href="../pages/Window.html">Window</a>；<a href="../pages/Constructions.html">Constructions</a>（建筑结构）：<a href="Floor.html">Floor</a> · <a href="../pages/Fortification.html">Fortification</a> · <a href="../pages/Ramp.html">Ramp</a> · <a href="../pages/Stairs.html">Stairs</a> · <a href="Wall.html">Wall</a>；<a href="../pages/Machine.html">Machine</a> and <a href="Trap.html">trap</a> parts（机械与陷阱部件）：<a href="Axle.html">Axle</a> · <a href="../pages/Gear_assembly.html">Gear assembly</a> · <a href="Lever.html">Lever</a> · Mechanism · <a href="Millstone.html">Millstone</a> · <a href="../pages/Pipe_Section.html">Pipe section</a> · <a href="../pages/Pressure_Plate.html">Pressure plate</a> · <a href="../pages/Roller.html">Roller</a> · <a href="Screw_pump.html">Screw pump</a> · <a href="../pages/Support.html">Support</a> · Trap · <a href="../pages/Water_wheel.html">Water wheel</a> · <a href="../pages/Windmill.html">Windmill</a>；Other buildings（其它建筑）：Archery <a href="../pages/Target.html">target</a> · <a href="../pages/Vermin_catcher&#x27;s_shop.html">Vermin catcher's shop</a> · Siege engine（本页）· <a href="../pages/Trade_Depot.html">Trade depot</a> · <a href="Wagon.html">Wagon</a> · <a href="../pages/Well.html">Well</a> · <a href="../pages/Nest.html">Nest</a>；Related articles（相关条目）：<a href="../pages/Design_Strategies.html">Design strategies</a> · <a href="../pages/Bedroom_Design.html">Bedroom design</a> · <a href="../pages/Furniture_Industry.html">Furniture industry</a>。（行头译中文，条目名保留英文，链接同原页。）</p>
+</main>
+</body></html>

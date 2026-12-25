@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stress - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Stress" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Stress.html">英文原页</a></nav>
+<h1>Stress<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 321264（2026-10-08T21:54:55Z）· <a href="https://dwarffortresswiki.org/index.php/Stress" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>🖼 <a href="../pages/File.html">File</a>:Announce_migrant_icon.png 本条目自 <a href="https://dwarffortresswiki.org/index.php/DF2014:Stress" title="DF2014:Stress">DF2014:Stress</a> 迁移而来，对 DF 当前版本（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">该页面</a>。页面质量评级：!!<a href="../pages/Unknown.html">UNKNOWN</a>!!（未知）· xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V">更多信息（More Info）</a>。🖼 File:Giant_mosquito_sprite.png 本功能存在一个或多个未解决的<b>错误（<a href="../pages/Bug.html">bug</a>）</b>。详情请查看<a href="#Bugs">错误（Bugs）</a>一节。</p>
+<div class="thumb tright"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 File:Stress_preview.jpg</span><div class="thumbcaption">至少不是<a href="Surroundings.html#Evil" title="Surroundings">血雨（blood rain）</a>……<br><small><i><a href="../pages/Art.html">Art</a> by theRealOdieman（theRealOdieman 的画作）</i></small></div></div></div><p><b>压力（Stress）</b>是一种类似于旧版本中“不快乐（unhappiness）”的状态。它会使矮人闪烁着一个向下的红色箭头，并且他们的<a href="Thoughts_and_preferences.html" title="Thoughts and preferences">想法与偏好（thoughts and preferences）</a>标签页会显示 <span style="color: #FFE111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Over the long term, <a href="../pages/Urist.html">Urist</a> McStressed has been under a great deal of stress.</span>。</p>
+<p>长期处于压力下的矮人会发展出更严重的压力症状，例如：<span style="color: #FF7111; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Urist McStressed has become haggard and drawn due to the tremendous stresses placed on him.</span>。短期来看，过高的压力会导致暂时性的<b>情绪崩溃（emotional breakdown）</b>——发<a href="Tantrum.html" class="mw-redirect" title="Tantrum">脾气（tantrum）</a>、陷入<a href="Depression.html" class="mw-redirect" title="Depression">抑郁（depression）</a>，或<a href="Oblivious.html" class="mw-redirect" title="Oblivious">茫然失措（obliviously）</a>地四处游荡。如果长期处于压力之下，矮人会变得受创煎熬（Harrowed），其想法与偏好标签页会显示：<span style="color: #E811FF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Urist McStressed has been utterly harrowed by the <a href="../pages/Nightmare.html">nightmare</a> that is his tragic life.</span> 如果一名受创煎熬的矮人经历了目睹死亡之类的压力事件，就会导致<b><a href="Insanity.html" title="Insanity">疯狂（insanity）</a></b>。</p>
+<p>动物也会有压力，这似乎发生在动物被长期约束时。</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Technical_details"><span class="tocnumber">1</span> <span class="toctext">技术细节</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Detailed_mechanics"><span class="tocnumber">2</span> <span class="toctext">详细机制</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#How_stress_works"><span class="tocnumber">2.1</span> <span class="toctext">压力如何运作</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Stress_reducers"><span class="tocnumber">2.2</span> <span class="toctext">减压因素</span></a>
+<ul>
+<li class="toclevel-3 tocsection-5"><a href="#Bedrooms"><span class="tocnumber">2.2.1</span> <span class="toctext">卧室</span></a></li>
+<li class="toclevel-3 tocsection-6"><a href="#Dining_room"><span class="tocnumber">2.2.2</span> <span class="toctext">餐厅</span></a></li>
+<li class="toclevel-3 tocsection-7"><a href="#Meaningful_work"><span class="tocnumber">2.2.3</span> <span class="toctext">有意义的工作</span></a></li>
+<li class="toclevel-3 tocsection-8"><a href="#Military_training"><span class="tocnumber">2.2.4</span> <span class="toctext">军事训练</span></a></li>
+<li class="toclevel-3 tocsection-9"><a href="#Other_things"><span class="tocnumber">2.2.5</span> <span class="toctext">其他事物</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-10"><a href="#Stress_increasers"><span class="tocnumber">2.3</span> <span class="toctext">增压因素</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Mixed_and.2For_variable_effects_on_stress"><span class="tocnumber">2.4</span> <span class="toctext">对压力的混合和/或可变影响</span></a>
+<ul>
+<li class="toclevel-3 tocsection-12"><a href="#Praying"><span class="tocnumber">2.4.1</span> <span class="toctext">祈祷</span></a></li>
+<li class="toclevel-3 tocsection-13"><a href="#Performances"><span class="tocnumber">2.4.2</span> <span class="toctext">表演</span></a></li>
+<li class="toclevel-3 tocsection-14"><a href="#Arguments"><span class="tocnumber">2.4.3</span> <span class="toctext">争吵</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-15"><a href="#Things_that_didn.27t_matter"><span class="tocnumber">2.5</span> <span class="toctext">无关紧要的事物</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Recovering_unhappy_dwarves"><span class="tocnumber">2.6</span> <span class="toctext">恢复不快乐矮人</span></a></li>
+<li class="toclevel-2 tocsection-17"><a href="#Combat_hardness_and_immunity_to_corpses.2Fstress"><span class="tocnumber">2.7</span> <span class="toctext">战斗硬度与对尸体/压力的免疫</span></a></li>
+<li class="toclevel-2 tocsection-18"><a href="#Conclusion"><span class="tocnumber">2.8</span> <span class="toctext">结论</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-19"><a href="#Stress_factors"><span class="tocnumber">3</span> <span class="toctext">压力因素</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Technical_details">技术细节</span></h2>
+<p>内部而言，压力等级由两个数字追踪，其中负数是好的，正数是坏的——没有第三方<a href="Utilities.html" title="Utilities">工具（utilities）</a>就无法查看这些数字。</p>
+<p><b>短期压力（Short-term stress）</b>范围为 -100000 到 100000，它受<a href="Emotion.html" title="Emotion">情绪（emotions）</a>影响，并与生物的心情直接相关：游戏中标记为“stress <a href="../pages/Level.html">level</a>（压力等级）”的开心或生气的表情符号，其范围从欣喜若狂（<a href="../pages/Ecstatic.html">ecstatic</a>）到悲惨不堪（<a href="../pages/Miserable.html">miserable</a>）。</p>
+<p><b>长期压力（Long-term stress）</b>范围为 -50000 到 120000，它是短期压力的逐步累积，矮人长期压力的唯一迹象是状态（<a href="../pages/Status.html">status</a>）：+25000 时为 stressed（有压力），+50,000 时为 haggard（憔悴），+100,000 时为 harrowed（受创煎熬）。</p>
+<p>只有当短期和长期压力都高时，生物才会变得易于<b>情绪崩溃（emotional breakdown）</b>。</p>
+<p>在“理想”情况下，长期压力每年最多可增加 20,160 点，每年最多可减少 43,564 点<a rel="nofollow" class="external autonumber" href="https://www.reddit.com/r/dwarffortress/comments/1k9dp6a/haggard_the_incurable_but_misunderstood_dwarven/mpee3l4/">[1]</a>，这意味着即使矮人心情非常糟糕，也需要数年才会变得憔悴，但即使心情极佳，完全恢复也需要数年——不过在此期间，好心情确实能防止崩溃。</p>
+<p>尽管术语叫“短期压力（short-term stress）”，但要把矮人的短期压力等级从悲惨不堪（miserable）提升到欣喜若狂（ecstatic），也可能需要数年。</p>
+<h2><span class="mw-headline" id="Detailed_mechanics">详细机制</span></h2>
+<h3><span class="mw-headline" id="How_stress_works">压力如何运作</span></h3>
+<p>首先，破除一个迷思：<a href="Discipline.html" title="Discipline">纪律（discipline）</a>并不是衡量矮人应对压力情况表现的指标，但存在一种将于下文解释的相关性。</p>
+<p>当矮人体验到一种情绪时，无论来自当下的经历还是重温长期记忆，都会向该矮人的“压力分数（stress score）”添加一定数量的点数，这些点数称为“压力点数（stress points）”。矮人会持续累计其压力点数，并以此决定心情。不快乐的想法会增加压力分数，开心的想法则会减少压力分数。已确认只有两件事会影响压力：矮人所体验的情绪（每种情绪都显示在想法与偏好界面上），以及随时间向中性点回归。</p>
+<p>有三个关键性格特征决定矮人体验压力的倾向：勇敢（bravery），决定矮人累积压力的速度；压力脆弱性（stress vulnerability），决定矮人在崩溃前能承受多少压力[注 4]；焦虑（anxiety），决定矮人消散压力的速度。第四个特征抑郁倾向（<a href="../pages/Depression.html">depression</a> propensity）似乎与恢复不快乐矮人的难易程度有关，但需要进一步测试。</p>
+<p>有些经历对所有矮人都有恒定且可预测的影响，另一些则变化大得多。在评估一项经历对矮人压力分数的影响时，一个关键衡量标准是 resulting <a href="../pages/Emotion.html">emotion</a>（由此产生的情绪）是否被提升为矮人的长期记忆（long-term <a href="../pages/Memory.html">memory</a>），因为这些情绪往往更强烈，也是会被重温的情绪。</p>
+<p>下文结果取自 3 个要塞、共 300 名矮人的样本，其中所有矮人都在其要塞中生活了两年以上。这些要塞被设计成“娇宠（molly-coddle）”矮人，尽可能地遮蔽雨水、死亡、尸体和瘴气（<a href="Miasma.html">miasma</a>），并尽可能促进开心的想法（第 2 年之后，因为基础设施花了 2 年和 5 波移民才达到那一点）。每个要塞各有 150 名以上矮人，运行了 7 年。7 年后要塞的总体心情为：45% 开心到欣喜若狂，55% 良好，<1% 不快乐（总共 4 名矮人）。</p>
+<h3><span class="mw-headline" id="Stress_reducers">减压因素</span></h3>
+<h4><span class="mw-headline" id="Bedrooms">卧室</span></h4>
+<p>超过 99% 的矮人拥有短期记忆，觉得睡在像私人宫殿一样的卧室里令人极乐（blissful），89% 同时还拥有关于其卧室的长期记忆，记得对卧室感到极乐。这是通过给他们一间 3x3 的雕刻卧室实现的。</p>
+<h4><span class="mw-headline" id="Dining_room">餐厅</span></h4>
+<p>88% 的矮人拥有短期记忆，觉得在传奇餐厅里用餐令人极乐，70% 同时还拥有关于其餐厅的长期记忆，记得对餐厅感到极乐。这是通过挖出一间 15 x 20 的房间并将其指定为餐厅实现的；在这一方面，让他们印象深刻并不难，但要强迫他们在那里用餐，必须禁止在要塞其他任何地方放置未分配的桌子。</p>
+<h4><span class="mw-headline" id="Meaningful_work">有意义的工作</span></h4>
+<p>93% 的矮人对工作感到满意（satisfied），62% 拥有对工作满意的长期记忆。奇特的是，一些矮人拥有两段对工作满意的记忆。满意（Satisfaction）是一种低强度情绪，因此怀疑这是长期记忆被另一组更强的短期记忆覆盖，然后又因为该经历频繁发生、总能从短期记忆中被重新提升回来，而重新循环进来的结果。所见范围内，搬运（<a href="Hauling.html">hauling</a>）不是令人满意的工作，但任何能使技能提升的工作都可以是令人满意的工作，只要它不与矮人的性格冲突（例如，如果一名屠夫深深尊重自然，他们会因屠宰而产生不快乐的想法）。</p>
+<h4><span class="mw-headline" id="Military_training">军事训练</span></h4>
+<p>军事训练是巨大的（效果显著）。每个要塞第 2 年之后，所有矮人都被编入小队（不穿盔甲、不带武器），每队每年安排一到两个月的军事训练。93% 的矮人拥有与军事训练相关的开心的长期记忆，34% 拥有多于一段正面的长期记忆。最常见的是对练（<a href="../pages/Sparring.html">sparring</a>）带来的感激或愉悦，以及对提高军事技能（摔角、闪避、撕咬、踢击等）的兴趣和教授军事技能的自豪感。此外，还有几名矮人满意地记得自己提高了纪律和（或）观察力。军事训练用开心想法堵塞长期记忆的效果，与纪律提升相关，而高纪律矮人低压力正是常见的关联。尽管有些矮人不喜欢战争或不尊重军事技能，但没有矮人拥有负面的长期记忆。人们注意到使用军事训练扭转不快乐矮人的一种相当可靠的方法，其讨论见下文。</p>
+<h4><span class="mw-headline" id="Other_things">其他事物</span></h4>
+<p>所有矮人都能穿上大师之作服装，频繁走过室内的<a href="Waterfall.html" title="Waterfall">瀑布（waterfall）</a>，能够获得物品、阅读书籍，并频繁走过精良家具，但不到 25% 的矮人在长期记忆中保留了关于这些事物的想法。与家人和宠物共度时光，将在很大程度上帮助降低矮人的压力。</p>
+<h3><span class="mw-headline" id="Stress_increasers">增压因素</span></h3>
+<p>样本矮人的不快乐长期记忆数量中位数仅为 1；他们长期不快乐的大多事物，最终都会被提升为核心记忆（core memory）：死亡、瘴气、创伤等。他们其他增压因素不到 1% 的矮人：因记得被害虫滋扰而恼火或烦躁；1 名矮人因记得成为父母而不安；1 名矮人因记得没有杯子喝水而恼火，怀疑这是一段挥之不去的长期记忆，堵塞其想法达数年之久；另一名因惦记自己无法帮助某人而担忧，另一名因记得缺乏传统而沮丧。</p>
+<h3><span id="Mixed_and/or_variable_effects_on_stress"></span><span class="mw-headline" id="Mixed_and.2For_variable_effects_on_stress">对压力的混合和/或可变影响</span></h3>
+<h4><span class="mw-headline" id="Praying">祈祷</span></h4>
+<p>77% 的矮人拥有因祈祷而产生惊叹（wonder）或极度陶醉（enrapture）的长期记忆，10% 因无法祈祷而拥有负面长期记忆，一些矮人对祈祷同时拥有正面和负面长期记忆。所有矮人对祈祷和无法祈祷都拥有多段正面与负面的短期想法。长期记忆中正面与负面的平衡，显示了矮人的短期记忆无法同时保留同一组多个想法的影响。只要他们每年能祈祷一次以上，他们就会对某位神祇（<a href="../pages/Deity.html">deity</a>）拥有强烈的正面短期记忆，短期记忆中就没有空间保留因无法向他们想要的多位神祇祈祷而产生的负面想法。</p>
+<h4><span class="mw-headline" id="Performances">表演</span></h4>
+<p>所有矮人都有关于观看表演或亲自表演的多段短期记忆。然而，少数想法是负面的（约 5% 是无聊或尴尬）。只有少数矮人拥有与表演/演出相关的长期记忆，且全部是正面的。</p>
+<h4><span class="mw-headline" id="Arguments">争吵</span></h4>
+<p>关于因争吵而不快的短期记忆无处不在，大多数矮人有多段关于争吵的短期记忆。然而，只有 3 名矮人记得卷入争吵时感到愤怒（不过有 1 名矮人记得这件事时感到兴奋异常 exhilarated）。</p>
+<h3><span id="Things_that_didn't_matter"></span><span class="mw-headline" id="Things_that_didn.27t_matter">无关紧要的事物</span></h3>
+<p>有些事物在矮人的短期记忆中无处不在，但在长期记忆中完全不出现。这些往往是让玩家比矮人自己更担忧的事物。它们是：远离家人；远离朋友；因与亲人分离而伤心；没有像样的饭菜；无法制作物品；以及无法漫游。</p>
+<h3><span class="mw-headline" id="Recovering_unhappy_dwarves">恢复不快乐矮人</span></h3>
+<p>不时地，一些矮人会变得有压力。在一次测试中，一台“故障”的原子粉碎机（<a href="../pages/Atom_smasher.html">atom smasher</a>）发生事故，腐烂的身体部位和血浆洒满农夫。一名处于怪心情状态的矮人在误用巢穴（<a href="../pages/Burrow.html">burrow</a>）命令后意外狂暴起来，几名矮人及其宠物老死——通常死在交通繁忙的走廊中间，还有访客变成狼人、试图发动政变等通常不可避免的意外。通常，约 10% 的矮人压力分数为正，约 3% 不快乐到会被主动进行恢复。</p>
+<p>恢复压力矮人的第一个方法是给予他们特殊关注，努力满足任何未满足的<a href="Personality_need.html" title="Personality need">需求（needs）</a>，试图用开心的记忆覆盖一些低强度的不快乐记忆。这产生了好坏参半的结果，缓慢且需要大量微观管理。通常需要约 2 年才能扭转一名轻度有压力的矮人。</p>
+<p>测试中发现了一种远更可靠且快速的方法来扭转有压力的矮人，使用军事训练的形式：一个特殊的“Therapy（治疗）”军事小队，全年训练，小队菜单设为 active/<a href="../pages/Training.html">training</a>（现役/训练）。然而，该小队没有被分配任何训练的营房。任何有点情绪低落的矮人都会被放入 Therapy <a href="../pages/Squad.html">Squad</a> 一段时间。当矮人被安排训练、但无处可训练时，他们会主动寻求满足任何需求。他们不会挂着“无工作（no <a href="../pages/Job.html">job</a>）”标签无所事事，而是会冲向酒馆社交、图书馆学习、神殿祈祷或行会大厅提高技能。这比取消他们所有任务、指望他们做点什么使自己开心起来要有效得多，也更容易管理。看起来他们把训练职责替换成了满足需求的职责。</p>
+<p>部署该方法并将其扩展，使所有矮人每年都有一段时间被安排训练、但没有营房后，正数压力分数降至约 5%，只有 1 名矮人曾经达到不快乐的程度（该矮人被反复地在压力等级上下循环，以观察会发生什么）。</p>
+<p>在似乎不可恢复地变得不快乐的 4 名矮人中（其中 3 名在发现 Therapy Squad 方法之前），全部 4 人的抑郁倾向（depression propensity）数值都极低，意味着他们“经常悲伤和沮丧（<a href="../pages/Were.html">were</a> often sad and dejected）”。要塞里还有其他抑郁倾向极端的矮人并未变得不快乐，因此尚不清楚这是否是巧合，还是这些矮人一旦达到不快乐状态就难以扭转。</p>
+<h3><span id="Combat_hardness_and_immunity_to_corpses/stress"></span><span class="mw-headline" id="Combat_hardness_and_immunity_to_corpses.2Fstress">战斗硬度与对尸体/压力的免疫</span></h3>
+<p>有一段非常古老的代码，衡量矮人的“<a href="Combat_hardening.html" title="Combat hardening">战斗硬度（combat hardness）</a>值”。该值在 <a href="Utilities.html#Dwarf_Therapist" title="Utilities">Dwarf Therapist</a> 中列为“detachment（疏离）”，尽管它没有出现在默认网格视图中。<a href="../pages/Toady.html">Toady</a> 说过，当矮人看到内脏之类的东西，包括看到人死亡时，会增加其战斗硬度，最终使他们对看到尸体免疫。这段代码早于当前的压力系统，至今仍在生效。存在常年战斗使矮人对看到尸体免疫的轶事报告，这正是质疑的由来。人们试图让一些矮人达到“doesn't really care <a href="../pages/About.html">about</a> anything anymore（不再真正关心任何事）”的最高状态，但在一座要塞运行 10 年、其中一支小队专门与从笼中释放的哥布林战斗之后，只达到了中间等级“is a hardened individual（是坚强的人）”。战斗在室内进行，因此需要频繁休息以清除尸体，防止瘴气。还尝试发现压力系统的哪些方面会被战斗硬度覆盖——矮人会对什么免疫？会是一切吗？他们是否不再对任何事感到快乐或不快乐？矮人还能狂暴吗？与实验其余部分同时测试这一点，与娇宠式方法格格不入，因此没有进一步追究，但知道对压力所有方面的影响会很有趣。<sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Stress" class="new" title="Talk:Stress (page does not exist)"><span title="该标签附近的页面内容可能不准确或不属实。">Verify</span></a>]</sup></p>
+<p>0.47.05 版本的轶事证据<a rel="nofollow" class="external autonumber" href="http://www.bay12forums.com/smf/index.php?topic=177991.0">[2]</a>似乎表明，相比先前版本，矮人获得战斗硬度的速度快得多。即使不采取任何特殊措施，大多数成年人口似乎都有某种程度的战斗硬度也并不罕见，从未战斗过的平民达到“doesn't really care <a href="About.html">about</a> anything anymore（不再真正关心任何事）”的最高等级也不罕见。</p>
+<h3><span class="mw-headline" id="Conclusion">结论</span></h3>
+<p>要保持压力低，就要把最终进入核心记忆（core memory）的事物数量降到最低，或至少限制矮人在任意一年中接触到的强不快乐记忆组的多样性——特别是看到尸体、看到有 <a href="../pages/Sentience.html">sentience</a> 的事物死亡、暴露在瘴气和雨水以及因太阳而呕吐。如果你计划战斗而不是龟缩，计划在地下作战，这样矮人就不会同时暴露在阳光雨水与死亡尸体之下。如果矮人看到了尸体，让他去搬运所有尸体，因为他只会记得第一具。如果他们暴露在雨中，让他们快速完成所有户外工作，并让其他矮人保持干燥。如果必须挑人做令人不快的活，就选勇敢、压力脆弱性和焦虑混合得最好的矮人。</p>
+<p>用无法被提升的开心想法堵塞矮人的长期记忆槽位。要尽早给他们一间大房间用餐；即使他们只有一张桌子和一把椅子吃饭，也依然算数，但要尽快给他们备齐足够的椅子和桌子。给他们各种各样的事物带来开心想法，因为多段低强度短期记忆有机会把低强度不快乐记忆循环出去并防止其sticky（粘留）。只要负担得起，就尽快把所有人编入军事小队——不用担心武器和盔甲；只要让他们在任意一个旧营房里训练，一年至少一个月（你可能想确保市长和商人在冬天训练，那时没有商队或使团）。一旦能给每个人一间 3x3 的雕刻卧室，那就是必定有效的心情提升器。确保至少有一座神殿，让矮人有空闲时间祈祷。</p>
+<h2><span class="mw-headline" id="Stress_factors">压力因素</span></h2>
+<p>压力受矮人在遇到某些情况时所体验的<a href="Emotion.html" title="Emotion">情绪（emotions）</a>影响；这些遭遇会暂时在矮人的<a href="Profile.html" title="Profile">档案（profile）</a>中显示为<a href="Thought.html" title="Thought">想法（thoughts）</a>，尽管由此产生的压力在想法消失后仍会长期存在。情绪的强度（以及由此产生的压力数值）因矮人的<a href="Personality.html" class="mw-redirect" title="Personality">性格（personality）</a>而异。<a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=170698.0">受控测试</a>表明，这些压力来源在 [BRAVERY] 高、[STRESS_VULNERABILITY] 低的矮人中累积更少。[ANXIETY_PROPENSITY] 影响矮人消散压力的速度。例如，在太阳下似乎对矮人的压力影响相当强烈。</p>
+<p>情绪以及它们造成的压力程度或减压程度，详见<a href="Emotion.html" title="Emotion">情绪（emotions）</a>表。注意，一次事件可能对不同矮人（偶尔对同一矮人）造成不同的情绪。关于跟随何种情绪的决定机制尚不明确，但普遍共识是它取决于因素的严重程度和相关矮人的性格。</p>
+<p>以下是情绪及其可能成因的部分表格：</p>
+<table class="wikitable sortable">
+<tbody><tr>
+<th>情绪（Emotion）</th>
+<th>原因（Cause）</th></tr>
+<tr><td>adoration</td><td>生下一个<a href="Baby.html" class="mw-redirect" title="Baby">婴儿（baby）</a>，成为父母</td></tr>
+<tr><td>admiration</td><td>身处一件完全崇高的<a href="Furniture.html" title="Furniture">家具（furniture）</a>旁，观看<a href="Performer.html" title="Performer">表演（performance）</a></td></tr>
+<tr><td>affection</td><td>与<a href="Pet.html" title="Pet">宠物（pet）</a>互动，收养一只新<a href="Pet.html" title="Pet">宠物</a>，与被<a href="Animal_Training.html" class="mw-redirect" title="Animal training">训练</a>的动物建立纽带，与<a href="Friend.html" title="Friend">朋友（friend）</a>交谈，结交新<a href="Friend.html" title="Friend">朋友</a></td></tr>
+<tr><td>aroused</td><td>与配偶交谈，观看<a href="Performer.html" title="Performer">表演（performance）</a></td></tr>
+<tr><td>caring</td><td>给某人<a href="Food.html" title="Food">食物（food）</a></td></tr>
+<tr><td><a href="../pages/Empathy.html">empathy</a></td><td>被一名不快乐的公民责骂/对其哭诉</td></tr>
+<tr><td>enraptured</td><td>与<a href="Deity.html" title="Deity">神祇（deity）</a>灵交</td></tr>
+<tr><td>fondness</td><td>结交新<a href="Friend.html" title="Friend">朋友</a>，与<a href="Friend.html" title="Friend">朋友</a>或兄弟姐妹交谈，与<a href="Pet.html" title="Pet">宠物</a>互动</td></tr>
+<tr><td>gratitude</td><td>获救，得到<a href="Water.html" title="Water">水（water）</a>或<a href="Food.html" title="Food">食物</a>，被授予居住权，被选为<a href="Mayor.html" title="Mayor">市长（mayor）</a>，<a href="Sparring.html" class="mw-redirect" title="Sparring">对练（sparring）</a></td></tr>
+<tr><td>lustful</td><td>与配偶交谈</td></tr>
+<tr><td>love</td><td>与父母、配偶或子女交谈，获得兄弟姐妹</td></tr>
+<tr><td>passionate</td><td>与配偶交谈</td></tr>
+<tr><td>pleasure</td><td>身处精良/非常精良/华美/完全崇高的<a href="Furniture.html" title="Furniture">家具</a>旁，获得制作精良的物品，穿上一件制作精良/卓越的物品，<a href="Performer.html" title="Performer">表演</a>，观看展示中的物品</td></tr>
+<tr><td>proud</td><td>拥有一件高质量的<a href="Furniture.html" title="Furniture">家具</a>，被选为<a href="Mayor.html" title="Mayor">市长</a>，把某人安顿到床上<a href="Rest.html" title="Rest">休息（rest）</a></td></tr>
+<tr><td>repentant</td><td>被关押</td></tr>
+<tr><td>sympathy</td><td>给某人<a href="Water.html" title="Water">水</a>或<a href="Food.html" title="Food">食物</a>，把某人安顿到床上<a href="Rest.html" title="Rest">休息</a></td></tr>
+<tr><td>tenderness</td><td>与配偶交谈，把某人安顿到床上<a href="Rest.html" title="Rest">休息</a></td></tr>
+<tr><td>amused</td><td>观看<a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td>blissful</td><td>在传奇<a href="Dining_Room.html" title="Dining room">餐厅（dining room）</a>用餐，睡在好<a href="Bedroom.html" title="Bedroom">卧室（bedroom）</a>/极佳<a href="Bedroom.html" title="Bedroom">卧室</a>/像私人宫殿的<a href="Bedroom.html" title="Bedroom">卧室</a>，洗澡，成为父母，<a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td><a href="../pages/Content.html">content</a></td><td>能够<a href="Rest.html" title="Rest">休息</a>恢复体力，吃一顿精良/相当不错的饭，喝一杯精良/相当不错的饮料，穿上一件制作精良/精细制作/优良的物品，睡在像私人宫殿的<a href="Bedroom.html" title="Bedroom">卧室</a>，洗澡，身处<a href="Waterfall.html" title="Waterfall">瀑布（waterfall）</a>附近，讨论或思考一个<a href="Topic.html" title="Topic">话题（topic）</a></td></tr>
+<tr><td>delighted</td><td>吃一顿真正像样/传奇的饭，穿上一件卓越物品，身处<a href="Waterfall.html" title="Waterfall">瀑布</a>附近，观看<a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td>elated</td><td><a href="Justice.html" title="Justice">惩罚（punishment）</a>被推迟，被<a href="Mayor.html" title="Mayor">选为市长</a></td></tr>
+<tr><td>enjoyment</td><td>身处笼中的心爱<a href="Animal.html" title="Animal">动物（animal）</a>附近，<a href="Performer.html" title="Performer">表演</a>，观看<a href="Performer.html" title="Performer">表演</a>，玩<a href="Toy.html" class="mw-redirect" title="Toy">玩具（toy）</a>，玩过家家</td></tr>
+<tr><td>euphoric</td><td><a href="Alcohol.html" title="Alcohol">饮酒（Drinking）</a></td></tr>
+<tr><td>expectant</td><td>讨论或思考 {<a href="Topic.html" title="Topic">话题（topic）</a>}</td></tr>
+<tr><td>free</td><td>从关押中释放</td></tr>
+<tr><td>gaiety</td><td><a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td><a href="../pages/Happy.html">happy</a></td><td>收养一只新<a href="Pet.html" title="Pet">宠物</a>，被授予居住权</td></tr>
+<tr><td>hope</td><td>从关押中释放</td></tr>
+<tr><td>jovial</td><td>满足一项<a href="Mandate.html" title="Mandate">命令（mandate）</a>的期限</td></tr>
+<tr><td>joy</td><td><a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td>relieved</td><td>获救，把某人安顿到床上<a href="Rest.html" title="Rest">休息</a>，靠吃害虫生存，<a href="Justice.html" title="Justice">惩罚</a>被推迟，身处<a href="Waterfall.html" title="Waterfall">瀑布</a>附近，从关押中释放，对着<a href="Mayor.html" title="Mayor">负责人（somebody in charge）</a>大喊/哭诉</td></tr>
+<tr><td>satisfied</td><td>得到<a href="Water.html" title="Water">水</a>或<a href="Food.html" title="Food">食物</a>，工作有所成就，掌握一项<a href="Skill.html" title="Skill">技能（skill）</a>，教授一项<a href="Skill.html" title="Skill">技能</a>，制作出一件<a href="Masterwork.html" class="mw-redirect" title="Masterwork">大师之作（masterwork）</a>，创造一件<a href="Artifact.html" class="mw-redirect" title="Artifact">神器（artifact）</a>，提升一项<a href="Skill.html" title="Skill">技能</a>，阅读一本<a href="Book.html" title="Book">书（book）</a>，学完一本<a href="Book.html" title="Book">书</a>，砍倒一棵<a href="Tree.html" title="Tree">树（tree）</a>，<a href="Slaughter.html" class="mw-redirect" title="Slaughter">屠宰（slaughtering）</a>一只动物，把一只<a href="Creature.html" title="Creature">生物</a>关进<a href="Cage.html" title="Cage">笼（cage）</a>，被授予居住权，意识到闲暇时间的价值，意识到自然的价值，体悟独立的细微之处，体悟公平的细微之处，体悟忠诚的细微之处，体悟法律的细微之处，体悟闲暇时间的细微之处，体悟友谊的细微之处，意识到知识的价值，意识到口才的无价值，意识到权力的无价值</td></tr>
+<tr><td>triumph</td><td>杀死某人，被<a href="Mayor.html" title="Mayor">选为市长</a>/连任市长</td></tr>
+<tr><td>optimistic</td><td>能够<a href="Rest.html" title="Rest">休息</a>恢复体力，满足一项<a href="Mandate.html" title="Mandate">命令</a>的期限</td></tr>
+<tr><td>astonished</td><td><a href="Justice.html" title="Justice">惩罚</a>被减免，<a href="Justice.html" title="Justice">惩罚</a>被推迟，被<a href="Mayor.html" title="Mayor">选为市长</a></td></tr>
+<tr><td>awe</td><td>身处一件完全崇高的<a href="Furniture.html" title="Furniture">家具</a>旁</td></tr>
+<tr><td>excited</td><td><a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td>eager</td><td>被<a href="Mayor.html" title="Mayor">选为市长</a>/连任市长</td></tr>
+<tr><td>exhilarated</td><td>被<a href="Combat.html" title="Combat">攻击（attacked）</a>，卷入争吵，一场<a href="Sparring.html" class="mw-redirect" title="Sparring">对练（sparring）</a>，<a href="Performer.html" title="Performer">表演</a></td></tr>
+<tr><td>interested</td><td>身处精良/非常精良/华美/完全崇高的<a href="Furniture.html" title="Furniture">家具</a>旁，学习<a href="Necromancer.html" title="Necromancer">生与死的秘密（the secrets of life and death）</a>，观看<a href="Performer.html" title="Performer">表演</a>，被教授一项<a href="Skill.html" title="Skill">技能</a>，阅读一本<a href="Book.html" title="Book">书</a>，学完一本<a href="Book.html" title="Book">书</a>，意识到自然的价值，体悟坚持的细微之处，体悟技艺的细微之处，意识到公平的无价值，观看展示中的物品</td></tr>
+<tr><td>wonder</td><td>被教授一项<a href="Skill.html" title="Skill">技能</a>，学完一本<a href="Book.html" title="Book">书</a>，与 {<a href="Deity.html" title="Deity">神祇（deity）</a>} 灵交，意识到坚持的无价值，意识到家庭的价值，意识到竞争的价值，意识到合作的价值，意识到忠诚的价值</td></tr>
+<tr><td>accepting</td><td>看到某人的<a href="Corpse.html" title="Corpse">尸体（dead body）</a>，一项<a href="Mandate.html" title="Mandate">命令</a>被忽视，被<a href="Rain.html" class="mw-redirect" title="Rain">雨（rain）</a>淋，被迫喝<a href="Vomit.html" title="Vomit">呕吐物（vomit）</a>，被迫忍受一只<a href="Pet.html" title="Pet">宠物</a>腐烂，在<a href="Miasma.html" title="Miasma">瘴气</a>上干呕，不得不在卧室里主持正式<a href="Meeting.html" title="Meeting">会议（meeting）</a>（许多负面记忆可能因人格改变系统而转变为接受）</td></tr>
+<tr><td>ambivalent</td><td>对一名<a href="Crime.html" class="mw-redirect" title="Crime">罪犯（criminal）</a>推迟惩罚，穿上一件制作精良/精细制作的物品</td></tr>
+<tr><td>grim satisfaction</td><td>目睹某人死亡</td></tr>
+<tr><td>suspicious</td><td>一项<a href="Mandate.html" title="Mandate">命令</a>被忽视</td></tr>
+<tr><td>aggravated</td><td>被<a href="Fly.html" title="Fly">苍蝇（flies）</a>骚扰</td></tr>
+<tr><td><a href="../pages/Agitated.html">agitated</a></td><td>完全<a href="Sleep.html" title="Sleep">缺觉（sleep-deprived）</a></td></tr>
+<tr><td>annoyed</td><td>被<a href="Rain.html" class="mw-redirect" title="Rain">雨</a>淋，陷入<a href="Weather.html" title="Weather">雪暴（snow storm）</a>，<a href="Cave_adaptation.html" title="Cave adaptation">身处太阳之下（out in the sun）</a>，没有<a href="Table.html" title="Table">桌子（table）</a>或<a href="Chair.html" class="mw-redirect" title="Chair">椅子（chair）</a>就吃饭，没有正式的<a href="Dining_Room.html" title="Dining room">餐厅（dining room）</a>就吃饭，在泥土/岩石/洞穴地板/草地上<a href="Sleep.html" title="Sleep">睡觉（sleeping）</a>，没有<a href="Well.html" title="Well">水井（well）</a>喝水，遭受轻微<a href="Injury.html" class="mw-redirect" title="Injury">伤害（injury）</a>，被<a href="Cave-in.html" title="Cave-in">塌方（cave-in）</a>灰尘呛到，被<a href="Smoke.html" title="Smoke">烟（smoke）</a>呛到，被厌恶的<a href="Vermin.html" title="Vermin">害虫（vermin）</a>滋扰，被<a href="Fly.html" title="Fly">苍蝇</a>骚扰，没有<a href="Goblet.html" class="mw-redirect" title="Goblet">高脚杯（goblet）</a>、<a href="Cup.html" class="mw-redirect" title="Cup">杯子（cup）</a>或<a href="Mug.html" class="mw-redirect" title="Mug">马克杯（mug）</a>就喝水</td></tr>
+<tr><td>anxious</td><td>讨论/思考（话题）</td></tr>
+<tr><td>bitter</td><td>穿着破烂的<a href="Clothes.html" class="mw-redirect" title="Clothes">衣服（clothes）</a>，卷入争吵</td></tr>
+<tr><td>bored</td><td>观看<a href="Performer.html" title="Performer">表演</a>，无所事事，无法练习手艺，无法练习武艺，什么都学不到，无法使用抽象思维，无法漫游，无法战斗，无法听到雄辩的演讲，缺乏惹麻烦的机会，什么创造性的事都不做，生活乏味无趣</td></tr>
+<tr><td>confused</td><td>在<a href="Cave-in.html" title="Cave-in">塌方</a>中被敲晕</td></tr>
+<tr><td>contemptuous</td><td>卷入争吵</td></tr>
+<tr><td>dejected</td><td>被<a href="Rain.html" class="mw-redirect" title="Rain">雨</a>淋，陷入<a href="Weather.html" title="Weather">雪暴</a>，穿破烂的<a href="Clothes.html" class="mw-redirect" title="Clothes">衣服</a>，缺乏像样的饭菜，无法向 {<a href="Deity.html" title="Deity">神祇</a>} 祈祷，被剥夺<a href="Alcohol.html" title="Alcohol">酒（alcohol）</a>，无法欣赏艺术，无法获得某物，无法奢侈挥霍，缺乏内省，生活一般无法轻松</td></tr>
+<tr><td>disappointed</td><td>错过一项<a href="Mandate.html" title="Mandate">命令</a>的期限</td></tr>
+<tr><td>disillusioned</td><td>一只<a href="Animal.html" title="Animal">动物</a>被判犯有<a href="Crime.html" class="mw-redirect" title="Crime">罪行（crime）</a></td></tr>
+<tr><td>dislike</td><td>与<a href="Grudge.html" title="Grudge">令人讨厌的人（somebody annoying）</a>交谈</td></tr>
+<tr><td>embarrassed</td><td>没有合适<a href="Zone.html" title="Zone">区域（zone）</a>就睡觉，在泥土/岩石/洞穴地板/草地上睡觉，穿破烂的<a href="Clothes.html" class="mw-redirect" title="Clothes">衣服</a>，没有<a href="Clothes.html" class="mw-redirect" title="Clothes">衬衫（shirt）</a>，没有<a href="Clothes.html" class="mw-redirect" title="Clothes">鞋子（shoes）</a>，<a href="Clothes.html" class="mw-redirect" title="Clothes">衣不蔽体（uncovered）</a>，观看<a href="Performer.html" title="Performer">表演</a>，不得不在<a href="Dining_Room.html" title="Dining room">餐厅</a>里主持正式<a href="Meeting.html" title="Meeting">会议</a></td></tr>
+<tr><td>exasperated</td><td>被<a href="Rain.html" class="mw-redirect" title="Rain">雨</a>淋，陷入<a href="Weather.html" title="Weather">雪暴</a>，卷入争吵</td></tr>
+<tr><td>frustrated</td><td>考虑到笼子和链条稀缺，一项<a href="Mandate.html" title="Mandate">命令</a>被忽视，没有人能因一项<a href="Mandate.html" title="Mandate">命令</a>失败而受惩，卷入争吵，缺乏像样的饭菜，无法练习技能，无法练习手艺，无法练习武艺，无法向 {<a href="Deity.html" title="Deity">神祇</a>} 祈祷，被剥夺<a href="Alcohol.html" title="Alcohol">酒</a>，无法获得某物，无法漫游，无法战斗，无法欣赏艺术，缺乏抽象思维，缺乏惹麻烦的机会，生活乏味无趣</td></tr>
+<tr><td>gloomy</td><td><a href="Cave_adaptation.html" title="Cave adaptation">身处太阳之下</a></td></tr>
+<tr><td>glum</td><td>卷入争吵</td></tr>
+<tr><td>grouchy</td><td>被<a href="Rain.html" class="mw-redirect" title="Rain">雨</a>淋，陷入<a href="Weather.html" title="Weather">雪暴</a>，<a href="Cave_adaptation.html" title="Cave adaptation">身处太阳之下</a>，吃着千篇一律的<a href="Food.html" title="Food">食物</a>，喝着千篇一律的<a href="Booze.html" class="mw-redirect" title="Booze">酒（booze）</a></td></tr>
+<tr><td>guilty</td><td>被关押，能够<a href="Rest.html" title="Rest">休息</a>恢复体力，获救</td></tr>
+<tr><td>indignant</td><td>被迫忍受一名（已死）<a href="Friend.html" title="Friend">朋友</a>腐烂，对一名<a href="Crime.html" class="mw-redirect" title="Crime">罪犯</a>推迟惩罚</td></tr>
+<tr><td>insulted</td><td>被迫忍受一名（已死）<a href="Friend.html" title="Friend">朋友</a>腐烂，卷入争吵</td></tr>
+<tr><td>irritated</td><td><a href="Cave_adaptation.html" title="Cave adaptation">身处太阳之下</a>，<a href="Hungry.html" class="mw-redirect" title="Hungry">饥饿（hungry）</a>/<a href="Thirsty.html" class="mw-redirect" title="Thirsty">口渴（thirsty）</a>/<a href="Sleep.html" title="Sleep">困倦（drowsy）</a>，在拥挤的<a href="Table.html" title="Table">桌子</a>旁吃饭，穿着陈旧/破烂的<a href="Clothes.html" class="mw-redirect" title="Clothes">衣服</a>，因<a href="Noise.html" title="Noise">噪音（noise）</a>睡不安稳</td></tr>
+<tr><td>isolated</td><td>找不到<a href="Mayor.html" title="Mayor">负责人（somebody in charge）</a>可以大喊</td></tr>
+<tr><td>lonely</td><td>远离家人，远离<a href="Friend.html" title="Friend">朋友（friends）</a>，远离人群，无法欢聚，无法谈情说爱</td></tr>
+<tr><td>regretful</td><td>推翻东西，挑起斗殴，扔东西，成为父母</td></tr>
+<tr><td>resentful</td><td>给某人<a href="Water.html" title="Water">水</a>，经历创伤，卷入争吵</td></tr>
+<tr><td>restless</td><td>能够<a href="Rest.html" title="Rest">休息</a>恢复体力，无法练习手艺，无法练习武艺，无法学习，无法使用抽象思维，无法争吵，缺乏惹麻烦的机会，什么创造性的事都不做，生活乏味无趣</td></tr>
+<tr><td>self-pity</td><td>远离家人，远离朋友，无法争吵，无法战斗，无法欢聚，无法练习手艺，无法练习武艺，无法漫游，缺乏抽象思维，无所事事，什么创造性的事都不做，什么都学不到，生活乏味无趣</td></tr>
+<tr><td>uneasy</td><td>身处笼中的厌恶<a href="Vermin.html" title="Vermin">害虫</a>附近，陷入<a href="Evil_Weather.html" class="mw-redirect" title="Evil weather">怪异天气（freakish weather）</a>，看到某人的<a href="Corpse.html" title="Corpse">尸体</a>，<a href="Clothing.html" title="Clothing">衣不蔽体</a>，在<a href="Miasma.html" title="Miasma">瘴气</a>上干呕，被<a href="Combat.html" title="Combat">攻击</a>，被<a href="Animated_dead.html" title="Animated dead">死者（the dead）</a>攻击，生下<a href="Baby.html" class="mw-redirect" title="Baby">婴儿</a>，无法向 {<a href="Deity.html" title="Deity">神祇</a>} 祈祷，缺乏像样的饭菜，被剥夺<a href="Alcohol.html" title="Alcohol">酒</a>，无法奢侈挥霍，无法帮助任何人，无法欣赏艺术，无法获得某物，生活一般无法轻松</td></tr>
+<tr><td>worried</td><td>缺乏像样的饭菜，被剥夺<a href="Alcohol.html" title="Alcohol">酒</a>，无法向 {<a href="Deity.html" title="Deity">神祇</a>} 祈祷，无法奢侈挥霍</td></tr>
+<tr><td>anguish</td><td>经历一次<a href="Miscarriage.html" title="Miscarriage">流产（miscarriage）</a></td></tr>
+<tr><td>ashamed</td><td>没有<a href="Chair.html" class="mw-redirect" title="Chair">椅子</a>就吃饭</td></tr>
+<tr><td>despair</td><td>陷入<a href="Evil_Weather.html" class="mw-redirect" title="Evil weather">怪异天气</a></td></tr>
+<tr><td>disgusted</td><td>在<a href="Miasma.html" title="Miasma">瘴气</a>上干呕，被<a href="Cave_adaptation.html" title="Cave adaptation">太阳恶心到（nauseated by the sun）</a>，从<a href="Murky_pool.html" title="Murky pool">浑浊池塘（murky pool）</a>喝水，陷入<a href="Evil_Weather.html" class="mw-redirect" title="Evil weather">怪异天气</a>，被迫吃<a href="Vermin.html" title="Vermin">害虫</a>，被迫喝<a href="Vomit.html" title="Vomit">呕吐物</a>，被迫忍受一只（已死）<a href="Pet.html" title="Pet">宠物</a>腐烂，被厌恶的<a href="Vermin.html" title="Vermin">害虫</a>滋扰</td></tr>
+<tr><td>distressed</td><td>被<a href="Fly.html" title="Fly">苍蝇</a>骚扰</td></tr>
+<tr><td>empty</td><td>一件<a href="Masterwork.html" class="mw-redirect" title="Masterwork">大师之作</a>被毁</td></tr>
+<tr><td>existential crisis</td><td>无法推进<a href="Topic.html" title="Topic">话题</a>的研究</td></tr>
+<tr><td>frightened</td><td>被<a href="Ghost.html" title="Ghost">死者（the dead）</a>纠缠</td></tr>
+<tr><td>grieved</td><td>某人意外<a href="Death.html" title="Death">死亡（death）</a></td></tr>
+<tr><td>hopeless</td><td>遭受重<a href="Injury.html" class="mw-redirect" title="Injury">伤（injury）</a>，被<a href="Cave_adaptation.html" title="Cave adaptation">太阳恶心到</a></td></tr>
+<tr><td>humiliated</td><td>没有<a href="Table.html" title="Table">桌子</a>或<a href="Chair.html" class="mw-redirect" title="Chair">椅子</a>就吃饭，穿破烂的<a href="Clothes.html" class="mw-redirect" title="Clothes">衣服</a>，<a href="Clothes.html" class="mw-redirect" title="Clothes">衣不蔽体</a>，没有任何<a href="Zone.html" title="Zone">房间（rooms）</a>，一项<a href="Mandate.html" title="Mandate">命令</a>被忽视</td></tr>
+<tr><td>mortified</td><td>被迫吃<a href="Vermin.html" title="Vermin">害虫</a></td></tr>
+<tr><td>panicked</td><td>被<a href="Combat.html" title="Combat">攻击</a>，饥饿/脱水</td></tr>
+<tr><td>sad</td><td>与亲人分离，在<a href="Miasma.html" title="Miasma">瘴气</a>上干呕</td></tr>
+<tr><td>shaken</td><td>遭受重<a href="Injury.html" class="mw-redirect" title="Injury">伤</a>，在<a href="Cave-in.html" title="Cave-in">塌方</a>中被敲晕，被迫忍受一名（已死）<a href="Friend.html" title="Friend">朋友</a>腐烂</td></tr>
+<tr><td>shocked</td><td>被<a href="Combat.html" title="Combat">攻击</a>，某人意外<a href="Death.html" title="Death">死亡</a>，一件<a href="Masterwork.html" class="mw-redirect" title="Masterwork">大师之作</a>被毁或被<a href="Thief.html" title="Thief">盗窃（stolen）</a></td></tr>
+<tr><td>alarmed</td><td>看到某人的<a href="Corpse.html" title="Corpse">尸体</a></td></tr>
+<tr><td>afraid</td><td>经历创伤</td></tr>
+<tr><td>angry</td><td>卷入争吵，被迫忍受一名（已死）<a href="Friend.html" title="Friend">朋友</a>腐烂</td></tr>
+<tr><td>ferocity</td><td>被<a href="Combat.html" title="Combat">攻击</a></td></tr>
+<tr><td>horrified</td><td>目睹某人死亡，看到某人的<a href="Corpse.html" title="Corpse">尸体</a>，陷入<a href="Evil_Weather.html" class="mw-redirect" title="Evil weather">怪异天气</a>，被<a href="Ghost.html" title="Ghost">死者</a>纠缠，被<a href="Animated_dead.html" title="Animated dead">死者</a>攻击</td></tr>
+<tr><td>loathing</td><td><a href="Cave_adaptation.html" title="Cave adaptation">身处太阳之下</a>，在执行<a href="Justice.html" title="Justice">矮人司法（dwarven justice）</a>或其他情况下被痛打</td></tr>
+<tr><td>outraged</td><td>被迫忍受一名（已死）子女/配偶腐烂</td></tr>
+<tr><td>terrified</td><td>处于<a href="Combat.html" title="Combat">冲突（conflict）</a>中</td></tr>
+<tr><td>vengeful</td><td>加入一场正在进行的<a href="Combat.html" title="Combat">冲突</a></td></tr></tbody></table>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

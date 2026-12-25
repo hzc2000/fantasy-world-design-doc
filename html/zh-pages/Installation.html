@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Installation" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Installation.html">英文原页</a></nav>
+<h1>Installation<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Installation" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p><b>目录</b>：1 <a href="../pages/Classic.html">Classic</a> 下载（1.1 <a href="../pages/DFHack.html">DFHack</a> 与其他第三方包）· 2 Classic 安装（2.1 Windows、2.2 Linux、2.3 macOS：2.3.1 经 Whisky 在 <a href="../pages/Apple.html">Apple</a> Silicon Mac 上、2.3.2 经 <a href="../pages/Wine.html">Wine</a> 在旧版 macOS 发行版上）· 3 文档（Documentation）</p>
+<p>《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》有 <a href="../pages/Premium.html">Premium</a>（付费高级版）与 Classic（经典免费版）两种版本。安装流程依游戏版本而异。</p>
+<p>Premium 版在 <a href="../pages/Steam.html">Steam</a> 与 itch.io 平台发行。购买后，游戏会自动加入你的游戏库，并像平台上其他游戏一样处理。</p>
+<p>Classic 版由开发者 <a href="../pages/Bay_12_Games.html">Bay 12 Games</a> 免费直接提供。只需下载最新版本，解压其内容，即可游玩。</p>
+<p>注意：原生 MacOS 构建计划目前已取消，但有些人已通过 Wine 成功运行了 Steam 版与 Classic 版。见下文。</p>
+<h2><span class="mw-headline" id="Classic_Download">Classic 下载</span></h2>
+<p>下载（<a href="../pages/Download.html">Download</a>）：Linux · Windows · all versions（所有版本）· starter packs（入门包）</p>
+<p><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a> Classic 由开发者 <a href="Bay_12_Games.html">Bay 12 Games</a> 免费直接提供。只需找到与你的操作系统匹配的版本并点击链接。系统可能会提示你保存归档文件，或浏览器会把它存到其配置的 downloads 文件夹（下载文件夹），照做并遵循下文安装说明。</p>
+<p>主页顶部链接的下载是 Windows 64 位版。“All versions（所有版本）”链接转到一个页面，依版本提供其他选项，可能包括 Windows 的“small（小号）”构建（缺少声音文件）。</p>
+<h2><span class="mw-headline" id="DFHack_and_other_third-party_packages">DFHack 与其他第三方包</span></h2>
+<p>为《Dwarf Fortress》安装的最著名附加组件是 DFHack，它带来各种界面改进、错误修复与效率工具。如果你是经 Steam 安装的《Dwarf Fortress》，你也可以从 Steam 安装 DFHack。其他《Dwarf Fortress》发行版玩家可从 DFHack 的 GitHub releases 页面下载安装 DFHack。</p>
+<p>如果你有较旧的 DF 版本，你可能对 <a href="../pages/Lazy_Newb_Pack.html">Lazy Newb Pack</a> 感兴趣，它捆绑了若干工具与图形集（包括 DFHack）。随着近期（50.01+）版本的《Dwarf Fortress》，Lazy Newb Pack 不再必要。</p>
+<p>在 Dwarf Fortress Steam <a href="../pages/Workshop.html">Workshop</a> 与 <a href="../pages/Bay_12_Forums.html">Bay 12 forums</a>（Bay 12 论坛）还有大量玩家制作的 <a href="../pages/Mods.html">mods</a>（模组）可供选用。如果你没有 Steam 账号，也可用 steamcmd 命令行工具从 Steam 下载工坊模组。</p>
+<h2><span class="mw-headline" id="Classic_Installation">Classic 安装</span></h2>
+<p>另见：<a href="../pages/System_requirements.html">System requirements</a>（系统要求）</p>
+<h3><span class="mw-headline" id="Windows">Windows</span></h3>
+<p>游戏没有安装程序。只需右击你下载的 zip 归档，选择 <a href="../pages/Extract.html">Extract</a> All...（全部解压），然后选择目标文件夹，点击 Extract（解压）（旧版 Windows 上可能叫 Unzip 解压或 Next 下一步）。默认 Windows 用归档名作文件夹名、放在归档所在文件夹，所以类似 C:\Users\yourusername\Downloads\df_50_12_win。你应改成类似 C:\Users\yourusername\Desktop\Dwarf Fortress 或 C:\games\Dwarf Fortress 之处。文件解压后，双击你所选文件夹中的 Dwarf Fortress.exe 文件启动游戏。</p>
+<p>务必真正 extract the archive（解压归档）；不要只双击归档并从弹出的窗口运行游戏。若这样做，它可能看似能工作，但你的存档数据会被丢弃——这正是许多“my saved games <a href="../pages/Keep.html">keep</a> getting deleted（我的存档老被删）”抱怨的原因。</p>
+<p>游戏需要能写入自己的文件夹，选一个你的用户账号无需 <a href="../pages/Administrator.html">administrator</a> rights（管理员权限）即有写权限的游戏文件夹，例如你的 Downloads 文件夹、Desktop（桌面）或 C:\games\..；除非你知道如何设置正确的权限，不要装在 C:\Program <a href="../pages/Files.html">Files</a>\.. 下。</p>
+<p><b>故障排除（<a href="Troubleshooting.html">Troubleshooting</a>）：</b><br>• 若报错说 MSVCP140.dll 或 MSVCP140_ATOMIC_WAIT.dll 缺失，可通过下载 Visual C++ Redistributable for Visual Studio 2022（Visual Studio 2022 的 Visual C++ 可再发行组件包）获得。<br>• 若 Windows 设置为缩放显示，你可能需要为 DF 禁用它。右击 Dwarf Fortress.exe 图标，选择 Properties（属性），选择 Compatibility（兼容性）标签页，然后勾选 Disable display scaling on high DPI <a href="../pages/Settings.html">settings</a>（禁用高 DPI 设置下的显示缩放）（或 Override high DPI scaling behavior, scaling performed by: Application 覆盖高 DPI 缩放行为，由“应用程序”执行）复选框。[1]</p>
+<p><b>创建快捷方式（Creating shortcuts）：</b>右击 Dwarf Fortress.exe 文件，选择 Pin to Start（固定到开始）、Pin to taskbar（固定到任务栏）或 Send To > Desktop (create shortcut)（发送到 > 桌面（创建快捷方式））中任意一。二者可用选项依 Windows 版本而异。 [<a href="../pages/Verify.html">Verify</a>]</p>
+<h3><span class="mw-headline" id="Linux">Linux</span></h3>
+<p>Linux 版《Dwarf Fortress》预计从 terminal（终端）命令行运行，所以此处说明假设你知道如何登录并到达 command prompt（命令提示符）。不过默认情况下，《Dwarf Fortress》是图形桌面程序（X client，X 客户端），所以你应在 terminal emulator（终端模拟器）中（在 X 会话内）再启动游戏。《Dwarf Fortress》默认会在终端窗口之外新建一个窗口，所以不用担心终端的大小。</p>
+<p><b>下载（Downloading）：</b><br>用网络浏览器从 Dwarf Fortress Homepage（主页）下载，或用以下终端命令，把 "XX_YY" 替换为所需 Dwarf Fortress 文件版本中的数字（见站上该版本号）：</p>
+<p><code>wget http://www.bay12games.com/dwarves/df_XX_YY_linux.tar.bz2</code></p>
+<p><b>解包（Unpacking）：</b>《Dwarf Fortress》以 (bzip2) 压缩的 tar 归档发行。当前构建会直接解压到当前目录，所以在合适位置新建子目录（或许 ~/games/df_linux），cd 到那里，然后运行</p>
+<p><code>tar -xjf /path/to/df_XX_YY_linux.tar.bz2</code></p>
+<p>其中 /<a href="../pages/Path.html">path</a>/to/df_XX_YY_linux.tar.bz2 是你下载的实际文件路径与文件名。</p>
+<p><b>依赖（Dependencies）：</b>《Dwarf Fortress》至少需要 SDL2 与 SDL2_image 库。如果你下载的是 Classic 或 Itch 里的 DF 构建，这些库不包含。要安装这些库，按你的发行版运行相应命令：<br>在基于 Debian 的系统（如 Ubuntu/Linux Mint/Pop!_OS）：<br><code>sudo apt install libsdl2-image-2.0-0</code><br>在 Fedora/CentOS 上，按你的包管理器用下面之一：<br><code>sudo dnf install SDL SDL_image</code><br># 或者：<br><code>sudo yum install SDL SDL_image</code><br>在 OpenSUSE 上：<br><code>sudo zypper in libGLU1 libSDL_image-1_2-0</code><br>注：这些列表可能不穷尽。</p>
+<p><b>运行（Running）：</b>第一，切换到新目录：<br><code>cd df_linux</code><br>然后运行程序：<br><code>./dwarfort</code></p>
+<p>注：原文 ./dwarfort 为源文件拼写（少一个字母），实际应为 ./dwarfFort。</p>
+<p>如果你装了 DFHack，改用：<br><code>./dfhack</code><br>它会把终端设为 DFHack 命令控制台。DFHack 启动器还能解决你可能遇到的某些库加载问题。</p>
+<p><b>故障排除（Troubleshooting）：</b><br>现在你需要确保所需依赖已安装。如果你试运行游戏并得到关于缺失 SDL_image 库（等等）的错误，你需要安装它们。用你的发行版包管理器——细节将 extremely distribution-specific（高度因发行版而异）。你不需要包的 development versions（开发版，带头文件）（ although that won't hurt（不过无害））——你只需要 runtime versions（运行时版本），含实际的 shared <a href="../pages/Libraries.html">libraries</a>（共享库）。</p>
+<p>若声音不起作用，通过 DFHack 启动器（./dfhack）加载游戏，或把启动命令改成：<br><code>LD_LIBRARY_PATH=. ./dwarfort</code></p>
+<p>若你启动 DF 时看到任何与 glibc 相关的错误（例如 "<a href="../pages/Version.html">version</a> `GLIBC_2.34' not found"（未找到版本 GLIBC_2.34）），你的 Linux 版本太旧，需要升级（例如 Ubuntu 20.04 LTS 不够，但 22.04 LTS 应可）。或者，你也可以在 Wine 中试运行 Windows 版。</p>
+<h3><span class="mw-headline" id="MacOS">macOS</span></h3>
+<p>虽然没有原生构建、也没有计划做原生构建，你仍可通过 Whisky 或 Wine 在 Mac 上运行 Dwarf Fortress Premium 版。Whisky 只在 <a href="Apple.html">Apple</a> Silicon Macs（苹果硅芯片 Mac）上工作，但如果你在 Apple Silicon 上，这是首选方案。</p>
+<h4><span class="mw-headline" id="via_Whisky_on_Apple_Silicon_Macs">经 Whisky 在 Apple Silicon Mac 上（via Whisky on Apple Silicon Macs）</span></h4>
+<ol><li>下载最新 Whisky 发行版的 zip 文件。</li>
+<li>解压该 app，可选地把它移到你的 /Applications/ 文件夹。</li>
+<li>打开 Whisky app，在 Setup 设置中核实 Rosetta 与 "WhiskyWine" 已安装并勾选。（早于 v2.3.0 的 Whisky 版本此处会是 "GPTK" 而非 "WhiskyWine"。[source]）</li>
+<li>创建你的第一个 bottle（瓶）。Win10 就够用了。</li>
+<li>点击 Bottle Configuration（瓶配置），再点 Open Wine Configuration（打开 Wine 配置）。在 “Libraries”（库）面板中，新增一个 override（覆盖）：<br><code>msvcp140_atomic_wait</code></li>
+<li>在 Mac 上下载 Steam for Windows 安装程序。</li>
+<li>在 Whisky 中点击 “Open C: Drive”（打开 C: 盘），导航到你的 Steam 安装文件，双击该文件并遵循说明。</li>
+<li>你应能运行 Steam 并登录。Install Dwarf Fortress and strike the earth!（装上《Dwarf Fortress》，开挖吧！）</li></ol>
+<p>你还可通过 Steam 装 DFHack。若这失败（如对某些人那样），你可手动安装。从它的 GitHub 下载最新发行版。解压 zip，把 DF Hack 文件夹内所有文件复制到你的 Dwarf Fortress 文件夹。DF 文件夹在此：<a href="Library.html">Library</a> > <a href="../pages/Containers.html">Containers</a> > Whisky > Bottles > （代表你的瓶的单独字母数字串） > drive_c > Program Files (x86) > Steam > steamapps > common > Dwarf Fortress</p>
+<p>Classic 版遵循创建 Win10 bottle 的步骤。下载《Dwarf Fortress》网站最新 classic 版。解压 .zip 文件。在 Whisky 中点击 “Open C: Drive”，导航到解压后的 classic 版。点击 Dwarf Fortress.exe 运行游戏。</p>
+<h4><span class="mw-headline" id="via_Wine_for_older_MacOS_distributions">经 Wine 在旧版 macOS 发行版上（via Wine for older MacOS distributions）</span></h4>
+<p>Wine 需要先安装 Homebrew，它是 Mac OS 包管理器。如果你没经验，一开始可能有点 overwhelming（不知所措），但只要按下面 step-by-step guide（一步一步指南）走，你应没问题。若你需要 Homebrew 帮助，网上 plenty of <a href="../pages/Tutorials.html">tutorials</a>（大量教程）可找。你还需要运行 Terminal（终端），它是内置 App，可通过 Spotlight 搜索找到并启动。</p>
+<p>若你已装 Homebrew，可打开 Terminal，粘贴下面命令通过 <a href="../pages/Brew.html">brew</a> 安装 Wine：</p>
+<p><code>brew install --cask --no-quarantine wine-stable</code></p>
+<p>务必查 winehq 网站获取最新说明。若没装 brew，先按 brew 网站说明装，再运行上面命令。</p>
+<p>Classic 版：下载《Dwarf Fortress》网站 Windows 版（直接下载链接见 Classic Download）。名叫 df_50_13_win.zip 或类似的 .zip 文件应自动下载并在你的 Downloads 文件夹解压。打开该文件夹，右击 Dwarf Fortress.exe，点击 Open With（打开方式），再点 Wine Stable。若旁边出现 (default)（默认），以后直接双击即可运行。</p>
+<p>Steam 版：首先 caveat（注意事项）是，你不应抱着它能在 MacOS 上工作的期望购买它。它在 MacOS 上 not officially supported（不受官方支持），所以若你没有 Windows 或 Linux 机器作备份，你将 risk not being able to play what you paid for in the future（有将来玩不到你付费买的东西的风险），即使对某些人今天似乎能用。</p>
+<p>话虽如此，从 Steam 网站下载 Windows 版 Steam，点击那个小 Windows 图标。右击 SteamSetup，Open With Wine Stable（用 Wine Stable 打开）。可能需要一分钟，但应弹出安装程序。Steam 给的默认选项应可。一旦你能登录 Steam，就像在 Windows 上一样从 Steam 下载《Dwarf Fortress》。之后你应能运行《Dwarf Fortress》。</p>
+<p>关掉后再打开 Wine 版 Steam 稍麻烦。打开 <a href="../pages/Finder.html">Finder</a>（访达），按 shift command G，或点击 Go > Go to folder（前往 > 前往文件夹）。把 ~/.wine/drive_c/Program Files (x86)/Steam 粘贴到提示框并按 enter。再点 steam.exe 再次运行 Steam，或点 steamapps > common > Dwarf Fortress 来 backup your saves（备份存档），并直接以 Wine 打开 Steam 版《Dwarf Fortress》运行。</p>
+<p><b>创建快捷方式（Creating shortcuts）：</b>右击 Dwarf Fortress.exe 文件，选择 Make alias（制作替身）。它应在同文件夹造一个叫 Dwarf Fortress.exe alias 的文件。你可 rename it（重命名）并移到任何想要的地方。你也可以为 Steam 与 Dwarf Fortress 文件夹做 aliases（替身），这样不用再通过 Finder 找隐藏的 Windows 文件。</p>
+<h2><span class="mw-headline" id="Documentation">文档（Documentation）</h2>
+<p>Fortunately（幸运的是），本 wiki 的文档 very detailed and extensive（非常详细广泛）。你可能想从这里开始：<br>• Tutorials（教程）：<a href="../pages/Fortress_mode.html">Fortress Mode</a> <a href="Quickstart_guide.html">Quickstart Guide</a>（要塞模式快速开始指南）、<a href="../pages/Adventure_mode.html">Adventure Mode</a> Quickstart Guide（冒险者模式快速开始指南）<br>然后转到：<br>• Fortress Mode reference（要塞模式参考）<br>• Adventure Mode reference（冒险者模式参考）<br>搜索 wiki（Searching the wiki）</p>
+<p>DFHack 有其自己的文档站：DFHack docs；Getting Started；<a href="../pages/About.html">About</a> - Installation - Tutorials - <a href="../pages/FAQ.html">FAQ</a>；Fortress Mode Quickstart Guide - Adventure Mode Quickstart Guide；Fortress Mode Reference - <a href="Adventurer_mode.html">Adventurer Mode</a> Reference (Quick Reference)；How do I get more <a href="../pages/Help.html">help</a>?（如何获得更多帮助？）</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

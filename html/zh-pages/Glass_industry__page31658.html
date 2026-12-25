@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass industry - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Glass_industry" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Glass_industry__page31658.html">英文原页</a></nav>
+<h1>Glass industry<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325567（2026-12-02T14:55:19Z）· <a href="https://dwarffortresswiki.org/index.php/Glass_industry" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（10 节）</summary><ul><li style="margin-left:0px"><a href="#Producing_glass">1 生产玻璃</a></li><li style="margin-left:16px"><a href="#Collecting_sand">1.1 收集沙子</a></li><li style="margin-left:32px"><a href="#Collecting_sand_efficiently">1.1.1 高效收集沙子</a></li><li style="margin-left:32px"><a href="#Creating_sand_tiles">1.1.2 制造沙地图块</a></li><li style="margin-left:0px"><a href="#Varieties_of_glass">2 玻璃的种类</a></li><li style="margin-left:0px"><a href="#Glass_Industry_Flowchart">3 玻璃产业流程图</a></li><li style="margin-left:0px"><a href="#Glassmaking_vs._other_professions">4 玻璃制造与其它职业</a></li><li style="margin-left:16px"><a href="#vs._Stoneworking">4.1 对石料加工</a></li><li style="margin-left:16px"><a href="#vs._Metalworking">4.2 对金属加工</a></li><li style="margin-left:0px"><a href="#Glassmaking_and_minecarts">5 玻璃制造与矿车</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Glass_industry">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Agricola-4.png</span><br>The <a href="../pages/Glass_Industry.html">glass industry</a> can be a modern technological marvel.（玻璃产业可以是现代技术的奇迹。）</figure></p>
+<p><b>玻璃产业</b>是一种多用途的、在条件合适时可持续的物品来源。从成品（<a href="../pages/Finished_Goods.html">finished goods</a>）、家具（<a href="Furniture.html">furniture</a>）到低价值的玻璃宝石（<a href="../pages/Glass.html">glass</a> <a href="../pages/Gems.html">gems</a>）、砖块（<a href="../pages/Blocks.html">blocks</a>）再到陷阱部件（<a href="../pages/Trap_components.html">trap components</a>），都可用玻璃制成，使玻璃匠（<a href="Glassmaker.html">Glassmaker</a>）成为非常有用的职业。由于玻璃是岩浆安全的（<a href="../pages/Magma-safe.html">magma-safe</a>），且能生产螺旋泵（<a href="../pages/Screw_pump.html">screw pump</a>）所需全部部件，一个玻璃制造产业在处理岩浆（<a href="Magma.html">magma</a>）时可以相当有价值。</p>
+<h2 id="Producing_glass">1 生产玻璃（Producing <a href="Glass.html">glass</a>）</h2>
+<p>限制玻璃生产的因素是沙子（<a href="../pages/Sand.html">sand</a>）和燃料（<a href="../pages/Fuel.html">fuel</a>）；为了大量生产玻璃，你的地图必须有沙子（任意单个图块都有无穷量的沙子），并且有很好的煤炭、岩浆来源，或者很多树木。少量沙子可以经常从商队（<a href="../pages/Caravans.html">caravans</a>）获得，但很少足够支撑大型产业。土壤层可能包含沙子，也可能不含；出发界面（<a href="../pages/Embark_screen.html">embark screen</a>）应在出发地包含沙子时显示“<a href="Sand.html">Sand</a>”。如果你想确保玻璃产业繁荣的可能，最好出发到沙漠（<a href="../pages/Sand_desert.html">sand desert</a>）或荒地（<a href="../pages/Badlands.html">badlands</a>）生态群系。注意，这些生态群系本身没有树木供你早期为熔炉提供燃料。另一个选择是出发到邻近海洋（<a href="../pages/Ocean.html">ocean</a>）之处，因为海滩（beaches）通常由沙子组成，但这通常会带来海岸必然伴随的含水层（<a href="../pages/Aquifers.html">aquifers</a>），延长向下开采到岩浆海（<a href="../pages/Magma_sea.html">magma sea</a>）的时间。</p>
+<p>要用玻璃制作物品，必须先用玻璃熔炉（<a href="Glass_furnace.html">glass furnace</a>）上可用的任务“Gather Sand”（收集沙子），把沙子收集到袋子（<a href="../pages/Bags.html">bags</a>）里。必须从（<kbd>z</kbd>）菜单指定一个可进入的沙区作为沙子收集区（Sand Collection <a href="../pages/Zone.html">zone</a>），这项任务才能执行。只有从商队购买的原料玻璃可以制成切割的玻璃“宝石”（gems）（以及神器（<a href="../pages/Artifacts.html">artifacts</a>））。所有其它玻璃物件都必须用“含沙物品”（sand-bearing <a href="../pages/Items.html">items</a>，即袋装沙子）制作。</p>
+<p>有了至少一袋沙子后，你就可以在熔炉订购玻璃。标准玻璃熔炉每项工作消耗一单位燃料；岩浆玻璃熔炉（<a href="../pages/Magma_Glass_Furnace.html">magma glass furnace</a>）不消耗燃料。</p>
+<h3 id="Collecting_sand">1.1 收集沙子（Collecting sand）</h3>
+<p>所有可持续的玻璃制造都需要一袋沙子。玻璃熔炉上的“Collect Sand”（收集沙子）订单需要“<a href="../pages/Item_hauling.html">item hauling</a>”（物品搬运）劳动，而不是玻璃制造（也就是说，为玻璃制造设定自定义工作详情不会阻止其他矮人在玻璃熔炉完成一次收集沙子任务）。不过 Collect Sand 订单仍然占用玻璃熔炉，在收集完成前，玻璃匠无法在那里做任何其他工作。</p>
+<p>用于玻璃的沙子只能从收集区收集，这些收集区必须放在由“Sand”（沙子）、“<a href="../pages/Black_sand.html">black sand</a>”（黑沙）、“<a href="../pages/Red_sand.html">red sand</a>”（红沙）、“<a href="../pages/White_sand.html">white sand</a>”（白沙）或“<a href="../pages/Yellow_sand.html">yellow sand</a>”（黄沙）构成的地板上，或紧邻由这些材料构成墙壁的地板。任何名称中含“<a href="../pages/Loam.html">Loam</a>”（壤土）或“Loamy”（壤性的）的沙质土壤（sandy <a href="../pages/Soil.html">soil</a>）类型都不能用于玻璃制造。</p>
+<h4 id="Collecting_sand_efficiently">1.1.1 高效收集沙子（Collecting sand efficiently）</h4>
+<p>由于 0.43.01 对工单的翻新，自动收集沙子订单的设置已相当简单。步骤如下：</p>
+<ul><li>新建一个 Collect Sand 工单。</li>
+<li>进入该订单的设定条件菜单，添加两个新条件。</li>
+<li>在第一个条件中，点击 Type（类型），输入“bags”（袋子）。然后点击 Adj（形容词），输入“empty items”（空物品）。按 escape 时你可能被送回工单菜单，所以重新进入 Collect Sand 任务。现在把数字设为一个合理的值（如果你不想有太多工作取消，设为高于该订单设定运行次数的值（默认为 10））。第一个条件现在应读作：“Amount of empty bags available is at least 10”（可用空袋数量至少为 10）。</li>
+<li>在第二个条件中，点击 Adj，输入“sand-bearing items”（含沙物品）。你也可以输入 Type “bags”，但不是必需的。现在把数字设为你希望任何时候手边保留的袋子数量。最后，把不等式设为“less than”（小于）或“at most”（至多）。第二个条件应读作：“Amount of sand-bearing items available is less than 20”（可用含沙物品数量小于 20）。</li></ul>
+<p>建议把这个工单设在一个紧邻沙子收集区的专用玻璃熔炉里，以免干扰玻璃生产。做法是：点击你的玻璃冶炼炉，点击 <a href="../pages/Work_orders.html">Work Orders</a>（工单），把允许的通用工单设为零，然后按上述步骤操作，在作坊内部点击新建工单按钮，而不要在主 Work <a href="../pages/Orders.html">Orders</a> 菜单里点击。</p>
+<h4 id="Creating_sand_tiles">1.1.2 制造沙地图块（Creating sand tiles）</h4>
+<p>如果你的出发地以沙子作为土壤类型，你可能能在玻璃熔炉旁制造沙地图块，尽管这可能会被视为漏洞利用：</p>
+<ul><li>在粗糙岩石地板上造泥（薄薄一层泥就足够）。</li>
+<li>打通洞穴，让真菌在泥上生长。</li>
+<li>真菌长好后，在泥上建一堵墙，再拆掉它。这会把该图块类型从岩石改变为土壤。</li></ul>
+<p>如果你的出发地只有沙子一种土壤类型，那么该图块总是会变成沙子。如果有多种土壤类型，其中一种会被随机选中。[<a href="../pages/Verify.html">Verify</a>] 如果你没有得到沙子，你可以在另一图块上重复此过程，直到得到为止。得到一张沙地图块后，在其上建一个地板栅格（<a href="../pages/Floor_grate.html">floor grate</a>）。这将阻止真菌再生，也不会阻碍沙子的收集。</p>
+<h2 id="Varieties_of_glass">2 玻璃的种类（Varieties of glass）</h2>
+<ul><li>生产<b>绿色玻璃（<a href="../pages/Green_Glass.html">green glass</a>）</b>只需一袋沙子。绿色玻璃物品的价值是大多数石料制成物品的两倍，相当于铜（<a href="../pages/Copper.html">copper</a>）和锌（<a href="../pages/Zinc.html">zinc</a>）等廉价金属。</li>
+<li>生产<b>清透玻璃（<a href="../pages/Clear_glass.html">clear glass</a>）</b>除一袋沙子外，还需要一根珍珠灰（<a href="../pages/Pearlash.html">pearlash</a>）。清透玻璃物品的价值是大多数石料制成物品的五倍，相当于青铜（<a href="../pages/Bronze.html">bronze</a>）等金属。</li>
+<li>生产<b>水晶玻璃（<a href="../pages/Crystal_glass.html">crystal glass</a>）</b>不需要沙子，但需要珍珠灰和粗加工的水晶石（<a href="../pages/Rock.html">rock</a> crystals）——一种并非在所有地图都能找到的宝石（<a href="Gem.html">gem</a>）。从商人处买来的切割水晶石不能用于生产水晶玻璃。水晶玻璃的价值是大多数石料制成物品的十倍，价值上相当于银（<a href="../pages/Silver.html">silver</a>）等金属。</li></ul>
+<p>关于玻璃物品性质的完整讨论，见“Glass”（玻璃）条目。</p>
+<h2 id="Glass_Industry_Flowchart">3 玻璃产业流程图（Glass <a href="Industry.html">Industry</a> <a href="../pages/Flowchart.html">Flowchart</a>）</h2>
+<p>🖼 <span class="fname">File:Glass_Industry_2012_Update.png</span>——Flowchart of the glass industry and its <a href="../pages/Interaction.html">interaction</a> with surrounding industries.（玻璃产业及其与周边产业互动的流程图。）</p>
+<h2 id="Glassmaking_vs._other_professions">4 玻璃制造与其它职业（<a href="../pages/Glassmaking.html">Glassmaking</a> vs. other professions）</h2>
+<p>在功能上，玻璃产业像是石料产业（<a href="../pages/Stone_Industry.html">stone industry</a>）与金属产业（<a href="../pages/Metal_Industry.html">metal industry</a>）之间的交叉体，兼具两者的要素。在功能上，它类似金属加工：用熔炉和燃料生产产品，其产品的材料价值可与金属相当。同时，其实际产品输出与石料加工最为相似，只有少数差别，基本上除了那些例子外可完全替代石匠工作（<a href="../pages/Masonry.html">masonry</a>）。</p>
+<h3 id="vs._Stoneworking">4.1 对石料加工（vs. Stoneworking）</h3>
+<p>在石匠作坊（<a href="../pages/Mason&#x27;s_Workshop.html">Mason's workshop</a>）用石料生产的物品与在玻璃熔炉用玻璃生产的物品有 considerable overlap（相当大的重叠）。石匠工作（Masonry）更容易启动，并畅通你这要塞中多余的石头（clear excess <a href="../pages/Stone.html">stone</a>）。玻璃生产的物品 base <a href="../pages/Value.html">value</a>（基础价值）更高（除非你让石匠使用助熔剂（<a href="../pages/FLUX.html">flux</a>）或黑曜石（<a href="../pages/Obsidian.html">obsidian</a>）），而使用岩浆玻璃熔炉，你可以只消耗矮人劳动就制造绿色玻璃物品。玻璃还提供岩浆安全的替代（magma-safe alternative），以便在岩浆被发现之前为基于岩浆的项目做准备，或避免为正确的建筑材料进行仓库微操。不能由玻璃制成的独特石材产品是手磨（querns/millstones）、石板（<a href="../pages/Slabs.html">slabs</a>）、工艺品（<a href="../pages/Crafts.html">crafts</a>）和石短剑（<a href="Stone.html">stone</a> short swords）。</p>
+<h3 id="vs._Metalworking">4.2 对金属加工（vs. Metalworking）</h3>
+<p>金属锻造（<a href="../pages/Metalsmithing.html">metalsmithing</a>）与玻璃制造的过程有很多相似之处。两者都需要燃料，两者都为某些独特产品需要补充材料。此外，工艺品直接在熔炉制作，而不是在工艺矮人作坊制作。金属加工通常更可能先启动，因为任何站点最终都会找到金属和燃料（哪怕只是岩浆的形式），而且优质武器往往是组建军队所必需的，但你能造多少受限于你能挖出或买到多少。玻璃制造有可能生产<i>无限</i>的产品，前提是有沙子、足够多的袋子，以及岩浆。而且，金属矿石在另一作坊被另一职业转化成中间材料（金属锭，<a href="../pages/Bars.html">bars</a>）后，再锻造成产品；而玻璃制造直接从原材料生产产品，之后还留给你一个空袋子。最后，金属加工的产品种类 far more diverse（多得多），包括约束具（<a href="../pages/Restraints.html">restraints</a>）、武器（<a href="../pages/Weapons.html">weapons</a>）和护甲（<a href="Armor.html">armor</a>）。</p>
+<h2 id="Glassmaking_and_minecarts">5 玻璃制造与矿车（Glassmaking and <a href="../pages/Minecarts.html">minecarts</a>）</h2>
+<p>在典型要塞中，岩浆位于深层之下，而沙子是土壤层，因此没有一些创造性的管理就在地表之下。没有矿车时，每袋沙子都要由一名矮人搬运，需要大量矮人劳动和宽楼梯。有了矿车，不仅可以把大量沙袋运到岩浆熔炉而不浪费多少矮人时间搬运，还可把所有玻璃产品运回来。若设置得当，这条轨道也可用来给岩浆冶炼炉（<a href="../pages/Magma_Smelter.html">magma smelter</a>）供料（并从中取料），而它很可能就位于岩浆玻璃熔炉附近。</p>
+<p>如果你懒得架轨道，矿车系统也可以简单地用来把所有沙袋装进一个方便的容器里搬运（需要一辆木制矿车）。若两个端点都设为<b>guide</b>（导引），但保持断开，矮人只会抓起矿车、把它 <a href="../pages/Haul.html">haul</a> 到目的地。由于沙袋和木制矿车都 reasonably <a href="../pages/Light.html">light</a>（相对轻），矮人不会慢多少。另一解决方案是：若你有一辆铁制（岩浆安全）矿车，用它把岩浆运上来、倒进沙层中一个挖沟图块里（视频教程链接见原文<a href="https://youtu.be/jlpj9qimx4s">此处</a>）。然后在那岩浆上建岩浆玻璃熔炉，你就能避免多层搬运，因为整个玻璃产业都在同一地点。</p>
+<p><b>Industries（工业）导航</b>：Primary（主要）：<a href="../pages/Beekeeping.html">Beekeeping</a>（养蜂）、<a href="Farming.html">Farming</a>（务农）、<a href="../pages/Fishing.html">Fishing</a>（渔业）、Gathering（采集）、<a href="../pages/Meat.html">Meat</a>（肉类）、Poultry（禽类）、Stone（石材）、<a href="Wood.html">Wood</a>（木材）；Secondary（次要）：<a href="Alcohol.html">Alcohol</a>（酒精）、Armor（护甲）、Arms（武器）、<a href="../pages/Ceramic.html">Ceramic</a>（陶瓷）、<a href="../pages/Extract.html">Extract</a>（萃取）、Finished <a href="../pages/Goods.html">goods</a>（成品）、<a href="Fuel.html">Fuel</a>（燃料）、Furniture（家具）、Gem（宝石）、Glass（玻璃，本页）、<a href="Military.html">Military</a>（军事）、<a href="../pages/Health_Care.html">Health care</a>（医疗）、<a href="../pages/Noble.html">Noble</a>（贵族）、<a href="../pages/Trade.html">Trade</a>（贸易）、<a href="../pages/Tavern.html">Tavern</a>（酒馆）；Quaternary（四次）：<a href="Library.html">Library</a>（图书馆）、<a href="../pages/Temple.html">Temple</a>（神殿）。（条目名保留英文，链接同原页）</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

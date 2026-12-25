@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>String dump - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/String_dump" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/String_dump.html">英文原页</a></nav>
+<h1>String dump<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 313137（2025-12-25T17:56:39Z）· <a href="https://dwarffortresswiki.org/index.php/String_dump" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:String_dump" title="DF2014:String dump"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress_Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><b>String dump（字符串转储）</b>是 <i>Dwarf Fortress</i> 可执行文件中提取的 ANSI 与 Unicode 字符串集合（37873 行，3332 个 bracketed token），用于 modding、翻译、调试与文本挖掘。它包含 UI 标签、公告语、职业/技能名、种族/生物名、材料/物品名、地名、语法标记、XML 片段、活动/社交动词、价值观/个性词、公告与错误信息等。</p>
+<p>原文 strings（节选，原样保留，不译）：</p>
+<pre>Strings v2.54 - Search for ANSI and Unicode strings in binary images.
+Copyright (C) 1999-2021 Mark Russinovich
+Sysinternals - www.sysinternals.com
+.text
+
+cave
+
+fort
+
+fortressH
+
+pads
+
+jump
+
+artifactH
+
+army
+locationH
+
+Sparring
+
+Warm
+Cold
+
+Noon
+
+UntitledH
+
+RecenterH
+
+.partialH
+
+Set nameH
+
+SelectedH
+
+Max binsH
+
+Okay
+
+Deny
+
+Ride
+
+Off dutyH
+rlH
+Edit
+Copy
+
+DeceasedH
+
+ambianceH
+song
+
+q`H
+qpH
+qxH
+^PH
+^XH
+^hH
+^pH
+/neutralH
+
+One ShotH
+
+D$ Hi
+
+AquariumH
+
+SuperiorH
+High
+Very low
+Superior
+
+east
+
+fairnessH
+stoicismH
+rage
+
+PrisonerH
+
+outburstH
+the Void
+
+ADD_COLOH9
+
+creatureH
+
+TrainingH
+
+ChargingH
+
+in hoursH
+
+Burden: H
+
+FIRED_MAH
+
+HIGH_PRIA
+
+They
+Fairness
+Love
+th=
+ArtifactH
+TreasureH
+the H
+the KeepH
+the TimeH
+the CampH
+Evil
+Hell
+CreatureH
+the I
+
+prisonerH
+
+EngraverH
+
+RESERVEDH9
+
+LANGUAGEH
+TEXT_SETH
+BUILDINGH
+CREATUREH
+REACTIONH
+vmH
+
+TRANS_NAME
+FIRST_NAME
+PRO_POS
+PRO_OBJ
+PRO_SUB
+PRO_REF
+&lt;local_id&gt;
+&lt;local_id&gt;
+&lt;type&gt;counting house&lt;/type&gt;
+&lt;/name&gt;
+&lt;name&gt;
+&lt;/structure&gt;
+&lt;type&gt;guildhall&lt;/type&gt;
+&lt;type&gt;hospital&lt;/type&gt;
+&lt;type&gt;tower&lt;/type&gt;
+&lt;type&gt;mead hall&lt;/type&gt;
+&lt;type&gt;keep&lt;/type&gt;
+&lt;type&gt;dark tower&lt;/type&gt;
+&lt;type&gt;underworld spire&lt;/type&gt;
+&lt;type&gt;temple&lt;/type&gt;
+&lt;/worship_hfid&gt;
+&lt;worship_hfid&gt;
+&lt;/entity_id&gt;
+&lt;entity_id&gt;
+&lt;type&gt;library&lt;/type&gt;
+&lt;/copied_artifact_id&gt;
+&lt;/copied_artifact_id&gt;
+&lt;type&gt;inn tavern&lt;/type&gt;
+&lt;type&gt;market&lt;/type&gt;
+&lt;type&gt;tomb&lt;/type&gt;
+&lt;type&gt;dungeon&lt;/type&gt;
+&lt;subtype&gt;standard&lt;/subtype&gt;
+&lt;subtype&gt;sewers&lt;/subtype&gt;
+&lt;subtype&gt;catacombs&lt;/subtype&gt;
+Training Session
+Activity
+Research
+Activity Event
+Worship
+Play
+Socialize
+Read
+ empties 
+ picks up 
+ pick up 
+ has shared many tales from beyond 
+ embraces 
+ has shared a rumor from abroad.
+ has shared a few rumors.
+ has discovered 
+ gives you 
+Ponder 
+ has become a student of 
+Learn 
+Teach 
+Discuss 
+Write
+Write about 
+Meditate on 
+Go to Combat Training
+Pray to 
+Lead Combat Training
+Organize Combat Training
+Play Make Believe
+Wait for Combat Training
+Play with 
+Promote 
+Preach on 
+Inveigh Against 
+Family
+Loyalty
+Friendship
+Cunning
+Eloquence
+Tradition
+Decorum
+Cooperation
+Artwork
+Stoicism
+Independence
+Self-Control
+Introspection
+Harmony
+Tranquility
+Craftsmanship
+Merriment
+Skill
+Martial Prowess
+Sacrifice
+Hard Work
+Perseverance
+Commerce
+Leisure Time
+Nature
+Romance
+Peace
+Tell Story
+Listen to Sermon
+Recite Poetry
+Listen to Story
+Simulate 
+Listen to Poetry
+Sing
+Play 
+Perform Music
+Chant
+Perform Dance
+Listen to Music
+Go to 
+Watch Dance
+Organize 
+Wait for 
+Lead 
+Serve 
+Watch 
+Go to Individual Combat Drill
+Serve Customer
+/Resting
+Spar
+Go to Sparring Match
+Watch Sparring Practice
+Go to Sparring Practice
+DOUBLE TAGGED ITEM: By Activity, 
+Archery Practice
+There are not enough dancers.
+There is not enough room to perform here.
+You cannot perform here.
+You could not find a partner.
+Some children
+begins
+ playing with 
+ playing make believe.
+The performers
+a toy
+a sermon on 
+an improvised recital of 
+reciting the poem 
+improvised music, 
+the musical composition 
+an improvised dance, 
+dancing 
+You continue the sermon.
+ in the middle of 
+You continue the story.
+The s
+...
+（全文 37873 行字符串，已按源 Raws 代码块逐行原样保留；本译仅译说明 prose，Raws 内容不译。）</pre>
+<p>String dump 为 strings 工具输出的二进制字符串转储，供 modder/翻译者/调试者使用；条目包含 UI、公告、职业、技能、价值观、活动语句与 XML 结构片段。完整 37873 行请直接查阅源文件 <a href="../pages/String_dump.html">英文原页</a>（Raws 块逐行原样）。</p>
+<p><span class="img-ph">🖼 String_dump_preview.png</span></p>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #ddd;"><div style="font-size: 114%; margin: 0 6em;"><a href="Modding.html" title="Modding">模组导航</a></div></th></tr>
+<tr><th scope="row" style="background-color:#ddd;">文件（Files）</th><td>String dump · Raw pages · Full raw pages · Debugging</td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

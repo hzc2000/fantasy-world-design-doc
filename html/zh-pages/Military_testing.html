@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Military testing - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Military_testing" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Military_testing.html">英文原页</a></nav>
+<h1>Military testing<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 322747（2026-10-25T20:08:30Z）· <a href="https://dwarffortresswiki.org/index.php/Military_testing" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><ul><li>@ Wiki 编辑者：<i>按惯例，Wiki 礼仪不允许把文章或其一部分“个人化”（specific citations and <a href="../pages/Quotes.html">quotes</a> 具体引用和引言是显著例外）。公开页面上的编辑就是“public”（公开）的，任何文字都不附带“ownership”（所有权）。编辑者通常不在页面或小节上署名——“anonymous”（匿名）编辑是规则。本页允许此规则的例外，但这并不妨碍日后的编辑者修改他人的“research”（研究）。</i></li></ul>
+<dl><dd><i>若不想被编辑，请放到你的主页并链接过去。</i></dd></dl>
+<p><br />
+本 wiki 页面收录玩家在游戏中进行的试验，旨在得出关于某些战斗情形如何运作、或战斗大体如何运作的结论。
+</p><p>若你想了解如何自己做测试，去看 <a href="https://dwarffortresswiki.org/index.php/v0.31:Arena" title="v0.31:Arena">v0.31:Arena</a> wiki 文章。要了解 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中的军事及其运作，去看 <a href="https://dwarffortresswiki.org/index.php/v0.31:Military" title="v0.31:Military">v0.31:Military</a> 文章。
+</p><p>这里呈现试验的格式绝非严格规则。自由增改元素，但务必让信息易读易懂。尽量提供你认为相关有用的信息，不要太离题。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1"><a href="#Standard_format_for_testing_trials"><span class="toctext">试验的标准格式</span></a></li>
+<li class="toclevel-1"><a href="#DF2010_.280.31.16.29_tests"><span class="toctext">DF2010 (0.31.16) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Dwarves_against_Skeletal_Horses_.28tested_by:_plynxis.29"><span class="toctext">矮人对骷髅马（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_fire_imps_.28tested_by:_plynxis.29"><span class="toctext">矮人对火焰小鬼（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Dragon_.28tested_by:_plynxis.29"><span class="toctext">矮人对巨龙（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Dragon_.282.29_.28tested_by:_plynxis.29"><span class="toctext">矮人对巨龙（2）（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Skeletal_Horses_.282.29_.28tested_by:_plynxis.29"><span class="toctext">矮人对骷髅马（2）（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Horses_.28tested_by:_plynxis.29"><span class="toctext">矮人对马（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Horses_.282.29_.28tested_by:_plynxis.29"><span class="toctext">矮人对马（2）（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Hydra_.28tested_by:_plynxis.29"><span class="toctext">矮人对九头蛇（测试者：plynxis）</span></a></li>
+<li class="toclevel-2"><a href="#Bronze_vs._Iron"><span class="toctext">青铜对铁</span></a></li>
+<li class="toclevel-2"><a href="#Adamantine_Axes_vs._Silver_Hammers_.28no_armor.29"><span class="toctext">精金斧对银锤（无甲）</span></a></li>
+<li class="toclevel-2"><a href="#Dwarves_against_Skeletal_Horses_.283.29_.28tested_by:_Stormtemplar.29"><span class="toctext">矮人对骷髅马（3）（测试者：Stormtemplar）</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF2012_.280.34.02.29_tests"><span class="toctext">DF2012 (0.34.02) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Maces_VS_war_hammers_.28tested_by:_hostergaard.29"><span class="toctext">钉头锤对战锤（测试者：hostergaard）</span></a></li>
+<li class="toclevel-2"><a href="#Single_Unarmoured.2FUntrained_Dwarf_Weapon_Test_.28tested_by:_RokRokRok.29"><span class="toctext">单人无甲/未训矮人武器测试（测试者：RokRokRok）</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF2012_.280.34.04.29_tests"><span class="toctext">DF2012 (0.34.04) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Iron_Spears_VS_Iron_Warhammers_.28tested_by:_Naryar.29"><span class="toctext">铁矛对铁战锤（测试者：Naryar）</span></a></li>
+<li class="toclevel-2"><a href="#3_v_1_Mail_Shirts_.28tested_by:_Waladil.29"><span class="toctext">3 对 1 锁子甲衬衫（测试者：Waladil）</span></a></li>
+<li class="toclevel-2"><a href="#Steel_vs._Wooden_Shield_.28tested_by:_apostle602.29"><span class="toctext">钢对木盾（测试者：apostle602）</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF2012_.280.34.11.29_tests"><span class="toctext">DF2012 (0.34.11) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Axe_vs._Spear"><span class="toctext">斧对矛</span></a></li>
+<li class="toclevel-2"><a href="#Axe_vs._Spear_.282.29"><span class="toctext">斧对矛（2）</span></a></li>
+<li class="toclevel-2"><a href="#Axe_vs._Spear_.283.29"><span class="toctext">斧对矛（3）</span></a></li>
+<li class="toclevel-2"><a href="#Sword_vs_Axe_.28tested_by:_Terranaunt.29"><span class="toctext">剑对斧（测试者：Terranaunt）</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF_2014_.28v0.40.24.29_Tests"><span class="toctext">DF 2014 (v0.40.24) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Sword_vs._Axe.2C_with_iron_armor_.28Tested_by:_Gitaxias.29"><span class="toctext">铁甲剑对斧（测试者：Gitaxias）</span></a></li>
+<li class="toclevel-2"><a href="#Sword_vs._Axe.2C_with_leather_armor_.28Tested_by:_Gitaxias.29"><span class="toctext">皮甲剑对斧（测试者：Gitaxias）</span></a></li>
+<li class="toclevel-2"><a href="#MASTER-UNARMED_vs._Wooden_maces_.2B_MASTER-UNARMED_vs._2_Cave_spiders"><span class="toctext">大师徒手对木钉头锤 + 大师徒手对 2 洞穴蜘蛛</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF_2016_.28v0.42.06.29_Tests"><span class="toctext">DF 2016 (v0.42.06) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#War_Hammer_material_effectiveness_comparison_.28ongoing.29_.28Tested_by:_Adonkares.29"><span class="toctext">战锤材料效能比较（进行中）（测试者：Adonkares）</span></a></li>
+<li class="toclevel-2"><a href="#Scourge_versus_Whip_.28Tested_By_Admiral_Obvious.29"><span class="toctext">鞭与鞭（测试者：Admiral Obvious）</span></a></li>
+<li class="toclevel-2"><a href="#Adamantine:_Test:_2"><span class="toctext">精金：测试 2</span></a></li>
+<li class="toclevel-2"><a href="#Platinum:_Test:_3"><span class="toctext">铂：测试 3</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF_2018_.28v0.44.09.29_Tests"><span class="toctext">DF 2018 (v0.44.09) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Unarmored_Peasant_Best_Weapon_Test_.28Tested_by:_RoyalAssassin3.29"><span class="toctext">无甲农民最佳武器测试（测试者：RoyalAssassin3）</span></a></li>
+<li class="toclevel-2"><a href="#Iron_Armored_Peasant_Best_Weapon_Test_.28Tested_by:_RoyalAssassin3.29"><span class="toctext">铁甲农民最佳武器测试（测试者：RoyalAssassin3）</span></a></li>
+<li class="toclevel-2"><a href="#Testing_Armor_vs._Higher_Tier_Weapon_.28Tested_by:_RoyalAssassin3.29"><span class="toctext">盔甲对更高级武器测试（测试者：RoyalAssassin3）</span></a></li>
+<li class="toclevel-2"><a href="#Super_Stacked_Ad._Armor_vs._Ad._Armor_.28Tested_by:_RoyalAssassin3.29"><span class="toctext">超叠精金甲对精金甲（测试者：RoyalAssassin3）</span></a></li>
+<li class="toclevel-2"><a href="#Quality_vs._Quantity_Tests_.28Tested_by:_RoyalAssassin3.29"><span class="toctext">质量对数量测试（测试者：RoyalAssassin3）</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#DF_2020_.28v0.47.04.29_Tests"><span class="toctext">DF 2020 (v0.47.04) 测试</span></a><ul>
+<li class="toclevel-2"><a href="#Combat_fatigue_and_the_skill_.27Armor_User.27_.28by_NeckRomancer.29"><span class="toctext">战斗疲劳与技能‘Armor User’（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Fighting_outnumbered_in_open_and_narrow_terrain_.28by_NeckRomancer.29"><span class="toctext">开阔与狭窄地形寡不敌众（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Combat_skills_and_win_ratios_.28by_NeckRomancer.29"><span class="toctext">战斗技能与胜率（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Armor_weight_and_combat_fatigue_.28by_NeckRomancer.29"><span class="toctext">盔甲重量与战斗疲劳（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Mutilated_and_mangled_corpses_per_weapon_type_.28by_NeckRomancer.29"><span class="toctext">各武器类型的残缺尸体（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Skilled_Miner_vs_average_soldier_.28by_NeckRomancer.29"><span class="toctext">熟练矿工对普通士兵（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Hit_locations_.28by_NeckRomancer.29"><span class="toctext">命中部位（作者：NeckRomancer）</span></a></li>
+<li class="toclevel-2"><a href="#Shields_vs_Bucklers_in_melee_combat_.28by_NeckRomancer.29"><span class="toctext">近战中盾牌对小圆盾（作者：NeckRomancer）</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#v50_.28v50.07.29_tests"><span class="toctext">v50 (v50.07) 测试</span></a></li>
+<li class="toclevel-1"><a href="#v50_.28v50.11.29_tests"><span class="toctext">v50 (v50.11) 测试</span></a></li>
+</ul>
+</div>
+
+<h1><span class="mw-headline" id="Standard_format_for_testing_trials">试验的标准格式</span></h1>
+<p>下例说明如何呈现测试的信息。若不知如何做表格之类的，直接从编辑页面复制此例填入你自己的信息即可。
+</p><p><u><b>运行次数：</b></u> 1
+</p><p><u><b>初始设置：</b></u>
+</p>
+<table class="wikitable sortable">
+<tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: <a href="Dwarf.html">Dwarf</a>（矮人）</td><td>6</td><td><a href="../pages/Grand_master.html">Grand Master</a> <a href="../pages/Swordsdwarf.html">Swordsdwarf</a>（宗师剑矮人）、Grand <a href="../pages/Master.html">Master</a> Elf-hater（宗师精灵仇恨者）</td><td><a href="../pages/Tower-cap.html">Tower-cap</a> stake（塔盖木桩）</td></tr>
+<tr><td>#2: Corinthian <a href="Magma.html">Magma</a> <a href="../pages/Weasel.html">Weasel</a>（科林斯岩浆鼬）</td><td>6</td><td>-no skills-（无技能）</td><td>-no items-（无物品）</td></tr>
+<tr><td>#3: <a href="../pages/Tea.html">Tea</a> <a href="../pages/Cup.html">cup</a>（茶杯）</td><td>6</td><td><a href="../pages/Legendary.html">Legendary</a> Absurdist（传奇荒谬主义者）</td><td>Mustard（芥末）</td></tr></tbody></table>
+<table class="wikitable sortable">
+<tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: <a href="../pages/Dwarves.html">Dwarves</a>（矮人们）</td><td>0</td><td>Severed limbs（断肢）、Bruised internal organs（内脏瘀伤）</td><td><a href="../pages/Tired.html">Tired</a>（疲惫）、Bored（无聊）、Extreme <a href="../pages/Pain.html">Pain</a>（剧痛）</td><td><a href="../pages/Infection.html">Infection</a>（感染）</td></tr>
+<tr><td>#2: Corinthian Magma Weasel</td><td>3</td><td>Broken nose（断鼻）、Broken toes（断脚趾）</td><td>Nauseous（恶心）</td><td>Severed <a href="../pages/Head.html">head</a>（断头）</td></tr>
+<tr><td>#3: Tea cup</td><td>1</td><td>Cracked handle（把手裂开）</td><td>-none-（无）</td><td>Slippage（滑落）</td></tr></tbody></table>
+<p>生物被紧密分组、等距摆放。矮人死于岩浆鼬投掷的茶杯造成的伤害。鼬死于友军误伤。
+</p><p>此测试旨在测 3 个不同方在战斗中的相互作用，以及是否存在生物把其他生物当弹丸。就此测试而言，看来是的。
+</p>
+<h2><span class="mw-headline" id="DF2010_.280.31.16.29_tests"><a href="../pages/DF2010.html">DF2010</a> (0.31.16) 测试</span></h2>
+<h3><span class="mw-headline" id="Dwarves_against_Skeletal_Horses_.28tested_by:_plynxis.29">矮人对骷髅马（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1
+</p><p><u><b>初始设置：</b></u>
+</p>
+<table class="wikitable sortable">
+<tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf（矮人）</td><td>6</td><td>-no skills-（无技能）</td><td>full <a href="Iron.html">iron</a> <a href="Armor.html">armor</a> (with <a href="../pages/Chain.html">chain</a> <a href="../pages/Leggings.html">leggings</a> and mail shirt), <a href="../pages/Shield.html">shield</a> and longsword（全套铁甲（含锁子护腿与锁子衬衫）、盾与长剑）</td></tr>
+<tr><td>#2: <a href="../pages/Skeletal.html">Skeletal</a> <a href="../pages/Horse.html">Horse</a>（骷髅马）</td><td>3</td><td>-no skills-（无技能）</td><td>-no items-（无物品）</td></tr></tbody></table>
+<table class="wikitable sortable">
+<tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签 1</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves（矮人们）</td><td>6</td><td>4 have no <a href="../pages/Injuries.html">injuries</a>（4 人无伤）、2 badly wounded（2 人重伤）</td><td><a href="../pages/Unconscious.html">Unconscious</a>（昏迷）、Extreme Pain（剧痛）</td><td>-N/A-</td></tr>
+<tr><td>#2: Skeletal <a href="Horse.html">Horse</a></td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Fatal injuries（致命伤）</td></tr></tbody></table>
+<p>1 指仅指受伤者。</p>
+<p>我做这项测试是想看矮人若有全套铁甲武器能否活过马匹。这场战斗很短，看来骷髅马冲锋很猛、命中即晕、若不被拦住能很快杀人。我按 6:3 做，因为反正我没想到矮人能以 1:1 活过马。次数惨淡，确实 :P</p>
+<p>哪怕矮人全副武装，没有伤亡至少没有重伤地对付骷髅马也非常难。冲进一群马至少需要双倍矮人（若部队无技能）才能确保获胜，即便如此也很可能落得需要住院的矮人。</p>
+<h3><span class="mw-headline" id="Dwarves_against_fire_imps_.28tested_by:_plynxis.29">矮人对火焰小鬼（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf（矮人）</td><td>4</td><td>Grand Master <a href="../pages/Shield_User.html">Shield User</a>（宗师盾牌使用者）</td><td>iron shield（铁盾）</td></tr>
+<tr><td>#2: <a href="../pages/Fire_Imp.html">Fire imp</a>（火焰小鬼）</td><td>6</td><td>-no skills-（无技能）</td><td>-no items-（无物品）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>4</td><td>-no injuries-（无伤）</td><td>-no tags-（无标签）</td><td>-N/A-</td></tr>
+<tr><td>#2: <a href="Fire.html">Fire</a> <a href="../pages/Imp.html">imp</a></td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Fatal <a href="../pages/Damage.html">damage</a> from shield attacks（盾击致命伤）</td></tr></tbody></table>
+<p>此测试目的是看盾牌如何格挡火焰。如此看来是失败的，因为小鬼们甚至没时间发动火焰攻击。没有实际武器在手时，矮人会把盾牌当武器用，并可同时用它格挡。</p>
+<p>能熟练用盾的矮人可以非常致命、也很难杀死。何况火焰小鬼容易杀 :P</p>
+<h3><span class="mw-headline" id="Dwarves_against_Dragon_.28tested_by:_plynxis.29">矮人对巨龙（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>4</td><td>Grand Master Shield User</td><td>iron shield（铁盾）</td></tr>
+<tr><td>#2: <a href="Dragon.html">Dragon</a>（巨龙）</td><td>1</td><td>-no skills-</td><td>-no items-</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Severing of the <a href="../pages/Body.html">body</a> when incapable of blocking a biting <a href="Attack.html">attack</a>（无法格挡咬击时身体被砍断）</td></tr>
+<tr><td>#2: Dragon</td><td>1</td><td>All toes broken, nose broken（脚趾全断、鼻骨断）、Severe bruising on the <a href="../pages/Rest.html">rest</a> of the body（身体其余部分重瘀伤）</td><td>Pain（疼痛）</td><td>-N/A-</td></tr></tbody></table>
+<p>此测试意在测盾牌对火焰的格挡，代替上一失败的测试。矮人用铁盾格挡火息毫无问题，盾也不会磨损。</p>
+<p>再次，能熟练用盾的矮人极难杀死。这些矮人技能非常高，巨龙能杀他们的唯一办法是把他们击倒或震晕，然后补上咬击、把他们砍成两半。</p>
+<h3><span class="mw-headline" id="Dwarves_against_Dragon_.282.29_.28tested_by:_plynxis.29">矮人对巨龙（2）（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>4</td><td>Grand Master Shield User</td><td><a href="../pages/Chestnut.html">chestnut</a> shield（栗木盾）</td></tr>
+<tr><td>#2: Dragon</td><td>1</td><td>-no skills-</td><td>-no items-</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>3</td><td>-no injuries-</td><td>-no tags-</td><td>Severing of the body when incapable of blocking a biting attack</td></tr>
+<tr><td>#2: Dragon</td><td>0</td><td>All toes broken, nose broken（脚趾全断、鼻骨断）、Severe bruising on the rest of the body（身体其余部分重瘀伤）、Severe bruising of internal organs（内脏重瘀伤）</td><td>Extreme Pain（剧痛）、Nauseous（恶心）</td><td>Suffocation（窒息）</td></tr></tbody></table>
+<p>此测试是测非耐火材料盾牌对火焰的有效性。除此之外，设置与上一测试完全一致。</p>
+<p>看来盾牌材料并不重要、由矮人使用时也从不磨损，所以技术上任何材料的盾牌防御效果都一样好。矮人再次成功用盾攻击。与巨龙的战斗似乎总是包括巨龙所有脚趾被弄断、常常还有鼻子。也显然运气很重要：一边（此处是巨龙）几乎总能命中的攻击几乎总是致命，另一边（此处矮人）却能完全格挡其中大部分。此点由事实证明：上一测试全部矮人死亡，本测试却是巨龙死亡，全体幸存者完好无损。</p>
+<h3><span class="mw-headline" id="Dwarves_against_Skeletal_Horses_.282.29_.28tested_by:_plynxis.29">矮人对骷髅马（2）（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>6</td><td>Grand Master Shield User</td><td><a href="Chestnut.html">chestnut</a> shield（栗木盾）</td></tr>
+<tr><td>#2: Skeletal Horse</td><td>3</td><td>-no skills-</td><td>-no items-</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>6</td><td>-no injuries-</td><td>-no tags-</td><td>-N/A-</td></tr>
+<tr><td>#2: Skeletal Horses</td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Fatal injuries（致命伤）</td></tr></tbody></table>
+<p>这是上一测试的后续，考察盾牌对骷髅马的有效性。</p>
+<p>矮人不仅能杀马，还能防自身受伤。马仍会推搡他们，但矮人围攻时它们几乎无能为力。这场战斗也很短。</p>
+<h3><span class="mw-headline" id="Dwarves_against_Horses_.28tested_by:_plynxis.29">矮人对马（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>6</td><td>Skilled Shield User（熟练盾牌使用者）</td><td>chestnut shield（栗木盾）</td></tr>
+<tr><td>#2: Horse（马）</td><td>3</td><td>-no skills-</td><td>-no items-</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Fatal injuries</td></tr>
+<tr><td>#2: Horses</td><td>3</td><td><a href="../pages/Light.html">Light</a> bruising（轻瘀伤）</td><td>-no tags-</td><td>-N/A-</td></tr></tbody></table>
+<p>这是意外做的，但可作骷髅马与普通马的比较。看不出有什么可比的 :P。本意是测矮人盾牌技能只有“Skilled”（熟练）而非 Grand Master（宗师）时能力如何。</p>
+<p>与骷髅马相反，普通马用盾很难杀。不过重点是低技能与高技能水平矮人能力的巨大差异。此等级矮人没有稳定格挡攻击和足够用盾以防速死的能力，尤其对马。</p>
+<h3><span class="mw-headline" id="Dwarves_against_Horses_.282.29_.28tested_by:_plynxis.29">矮人对马（2）（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>6</td><td>Grand Master Shield User</td><td>chestnut shield</td></tr>
+<tr><td>#2: Horse</td><td>3</td><td>-no skills-</td><td>-no items-</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>3</td><td>-no injuries-</td><td>-no tags-</td><td>Fatal injuries</td></tr>
+<tr><td>#2: Horses</td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Fatal injuries</td></tr></tbody></table>
+<p>此测试意在测矮人作为宗师对普通马的实际效能，以便与骷髅马和上一低技能盾牌测试比较。</p>
+<p>可以说更高技能水平有效得多，但没有伤亡地杀马仍很难。只剩骨头的马与真正有肌肉的马之差异非常明显。</p>
+<h3><span class="mw-headline" id="Dwarves_against_Hydra_.28tested_by:_plynxis.29">矮人对九头蛇（测试者：plynxis）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>3 1</td><td>Grand Master Shield User</td><td>chestnut shield</td></tr>
+<tr><td>#2: <a href="../pages/Hydra.html">Hydra</a>（九头蛇）</td><td>1</td><td>-no skills-</td><td>-no items-</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>1</td><td>Lost a leg（失去一条腿）</td><td>Tired（疲惫）</td><td>Fatal injuries（致命伤）、Severing of the body when incapable of blocking a biting attack（无法格挡咬击时身体被砍断）</td></tr>
+<tr><td>#2: Hydra</td><td>1</td><td>Severe bodily bruising（身体重瘀伤）、Internal organs bruised（内脏瘀伤）</td><td>Over-Exerted（过度劳累）、Nauseous（恶心）</td><td>-N/A-</td></tr></tbody></table>
+<p>1 这些是上一测试存活的矮人。他们完好无损，但我想提一句。</p>
+<p>此测试未完成，但最终结果相当明显。它紧接着上一测试开始，意在比较更强的怪物对宗师盾矮人表现如何。</p>
+<p>像巨龙一样，九头蛇对付这些矮人非常吃力。这场战斗很长，尽管它最终能杀光他们，但期间所受伤害是决定性的。矮人数量稍多些就可能杀死它，哪怕一整队死光，九头蛇的威胁实际上也被消除，因为它大概最终也会自己死去。</p>
+<h3><span class="mw-headline" id="Bronze_vs._Iron">青铜对铁</span></h3>
+<p><u><b>运行次数：</b></u> 8——模拟要塞模式，8 场 8 对 8。由于哥布林只用铁，两队都穿铁甲，唯一区别是铁短剑对青铜短剑。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>8</td><td><a href="../pages/Proficient.html">Proficient</a> Swordsdwarf（精通剑矮人）</td><td>Full iron set minus <a href="../pages/Breastplate.html">breastplate</a> and shield, iron <a href="../pages/Short_sword.html">short sword</a>（全套铁甲除胸甲与盾，铁短剑）</td></tr>
+<tr><td>#2: Dwarf</td><td>8</td><td>Proficient Swordsdwarf</td><td>Full iron set minus breastplate and shield, <a href="../pages/Bronze.html">bronze</a> short <a href="../pages/Sword.html">sword</a>（青铜短剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Iron team（铁队）</td><td>4 lost rounds, 20 of 14 wounded（输 4 回合，14 人中 20 人次受伤）</td><td>Severed limbs（断肢）、cuts（切割伤）</td><td>Tired（疲惫）、Pale（苍白）、Faint（昏厥）</td><td>Bleeding（失血）</td></tr>
+<tr><td>#2: <a href="Bronze.html">Bronze</a> team（青铜队）</td><td>4 lost rounds, 24 of 21 wounded（输 4 回合，21 人中 24 人次受伤）</td><td>Severed limbs（断肢）、cuts（切割伤）</td><td>Tired（疲惫）、Pale（苍白）、Faint（昏厥）</td><td>Bleeding（失血）</td></tr></tbody></table>
+<p>青铜与铁的伤亡/受伤（瘀伤与缺牙/断鼻等不计）/完好率分别为 67/30/3% 对 72/19/8%，这表明青铜在更大、更长的战斗中可能更好，因为除 1 场外每场首个伤亡都是青铜队。这大概是因为所有攻击——刃击和短剑的两种钝击——都被使用，且命中盔甲的攻击中好一部分被弹开（实际变成钝击），而青铜作为更重的材料在钝化上稍好，铁在刃击上似乎稍占优。青铜队受伤矮人数量相对多得多（大概是战斗早期被击中，丢了许多脚、时有小腿、手、下臂、耳和鼻）也支持这一点，尽管他们 KIA（战死）更少。</p>
+<p>还测试了 52 对 52，看多数击杀在矮人疲惫且骨折（大概铁队如此）时差异多少，青铜队则切割伤与缺损部位稍多。青铜队全歼铁队，仅损失 50%。其 26 名幸存者中，25 人（!）受伤。只有一个矮人完好无损，没有切割伤或缺失部位。</p>
+<h3><span class="mw-headline" id="Adamantine_Axes_vs._Silver_Hammers_.28no_armor.29">精金斧对银锤（无甲）</span></h3>
+<p><u><b>运行次数：</b></u> 10</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>10</td><td>Grandmaster All <a href="../pages/Skills.html">Skills</a>（宗师全技能）</td><td>Only <a href="../pages/Silver.html">silver</a> <a href="../pages/War_hammer.html">war hammer</a>（仅银战锤）</td></tr>
+<tr><td>#2: Dwarf</td><td>10</td><td>Grandmaster All Skills</td><td>Only <a href="Adamantine.html">adamantine</a> <a href="../pages/Battleaxe.html">battleaxe</a>（仅精金战斧）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>获胜</th></tr>
+<tr><td>#1: <a href="../pages/Hammer.html">Hammer</a> team（锤队）</td><td>Won 5 of 10 rounds（赢 5/10 回合）</td></tr>
+<tr><td>#2: <a href="Axe.html">Axe</a> team（斧队）</td><td>Won 5 of 10 rounds（赢 5/10 回合）</td></tr></tbody></table>
+<p>此研究似乎表明（对传奇矮人而言），银战锤与精金战斧大约相当，哪怕两边都无甲。上一回我跑这测试时，锤子实际赢了 10 回合中的 6 回合，但这回是平分。</p>
+<p>（那是因为宗师矮人用任一武器一击就能使无甲矮人失去行动能力或将其杀死吗？或许值得看战斗日志。）Bognor 09:08, 3 June 2011 (UTC)</p>
+<h3><span class="mw-headline" id="Dwarves_against_Skeletal_Horses_.283.29_.28tested_by:_Stormtemplar.29">矮人对骷髅马（3）（测试者：Stormtemplar）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>6</td><td>Proficient <a href="../pages/Fighter.html">Fighter</a> and swordsdwarf, skilled <a href="../pages/Dodger.html">Dodger</a>, Armor and Shield user（精通斗士与剑矮人、熟练闪避者、盔甲与盾牌使用者）</td><td>Full iron armor&amp;Shortsword（全套铁甲与短剑）</td></tr>
+<tr><td>#2: Skeletal horse</td><td>6</td><td>None（无）</td><td>none（无）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>6</td><td>1 with minor <a href="../pages/Wounds.html">wounds</a>, one with head bruising and some broken parts（1 人轻伤，一人头部瘀伤并有几处骨折）</td><td>1 unconscious (Dwarf with head bruising)（1 人昏迷（头部瘀伤矮人））</td><td></td></tr>
+<tr><td>#2: Skeletal horse</td><td>0</td><td></td><td></td><td></td></tr></tbody></table>
+<p>矮人一线站开，马稍散开。此测试考察中等军事实力对等量骷髅马的表现。矮人表现卓越，只有一人重伤、一人轻伤。</p>
+<h2><span class="mw-headline" id="DF2012_.280.34.02.29_tests"><a href="../pages/DF2012.html">DF2012</a> (0.34.02) 测试</span></h2>
+<h3><span class="mw-headline" id="Maces_VS_war_hammers_.28tested_by:_hostergaard.29">钉头锤对战锤（测试者：hostergaard）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: <a href="../pages/Human.html">Human</a> <a href="../pages/Male.html">male</a>（男性人类）</td><td>12</td><td>-no skills-</td><td><a href="Silver.html">Silver</a> <a href="../pages/Mace.html">mace</a>（银钉头锤）</td></tr>
+<tr><td>#2: <a href="Human.html">Human</a> male</td><td>12</td><td>-no skills-</td><td>Silver warhammer（银战锤）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Macemen（钉头锤手们）</td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>Getting their <a href="../pages/Skulls.html">skulls</a> jammed trough their heads（头骨被打穿其头）</td></tr>
+<tr><td>#2: Warhammermen（战锤手们）</td><td>12</td><td>Some broken hands and fingers. Some smashed open. A few bruises. Some cuts.（几只手和手指骨折。有些被砸开。少量瘀伤。有些切割伤。）</td><td>1 Unconscious（1 人昏迷）</td><td>-N/A-</td></tr></tbody></table>
+<p>我想弄清不同钝器彼此间有多好。目前只测银的。我把他们放在不同 <a href="../pages/Z.html">z</a> 层的两组，每组每边 6 人。每边按行排列（平行于 y 轴）、个体间无空隙。两边行在每组中紧挨。第一组左侧 6 钉头锤手（x 轴上）、右侧 6 战锤手。第二组钉头锤在右、战锤在左。</p>
+<p>裸体男人用战锤和钉头锤互殴时，锤子胜出几乎无疑。失去意识的那名战锤手昏迷前打翻了好几名钉头锤手。</p>
+<h3><span class="mw-headline" id="Single_Unarmoured.2FUntrained_Dwarf_Weapon_Test_.28tested_by:_RokRokRok.29">单人无甲/未训矮人武器测试（测试者：RokRokRok）</span></h3>
+<p><u><b>运行次数：</b></u> 调查中</p><p>注：我做每种矮人武器 1 对 1，看无技能时什么武器对什么武器最好。不计盔甲。我只记录胜者的伤害/健康标签。</p>
+<p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>1</td><td>None（无）</td><td><a href="../pages/Copper.html">Copper</a> <a href="Battle_axe.html">Battle Axe</a>（铜战斧）</td></tr>
+<tr><td>#2: Dwarves</td><td>1</td><td>None</td><td><a href="../pages/Crossbow.html">Crossbow</a> (No <a href="../pages/Ammo.html">ammo</a>)（弩（无弹药））</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>获胜回合</th><th>受伤等级</th><th>最差健康标签</th><th>死因</th></tr>
+<tr><td>#1: Dwarves</td><td>4</td><td>Mild Bruising（轻瘀伤）</td><td>None</td><td>Torn <a href="../pages/Brain.html">Brain</a>（脑撕裂）</td></tr>
+<tr><td>#2: Dwarves</td><td>1</td><td>Cuts（切割伤）</td><td>None</td><td>Torn Brain</td></tr></tbody></table>
+<p><u><b>测试者结论：</b></u> 矮人弩当头砸根本不是矮人战斧的对手。没有缺肢，只是丢了几颗牙。弩杀战斧的那一次实际不是用弩杀的。战斧砍中了手、缴了弩。被缴械的矮人随后把战斧矮人打晕，用脚把他头骨砸碎。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>1</td><td>None</td><td><a href="Copper.html">Copper</a> Battle Axe（铜战斧）</td></tr>
+<tr><td>#2: Dwarves</td><td>1</td><td>None</td><td>None（无）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>获胜回合</th><th>受伤等级</th><th>最差健康标签</th><th>死因</th></tr>
+<tr><td>#1: Dwarves</td><td>5</td><td>Minor to Major Bruising &amp; Cuts, one lost ear（轻至重瘀伤与切割伤，一人丢了耳朵）</td><td>Nauseous, Pale, Pain（恶心、苍白、疼痛）</td><td>None（无）</td></tr>
+<tr><td>#2: Dwarves</td><td>0</td><td>-N/A-</td><td>-N/A-</td><td>3 Torn Brain, 2 Bleeding（3 脑撕裂，2 失血）</td></tr></tbody></table>
+<p>注：这是想看那唯一一次击杀是纯运气还是徒手更好。</p>
+<p><u><b>测试者结论：</b></u> 纯属运气，但有一次徒手矮人占了上风，瘀伤内脏、割下耳朵，最终却死于脑撕裂。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>1</td><td>None</td><td>Copper Battle Axe（铜战斧）</td></tr>
+<tr><td>#2: Dwarves</td><td>1</td><td>None</td><td>Copper Mace（铜钉头锤）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>获胜回合</th><th>受伤等级</th><th>最差健康标签</th><th>死因</th></tr>
+<tr><td>#1: Dwarves</td><td>2</td><td>1 with no injuries, 1 with upper leg bruising（1 人无伤，1 人大腿瘀伤）</td><td>-N/A-</td><td>1 Suffocation, 1 Torn Brain, 1 Punch out.（1 窒息，1 脑撕裂，1 被打晕）</td></tr>
+<tr><td>#2: Dwarves</td><td>3</td><td>1 with no injuries, 1 with upper arm bruising, 1 with moderate lower arm/hand cuts &amp; disarmed（1 人无伤，1 人上臂瘀伤，1 人前臂/手中度切割并被缴械）</td><td>-N/A-</td><td>2 Disarmed &amp; Bleed out.（2 被缴械并失血而死）</td></tr></tbody></table>
+<p>注：决定详细列伤害，因为相当势均力敌。</p>
+<p><u><b>测试者结论：</b></u> 钉头锤总体赢。钉头锤脱手后，斧矮人三分之二赢。后续测试在进行中。</p>
+<h2><span class="mw-headline" id="DF2012_.280.34.04.29_tests">DF2012 (0.34.04) 测试</span></h2>
+<h3><span class="mw-headline" id="Iron_Spears_VS_Iron_Warhammers_.28tested_by:_Naryar.29">铁矛对铁战锤（测试者：Naryar）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: <a href="../pages/Speardwarves.html">Speardwarves</a>（矛矮人们）</td><td>9</td><td>-no skills</td><td>iron <a href="../pages/Spear.html">spear</a>（铁矛）</td></tr>
+<tr><td>#2: Hammerdwarves（锤矮人们）</td><td>9</td><td>-no skills-</td><td>iron war <a href="Hammer.html">hammer</a>（铁战锤）</td></tr></tbody></table>
+<p>注：每队 3x1 列。矛轻易获胜。现在试更好的武器和技能。</p>
+<p>注：每队紧挨在一起，不再像之前那样堆矮人。现在锤矮人赢了。</p>
+<p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Speardwarves</td><td>9</td><td>High Master <a href="../pages/Speardwarf.html">Speardwarf</a>（大宗师矛矮人）</td><td><a href="../pages/Steel.html">steel</a> spear（钢矛）</td></tr>
+<tr><td>#2: Hammerdwarves</td><td>9</td><td>High Master <a href="../pages/Hammerdwarf.html">Hammerdwarf</a>（大宗师锤矮人）</td><td>silver war hammer（银战锤）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Speardwarves</td><td>0</td><td>Brain damage（脑损伤）</td><td></td><td></td></tr>
+<tr><td>#2: Hammerdwarves</td><td>5</td><td>3 had multiple fractures, 1 had multiple fractures and a lost hand, 1 had nothing（3 人多处骨折，1 人多处骨折并丢一只手，1 人无恙）</td><td>1 pale（1 人苍白）</td><td></td></tr></tbody></table>
+<h3><span class="mw-headline" id="3_v_1_Mail_Shirts_.28tested_by:_Waladil.29">3 对 1 锁子甲衬衫（测试者：Waladil）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u> 我一直想测“多层盔甲=更好”这一常识，所以设了这项测试。两边完全相同，只是一队穿三件锁子甲衬衫而另一队只穿一件。用钢作其余盔甲、用铁斧，确保一切重要的事都发生在铁甲周围。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>12</td><td>Grand Master <a href="../pages/Armor_user.html">Armor User</a>（宗师盔甲使用者）</td><td><a href="Steel.html">Steel</a> <a href="../pages/Gauntlets.html">gauntlets</a>/<a href="../pages/Greaves.html">greaves</a>/high boots/<a href="../pages/Helm.html">helm</a>, iron battle axe, 1 iron mail shirt（钢手套/护胫/高筒靴/头盔，铁战斧，1 件铁锁子衬衫）</td></tr>
+<tr><td>#2: Dwarves</td><td>12</td><td>Grand Master Armor User</td><td>Steel gauntlets/greaves/high boots/helm, iron battle axe, 3 iron mail shirts（3 件铁锁子衬衫）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>0</td><td></td><td></td><td>Suffocation/Bleeding out（窒息/失血而死）</td></tr>
+<tr><td>#2: Dwarves</td><td>12</td><td>Minor cuts and bruises（轻切割与瘀伤）</td><td>3 faint, 1 pale（3 昏厥，1 苍白）</td><td></td></tr></tbody></table>
+<p>战斗很慢，几乎每击都被盔甲挡住。随着时间推移，一队较薄的盔甲让更多打击穿过，最终他们失血而死或死于肺部损伤。</p>
+<p>此测试证明多穿盔甲增加防护。然而……</p>
+<p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>12</td><td>None（无）</td><td>Steel gauntlets/greaves/high boots/helm, iron battle axe, 1 iron mail shirt</td></tr>
+<tr><td>#2: Dwarves</td><td>12</td><td>None</td><td>Steel gauntlets/greaves/high boots/helm, iron battle axe, 3 iron mail shirts</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>9</td><td>Minor cuts and bruises</td><td>Some faint/pale（有些昏厥/苍白）</td><td></td></tr>
+<tr><td>#2: Dwarves</td><td>0</td><td></td><td></td><td>Suffocation/Bleeding out</td></tr></tbody></table>
+<p>此测试与上一非常相似，只是盔甲使用者技能设为零。结果反转了。尽管二队受保护更多，他们也慢得多（606 对 788），且我认为他们也更快过度劳累并昏倒。</p>
+<p>总体结果：额外盔甲只在训练等级较高时才有用。我没有校准到足够找到实际中点，但似乎额外层数的效率递减，若使用者承受不了重量，甚至可能有害。</p>
+<h3><span class="mw-headline" id="Steel_vs._Wooden_Shield_.28tested_by:_apostle602.29">钢对木盾（测试者：apostle602）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarves</td><td>1*11</td><td>Proficient Fighter, Proficient Swordsdwarf, Proficient Shield User, Proficient Armor User（精通斗士、精通剑矮人、精通盾牌使用者、精通盔甲使用者）</td><td>Full adamantine <a href="../pages/Armor_set.html">armor set</a>, iron short sword, steel shield（全套精金甲，铁短剑，钢盾）</td></tr>
+<tr><td>#2: Dwarves</td><td>1*11</td><td>Proficient Fighter, Proficient Swordsdwarf, Proficient Shield User, Proficient Armor User</td><td>Full adamantine armor set, iron short sword, <a href="../pages/Cedar.html">cedar</a> shield（雪松盾）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Dwarves</td><td>3</td><td>2 unscratched, 1 missing both hands and a foot（2 人无划痕，1 人双手和一脚俱失）</td><td>1 pale（1 人苍白）</td><td>Bleeding out（失血而死）</td></tr>
+<tr><td>#2: Dwarves</td><td>9</td><td>Mostly unscratched, 1 with hands cut open（大多无划痕，1 人手被切开）</td><td>1 unconscious（1 人昏迷）</td><td>Bleeding out</td></tr></tbody></table>
+<p>此测试意在确定盾牌的最佳材料。用竞技场 22 名独立矮人不同地点测试，战斗很长，最终一名获胜矮人找到一对仍在打的对手，因此最后共存活 12 名矮人。</p>
+<p>除此测试外我还做了几次同思路的测试，几乎总是用更重盾牌的矮人获胜——仅当他们用这些盾牌猛击对手时，例如武器丢失时。</p>
+<p>所以最终盾牌唯一重要的参数就是其重量。</p>
+<h2><span class="mw-headline" id="DF2012_.280.34.11.29_tests">DF2012 (0.34.11) 测试</span></h2>
+<h3><span class="mw-headline" id="Axe_vs._Spear">斧对矛</span></h3>
+<p><u><b>运行次数：</b></u> 2</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>1</td><td>Grand Master <a href="../pages/Axedwarf.html">Axedwarf</a>, Grand Master Dodger, Grand Master Armor User（宗师斧矮人、宗师闪避者、宗师盔甲使用者）</td><td>Full steel armor set (3 mail shirts), adamantine battle axe（全套钢甲（3 锁子衬衫），精金战斧）</td></tr>
+<tr><td>#2: Dwarf</td><td>1</td><td>Grand Master Speardwarf, Grand Master Dodger, Grand Master Armor User（宗师矛矮人…）</td><td>Full steel armor set (3 mail shirts), adamantine spear（精金矛）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Axedwarf（斧矮人）</td><td>0, 1</td><td>Severed hand, Torn ligaments and tendons, Severed <a href="../pages/Nerves.html">Nerves</a>, Fractured <a href="../pages/Bones.html">bones</a>, Opened arteries（断手、韧带肌腱撕裂、神经切断、骨折、动脉破裂）</td><td>-N/A-, -no tags-</td><td>Bleeding out</td></tr>
+<tr><td>#2: Speardwarf（矛矮人）</td><td>1, 0</td><td>Severed limbs, Torn muscle, Severed Nerves, Open <a href="../pages/Artery.html">artery</a></td><td>-no tags-, -N/A-</td><td>Bleeding out</td></tr></tbody></table>
+<p>注：第一回合，矛矮人几次卡住武器。斧矮人后攻，只攻两次、两次都落空。矛矮人本回合大败斧矮人。第二回合，斧矮人冲锋最初绊倒矛矮人，随后砍断数条肢体。矛矮人只造成一记瘀伤打击。双方都多次落空。斧矮人本回合大败矛矮人。胜者两回合都几乎没受伤，败者被残 mutilated（肢解）。由于结果两极分化，两回合足够。</p>
+<p>结论：斧和矛都是刃器，对次级材料盔甲的对手做最初幸运一击时都给巨大优势。区别似乎在伤口类型：矛是骨折与动脉破裂，战斧是断肢。</p>
+<h3><span class="mw-headline" id="Axe_vs._Spear_.282.29">斧对矛（2）</span></h3>
+<p><u><b>运行次数：</b></u> 1</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>1</td><td>Grand Master Axedwarf, Grand Master Dodger, Grand Master Armor User</td><td>Full adamantine armor set (3 mail shirts), adamantine battle axe</td></tr>
+<tr><td>#2: Dwarf</td><td>1</td><td>Grand Master Speardwarf, Grand Master Dodger, Grand Master Armor User</td><td>Full adamantine armor set (3 mail shirts), adamantine spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Axedwarf</td><td>1</td><td>-no injuries-</td><td>-no tags-</td><td>-N/A-</td></tr>
+<tr><td>#2: Speardwarf</td><td>1</td><td>-no injuries-</td><td>-no tags-</td><td>-N/A-</td></tr></tbody></table>
+<p>注：多次落空。每次命中的攻击都被盔甲弹开。</p>
+<p>斧与矛对同等或更好材料盔甲似乎都相当无用。</p>
+<h3><span class="mw-headline" id="Axe_vs._Spear_.283.29">斧对矛（3）</span></h3>
+<p><u><b>运行次数：</b></u> 3</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>3</td><td>Grand Master Axedwarf, Grand Master Dodger, Grand Master Armor User</td><td>Full steel armor set (3 mail shirts), adamantine battle axe</td></tr>
+<tr><td>#2: Dwarf</td><td>3</td><td>Grand Master Speardwarf, Grand Master Dodger, Grand Master Armor User</td><td>Full steel armor set (3 mail shirts), adamantine spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Axedwarf</td><td>0, 1</td><td>Torn ligaments and tendons, Severed nerves, Fractured bones, Opened arteries, Torn internal organs</td><td>-N/A-, -no tags-</td><td>Shattered <a href="../pages/Skull.html">skull</a> and torn brain（颅骨粉碎与脑撕裂）</td></tr>
+<tr><td>#2: Speardwarf</td><td>3, 0</td><td>Torn muscle, Severed nerve, Opened arteries, Torn internal organs, Severed limbs</td><td>-no tags-, -N/A-</td><td>Bleeding out</td></tr></tbody></table>
+<p>注：再次多次落空，但相对较少。尽管第一场以矛矮人围攻存活斧矮人告终，每场单独战斗从一开始矛矮人就占主导。第二场存活斧矮人两肢中度受伤。每场单独战斗都被一方主导。矛矮人击杀更快。</p>
+<p>尽管再次两极分化，这些结果确实表明斧与矛大约同样好，只是对正确目标。若目标是有机的、且未穿精金甲（如前一测试），矛杀得更快。若不是，且肢体多，则斧更优。这使矛适用于常规用途、斧对 BC 与 <a href="../pages/HFS.html">HFS</a> 更好。因此通用武器以斧为最佳选择，尽管专精可能值得。</p>
+<h3><span class="mw-headline" id="Sword_vs_Axe_.28tested_by:_Terranaunt.29">剑对斧（测试者：Terranaunt）</span></h3>
+<p><u><b>运行次数：</b></u> 3, 5 对 5</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>5</td><td>Proficient armor user, Proficient Dodger, Proficient Axedwarf（精通盔甲使用者、精通闪避者、精通斧矮人）</td><td>full iron armor (with mail shirt), iron axe（全套铁甲含锁子衬衫，铁斧）</td></tr>
+<tr><td>#2: Dwarf</td><td>5</td><td>Proficient armor user, Proficient Dodger, Proficient Swordsdwarf</td><td>full iron armor (with mail shirt), iron sword（铁剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Axedwarf</td><td>0, 3, 1, 4</td><td>Torn muscle, Severed nerve, Opened arteries, Severed limbs, Missing Limbs</td><td>-N/A-; Pale, Unconscious; Pale; Pale, Unconscious</td><td>Bled to <a href="../pages/Death.html">death</a>（失血而死）</td></tr>
+<tr><td>#2: Swordswarf（剑矮人）</td><td>5, 0, 0, 0</td><td>Torn muscle, Severed nerve, Opened arteries, Severed limbs, Missing Limbs</td><td>Pale, -N/A-</td><td>Bled to <a href="Death.html">death</a></td></tr></tbody></table>
+<p>第三次最后一名斧矮人实际落入 <a href="../pages/Martial_trance.html">martial trance</a>（武道入定），终结了其余三名剑矮人，最后一名剑矮人边打边失血而死。</p>
+<p>看来交战起始距离是个因素，尽管我不确定，这句话需要更多测试。</p>
+<h2><span class="mw-headline" id="DF_2014_.28v0.40.24.29_Tests">DF 2014 (v0.40.24) 测试</span></h2>
+<h3><span class="mw-headline" id="Sword_vs._Axe.2C_with_iron_armor_.28Tested_by:_Gitaxias.29">铁甲剑对斧（测试者：Gitaxias）</span></h3>
+<p><u><b>运行次数：</b></u> 2, 每场 5 对 5</p><p><u><b>初始设置：</b></u></p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>5</td><td>Adequate in all relevant skills（相关技能均合格）</td><td>Full iron armor including shield, iron battle axe（全套铁甲含盾，铁战斧）</td></tr>
+<tr><td>#2: Dwarf</td><td>5</td><td>Adequate in all relevant skills</td><td>Full iron armor including shield, iron short sword（铁短剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Axedwarves（斧矮人们）</td><td>2</td><td>Severed limbs（断肢）、Bruised internal organs, <a href="../pages/Mangled.html">mangled</a> <a href="../pages/Body_parts.html">body parts</a>（内脏瘀伤、肢体残缺）</td><td>Tired, Extreme Pain, Pale（疲惫、剧痛、苍白）</td><td>Bled to death</td></tr>
+<tr><td>#2: Swordsdwarves（剑矮人们）</td><td>0</td><td>NA</td><td>NA</td><td>Head smashed by shield bash（头被盾击砸碎）</td></tr></tbody></table>
+<p>两场测试中，全部 5 名剑矮人都在一名斧矮人失去持武器手臂、转而盾击后被其所杀。没有斧击造成重大伤害。</p>
+<p>此测试意在对比剑与斧对穿甲目标的有效性。结果相当确凿地表明，战斧对穿甲目标是劣势武器，哪怕已受伤，用铁盾猛击的矮人对使用无法可靠穿透其盔甲的武器之敌人，仍可极其致命。</p>
+<h3><span class="mw-headline" id="Sword_vs._Axe.2C_with_leather_armor_.28Tested_by:_Gitaxias.29">皮甲剑对斧（测试者：Gitaxias）</span></h3>
+<p>注：第一、二场测试中，剑矮人以几乎没有或无伤轻易获胜。第三场，斧矮人以中度损失获胜。第四场，剑矮人以中度损失获胜。</p>
+<p>此测试意在对比剑与斧对弱甲目标的有效性。结果某种程度上确凿表明，战斧对这类目标是劣势武器，但劣势可用运气克服。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>5</td><td>Adequate in all relevant skills</td><td>Full <a href="../pages/Leather_armor.html">leather armor</a>, wooden shield, iron battle axe（全套皮甲，木盾，铁战斧）</td></tr>
+<tr><td>#2: Dwarf</td><td>5</td><td>Adequate in all relevant skills</td><td>Full leather armor, wooden shield, iron short sword</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Axedwarves</td><td>0, 0, 4, 0</td><td>Severed limbs, mangled body parts</td><td>Extreme Pain, Pale</td><td>Beheading or bisection（斩首或劈开）</td></tr>
+<tr><td>#2: Swordsdwarves</td><td>5, 5, 0, 5</td><td>Severed limbs, mangled body parts</td><td>Extreme Pain, Pale</td><td>Beheading or bisection</td></tr></tbody></table>
+<h3><span class="mw-headline" id="MASTER-UNARMED_vs._Wooden_maces_.2B_MASTER-UNARMED_vs._2_Cave_spiders">大师徒手对木钉头锤 + 大师徒手对 2 洞穴蜘蛛</span></h3>
+<p>2 组 8 矮人，相距 7 格</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>8</td><td>Adequate in all relevant skills</td><td>NOTHING（空手）</td></tr>
+<tr><td>#2: Dwarf</td><td>8</td><td>Adequate in all relevant skills</td><td>2 wooden maces（2 木钉头锤）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: UNARMED MASTERS（徒手大师们）</td><td>7 ,8</td><td>broken bones, bruising（骨折、瘀伤）</td><td>unconscious nocious（昏迷、有害）</td><td>head shot（头部命中）</td></tr>
+<tr><td>#2: Master Maces（大师钉头锤手们）</td><td>0</td><td>extreamley <a href="../pages/Dead.html">dead</a>（死得极惨）</td><td>dead（死）</td><td>head explosion（爆头）</td></tr></tbody></table>
+<p>大师打击者与摔角者比武装矮人更好。这很好地证明了木制武器无效。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dwarf</td><td>See ABOVE（见上）</td><td>Adequate in all relevant skills</td><td>NOTHING</td></tr>
+<tr><td>#2: <a href="Giant_cave_spider.html">Giant Cave Spider</a>（巨洞穴蜘蛛）</td><td>2</td><td>NOTHING</td><td>NOTHING</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: left overs of last 2 tests（前两场残部）</td><td>6, 8</td><td>no change（无变化）</td><td>no change（无变化）</td><td>Bleeding（失血）</td></tr>
+<tr><td>#2: <a href="../pages/Giant.html">Giant</a> <a href="../pages/Cave_spider.html">Cave Spider</a></td><td>0</td><td>extreamley dead</td><td>dead</td><td>Brain bruised（脑瘀伤）</td></tr></tbody></table>
+<p>前两场测试残部，间隔 2 格。</p>
+<p>我不得不强迫矮人自杀，好继续下一测试。</p>
+<p>大师打击者与摔角者比巨型洞穴蜘蛛更好。</p>
+<h2><span class="mw-headline" id="DF_2016_.28v0.42.06.29_Tests">DF 2016 (v0.42.06) 测试</span></h2>
+<h3><span class="mw-headline" id="War_Hammer_material_effectiveness_comparison_.28ongoing.29_.28Tested_by:_Adonkares.29">战锤材料效能比较（进行中）（测试者：Adonkares）</span></h3>
+<p><u><b>测试说明：</b></u> 把物体测试竞技场改造成 896 间 4x1 决斗房和 84 间 5x5 的 5v5 斗殴房后，用多种不同锤子材料检验了金战锤优越这一前提。写了个程序来更快地填充竞技场并给矮人配装备。（若有人有快速或用程序计数结果的建议，请告诉我。）</p>
+<p><u><b>缩写说明：</b></u> 每项测试编号 1–3。表中每行以 Duel（决斗）或 <a href="../pages/Group.html">Group</a>（团体）结果命名，后跟 -<a href="../pages/%s.html">s</a> -g -c 后缀表示所装备武器的材料。于是 1solo-g 意味着一组穿钢甲、用金锤的 1v1 矮人斗士。</p>
+<table class="wikitable sortable"><tbody><tr><th>生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>1solo-s: Dwarf</td><td>1</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user（斗士、锤、闪避、盾牌与盔甲使用者大师）</td><td>Full set of steel armor plus a steel shield, with a silver war hammer（全套钢甲加钢盾，银战锤）</td></tr>
+<tr><td>1solo-g: Dwarf</td><td>1</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full set of steel armor plus a steel shield, with a <a href="Gold.html">gold</a> war hammer（金战锤）</td></tr>
+<tr><td>1group-s: Dwarf</td><td>5</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full set of steel armor plus a steel shield, with a silver war hammer</td></tr>
+<tr><td>1group-g: Dwarf</td><td>5</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full set of steel armor plus a steel shield, with a gold war hammer</td></tr>
+<tr><td>2solo-s: Dwarf</td><td>1</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Unarmored, with a silver war hammer（无甲，银战锤）</td></tr>
+<tr><td>2solo-c: Dwarf</td><td>1</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Unarmored, with a copper war hammer（铜战锤）</td></tr>
+<tr><td>2group-s: Dwarf</td><td>5</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Unarmored, with a silver war hammer</td></tr>
+<tr><td>2group-c: Dwarf</td><td>5</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Unarmored, with a copper war hammer</td></tr>
+<tr><td>3solo-s: Dwarf</td><td>1</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full iron, with a silver war hammer（全套铁甲，银战锤）</td></tr>
+<tr><td>3solo-c: Dwarf</td><td>1</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full iron, with a copper war hammer</td></tr>
+<tr><td>3group-s: Dwarf</td><td>5</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full iron, with a silver war hammer</td></tr>
+<tr><td>3group-c: Dwarf</td><td>5</td><td>Master in Fighter, Hammer, Dodge, Shield and Armor user</td><td>Full iron, with a copper war hammer</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>获胜者</th><th>胜率</th><th>样本量</th><th>点评</th></tr>
+<tr><td>1solo-g: Duelists using Gold War Hammer（用金战锤的决斗者）</td><td>56.47%</td><td>1792</td><td>Slight but consistent <a href="../pages/Edge.html">edge</a> (more adequately flat) for gold hammers, it is reasonable to estimate gold's superiority over silver to be within 3-8% range.（金锤略但持续占优（更平），合理估计金优于银在 3–8% 范围内。）</td></tr>
+<tr><td>1group-g: Team of 5 using Gold War Hammer</td><td>55.3%</td><td>168</td><td>Borderline standard error, more tests are needed. Duel results suggest a slight advantage for gold hammers.（标准误差边界，需更多测试。决斗结果显示金锤稍占优。）</td></tr>
+<tr><td>2solo-s: Duelists using Silver War Hammer</td><td>53.57%</td><td>1792</td><td>Slight advantage for silver hammers, sample <a href="../pages/Size.html">size</a> too small and falls within standard error. For practical intents and purposes copper is equal to silver when used against unarmored opponents.（银锤略占优，样本太小且在标准误差内。实际上铜与银对无甲对手相等。）</td></tr>
+<tr><td>2group-s: Team of 5 using Silver War Hammer</td><td>59.5%</td><td>168</td><td>Sample size too small, more tests are needed. Duel results suggest no noticeable advantage for either <a href="Material.html">material</a>.（样本太小，需更多测试。决斗结果显示材料无明显优势。）</td></tr>
+<tr><td>3solo-s: Duelists using Silver War Hammer</td><td>53.01%</td><td>896</td><td>Slight advantage for silver hammers, sample size too small and falls within standard error. For practical intents and purposes copper is equal to silver when used against ironclad opponents.（银锤略占优，样本太小且在标准误差内。实际上铜与银对铁甲对手相等。）</td></tr>
+<tr><td>3group-s: Team of 5 using Silver War Hammer</td><td>56.5%</td><td>84</td><td>Sample size too small, more tests are needed. Duel results suggest no noticeable advantage for either material.</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 基于以上 3 项测试，金战锤对银（进而铜）战锤有约 5–6% 的略微优势。银对铜在无甲和铁甲对手面前没有显著优势，若有也落在平均误差范围内，需要更大样本。希望有人觉得这有用，我做测试时出于好奇、确实觉得有用。未来我计划纳入铂锤、精金甲，并增大所有测试的样本量。</p>
+<h3><span class="mw-headline" id="Scourge_versus_Whip_.28Tested_By_Admiral_Obvious.29">鞭笞对鞭子（测试者：Admiral Obvious）</span></h3>
+<p><u><b>测试说明：</b></u> 在一台每天清零的公共电脑上装 DF 后在竞技场里摆弄。试图确定哪种武器更有效、为什么。本测试用无甲目标。穿甲样本的单独测试集将/应另做。</p>
+<p><u><b>初始设置：</b></u> 单个无技能人类对无技能人类，给予武器。测试前存档，每得一结果后重开。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Human Male（男性人类）</td><td>1</td><td>-no skills-</td><td>Iron <a href="../pages/Whip.html">Whip</a>, no armor（铁鞭，无甲）</td></tr>
+<tr><td>#2: Human Male</td><td>1</td><td>-no skills-</td><td>Iron <a href="Scourge.html">Scourge</a>, no armor（铁鞭笞，无甲）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Human Male</td><td>1</td><td>Chipped Bones（骨裂）</td><td>Tired, Extreme Pain（疲惫、剧痛）</td><td>Passing out from broken limb, followed up by head <a href="../pages/Cave_in.html">cave in</a>.（断肢昏迷，随后头被砸塌。）</td></tr>
+<tr><td>#2: Human Male</td><td>9</td><td>None（无）</td><td>Tired</td><td>Upper spine shattered in the one instance of death, suffocation.（唯一死亡例上脊柱粉碎、窒息。）</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 从所做的测试看，鞭子似乎比鞭笞更容易被招架。这可能与武器速度修正有关，或攻击准备时间有关。本测试中注意到，鞭笞使用者成功攻击尝试比鞭子使用者多。鞭笞很少“一击”敌方，但对无甲目标经常崩（chip）骨头。鞭子则相反，命中时对目标的破坏远超其他。还会用不同材料做进一步测试。</p>
+<p><u><b>初始设置：</b></u> 单个无技能人类对无技能人类，给予武器。测试前存档，每得一结果后重开。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Human Male</td><td>1</td><td>-no skills-</td><td>Adamantine Whip, no armor（精金鞭，无甲）</td></tr>
+<tr><td>#2: Human Male</td><td>1</td><td>-no skills-</td><td>Adamantine Scourge, no armor</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Human Male</td><td>0</td><td>Sensory and motor nerves severed, lots of parts cut open.（感觉与运动神经切断，许多部位切开。）</td><td>Pale, Severe Bleeding（苍白、重出血）</td><td>Crippled due to loss of motor ability, bones almost never damaged. Bleeds to death on every test.（运动能力丧失而残废，骨头几乎从未受损。每场都失血而死。）</td></tr>
+<tr><td>#2: Human Male</td><td>10</td><td>Bruising, occasional broken fingers and toes.（瘀伤，偶尔手指脚趾骨折。）</td><td>Tired, Pain（疲惫、疼痛）</td><td>Reset of the universe.（宇宙重置。）</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 精金对鞭子来说太轻、毫无明显影响，只造成轻微瘀伤，偶尔震碎一个手指或脚趾。鞭笞则相反，作为刃击武器、像千刀万剐之死。鞭笞很少伤到目标骨头，但每一次成功命中都切入目标肌肉，许多情况下切断运动和感觉神经。以这种方式被杀似乎是折磨，尤其考虑到每场测试跑了多久。</p>
+<p><u><b>初始设置：</b></u> 单个无技能人类对无技能人类，给予武器。测试前存档，每得一结果后重开。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Human Male</td><td>1</td><td>-no skills-</td><td><a href="../pages/Platinum.html">Platinum</a> Whip, no armor（铂鞭，无甲）</td></tr>
+<tr><td>#2: Human Male</td><td>1</td><td>-no skills-</td><td><a href="Platinum.html">Platinum</a> Scourge, no armor</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>存活</th><th>受伤等级</th><th>健康标签</th><th>最常见死因</th></tr>
+<tr><td>#1: Human Male</td><td>6</td><td>Many cuts, and broken/fractured bones.（多处切割，骨折/骨裂。）</td><td>Pale, Severe Bleeding, Severe Pain（苍白、重出血、重疼痛）</td><td>Typical death caused by bruising of the brain.（典型死因脑瘀伤。）</td></tr>
+<tr><td>#2: Human Male</td><td>4</td><td>Either completely unharmed, or completely crippled.（要么完好无损，要么完全残废。）</td><td>Tired, Trouble Breathing（疲惫、呼吸困难）</td><td>Head "explodes into <a href="../pages/Gore.html">gore</a>" usually. One other death was caused by ribs puncturing the <a href="../pages/Heart.html">heart</a> causing a bleedout.（通常头“爆成血浆”。另一次死亡是肋骨刺穿心脏致失血。）</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 这场要公平得多，我假定多跑测试结果会平均到近乎相等。鞭子冲击绝对毁灭性，许多实例涉及受击区域完全塌陷。鞭笞也同样危险，但一击必杀潜能小得多，且有相当高倾向崩骨、折骨。此例中鞭笞劣于鞭子，但以明显更高的攻击频率弥补。</p>
+<h2><span class="mw-headline" id="DF_2018_.28v0.44.09.29_Tests">DF 2018 (v0.44.09) 测试</span></h2>
+<h3><span class="mw-headline" id="Unarmored_Peasant_Best_Weapon_Test_.28Tested_by:_RoyalAssassin3.29">无甲农民最佳武器测试（测试者：RoyalAssassin3）</span></h3>
+<p><u><b>测试说明：</b></u> 我这系列测试的目标是找出随机无技能无甲农民可本土生产的“最佳”武器。这可用来在基地周围囤放“最佳”武器，紧急时敌人攻破要塞、需要征召所有人抓起东西打斗时用。</p>
+<p>我未测钉头锤，因为先前测试（hostergaard 所做）已确立钉头锤在各方面都是战锤的劣化版。我也未测弩，因为它们有效需要更多技巧，在近战格子里（如我的测试环境，或哥布林攻破主要塞时），它们基本只是阔棍。我用铁武器模拟最佳哥布林。</p>
+<p>做了几场缓慢乏味的测试后，我做了一个改良竞技场：20 个相邻 5x12 决斗格（足够闪避腾挪），战斗者相距 4 步开始。伤害等级、健康标签和死因数据在这规模上太繁琐制表，故排除。</p>
+<p><u><b>测试说明：</b></u> 基线测试。若世间一切正常，徒手无技能农民应被剑屠杀。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Unarmed Dwarf（徒手矮人）</td><td>1</td><td>-no skills-</td><td>Unarmed（空手）</td></tr>
+<tr><td>#2: Sword Dwarf（剑矮人）</td><td>1</td><td>-no skills-</td><td>Iron Short Sword（铁短剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Unarmed Dwarf</td><td>0 wins (0 ties)</td><td>0% (0% ties)</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>25 wins (0 ties)</td><td>100% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 徒手农民可预测地被武装农民屠杀。</p>
+<p><u><b>测试说明：</b></u> Gitaxias 先前测试发现徒手优于木钉头锤。徒手农民会比战锤农民更好吗？战锤手会不会笨拙挥击导致耗尽力气、在造成足够伤害前昏倒？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Unarmed Dwarf</td><td>1</td><td>-no skills-</td><td>Unarmed</td></tr>
+<tr><td>#2: Hammer Dwarf（锤矮人）</td><td>1</td><td>-no skills-</td><td>Iron Warhammer（铁战锤）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Unarmed Dwarf</td><td>5 wins (9 ties)</td><td>20% (36% ties)</td></tr>
+<tr><td>#2: Hammer Dwarf</td><td>11 wins (9 ties)</td><td>44% (36% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 接近，锤略占优。两场平局以双方死亡告终，7 场双方都昏倒。</p>
+<p><u><b>测试说明：</b></u> 上面已确立无甲时剑 &gt; 战锤。但剑对斧呢？我读到斧切割效果更大。或许对无甲农民有优势？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Axe Dwarf（斧矮人）</td><td>1</td><td>-no skills-</td><td>Iron Battleaxe（铁战斧）</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Short Sword</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Axe Dwarf</td><td>10 wins (1 ties)</td><td>40% (4% ties)</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>14 wins (1 ties)</td><td>56% (4% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 接近，剑略占优。</p>
+<p><u><b>测试说明：</b></u> 最佳武器锦标赛继续，上一轮胜者（剑）对挑战者（矛）。我预期剑凭借切割效果更优。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Sword Dwarf</td><td>1</td><td>-no skills-</td><td>Iron short sword</td></tr>
+<tr><td>#2: Spear Dwarf（矛矮人）</td><td>1</td><td>-no skills-</td><td>Iron spear（铁矛）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Sword Dwarf</td><td>13 wins (0 ties)</td><td>52% (0% ties)</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>12 wins (0 ties)</td><td>48% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 尽管剑赢了，实在太接近定不了。我叫平局。</p>
+<p><u><b>测试说明：</b></u> 锤对徒手表现相当差。是个偶然？决定对矛测，矛迄今与剑基本相同。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Hammer Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Warhammer</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>1</td><td>-no skills-</td><td>Iron spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Hammer Dwarf</td><td>4 wins (1 ties)</td><td>16% (4% ties)</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>20 wins (1 ties)</td><td>80% (4% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 矛明确获胜（大概剑也如此）。未训农民对无甲敌人不应挥锤。</p>
+<p><u><b>测试说明：</b></u> 镐常被忽视，但非常“dwarfy”（矮人味）。我不预期它们对军事武器表现好。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: <a href="../pages/Pick.html">Pick</a> Dwarf（镐矮人）</td><td>1</td><td>-no skills-</td><td>Iron Pick（铁镐）</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>1</td><td>-no skills-</td><td>Iron spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>21 wins (4 ties)</td><td>60% (11% ties)</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>10 wins (4 ties)</td><td>29% (11% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 镐意外明确获胜。我读到镐实际是“cutting”（切割）武器，伤口细节证实了这一点，头经常被敲掉。矮人味的好消息。</p>
+<p><u><b>测试说明：</b></u> 镐是基于单武器的锦标赛胜者。但对经典剑盾组合呢？我预期盾会给剑优势。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Pick</td></tr>
+<tr><td>#2: Sword &amp; Shield Dwarf（剑盾矮人）</td><td>1</td><td>-no skills-</td><td>Iron short sword &amp; iron shield（铁短剑与铁盾）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>7 wins (1 ties)</td><td>35% (5% ties)</td></tr>
+<tr><td>#2: Sword &amp; Shield Dwarf</td><td>12 wins (1 ties)</td><td>60% (5% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 如预期，盾给剑带来优势。</p>
+<h4><span class="mw-headline" id="Pick_.26_Shield_v._Sword_.26_Shield">镐盾对剑盾</span></h4>
+<p><u><b>测试说明：</b></u> 此测试看 X + 盾组合是否遵循与单独武器相同的效能模式。若是，镐盾对剑盾胜率应与上一镐对矛测试一致（假定剑与矛等价）。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Pick &amp; Shield Dwarf（镐盾矮人）</td><td>1</td><td>-no skills-</td><td>Iron pick &amp; Iron Shield（铁镐与铁盾）</td></tr>
+<tr><td>#2: Sword &amp; Shield Dwarf</td><td>1</td><td>-no skills-</td><td>Iron short sword &amp; iron shield</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Pick &amp; Shield Dwarf</td><td>12 wins (0 ties)</td><td>60% (0% ties)</td></tr>
+<tr><td>#2: Sword &amp; Shield Dwarf</td><td>8 wins (0 ties)</td><td>40% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 镐盾获胜。镐盾 60% 胜率与镐对矛测试中镐的胜率恰好一致。这验证了两个前提。(1) X + 盾对 Y + 盾 = X 对 Y；(2) 对无甲无技能对手，矛 = 剑。第一个前提与盾牌给出固定百分比偏移几率（与武器类型无关）一致。</p>
+<p><u><b>农民武器测试总体测试者结论：</b></u> Pick &amp; Shield &gt; Pick &amp; Sword &gt; Pick &gt;&gt; Spear = Sword &gt; Battleaxe &gt;&gt; Hammer &gt; Unarmed。镐盾是意外最佳。</p>
+<p>值得注意的是，据武器文章，相当大比例矮人体型不够大、无法同时挥镐加盾。测试竞技场中，镐盾矮人没有一个丢镐或盾，这表明要么 (1) 竞技场使用不同规则；(2) 体型影响是否会拿起镐加盾，但一旦拿在手中不会丢；或 (3) 武器文章更新以来体型与挥持限制已改变。我怀疑 (2) 是答案，但需进一步测试。剑盾可能更可靠。</p>
+<p>尽管盾牌更优，我大概仍推荐只用镐（不用镐盾或剑盾）作紧急防御后备。这省掉矮人为同时找镐和盾多花的时间，让他们能更快投入战斗。也避免出现前述无法同时挥镐盾、可能只拿个盾冲进战斗的可能。镐还比剑盾有益处：用镐提供额外保险——若你的矿工带着要塞仅有的镐掉进热岩浆或洞穴巨龙喉咙、而你没有金属替换时。</p>
+<h3><span class="mw-headline" id="Iron_Armored_Peasant_Best_Weapon_Test_.28Tested_by:_RoyalAssassin3.29">铁甲农民最佳武器测试（测试者：RoyalAssassin3）</span></h3>
+<p><u><b>测试说明：</b></u> 先前测试确立镐对无甲敌人是最好的农民武器。但那只有一半等式。哥布林有时会穿至铁甲相应出现，本测试意在找出对最高哥布林护甲最好的武器。我给两方都套全套铁甲（定义为铁头盔、铁锁子衬衫、铁胸甲、铁手套、铁护胫、铁高筒靴），两边唯一区别是所用武器。</p>
+<p>我原用 10 的竞技场，但决定需要更大样本量，改用我的 20 测试竞技场并加入那些结果。</p>
+<h4><span class="mw-headline" id="Armored:_Unarmed_v._Short_Sword">穿甲：徒手对短剑</span></h4>
+<p><u><b>测试说明：</b></u> 也许徒手的钝击对盔甲会更好？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Unarmed Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Unarmed（铁甲+空手）</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Short Sword（铁短剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Unarmed Dwarf</td><td>9 wins (6 ties)</td><td>30% (20% ties)</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>15 wins (6 ties)</td><td>50% (20% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 剑矮人仍胜徒手，但比对无甲接近得多。</p>
+<h4><span class="mw-headline" id="Armored:_Axe_v._Short_Sword">穿甲：斧对短剑</span></h4>
+<p><u><b>初始设置：</b></u> 30 场</p><p><u><b>测试说明：</b></u> 斧主要是劈砍武器，所以对盔甲我预期不如剑表现，剑更多样。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Axe Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Battleaxe（铁战斧）</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Short Sword</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Axe Dwarf</td><td>14 wins (0 ties)</td><td>46.6% (0% ties)</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>16 wins (0 ties)</td><td>53.3% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 意外接近。剑略占优，但实际上平局。幸好我又跑了一遍，因为我前 10 场测试中剑以 7 比 3 赢。大样本量是好事。</p>
+<h4><span class="mw-headline" id="Armored:_Short_Sword_v._Spear">穿甲：短剑对矛</span></h4>
+<p><u><b>测试说明：</b></u> 我预期矛对盔甲困难，因为它们是刺透攻击。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Sword Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Short Sword</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Sword Dwarf</td><td>14 wins (4 ties)</td><td>46.6% (13.3% ties)</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>12 wins (4 ties)</td><td>40% (13.3% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 结论不确定。剑略占优，但统计学上平局。</p>
+<h4><span class="mw-headline" id="Armored:_Hammer_v._Spear">穿甲：锤对矛</span></h4>
+<p><u><b>测试说明：</b></u> 我预期锤子主导矛，因为锤子就是为砸盔甲造的。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Hammer Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Warhammer（铁战锤）</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Hammer Dwarf</td><td>14 wins (2 ties)</td><td>46.6% (6.7% ties)</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>14 wins (2 ties)</td><td>46.6% (6.7% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 意外精确平局。我早前 10 场测试中矛实际赢了。</p>
+<h4><span class="mw-headline" id="Armored:_Hammer_v._Unarmed">穿甲：锤对徒手</span></h4>
+<p><u><b>测试说明：</b></u> 我预期锤会赢，因为拳头会从盔甲上弹开。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Hammer Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Warhammer</td></tr>
+<tr><td>#2: Unarmed Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Unarmed</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Hammer Dwarf</td><td>18 wins (5 ties)</td><td>60.0% (16.6% ties)</td></tr>
+<tr><td>#2: Unarmed Dwarf</td><td>7 wins (5 ties)</td><td>23.3% (16.6% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 锤胜徒手。与上面剑对徒手测试相当吻合，进一步验证了“剑 = 矛 = 锤 = 斧 对盔甲”假设。</p>
+<h4><span class="mw-headline" id="Armored:_Pick_v._Spear">穿甲：镐对矛</span></h4>
+<p><u><b>测试说明：</b></u> 关键时刻。镐对盔甲能保持优势吗？（双关意图，pun intended）</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Pick（铁镐）</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Spear</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>15 wins (4 ties)</td><td>50.0% (13.3% ties)</td></tr>
+<tr><td>#2: Spear Dwarf</td><td>11 wins (4 ties)</td><td>36.6% (13.3% ties)</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Armored:_Pick_v._Sword">穿甲：镐对剑</span></h4>
+<p><u><b>测试说明：</b></u> 我想进一步验证镐对盔甲最好。这也可通过核查先前剑略胜矛之测试，确定剑 &gt; 矛还是剑 = 矛。基于先前剑对矛测试，剑对镐应略优于矛。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Pick</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>1</td><td>-no skills-</td><td>Iron Armor + Iron Sword（铁剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Pick Dwarf</td><td>15 wins (1 ties)</td><td>50.0% (3.3% ties)</td></tr>
+<tr><td>#2: Sword Dwarf</td><td>14 wins (1 ties)</td><td>46.6% (3.3% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 镐与剑统计学平局。这验证了剑对矛的更优表现。</p>
+<p><u><b>农民武器测试总体测试者结论：</b></u> Pick = Sword &gt; Spear = Hammer = Battleaxe</p>
+<p>意外的是，镐保持了对穿甲的优越性（尽管现在与短剑并列）。因此，我认为可以确凿地说，用于紧急基地民兵时镐最好。这让我这矮人很开心。</p>
+<h3><span class="mw-headline" id="Testing_Armor_vs._Higher_Tier_Weapon_.28Tested_by:_RoyalAssassin3.29">盔甲对更高级武器测试（测试者：RoyalAssassin3）</span></h3>
+<p><u><b>测试说明：</b></u> 我读到更高级武器像切黄油一样切开低级盔甲。若如此，穿低级盔甲的人因负重（due to encumberance）对挥高级武器无甲对手是否更差？这些测试旨在回答此问题。与上测试一样，穿甲定义为：头盔 + 胸甲 + 锁子甲 + 2 手套 + 2 高筒靴 + 护胫。</p>
+<h4><span class="mw-headline" id="Copper_Armor_Iron_Sword_vs._Iron_Sword">铜甲铁剑对铁剑</span></h4>
+<p><u><b>测试说明：</b></u> 铜甲对铁武器只是拖慢你吗？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Copper Dwarf（铜矮人）</td><td>1</td><td>-no skills-</td><td>Copper Armor + Iron Short Sword（铜甲 + 铁短剑）</td></tr>
+<tr><td>#2: Unarmored Dwarf（无甲矮人）</td><td>1</td><td>-no skills-</td><td>Iron Short Sword</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Copper Dwarf</td><td>9 wins (0 ties)</td><td>90% (0% ties)</td></tr>
+<tr><td>#2: Unarmored Dwarf</td><td>1 wins (0 ties)</td><td>10% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 相当清楚，铜甲哪怕对铁也提供显著防护。对哥布林务必给你的军事穿甲。</p>
+<h4><span class="mw-headline" id="Copper_Armor_Adamantine_Sword_vs._Adamantine_Sword">铜甲精金剑对精金剑</span></h4>
+<p><u><b>测试说明：</b></u> 也许铁切不透铜如黄油。但精金应该可以。这会让天平偏向铜甲矮人吗？还是无甲矮人的灵巧获胜？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Copper Dwarf</td><td>1</td><td>-no skills-</td><td>Copper Armor + Adamantine Short Sword（精金短剑）</td></tr>
+<tr><td>#2: Unarmored Dwarf</td><td>1</td><td>-no skills-</td><td>Adamantine Short Sword</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Copper Dwarf</td><td>8 wins (0 ties)</td><td>40% (0% ties)</td></tr>
+<tr><td>#2: Unarmored Dwarf</td><td>12 wins (0 ties)</td><td>60% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 这次无甲获胜。这些测试验证盔甲对略优武器仍有用，但对最高级武器不行。</p>
+<h3><span class="mw-headline" id="Super_Stacked_Ad._Armor_vs._Ad._Armor_.28Tested_by:_RoyalAssassin3.29">超叠精金甲对精金甲（测试者：RoyalAssassin3）</span></h3>
+<p><u><b>测试说明：</b></u> 从盔甲页可知，你可以在一个矮人身上叠荒谬数量的盔甲和衣服。Waladil 先前测了 3 件锁子衬衫对 1 件，证明叠甲有帮助。但穿以下装备的人如何：1 精金（“Ad.”）头盔 + 6 精金兜帽 + 1 精金胸甲 + 3 精金锁子衬衫 + 6 精金斗篷 + 2 精金裤 + 1 精金护胫 + 2 精金手套 + 2 精金连指手套 + 2 精金高筒靴 + 2 精金袜 = 超叠盔甲。超叠盔甲对普通精金甲（1 胸甲 + 1 锁子衬衫 + 1 头盔 + 2 手套 + 护胫 + 2 高筒靴）有区别吗？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Super Stacked Dwarf（超叠矮人）</td><td>1</td><td>-no skills-</td><td>Super Stacked Ad. Armor + Ad. Battleaxe（超叠精金甲 + 精金战斧）</td></tr>
+<tr><td>#2: Regular Armored Dwarf（普通穿甲矮人）</td><td>1</td><td>-no skills-</td><td>Ad. Armor + Ad. Battleaxe</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Super Stacked Dwarf</td><td>7 wins (0 ties)</td><td>70% (0% ties)</td></tr>
+<tr><td>#2: Regular Armored Dwarf</td><td>3 wins (0 ties)</td><td>30% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 超叠获胜，但并非压倒性。除非你有海量精金，否则大概不值得浪费时间超叠盔甲。</p>
+<h3><span class="mw-headline" id="Quality_vs._Quantity_Tests_.28Tested_by:_RoyalAssassin3.29">质量对数量测试（测试者：RoyalAssassin3）</span></h3>
+<p><u><b>测试说明：</b></u> 我曾派一支训练有素的精金穿甲持械矮人队出战哥布林围攻，结果被彻底屠杀。这些测试旨在以“Uber Dwarf”（超级矮人，精金全甲持械、各技能宗师）对 10 名装备更差、技能更差、装扮成哥布林的矮人对手，测质量对数量。</p>
+<p><u><b>测试说明：</b></u> 本测试，Uber Dwarf 迎战他可能面对的装备最好的哥布林部队。全铁持械穿甲、各技能“skilled”（熟练）。谁胜？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>1</td><td>All Grandmaster（全宗师）</td><td>Super Stacked Ad. Armor + Ad. Battleaxe + Ad. Shield（超叠精金甲 + 精金战斧 + 精金盾）</td></tr>
+<tr><td>#2: Iron Knights（铁骑士们）</td><td>10</td><td>All Skilled（全熟练）</td><td>Iron Armor + Iron Shield + Iron Short Sword（铁甲 + 铁盾 + 铁短剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>0 wins (0 ties)</td><td>0% (0% ties)</td></tr>
+<tr><td>#2: Iron Knights</td><td>10 wins (0 ties) (62 survivors)</td><td>100% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 我惊讶地看到 Uber Dwarf 零胜，于是开始统计幸存者。骑士平均 6 名幸存者获胜。考虑到骑士装备技能都不差，也不算太意外。</p>
+<p><u><b>测试说明：</b></u> 先前测试显示精金像切黄油一样切铜。同样，铜剑骑士们也只会把黄油抹满精金穿甲的 Uber Dwarf。这次 Uber Dwarf 会获胜吗？</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>1</td><td>All Grandmaster</td><td>Super Stacked Ad. Armor + Ad. Battleaxe + Ad. Shield</td></tr>
+<tr><td>#2: Knights（骑士们）</td><td>10</td><td>All Skilled</td><td>Copper Armor + Copper Shield + Copper Short Sword（铜甲 + 铜盾 + 铜短剑）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>0 wins (0 ties)</td><td>0% (0% ties)</td></tr>
+<tr><td>#2: Knights</td><td>10 wins (0 ties) (74 survivors)</td><td>100% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 不仅 Uber Dwarf 仍败，幸存者甚至比之前更多。太震惊了。是纯粹运气吗？铜对铁的进一步测试可能值得。</p>
+<p><u><b>测试说明：</b></u> Uber Dwarf 对模拟哥布林骑士表现相当差。于是我把骑士降级为民兵。这些可怜家伙各技能仅合格、且因经费削减只有简陋装备（铜锁子甲 + 铜头盔 + 铜高筒靴 + 铜剑）。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>1</td><td>All Grandmaster</td><td>Super Stacked Ad. Armor + Ad. Battleaxe + Ad. Shield</td></tr>
+<tr><td>#2: Militia（民兵）</td><td>10</td><td>All Adequate（全合格）</td><td>Copper Mail Shirt + Copper Helm + Copper High Boots + Copper Sword</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>0 wins (0 ties)</td><td>0% (0% ties)</td></tr>
+<tr><td>#2: Militia</td><td>10 wins (0 ties) (51 survivors)</td><td>100% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 好吧，这开始让我震惊了。我预期 Uber Dwarf 会把这些家伙剁成肉末，但他彻底失败。至少 Uber Dwarf 杀得比骑士多。显然数量重要。</p>
+<p><u><b>测试说明：</b></u> Uber Dwarf 现在感觉颇为沮丧。或许屠杀一些徒手无技能农民能让他好受些。若连这些都打不赢，他就需要退役或找些朋友了。</p>
+<h4><span class="mw-headline" id="Uber_Dwarf_v._Peasants">Uber Dwarf 对农民</span></h4>
+<p><u><b>测试说明：</b></u> Uber Dwarf 感觉相当沮丧。或许屠杀一些徒手无技能农民能让他好受些。若连这些都打不赢，他就需要退役或找些朋友了。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>1</td><td>All Grandmaster</td><td>Super Stacked Ad. Armor + Ad. Battleaxe + Ad. Shield</td></tr>
+<tr><td>#2: <a href="../pages/Peasants.html">Peasants</a>（农民们）</td><td>10</td><td>-no skills-</td><td>Nothing!（空手！）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Uber Dwarf</td><td>0 wins (0 ties)</td><td>0% (0% ties)</td></tr>
+<tr><td>#2: Peasants</td><td>10 wins (0 ties) (46 survivors)</td><td>100% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 显然，10 名徒手无技能农民组成的 mob（暴徒群）能把 DF 中可能获得的最传奇战士拆解。Uber Dwarf 退役。</p>
+<h4><span class="mw-headline" id="Dragon_v._Shielded_Peasants">巨龙对持盾农民</span></h4>
+<p><u><b>测试说明：</b></u> Uber Dwarf 失败了，农民们开始嚣张。是时候测巨龙对农民了。此测试意在看体型是否重要。农民能用拳头把矮人英雄打死，但或许数英尺的巨龙肌肉太多了，矮人拳头无法穿透。我给农民盾牌以抵消巨龙的呼吸武器。用木盾，因为他们是农民，我读到木盾效果同样好。当然是橡木盾。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: Dragon</td><td>1</td><td>All Grandmaster</td><td>Nothing（无）</td></tr>
+<tr><td>#2: Peasants</td><td>50</td><td>-no skills-</td><td>Oaken Shield（橡木盾）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场（平局）</th><th>胜率（平局率）</th></tr>
+<tr><td>#1: Dragon</td><td>1 wins (0 ties)</td><td>100% (0% ties)</td></tr>
+<tr><td>#2: Peasants</td><td>0 wins (0 ties) (1 survivor)</td><td>0% (0% ties)</td></tr></tbody></table>
+<p><u><b>结果：</b></u> 烟雾弥漫很难看出发生了什么，但农民死得相当快。假设：(1) 燃烧的草把农民烤了；(2) 第一个被龙爪杀死的农民在巨龙下一次喷息时变成篝火，引发连锁烤农民；(3) 第一个死农民的盾变成篝火并引发烤农民连锁；(4) 木盾不再挡龙火。后续测试在进行中。</p>
+<p>有趣的是，一名单个矮人幸存了。我怀疑他穿过一面相邻墙壁瞬移了，因为他毫发无损。</p>
+<h2><span class="mw-headline" id="DF_2020_.28v0.47.04.29_Tests">DF 2020 (v0.47.04) 测试</span></h2>
+<h3><span class="mw-headline" id="Combat_fatigue_and_the_skill_.27Armor_User.27_.28by_NeckRomancer.29">战斗疲劳与技能‘Armor User’（作者：NeckRomancer）</span></h3>
+<p>长时间战斗让矮人非常疲惫。当矮人太累时会昏迷，成为敌人的易受攻击目标。Armor User’ 技能能帮矮人打得更久吗？</p>
+<p>有人在战斗中昏迷时，其对手开始用增强力道做针对性头部攻击。这有时能在战斗日志中看到：早先打不坏铜头盔的铜刃武器，现在能损坏并打碎那头盔。相当罕见，但矮人也曾被观察到使用“<a href="../pages/Remove.html">remove</a> helm”（脱头盔）动作并立刻跟上致命头部打击，这种特定头部针对指向昏迷目标。勒杀似乎是最常见死因，但这可能因为测试设计，未必对真实战斗如此。</p>
+<p>我不知道竞技场矮人的属性值。我假设它们相同，因为竞技场里的矮人似乎都在差不多的时间累垮。矮人的 <a href="../pages/Endurance.html">Endurance</a>（耐力）中位值是 1000，所以竞技场矮人大概就是这个值。由于要塞矮人可通过训练把初始属性翻倍，可预期他们会比竞技场矮人稍好些。</p>
+<p><u><b>运行次数：</b></u> 每组 100 场，仅矮人女性（性别应无关），7x7 房间战斗，斗士从对面墙开始</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1a: <a href="../pages/Dwarven.html">Dwarven</a> <a href="../pages/Elite.html">elite</a>, Armor User 0（矮人精英，盔甲使用者 0）</td><td>1</td><td>Fighter 14 <a href="../pages/Axeman.html">Axeman</a> 14 Dodge 14 Shield User 14</td><td>Copper battle axe <a href="../pages/Fungiwood.html">Fungiwood</a> shield Copper mail shirt Copper helm Copper breastplate Copper greaves 2 Copper gauntlets 2 Copper High boots（铜战斧、真菌木盾、铜锁子衬衫、铜头盔、铜胸甲、铜护胫、2 铜手套、2 铜高筒靴）</td></tr>
+<tr><td>#1b: Dwarven elite, Armor User 14</td><td>1</td><td>Fighter 14 Axeman 14 Dodge 14 Shield User 14 Armor User 14</td><td>Copper battle axe Fungiwood shield Copper mail shirt Copper helm Copper breastplate Copper greaves 2 Copper gauntlets 2 Copper High boots</td></tr>
+<tr><td>#2a: 5 dwarven peasants（5 名矮人农民）</td><td>5</td><td>none（无）</td><td>none</td></tr>
+<tr><td>#2b: 7 dwarven peasants</td><td>7</td><td>none</td><td>none</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>#1a vs #2a: 1 elite (Armor User 0) vs 5 peasants</td><td>elite won 75/100</td><td></td></tr>
+<tr><td>#1a vs #2b: 1 elite (Armor User 0) vs 7 peasants</td><td>elite won 21/99</td><td>1 match ignored (stalemate, no winner)（1 场忽略（僵局，无胜者））</td></tr>
+<tr><td>#1b vs #2a: 1 elite (Armor User 14) vs 5 peasants</td><td>elite won 78/99</td><td>1 match ignored (stalemate, no winner)</td></tr>
+<tr><td>#1b vs #2b: 1 elite (Armor User 14) vs 7 peasants</td><td>elite won 24/100</td><td></td></tr></tbody></table>
+<p>耐力是这些战斗的大因素，从大量闪烁的 X 很容易看出。斗士也会获得 Tired、Exhausted 和 Over-exerted 状态。我同时跑 100 场，1v7 几乎花了 1v5 近两倍时间解决，这暗示他们在末尾有多累、多没用。</p>
+<p>高 Armor User 技能似乎对耗竭没有帮助，因为 0 和 14 技能结果相同。Armor User 14 的稍好表现不足以说明任何意义，可能是随机噪声。下测试不用盔甲，他们实际表现更好，很可能因为没那么快累。</p>
+<h3><span class="mw-headline" id="Fighting_outnumbered_in_open_and_narrow_terrain_.28by_NeckRomancer.29">在开阔与狭窄地形寡不敌众（作者：NeckRomancer）</span></h3>
+<p>此测试考察单个非常熟练的斗士对一群新手在两种地形（7x7 房间和 1 宽隧道）中的表现。胜率会显示地形是否影响结果。</p>
+<p>运行次数：开阔地每组 100 场，狭窄地每组 50 场。仅矮人女性（性别应无关），7x7 房间 / 1x15 隧道战斗，斗士从对面墙开始</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th><th>地形</th></tr>
+<tr><td>#1a: Dwarven elite</td><td>1</td><td>Fighter 14 Axeman 14 Dodge 14 Shield User 14</td><td>Copper battle axe Fungiwood shield</td><td>7x7 <a href="../pages/Room.html">Room</a></td></tr>
+<tr><td>#1b: Dwarven elite</td><td>1</td><td>Fighter 14 Axeman 14 Dodge 14 Shield User 14</td><td>Copper battle axe Fungiwood shield</td><td>1x15 <a href="../pages/Tunnel.html">Tunnel</a></td></tr>
+<tr><td>#2a: 1 dwarven peasants</td><td>1</td><td>none</td><td>Copper battle axe Fungiwood shield</td><td></td></tr>
+<tr><td>#2b: 3 dwarven peasants</td><td>3</td><td>none</td><td>Copper battle axe Fungiwood shield</td><td></td></tr>
+<tr><td>#2c: 5 dwarven peasants</td><td>5</td><td>none</td><td>Copper battle axe Fungiwood shield</td><td></td></tr>
+<tr><td>#2d: 7 dwarven peasants</td><td>7</td><td>none</td><td>Copper battle axe Fungiwood shield</td><td></td></tr>
+<tr><td>#2e: 10 dwarven peasants</td><td>10</td><td>none</td><td>Copper battle axe Fungiwood shield</td><td></td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>#1a vs #2a (1 elite vs 1 <a href="../pages/Peasant.html">peasant</a>)</td><td>elite won 100/100</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2b (1 elite vs 3 peasants)</td><td>elite won 100/100</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2c (1 elite vs 5 peasants)</td><td>elite won 87/100</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2d (1 elite vs 7 peasants)</td><td>elite won 46/100</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2e (1 elite vs 10 peasants)</td><td>elite won 4/100</td><td>7x7 room</td></tr>
+<tr><td>#1b vs #2a (1 elite vs 1 peasant)</td><td>elite won 50/50</td><td>1x15 <a href="Tunnel.html">tunnel</a></td></tr>
+<tr><td>#1b vs #2b (1 elite vs 3 peasants)</td><td>elite won 50/50</td><td>1x15 tunnel</td></tr>
+<tr><td>#1b vs #2c (1 elite vs 5 peasants)</td><td>elite won 48/50</td><td>1x15 tunnel</td></tr>
+<tr><td>#1b vs #2d (1 elite vs 7 peasants)</td><td>elite won 44/49</td><td>1x15 tunnel, 1 match ignored (stalemate, no winner)</td></tr>
+<tr><td>#1b vs #2e (1 elite vs 10 peasants)</td><td>elite won 23/50</td><td>1x15 tunnel</td></tr></tbody></table>
+<p>狭窄隧道显然给单挑精英斗士优势。确切原因难说，大概多种因素，下面是一些猜测。</p>
+<p>成功闪避似乎总是移动角色。我做的私人测试表明 Dodge 在开阔地形 1v1 中更有效，在 1 宽隧道中更不有效。这对隧道中的精英不利，因为高技能被浪费。另一方面，可以怀疑被围的斗士因可移动格子更少，Dodge 效果也会降低。</p>
+<p>已知 facing（朝向）是存在的。意味着侧翼攻击大概无法用盾格挡。1 宽隧道中盾牌应更重要，因为单人斗士只有在群体先穿过他才能被侧翼攻击。</p>
+<p>被围目标在同一时间段应承受更多攻击，增加被杀几率。</p>
+<p>耐力可能也起作用。若被围单人斗士必须做更多防御动作，她会更快耗竭。</p>
+<h3><span class="mw-headline" id="Combat_skills_and_win_ratios_.28by_NeckRomancer.29">战斗技能与胜率（作者：NeckRomancer）</span></h3>
+<p>一系列 1 对 1，看‘<a href="../pages/Weapon_skill.html">Weapon skill</a>’（武器技能）、‘Fighter’（斗士）、‘Dodger’（闪避者）和‘Shield User’（盾牌使用者）对结果有多重要。以及粗略估计每项技能在特定等级的重要性。</p>
+<p>运行次数：每组 100 场（有些测试为更好精度重跑，全部数据分别列出）。仅矮人女性（性别应无关），7x7 房间战斗，斗士从对面墙开始</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1 and #2: Dwarf</td><td>1</td><td>Fighter Axeman Dodge Shield User</td><td>Copper battle axe Fungiwood shield（铜战斧、真菌木盾）</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>skills 1 vs skills 0</td><td>82/98</td><td>(2 stalemates)</td></tr>
+<tr><td>skills 1 vs skills 1</td><td>46/99</td><td>(1 stalemate)</td></tr>
+<tr><td>skills 1 vs skills 2</td><td>16/99</td><td>(1 stalemate)</td></tr>
+<tr><td>skills 1 vs skills 3</td><td>3/99</td><td>(1 stalemate)</td></tr>
+<tr><td>skills 1 vs skills 4</td><td>2/100</td><td></td></tr>
+<tr><td>skills 5 vs skills 6</td><td>27/100</td><td></td></tr>
+<tr><td>skills 5 vs skills 6</td><td>32/98</td><td>(2 double kills)</td></tr>
+<tr><td>skills 5 vs skills 7</td><td>15/99</td><td>(1 stalemate)</td></tr>
+<tr><td>skills 5 vs skills 7</td><td>16/99</td><td>(1 stalemate)</td></tr>
+<tr><td>skills 5 vs skills 8</td><td>11/100</td><td></td></tr>
+<tr><td>skills 5 vs skills 9</td><td>8/100</td><td></td></tr>
+<tr><td>skills 10 vs skills 11</td><td>37/98</td><td>(2 double kills)</td></tr>
+<tr><td>skills 10 vs skills 11</td><td>27/95</td><td>(2 stalemates, 3 double kills)</td></tr>
+<tr><td>skills 10 vs skills 12</td><td>21/98</td><td>(2 double kills)</td></tr>
+<tr><td>skills 10 vs skills 12</td><td>27/98</td><td>(2 double kills)</td></tr>
+<tr><td>skills 10 vs skills 13</td><td>19/99</td><td>(1 double <a href="../pages/Kill.html">kill</a>)</td></tr>
+<tr><td>skills 10 vs skills 14</td><td>11/97</td><td>(1 stalemate, 2 double kills)</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>skills 5 vs skills 5 (but Fighter 0)</td><td>52/97</td><td>(2 stalemates, 1 double kill)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Fighter 0)</td><td>60/98</td><td>(2 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Dodger 0)</td><td>58/92</td><td>(2 stalemates, 6 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Dodger 0)</td><td>60/96</td><td>(4 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Shield User 0)</td><td>81/98</td><td>(2 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Shield User 0)</td><td>70/94</td><td>(2 stalemates, 4 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Shield User 0)</td><td>65/96</td><td>(1 stalemate, 3 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Shield User 0)</td><td>72/95</td><td>(5 double kills)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Axeman 0)</td><td>87/99</td><td>(1 stalemate)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Axeman 0)</td><td>90/99</td><td>(1 double kill)</td></tr>
+<tr><td>skills 5 vs skills 5 (but Axeman 0)</td><td>89/98</td><td>(2 stalemates)</td></tr></tbody></table>
+<p>技能等级 5 时，7x7 房间内裸体矮人 1 对 1 中，所调查技能重要性顺序为：<a href="Weapon.html">Weapon</a> &gt; Shield User &gt; Dodger = Fighter。</p>
+<h3><span class="mw-headline" id="Armor_weight_and_combat_fatigue_.28by_NeckRomancer.29">盔甲重量与战斗疲劳（作者：NeckRomancer）</span></h3>
+<p>更重的盔甲重量会让矮人更累吗？测试思路是让穿甲斗士累到在对徒手对手的战斗中输掉约一半。然后通过改变其盔甲重量，在胜率上应能注意到更重或更轻装备是否让她更早或更晚因耗竭昏倒。</p>
+<p><u><b>运行次数：</b></u> 每组 100 场（有些重跑），仅矮人女性（性别应无关），7x7 房间战斗，斗士从对面墙开始</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1a: Elite naked dwarf（精英裸体矮人）</td><td>1</td><td>Fighter 14 Axeman 14 Dodge 14 Shield User 14</td><td>Copper battle axe Fungiwood shield</td></tr>
+<tr><td>#1b: Elite <a href="Leather.html">leather</a> dwarf（精英皮甲矮人）</td><td>1</td><td>Fighter 14 Axeman 14 Dodge 14 Shield User 14 Armor User 14</td><td>Copper battle axe Fungiwood shield <a href="../pages/Chicken.html">chicken</a> leather armor chicken leather helm 2 chicken leather gloves 2 chicken leather high boots</td></tr>
+<tr><td>#1c: Elite armored dwarf（精英穿甲矮人）</td><td>1</td><td>Fighter 14 Axeman 14 Dodge 14 Shield User 14 Armor User 14</td><td>Copper battle axe Fungiwood shield mail shirt helm breastplate greaves 2 gauntlets 2 high boots</td></tr>
+<tr><td>#2: 6 dwarven peasants</td><td>6</td><td>none</td><td>none</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>1a vs 2: (elite naked vs 6 peasants)</td><td>83/98</td><td>(2 stalemates)</td></tr>
+<tr><td>1a vs 2: (elite naked vs 6 peasants)</td><td>80/100</td><td></td></tr>
+<tr><td>1b vs 2: (elite leather armor vs 6 peasants)</td><td>60/99</td><td>(1 stalemate)</td></tr>
+<tr><td>1b vs 2: (elite leather armor vs 6 peasants)</td><td>55/98</td><td>(2 stalemates)</td></tr>
+<tr><td>1c vs 2: (elite copper armor vs 6 peasants)</td><td>59/100</td><td></td></tr>
+<tr><td>1c vs 2: (elite bronze armor vs 6 peasants)</td><td>60/99</td><td>(1 stalemate)</td></tr>
+<tr><td>1c vs 2: (elite iron armor vs 6 peasants)</td><td>55/98</td><td>(2 stalemates)</td></tr>
+<tr><td>1c vs 2: (elite steel armor vs 6 peasants)</td><td>57/99</td><td>(1 stalemate)</td></tr>
+<tr><td>1c vs 2: (elite adamantium armor vs 6 peasants)</td><td>59/100</td><td></td></tr></tbody></table>
+<p>奖励测试（不是很好的测试，只是测些额外东西）</p>
+<p>1) 增加重量：用铜盾替换木盾</p>
+<p>2a) 试partial armor（部分盔甲）：铜头盔、2 铜手套、2 铜高筒靴（无锁子衬衫、无胸甲、无护胫）</p>
+<p>2b) 试partial armor：铜衬衫、铜胸甲、铜护胫、2 铜高筒靴（无头盔、无手套）</p>
+<p>3) 试更轻武器：用铜短剑替换斧</p>
+<p>4) 用羊毛衣服替换盔甲：长袍、连衣裙、裤子、便帽、兜帽、斗篷、2 袜、2 连指手套、2 手套</p>
+<p>5a) 给铜甲加羊毛衣服（精英矮人开局把铜头盔和手套扔在地上）</p>
+<p>5b) 给羊毛衣服加铜甲（精英矮人开局扔掉羊毛连指手套）</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>1) elite copper armor + copper shield vs 6 peasants</td><td>63/99</td><td>(1 stalemate)</td></tr>
+<tr><td>2a) elite partial copper armor vs 6 peasants</td><td>51/100</td><td></td></tr>
+<tr><td>2b) elite partial copper armor vs 6 peasants</td><td>62/96</td><td>(4 stalemates)</td></tr>
+<tr><td>3) elite copper armor + copper short-sword vs 6 peasants</td><td>54/97</td><td>(3 stalemates)</td></tr>
+<tr><td>4) elite <a href="../pages/Wool.html">wool</a> <a href="Clothing.html">clothing</a> vs 6 peasants</td><td>71/99</td><td>(1 stalemate)</td></tr>
+<tr><td>5a) elite copper armor + wool clothing vs 6 peasants</td><td>67/98</td><td></td></tr></tbody></table>
+<tr><td>5b) elite copper armor + wool clothing vs 6 peasants</td><td>54/99</td><td>(1 stalemate)</td></tr></tbody></table>
+<p>几乎所有种类的盔甲穿着战斗起来都同样累。也就是说盔甲重量只影响移动速度。</p>
+<h3><span class="mw-headline" id="Mutilated_and_mangled_corpses_per_weapon_type_.28by_NeckRomancer.29">各武器类型的残缺与毁坏尸体（作者：NeckRomancer）</span></h3>
+<p>毁坏的尸体（Mangled corpses）不能被重新动画化。</p>
+<p>注：测试镐时，<a href="../pages/Raws.html">raws</a> 已编辑为使用 Axe 技能而非 <a href="Mining.html">Mining</a> 技能，因为 Mining 技能在竞技场中无法提升。默认文件是 ...\DF\<a href="../pages/RAW.html">raw</a>\<a href="../pages/Objects.html">objects</a>\item_weapon.txt，但每个存档也有其自己的副本。</p>
+<p>Mutilated <a href="../pages/Corpse.html">corpse</a>（残缺尸体）= 缺失一条肢体（例：颈、手、下半身）（不算：牙、鼻、耳、手指）。Mangled corpse（毁坏尸体）= 头、上半身或下半身被摧毁（例：被劈成两半 cloven asunder、爆成血浆 explodes into gore、被压碎 crushed）</p>
+<p>伤害与 resulting corpses（所得尸体）示例</p>
+<table class="wikitable sortable"><tbody><tr><th>地上的物品</th><th>伤害类型</th><th>战斗日志</th></tr>
+<tr><td>Dwarf 26's corpse（矮人26的尸体）</td><td>Bleeding（出血）</td><td>Dwarf 26 has bled to death.（矮人26失血而死。）</td></tr>
+<tr><td>Dwarf 151's corpse</td><td>Edged（刃击）</td><td>Dwarf 51 hacks Dwarf 151 in the lower body with her copper battle axe, tearing apart the muscle and spilling her guts!（矮人51用铜战斧砍矮人151下半身，撕开肌肉、内脏洒出！）</td></tr>
+<tr><td>Dwarf 176's neck（矮人176的颈）、Dwarf 176's mutilated corpse（矮人176的残缺尸体）</td><td>Edged</td><td>Dwarf 76 hacks Dwarf 176 in the neck with her copper battle axe and the severed part sails off in an <a href="../pages/Arc.html">arc</a>!（矮人76用铜战斧砍矮人176颈部，断下部分划出一道弧线飞出！）</td></tr>
+<tr><td>(no lost limb found)（未找到断肢）Dwarf 114's mutilated corpse</td><td>Edged</td><td>Dwarf 14 slashes Dwarf 114 in the lower body with her copper short sword and the severed part sails off in an arc!（矮人14用铜短剑砍矮人114下半身，断下部分划出一道弧线飞出！）</td></tr>
+<tr><td>Dwarf 51's mangled corpse</td><td>Edged</td><td>Dwarf 151 hacks Dwarf 51 in the head with her copper battle axe and the injured part is cloven asunder!（矮人151用铜战斧砍矮人51头部，受击部分被劈成两半！）</td></tr>
+<tr><td>Dwarf 140's left foot（矮人140左脚）、Dwarf 140's mangled mutilated corpse（矮人140的毁坏残缺尸体）</td><td>Edged</td><td>Dwarf 40 hacks Dwarf 140 in the left foot with her copper battle axe and the severed part sails off in an arc! Dwarf 40 hacks Dwarf 140 in the upper body with her copper battle axe and the injured part is cloven asunder!（矮人40用铜战斧砍矮人140左脚，断下部分划出一道弧线飞出！矮人40用铜战斧砍矮人140上半身，受击部分被劈成两半！）</td></tr>
+<tr><td>Dwarf 60's corpse</td><td><a href="../pages/Blunt.html">Blunt</a>（钝击）</td><td>Dwarf 160 bashes Dwarf 60 in the head with her copper war hammer, bruising the muscle, jamming the skull through the brain and tearing the brain!（矮人160用铜战锤砸矮人60头部，瘀伤肌肉、把头骨打进脑子并撕裂脑组织！）</td></tr>
+<tr><td>Dwarf 165's mangled corpse</td><td>Blunt</td><td>Dwarf 65 bashes Dwarf 165 in the head with her copper war hammer and the injured part explodes into gore!（矮人65用铜战锤砸矮人165头部，受击部分爆成血浆！）</td></tr>
+<tr><td>Dwarf 187's mangled corpse</td><td>Blunt</td><td>Dwarf 87 bashes Dwarf 187 in the head with her copper war hammer and the injured part is crushed!（矮人87用铜战锤砸矮人187头部，受击部分被压碎！）</td></tr></tbody></table>
+<p>按武器类型观察到的残缺（Observed mutilations by weapon type）（通过在 combatlog.txt 中搜索 "sails off in an arc!" 找到。矮人之间有限样本中未观察到上半身斩首。）</p>
+<table class="wikitable sortable"><tbody><tr><th>武器</th><th>砍掉的部位</th></tr>
+<tr><td>Battle axe（战斧）</td><td>head, neck, upper arm, lower arm, hand, lower body, foot</td></tr>
+<tr><td>Short-sword（短剑）</td><td>head, neck, upper arm, lower arm, hand, lower body, foot</td></tr>
+<tr><td>Spear（矛）</td><td>neck, hand, foot</td></tr>
+<tr><td><a href="../pages/Pickaxe.html">Pickaxe</a>（镐）</td><td>head, neck, upper arm, lower arm, hand, lower body, guts, upper leg, lower leg, foot</td></tr></tbody></table>
+<p><u><b>运行次数：</b></u> 仅矮人女性和男性巨人（性别应无关），7x7 房间战斗，斗士从对面墙开始。Raws 已编辑为 Pickaxe 使用 Axe 技能而非 Mining，因为 Mining 在竞技场中无法提升。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th><th>点评</th></tr>
+<tr><td>#1: Dwarf</td><td>1</td><td>Weapon <a href="Skill.html">skill</a> 5（武器技能5）</td><td>Copper weapon（铜武器）</td><td></td></tr>
+<tr><td>#2: Dwarf dodger（闪避矮人）</td><td>1</td><td>Weapon skill 5 Dodge 14</td><td>Copper weapon</td><td>Used against #3, because #1 died too much（打 #3 用，因为 #1 死太多次）</td></tr>
+<tr><td>#3: <a href="../pages/Giant.html">Giant</a>（巨人）</td><td>1</td><td>none</td><td>none</td><td>Giant has size 9 million, <a href="../pages/Chosen.html">chosen</a> to represent anything large. A <a href="Forgotten_beast.html">forgotten beast</a> has size 10 million.</td></tr></tbody></table>
+<p>矮人击杀结果：双方都死的比赛忽略，因为胜者随后会因失血而死、会错误地把数字偏向普通尸体和残缺尸体。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>武器</th><th>死矮人</th><th>普通尸体</th><th>残缺尸体</th><th>毁坏尸体</th><th>毁坏残缺尸体</th></tr>
+<tr><td>#1 vs #1:</td><td>Battle axe</td><td>90 (10 double kills <a href="../pages/Were.html">were</a> ignored)</td><td>8</td><td>49</td><td>26</td><td>7</td></tr>
+<tr><td>#1 vs #1:</td><td>Short-sword</td><td>86 (14 double kills were ignored)</td><td>2</td><td>20</td><td>48</td><td>16</td></tr>
+<tr><td>#1 vs #1:</td><td>Spear</td><td>94 (6 double kills were ignored)</td><td>18</td><td>16</td><td>51</td><td>9</td></tr>
+<tr><td>#1 vs #1:</td><td>War hammer</td><td>95 (5 double kills were ignored)</td><td>63</td><td>0</td><td>32</td><td>0</td></tr>
+<tr><td>#1 vs #1:</td><td>Mace</td><td>91 (9 double kills were ignored)</td><td>36</td><td>0</td><td>55</td><td>0</td></tr>
+<tr><td>#1 vs #1:</td><td>Pickaxe</td><td>92 (8 double kills were ignored)</td><td>4</td><td>45</td><td>28</td><td>15</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>武器</th><th>死巨人</th><th>普通尸体</th><th>残缺尸体</th><th>毁坏尸体</th><th>毁坏残缺尸体</th></tr>
+<tr><td>#2 vs #3:</td><td>Battle axe</td><td>95 (1 stalemate and 4 losses were ignored)</td><td>95</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>#2 vs #3:</td><td>Short-sword</td><td>97 (3 losses were ignored)</td><td>94</td><td>0</td><td>3</td><td>0</td></tr>
+<tr><td>#2 vs #3:</td><td>Spear</td><td>99 (1 stalemate were ignored)</td><td>90</td><td>0</td><td>9</td><td>0</td></tr>
+<tr><td>#2 vs #3:</td><td>War hammer</td><td>95 (2 stalemate and 3 losses were ignored)</td><td>0</td><td>0</td><td>95</td><td>0</td></tr>
+<tr><td>#2 vs #3:</td><td>Mace</td><td>85 (2 stalemates and 13 losses ignored)</td><td>0</td><td>0</td><td>85</td><td>0</td></tr>
+<tr><td>#2 vs #3:</td><td>Pickaxe</td><td>98 (2 losses were ignored)</td><td>20</td><td>0</td><td>78</td><td>0</td></tr></tbody></table>
+<p>矮人28：我们多脆弱啊……我必须不屈从于恐惧！</p>
+<p>编辑：本测试所有武器都是铜制的。在我最近玩的一座要塞里，一名用精金战斧的矮人一记砍头就残缺了一个巨人。不确定其他材料表现如何。</p>
+<h3><span class="mw-headline" id="Skilled_Miner_vs_average_soldier_.28by_NeckRomancer.29">熟练矿工对普通士兵（作者：NeckRomancer）</span></h3>
+<p>采矿很容易训练。但穿甲穿透镐的矿工在战斗中能打成什么样？训练士兵可能要花很长时间。本测试中士兵只得到矿工一半的技能。请注意士兵训练对属性的提升也比采矿多，其效果未知。</p>
+<p>注：测试镐时，raws 已编辑为使用 Axe 技能而非 Mining，因为 Mining 在竞技场中无法提升。默认文件是 ...\DF\raw\objects\item_weapon.txt，但每个存档也有其自己的副本。</p>
+<p><u><b>运行次数：</b></u> 仅矮人女性（性别应无关），7x7 房间战斗，斗士从对面墙开始</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1: <a href="../pages/Miner.html">Miner</a>（矿工）</td><td>1</td><td>Pickaxe 14 (Mining skill by default)（镐14（默认采矿技能））</td><td>Steel Pickaxe（钢镐）</td></tr>
+<tr><td>#2: <a href="../pages/Soldier.html">Soldier</a>（士兵）</td><td>1</td><td>Fighter 7 Axeman 7 Dodger 7 Shield User 7 Armor user 7</td><td>Iron battle axe Fungiwood shield iron mail shirt iron helm iron breastplate iron greaves 2 iron gauntlets 2 iron high boots</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th></tr>
+<tr><td>#1 vs #2</td><td>Miner won 38/91 (1 stalemate, 8 double kills)</td></tr>
+<tr><td>#1 vs #2</td><td>Miner won 39/86 (1 stalemate, 13 double kills)</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>#1 vs #2</td><td>Miners won 18/99 (1 all died)</td><td>74/1000 miners alive, 448/1000 soliders alive（1000 名矿工中存活 74，1000 名士兵中存活 448）</td></tr></tbody></table>
+<p>熟练无甲矿工在 1 对 1 中肯定能打得有来有回。但作为军队表现很差。</p>
+<h3><span class="mw-headline" id="Hit_locations_.28by_NeckRomancer.29">命中部位（作者：NeckRomancer）</span></h3>
+<p>哪些身体部位被打得最多？</p>
+<p>本测试穿甲以防残缺。若断肢再次被打，未经测试，假定不能。脸部无法用盔甲保护，所以耳朵鼻子等部位仍可丢失，这可能影响结果。</p>
+<p>每场测试只跑几秒，以防斗士昏迷（因疼痛或疲劳）。昏迷的目标似乎总是被打头，这会扭曲结果。</p>
+<p>用脚本计数命中及其部位。但脚本不完美。有些脸部命中伤多个部位，例如舌头命中会/将对脸颊造成伤害、导致那些特定情形双重计数。可能还有其他未发现的错误。因此总命中数略低于各单项命中相加所得。</p>
+<p>编辑：发现一个脚本错误，手与手指、脚与脚趾被合在一起计数，列标签已调整以显示这一点，数据未改。</p>
+<p><u><b>运行次数：</b></u> 每组 100 场，仅跑几秒以尽量避免昏迷。仅矮人男性，7x7 房间战斗，斗士从对面墙开始</p>
+<table class="wikitable sortable"><tbody><tr><th>武器</th><th>武器命中</th><th>头</th><th>颈/喉</th><th>上半身</th><th>下半身</th><th>上臂</th><th>前臂</th><th>手+手指</th><th>大腿</th><th>小腿</th><th>脚+脚趾</th><th>仅手指</th><th>仅脚趾</th><th>面部（双计数）</th></tr>
+<tr><td>Battle axes</td><td>1743</td><td>137</td><td>45/0</td><td>99</td><td>89</td><td>106/113</td><td>133/139</td><td>143/126</td><td>51/41</td><td>57/55</td><td>146/138</td><td>10</td><td>6</td><td>130</td></tr>
+<tr><td>Battle axes</td><td>1961</td><td>157</td><td>51/2</td><td>129</td><td>131</td><td>168/141</td><td>133/128</td><td>162/130</td><td>52/41</td><td>69/56</td><td>152/130</td><td>10</td><td>7</td><td>138</td></tr>
+<tr><td>Short-swords</td><td>1543</td><td>141</td><td>37/0</td><td>90</td><td>101</td><td>104/115</td><td>112/98</td><td>117/125</td><td>57/38</td><td>34/32</td><td>109/134</td><td>12</td><td>5</td><td>105</td></tr>
+<tr><td>Short-swords</td><td>1629</td><td>133</td><td>38/2</td><td>99</td><td>94</td><td>115/123</td><td>116/117</td><td>114/117</td><td>60/57</td><td>59/41</td><td>126/103</td><td>11</td><td>5</td><td>121</td></tr>
+<tr><td><a href="../pages/Spears.html">Spears</a></td><td>1915</td><td>147</td><td>55/1</td><td>134</td><td>135</td><td>132/137</td><td>150/135</td><td>155/144</td><td>50/58</td><td>62/46</td><td>127/124</td><td>22</td><td>4</td><td>131</td></tr>
+<tr><td>Spears</td><td>1774</td><td>141</td><td>51/1</td><td>126</td><td>124</td><td>123/153</td><td>119/133</td><td>134/133</td><td>54/43</td><td>51/50</td><td>119/127</td><td>10</td><td>1</td><td>93</td></tr>
+<tr><td><a href="../pages/War.html">War</a> hammers</td><td>1210</td><td>97</td><td>38/1</td><td>75</td><td>79</td><td>100/92</td><td>101/93</td><td>101/92</td><td>40/40</td><td>30/23</td><td>81/81</td><td>11</td><td>1</td><td>48</td></tr>
+<tr><td>War hammers</td><td>1496</td><td>159</td><td>35/4</td><td>83</td><td>89</td><td>108/103</td><td>114/101</td><td>131/115</td><td>35/38</td><td>45/39</td><td>105/120</td><td>9</td><td>3</td><td>74</td></tr>
+<tr><td>Maces</td><td>1410</td><td>118</td><td>48/1</td><td>95</td><td>76</td><td>109/96</td><td>109/92</td><td>117/101</td><td>54/37</td><td>52/35</td><td>101/102</td><td>10</td><td>1</td><td>68</td></tr>
+<tr><td>Maces</td><td>1372</td><td>133</td><td>39/1</td><td>85</td><td>89</td><td>107/96</td><td>92/118</td><td>111/94</td><td>48/41</td><td>38/33</td><td>102/97</td><td>2</td><td>2</td><td>49</td></tr>
+<tr><td>Pickaxes</td><td>1679</td><td>159</td><td>37/3</td><td>113</td><td>105</td><td>118/125</td><td>132/126</td><td>130/121</td><td>39/46</td><td>49/49</td><td>111/140</td><td>9</td><td>7</td><td>78</td></tr>
+<tr><td>Pickaxes</td><td>1413</td><td>110</td><td>37/0</td><td>100</td><td>83</td><td>105/92</td><td>109/123</td><td>108/117</td><td>35/38</td><td>41/39</td><td>123/102</td><td>9</td><td>0</td><td>53</td></tr></tbody></table>
+<p>平均结果以 % 计。脸部命中值不确定，因为已知含双重计数。用总命中数可调整双重计数，发现高了 0.8% 单位。全部 % 值相加为 99.4%，缺失的 0.6% 来自四舍五入。</p>
+<table class="wikitable sortable"><tbody><tr><th>点评</th><th>头</th><th>颈/喉</th><th>上半身</th><th>下半身</th><th>上臂</th><th>前臂</th><th>手+手指</th><th>大腿</th><th>小腿</th><th>脚+脚趾</th><th>仅手指</th><th>仅脚趾</th><th>面部</th></tr>
+<tr><td>Left/Right bodypart（左右身体部位）</td><td>8.6</td><td>2.7 / 0.1</td><td>6.4</td><td>6.2</td><td>7.3 / 7.2</td><td>7.4 / 7.3</td><td>8.0 / 7.4</td><td>3.0 / 2.7</td><td>3.1 / 2.6</td><td>7.3 / 7.3</td><td>0.6</td><td>0.2</td><td>5.6 (adjusted <a href="../pages/Value.html">value</a> is 4.8)</td></tr>
+<tr><td>Combined（合并）</td><td>8.6</td><td>2.7 / 0.1</td><td>6.4</td><td>6.2</td><td>14.5</td><td>14.7</td><td>15.4</td><td>5.7</td><td>5.7</td><td>14.6</td><td>0.6</td><td>0.2</td><td>5.6 (adjusted <a href="Value.html">value</a> is 4.8)</td></tr></tbody></table>
+<p>手/手指与脚/脚趾分开的合并平均结果（以 % 计）：</p>
+<table class="wikitable sortable"><tbody><tr><th>点评</th><th>头</th><th>颈/喉</th><th>上半身</th><th>下半身</th><th>上臂</th><th>前臂</th><th>手</th><th>大腿</th><th>小腿</th><th>脚</th><th>手指</th><th>脚趾</th><th>面部</th></tr>
+<tr><td>Combined</td><td>8.6</td><td>2.7 / 0.1</td><td>6.4</td><td>6.2</td><td>14.5</td><td>14.7</td><td>14.8</td><td>5.7</td><td>5.7</td><td>14.4</td><td>0.6</td><td>0.2</td><td>4.8</td></tr></tbody></table>
+<p>盔甲件及其被命中的近似 % 几率：</p>
+<table class="wikitable sortable"><tbody><tr><th>盔甲件</th><th>被命中的近似%几率</th></tr>
+<tr><td>Mail shirt / leather armor（锁子衬衫/皮甲）</td><td>35.6</td></tr>
+<tr><td>Helm（头盔）</td><td>8.6</td></tr>
+<tr><td>Breastplate（胸甲）</td><td>12.6</td></tr>
+<tr><td>Greaves / leggings（护胫/护腿）</td><td>17.6</td></tr>
+<tr><td>Gauntlets（手套）</td><td>30.1</td></tr>
+<tr><td>High boots（高筒靴）</td><td>20.3</td></tr>
+<tr><td>Low boots（低筒靴）</td><td>14.6</td></tr></tbody></table>
+<p>看来所有武器使用同一命中部位计算。有一个小趋势：身体左侧肢体被打得更多，这可用攻击者右手持武器来解释。战锤与钉头锤的头部命中分别是 9.5% 和 9.0%，略高于平均，我认为这可用钝器能穿头盔杀人、战斗至此结束、不再产生新命中、从而偏向头部数字来解释。</p>
+<p>关于高筒靴对低筒靴的一点想法：尽管手套更易被打坏，靴子也被打得相当频繁。若担心它们被打坏，低筒靴是更好的选择，因为腿被打几率低、护胫/护腿已经相当安全、下半身有多个重叠盔甲件。小腿被打几率低，给它们双层盔甲不那么重要，尤其与靴子整体被打坏的风险相比。一件物品在第 5 次受伤时损坏，任何材料的钝器、尤其战锤，都可损坏并打坏各种盔甲（精金未测）。</p>
+<p>顺带一提：护腿（Leggings）同时有 [shaped] 和 [elastic] 标记，这似乎不正确，因为二者应互斥。看来护腿能像护胫一样挡钝伤，但永远不会被钝击损坏。</p>
+<h3><span class="mw-headline" id="Shields_vs_Bucklers_in_melee_combat_.28by_NeckRomancer.29">近战中盾牌对小圆盾（作者：NeckRomancer）</span></h3>
+<p>直接测试：一边盾牌、一边小圆盾，谁赢得多？7x7 房间和 1x15 隧道都试。仅矮人女性（性别应无关），7x7 房间 / 1x15 隧道战斗，斗士从对面墙开始。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>数量</th><th>技能</th><th>物品</th></tr>
+<tr><td>#1a: Shield soldier（盾牌士兵）</td><td>1</td><td>Fighter 5 Axeman 5 Shield User 5</td><td>Copper battle axe Fungiwood shield</td></tr>
+<tr><td>#1b: Skilled shield soldier（熟练盾牌士兵）</td><td>1</td><td>Fighter 5 Axeman 5 Shield User 10</td><td>Copper battle axe Fungiwood shield</td></tr>
+<tr><td>#2a: <a href="../pages/Buckler.html">Buckler</a> soldier（小圆盾士兵）</td><td>1</td><td>Fighter 5 Axeman 5 Shield User 5</td><td>Copper battle axe Fungiwood buckler</td></tr>
+<tr><td>#2b: Skilled buckler soldier</td><td>1</td><td>Fighter 5 Axeman 5 Shield User 10</td><td>Copper battle axe Fungiwood buckler</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜利</th><th>点评</th></tr>
+<tr><td>#1a vs #2a</td><td><a href="../pages/Bucklers.html">Bucklers</a> won 40/98 (1 stalemate, 1 double kill)</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 44/97 (3 double kills)</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 44/98 (2 double kills)</td><td>7x7 room</td></tr>
+<tr><td>#1b vs #2b (skilled)</td><td>Bucklers won 47/100</td><td>7x7 room</td></tr>
+<tr><td>#1b vs #2b (skilled)</td><td>Bucklers won 40/97 (1 stalemate, 2 double kills)</td><td>7x7 room</td></tr>
+<tr><td>#1b vs #2b (skilled)</td><td>Bucklers won 50/98 (2 double kills)</td><td>7x7 room</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 23/47 (1 stalemate, 2 double kills)</td><td>1x15 tunnel</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 25/50</td><td>1x15 tunnel</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 23/46 (3 stalemates, 1 double kill)</td><td>1x15 tunnel</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 19/48 (2 double kills)</td><td>1x15 tunnel</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 19/48 (2 double kills)</td><td>1x15 tunnel</td></tr>
+<tr><td>#1a vs #2a</td><td>Bucklers won 21/47 (2 stalemates, 1 double kill)</td><td>1x15 tunnel</td></tr></tbody></table>
+<p>盾牌在近战中略好于小圆盾。</p>
+<h2><span class="mw-headline" id="v50_.28v50.07.29_tests">v50 (v50.07) 测试</span></h2>
+<h3><span class="mw-headline" id="Heavy_Armor_vs_Medium_Armor_.28tested_by:_someguy.29">重甲对中甲（测试者：someguy）</span></h3>
+<p>所有实验 100 场战斗。无幸存者时该场从最终数字排除。无技能测试在经典竞技场地图生成 5 场 15x15 矮人战斗，地图重载 20 次。其他测试在森林竞技场地图 7x7 房间（树干制）生成 25 场 5x5 矮人战斗，地图重载 4 次。钢短剑因攻击多样性而被选中。测试在不同技能等级做，以改变成功打击的动量（无技能 1.0x、行家 1.5x、宗师 2.0x）。</p>
+<p>测试目标是研究 Armor#<a href="../pages/Encumbrance.html">Encumbrance</a> 中一些说法。先前测试表明，穿重甲的无技能农民战斗速度可能只有裸体矮人的三分之二 [链接]。</p>
+<p>“Full Steel Armor”（全套钢甲）指胸甲、护胫、头盔、手套、高筒靴和锁子衬衫。典型矮人挥钢短剑不会刺穿钢锁子衬衫。此情形下 shaped（成型）盔甲的好处是减少躯干与腿部打击的钝伤。</p>
+<p>武器技能大体可能影响招架几率与动量，故改变技能等级最终以未知方式影响战斗时长、从而影响疲劳的重要性。因过度用力（over-exertion）倒下很常见。</p>
+<p>这些结果的 95% 置信区间约为 ±10 场。</p>
+<p>在任一 100 场样本组中，都未观察到与两组相等有统计学显著差异。并且在低与中武器技能等级，中甲矮人表现略好。这些结果与建议一致：对低盔甲技能的军事矮人，穿多件 15+ 重量盔甲的负重让额外保护不值得。尽管比喻地说，差异不至于要命。作为比较，在上 NeckRomancer 胜率测试中，一名裸体但持盾斧矮人（各相关技能 2 级）击败了各相关技能 1 级的同类矮人 83/100 次。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>技能</th><th>物品</th><th>胜利</th></tr>
+<tr><td>#1: 15 Dwarves（15 矮人）</td><td>-no skills-</td><td>Steel Short Sword, <a href="Wood.html">Wood</a> Shield, Full set of steel armor</td><td>43</td></tr>
+<tr><td>#2: 15 Dwarves</td><td>-no skills-</td><td>Same but without Greaves and Breastplate（同但无护胫与胸甲）</td><td>57</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>技能</th><th>物品</th><th>胜利</th></tr>
+<tr><td>#1: 5 Dwarves</td><td>swordsdwarf 7</td><td>Steel Short Sword, Wood Shield, Full set of steel armor</td><td>43</td></tr>
+<tr><td>#2: 5 Dwarves</td><td>swordsdwarf 7</td><td>Same but without Greaves and Breastplate</td><td>53</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>技能</th><th>物品</th><th>胜利</th></tr>
+<tr><td>#1: 5 Dwarves</td><td>swordsdwarf 14</td><td>Steel Short Sword, Wood Shield, Full set of steel armor</td><td>56</td></tr>
+<tr><td>#2: 5 Dwarves</td><td>swordsdwarf 14</td><td>Same but without Greaves and Breastplate</td><td>42</td></tr></tbody></table>
+<h2><span class="mw-headline" id="v50_.28v50.11.29_tests">v50 (v50.11) 测试</span></h2>
+<h3><span class="mw-headline" id="Best_weapon_to_fight_dragons_.28tested_by:_Mimi-limonite.29">屠龙最佳武器（测试者：Mimi-limonite）</span></h3>
+<p>3 名全套铁甲加盾、技能不错的矮人对 1 条默认巨龙。测试 4 个变体：剑、矛、战锤和斧。</p>
+<p>运行次数：各 200 次，共 800 次</p>
+<p>初始设置：测试 3 名矮人，fighter、dodger、armor user、shield user、<a href="../pages/Observer.html">observer</a> 和 <a href="../pages/Discipline.html">discipline</a> 技能等级 9（professional），biting、 kicking、striking 和 <a href="../pages/Wrestling.html">wrestling</a> 技能等级 6（talented），其武器技能（axedwarf、speardwarf 等）等级 9。他们被给予铁胸甲、铁护胫、高筒靴、手套、铁盾和头盔，以及铁战锤/战斧/短剑/矛。巨龙 observer、<a href="../pages/Biter.html">biter</a>、<a href="Archer.html">archer</a>、fighter、<a href="../pages/Striker.html">striker</a> 和 dodger 为等级 6，即竞技场生成巨龙的默认技能。</p>
+<p>他们被放在 4x4 房间，巨龙在一角、矮人在对角。这在 40 间房中进行，每种武器重复 5 次。</p>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场(*注)</th><th>胜率</th><th>幸存者总数</th></tr>
+<tr><td>#1: Dragon</td><td>56</td><td>28%</td><td>56/200</td></tr>
+<tr><td>#2: 3 Warhammer dwarves（3 战锤矮人）</td><td>144</td><td>72%</td><td>310/600</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场(*注)</th><th>胜率</th><th>幸存者总数</th></tr>
+<tr><td>#1: Dragon</td><td>24</td><td>12%</td><td>24/200</td></tr>
+<tr><td>#2: 3 Battle axe dwarves（3 战斧矮人）</td><td>176</td><td>88%</td><td>474/600</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场(*注)</th><th>胜率</th><th>幸存者总数</th></tr>
+<tr><td>#1: Dragon</td><td>18</td><td>9%</td><td>18/200</td></tr>
+<tr><td>#2: 3 Sword dwarves（3 剑矮人）</td><td>182</td><td>91%</td><td>514/600</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>方与生物</th><th>胜场(*注)</th><th>胜率（平局率）</th><th>幸存者总数</th></tr>
+<tr><td>#1: Dragon</td><td>7</td><td>3.5%</td><td>7/200</td></tr>
+<tr><td>#2: 3 Spear dwarves（3 矛矮人）</td><td>193</td><td>96.5%</td><td>511/600</td></tr></tbody></table>
+<p>不同武装矮人比较：</p>
+<table class="wikitable sortable"><tbody><tr><th>武器</th><th>胜场 + 平局</th><th>胜或平率</th><th>幸存者（600 中）</th></tr>
+<tr><td>#1: Spear dwarves</td><td>193</td><td>96.5%</td><td>511</td></tr>
+<tr><td>#2: Sword dwarves</td><td>182</td><td>91%</td><td>514</td></tr>
+<tr><td>#3: Battle axe dwarves</td><td>176</td><td>88%</td><td>474</td></tr>
+<tr><td>#4: Warhammer dwarves</td><td>144</td><td>72%</td><td>310</td></tr></tbody></table>
+<p>战锤矮人远最差，其次是战斧矮人。矛矮人与剑矮人存活率非常接近，但矛矮人损失明显更少，表明剑矮人获胜时更可能有人死亡，而矛矮人更可靠。</p>
+<p>(*) 为计数方便，矮人胜与平局合并计数，因为数剩余巨龙数（等同于龙胜场），即 1 号队幸存者数，比逐房检查容易得多。</p>
+<h3><span class="mw-headline" id="Warhammer_Material_Testing_.28Testing_by_Jonaut.29">战锤材料测试（测试者：Jonaut）</span></h3>
+<p>已多次争论钝器材料是否影响其效用。本数据仅用战锤收集，但可推定也适用于钉头锤。</p>
+<p>铂理论上应造成最大伤害，它冲击弹性相当低、密度异常高。钢则相反，应相当差：密度相对很低、冲击弹性出奇地高。银居中，密度仍高于钢，但只有铂的一半。其冲击弹性远低于钢、但高于铂。银是最密的武器级金属。它也易得多，因为铂不是武器级金属，意味着只能通过怪心情（<a href="../pages/Strange_Moods.html">strange moods</a>）制成武器。</p>
+<p>注：数字是 25 场中赢的场数，后接胜率百分比。</p>
+<table class="wikitable sortable"><tbody><tr><th>技能与盔甲</th><th>无甲</th><th>穿甲</th></tr>
+<tr><td>Unskilled（无技能）</td><td>9, 36%</td><td>8, 32%</td></tr>
+<tr><td>Grand Master（宗师）</td><td>17, 68%</td><td>16, 64%</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>技能与盔甲</th><th>无甲</th><th>穿甲</th></tr>
+<tr><td>Unskilled</td><td>16, 64%%</td><td>17, 68%</td></tr>
+<tr><td>Grand Master</td><td>8, 32%</td><td>9, 36%</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>技能与盔甲</th><th>无甲</th><th>穿甲</th></tr>
+<tr><td>Unskilled</td><td>10, 40%</td><td>10, 40%</td></tr>
+<tr><td>Grand Master</td><td>19, 76%</td><td>21, 84%</td></tr></tbody></table>
+<table class="wikitable sortable"><tbody><tr><th>技能与盔甲</th><th>无甲</th><th>穿甲</th></tr>
+<tr><td>Unskilled</td><td>15, 60%</td><td>15, 60%</td></tr>
+<tr><td>Grand Master</td><td>6, 24%</td><td>4, 16%</td></tr></tbody></table>
+<p>从这些数据可作几个关键推论。首先，低技能等级时银与铂的重量是净损失，因为它让矮人更快累，且无技能矮人命中率降低意味着额外伤害多被浪费。高技能等级时重量是净收益，因为熟练矮人耐力消耗降低、命中率提高，重量相比钢给予极大伤害加成。</p>
+<p>也可推断铂增加的密度弊大于利，哪怕宗师等级，银是更好选择。</p>
+<p>最后可推断，在更高等级（例如 legendary +20），铂的伤害可能超过耐力损失，从而比银更有效。不幸的是，没有方便方法测试此理论，因为竞技场模式只允许最高宗师技能。</p>
+<p>还值得一提，高密度战锤无论在熟练或无技能矮人手中，都会提供大得多的爆发伤害，意味着若矮人能在累倒前杀死对手，其表现远胜低密度金属。这对战锤矮人小队尤其如此，因为整队在累倒前的快速爆发伤害很可能足以杀死许多东西。</p>
+<p>快速测试后，牛头怪（minotaurs）可被一队矮人（无技能与熟练用铂战锤）解决，无技能矮死一人、熟练矮人零伤害。青铜巨像（Bronze colossuses）轻易解决两队，似乎其武器无法伤到它。巨龙对小队也太强，尽管死亡全因龙火，意味着盾牌使用者技能更好的小队大概会赢。Rocs（巨鸟），一般被认为最弱的巨兽，被熟练小队零伤拿下，无技能小队损失 5 人。最后，一条九头蛇能完全解决无技能小队，却对熟练小队连一伤都施加不了。</p>
+<p>一队只用铁矛的无技能矮人仍能以更少损失（只 3 人）杀死 <a href="../pages/Roc.html">roc</a>，但考虑钝伤主要弱点是纯体型，锤矮人表现意外地好。对穿甲敌人，他们大概会比任何其他武器表现更好。</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

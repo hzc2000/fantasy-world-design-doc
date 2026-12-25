@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squad - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Squad" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Squad.html">英文原页</a></nav>
+<h1>Squad<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 316387（2026-06-27T20:42:42Z）· <a href="https://dwarffortresswiki.org/index.php/Squad" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Squad" title="DF2014:Squad"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:302px;"><span class="img-ph">🖼 Dwarf_army.jpg</span>  <div class="thumbcaption">一支准备 deliver permanent deaths（施行永久死亡）的矮人小队。</div></div></div></div>
+<p>关于敌方小队，见 ambush（伏击）和/或 siege（围攻）。</p>
+<p><b>小队（squad）</b>是一组共享同一时间表（schedule）与主动军事命令（active military orders）的军事矮人。小队是你要塞军事的基本组成部分——它们是执行你所给所有命令的单位。管理这些铁血矮人的能力，可能决定健康要塞的生与死。</p>
+<p>快速参考：主游戏画面中，小队菜单可通过 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 键访问，区域菜单可通过 <span class="img-ph">🖼 Ui_U.png</span> <kbd>U</kbd> 访问。小队菜单及其所有子菜单设计上几乎完全用鼠标而非按键导航。</p>
+<p>关于如何攻击生物的简单、基础、无武装无盔甲指示，见 attack（攻击）。</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Forming_squads"><span class="tocnumber">1</span> <span class="toctext">组建小队</span></a><ul><li class="toclevel-2 tocsection-2"><a href="#Aesthetic_customization"><span class="tocnumber">1.1</span> <span class="toctext">外观定制</span></a></li><li class="toclevel-2 tocsection-3"><a href="#Nobles_in_squads"><span class="tocnumber">1.2</span> <span class="toctext">贵族加入小队</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-4"><a href="#Equipping_soldiers"><span class="tocnumber">2</span> <span class="toctext">武装士兵</span></a><ul><li class="toclevel-2 tocsection-5"><a href="#Accessing_the_Equip_screen"><span class="tocnumber">2.1</span> <span class="toctext">进入装备界面</span></a></li><li class="toclevel-2 tocsection-6"><a href="#Creating_and_assigning_uniforms"><span class="tocnumber">2.2</span> <span class="toctext">创建与指派制服</span></a></li><li class="toclevel-2 tocsection-7"><a href="#Wearing_equipment_over_clothing"><span class="tocnumber">2.3</span> <span class="toctext">在衣物上穿装备</span></a></li><li class="toclevel-2 tocsection-8"><a href="#Ammunition_and_marksdwarf_squads"><span class="tocnumber">2.4</span> <span class="toctext">弹药与弩手小队</span></a></li><li class="toclevel-2 tocsection-9"><a href="#Equipment_use_and_storage"><span class="tocnumber">2.5</span> <span class="toctext">装备使用与储存</span></a></li><li class="toclevel-2 tocsection-10"><a href="#Changing_equipment"><span class="tocnumber">2.6</span> <span class="toctext">更换装备</span></a></li><li class="toclevel-2 tocsection-11"><a href="#Equipping_bone_and_shell_armor"><span class="tocnumber">2.7</span> <span class="toctext">装备骨甲与壳甲</span></a></li><li class="toclevel-2 tocsection-12"><a href="#Equipping_leather_shields"><span class="tocnumber">2.8</span> <span class="toctext">装备皮盾</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-13"><a href="#Orders"><span class="tocnumber">3</span> <span class="toctext">命令</span></a><ul><li class="toclevel-2 tocsection-14"><a href="#Selecting_squads.2Fsoldiers"><span class="tocnumber">3.1</span> <span class="toctext">选择小队/士兵</span></a></li><li class="toclevel-2 tocsection-15"><a href="#Attack_order"><span class="tocnumber">3.2</span> <span class="toctext">攻击命令</span></a></li><li class="toclevel-2 tocsection-16"><a href="#Station_order"><span class="tocnumber">3.3</span> <span class="toctext">驻扎命令</span></a></li><li class="toclevel-2 tocsection-17"><a href="#Patrol_route_order"><span class="tocnumber">3.4</span> <span class="toctext">巡逻路线命令</span></a></li><li class="toclevel-2 tocsection-18"><a href="#Defend_burrow_order"><span class="tocnumber">3.5</span> <span class="toctext">保卫区域命令</span></a></li><li class="toclevel-2 tocsection-19"><a href="#Train_order"><span class="tocnumber">3.6</span> <span class="toctext">训练命令</span></a></li><li class="toclevel-2 tocsection-20"><a href="#Cancelling_orders"><span class="tocnumber">3.7</span> <span class="toctext">取消命令</span></a></li></ul></li>
+<li class="toclevel-1 tocsection-21"><a href="#Order_scheduling"><span class="tocnumber">4</span> <span class="toctext">命令排程</span></a></li>
+<li class="toclevel-1 tocsection-22"><a href="#Bugs"><span class="tocnumber">5</span> <span class="toctext">缺陷</span></a></li>
+<li class="toclevel-1 tocsection-23"><a href="#Troubleshooting"><span class="tocnumber">6</span> <span class="toctext">故障排除</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Forming_squads">组建小队</span></h2>
+<p>在对军事做任何事之前，你必须进入 <span class="img-ph">🖼 Ui_n.png</span> <kbd>n</kbd> 贵族界面（nobles screen）并任命一名 militia commander（民兵指挥官）。你的要塞只能有一位民兵指挥官，他是所有小队的总指挥。民兵指挥官还兼任你第一小队的“captain”（队长）。</p>
+<p>第一小队之后的每支小队都有自己的 militia captain（民兵队长），向民兵指挥官报告。队长可通过贵族界面指定，或在 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单中创建新小队并给该小队第一位置指派矮人时指定。</p>
+<p>注意，队长与民兵指挥官不必亲自随小队进入战斗。他们可留在要塞安全处，只需在创建小队名册时先被纳入。这意味着你可以把该角色指给不愿送去危险、或完全不适战斗的矮人，唯一缺点是战斗小队少一个能战之身（见下）。</p>
+<p>若你不希望指挥官出现在未来小队中，创建他/她自己的永久 1 人“第一”小队，然后你可创建额外 10 矮人战斗小队，各有自己的战斗队长。</p>
+<p>一旦任命民兵指挥官，进入小队菜单时，你会看到 “Create new squad”（创建新小队）选项。点此按钮创建小队时，若你指定了当前未领导小队的队长，可能被问由哪位民兵队长领导这支新小队；否则被问给小队配哪种制服。游戏默认创建三套制服；若你不确定用什么，或想定制制服，选 “No uniform”（无制服）。（详情见下文“武装士兵”。）</p>
+<p>第一小队创建后，你可从要塞中任一矮人填满小队，任一小队最多十（10）名。当把矮人加入一支小队时，他会从另一支移除；因此你总会在指派菜单中看到大部分矮人。已在军事小队中的矮人在其名上方以黄色文本显示该小队名与其中位置，便于跳过。指派菜单通过小队名上方的 “positions”（位置）带胡须的脸图标（<span class="img-ph">🖼 Interface_assign_squad_position.jpg</span>）进入。</p>
+<h3><span class="mw-headline" id="Aesthetic_customization">外观定制</span></h3>
+<p><span class="img-ph">🖼 Menu_squad_symbol_v50.07.png</span> 小队符号选择菜单</p>
+<p>小队菜单 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 允许你编辑任一已创建小队的名称与图形符号，分别点羽毛笔与符号图标。这些选项纯属装饰，不同于武装士兵与命令排程。</p>
+<h3><span class="mw-headline" id="Nobles_in_squads">贵族加入小队</span></h3>
+<p>这是 DF 论坛链接，含旧版 v0.34.11 但可能仍相关的推测，关于哪些贵族不应加入军事，因平民角色重要：</p>
+<p>http://www.bay12forums.com/smf/index.php?topic=113639.msg3467517#msg3467517</p>
+<h2><span class="mw-headline" id="Equipping_soldiers">武装士兵</span></h2>
+<h3><span class="mw-headline" id="Accessing_the_Equip_screen">进入装备界面</span></h3>
+<p>在小队菜单中，点小队名旁复选框选一支或多支小队，再点 “Equip”（装备）查看其已指派装备摘要。使用下列图标：</p>
+<table class="wikitable">
+<tbody><tr><th>图标</th><th>图块</th><th>含义</th></tr>
+<tr><td><span class="img-ph">🖼 Squad weapon icon.png</span></td><td>/</td><td>Weapon（武器）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad shield equipped.png</span></td><td>]</td><td>Shield（盾牌）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad upper body icon.png</span></td><td>[</td><td>Upper body（上身）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad lower body icon.png</span></td><td>π</td><td>Lower body（下身）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad head icon.png</span></td><td>⌂</td><td>Head（头部）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad hands icon.png</span></td><td>╒</td><td>Gauntlets（手套）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad feet icon.png</span></td><td>∟</td><td>Boots（靴子）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad backpack icon.png</span></td><td>Æ</td><td>Backpack（背包）</td></tr>
+<tr><td><span class="img-ph">🖼 Squad flask icon.png</span></td><td>¡</td><td>Flask（水壶）</td></tr></tbody></table>
+<p>装备图标会依装备状态改变颜色并显示符号。以盾牌图标为例：</p>
+<table class="wikitable">
+<tbody><tr><th>装备状态</th><th>符号</th><th>含义</th><th>可能原因</th></tr>
+<tr><td><span class="img-ph">🖼 Squad shield equipped.png</span></td><td>√</td><td>矮人已指派盾牌、当前已装备。</td><td>N/A</td></tr>
+<tr><td><span class="img-ph">🖼 Squad shield pending.png</span></td><td>!</td><td>矮人已指派盾牌，但当前未装备。</td><td>矮人活动不需此装备、矮人物理上不能穿该物品、槽位已满（如衣物层数过多）、或矮人无法取到指派物品。</td></tr>
+<tr><td><span class="img-ph">🖼 Squad shield unable.png</span></td><td>-</td><td>矮人未指派或装备盾牌。</td><td>要塞没有足够装备供小队每名矮人。</td></tr></tbody></table>
+<p>按 “Details”（详情）可精确查看单名矮人的指派物品。</p>
+<h3><span class="mw-headline" id="Creating_and_assigning_uniforms">创建与指派制服</span></h3>
+<p>此菜单中，可用 “Add uniform”（添加制服）按钮创建并保存制服，或用 “Assign uniform”（指派制服）把制服指派给小队、覆盖其现有装备。制服本质上是你可快速应用于任一士兵或整支小队的预设计装备集。你可能想创建新制服，并向任一制服（包括标准制服）添加或移除物品。使用 “Add uniform” 菜单时，只创建或修改制服，不应用。</p>
+<p>仍处于 “Equip”（装备）菜单时，点 “Assign uniform”（指派制服）打开 choose uniform（选制服）子菜单，选一个制服模板应用于所有选定矮人。在过程中，可随时选中或取消选中小队，改变指派对象而无需关闭任何子菜单。一旦选好要使用同一制服的所有小队，点制服名即可应用。选制服子菜单关闭，小队前一制服被覆盖。也可一次编辑一个位置的制服：点位置名旁 “Details”（详情）菜单。重要的是记住此制服是指派给该小队位置而非特定矮人。制服可按如下更改，和/或在菜单顶部文本框输入名称、按 enter、点 “Confirm and save uniform”（确认并保存制服）保存为新制服。</p>
+<p>在 “Details” 或 “Add uniform” 子菜单中，你可用装备按钮选装备以创建制服：“New bodywear”（新身体装）、“New headwear”（新头装）、“New legwear”（新腿装）、“New handwear”（新手装）、“New footwear”（新足装）、“New shield”（新盾）、“New weapon”（新武器）。若不选具体物品，只需一件 entries（条目）用于穿在多身体部位的盔甲，如手装与足装。你也可点其旁 “Mat”（材料）与 “Color”（颜色）按钮指定装备的材料与颜色。若未指定金属，矮人会装备最佳可用物品（如 steel 而非 iron 而非 copper）。</p>
+<p>最后，菜单左下角有两个可切换设置：“Uniform worn over clothing”（制服穿在衣物上）与 “Partial matches okay”（部分匹配可）。两者默认开启。“Over clothing”（穿在衣物上）意味着矮人会尽力（尽力！）在平民衣物之外穿制服（见下一节！）；切换后变为 “Replace clothing”（替换衣物），矮人会先脱衣再穿军装。“Partial matches okay”意味着矮人无法满足装备指派时会代之以接近品；切换为 “Exact matches only”（仅精确匹配）时，他们宁可少穿一件装备也不会将就代品。</p>
+<p>为给单个位置选特定装备（如神器），在该装备类型下选 “specific _____”（特定_____）（例如 Armor 字段选 “specific armor”（特定盔甲））；为方便起见，最高价值装备列在首位。</p>
+<p>要从列表删除制服，选任一小队、点 [Equip]（装备）按钮并选 “Assign Uniform”（指派制服）。然后点你要删的制服旁的 <span class="img-ph">🖼 Interface_squad_disband.png</span>，确认选择，完成。</p>
+<h3><span class="mw-headline" id="Wearing_equipment_over_clothing">在衣物上穿装备</span></h3>
+<p>你可选择在衣物上穿装备或用装备界面左下 “Uniform worn over clothing”（制服穿在衣物上）按钮替换衣物。在衣物上穿盔甲可能造成问题，因为一些平民衣物（cap（帽）、gloves（手套）、shoes（鞋））会与军用对应物（helms（头盔）、gauntlets（护手）、boots（靴））冲突。虽然制服菜单会显示这些物品已指派给士兵，但他们实际无法穿戴。为避免此问题用 “Replace clothing”（替换衣物）选项。因盔甲算作衣物，矮人只要脚、下身与上身被覆盖，仅穿盔甲也不会获得坏想法。</p>
+<h3><span class="mw-headline" id="Ammunition_and_marksdwarf_squads">弹药与弩手小队</span></h3>
+<p>当前 v0.50.04，创建小队时它记录要塞中弹药数量，却从不更新此数字。这似乎导致若创建小队时弹药不足，矮人永远不用弹药（Bug：0012008）。绕过此缺陷：解散小队并创建新小队，给它包含远程武器的制服。这会刷新小队对可用弹药数量的认识。设小队按你选的时间表训练，矮人应装备弹药。（注：猎人矮人 “reserve”（预留）每人 25 支弩箭。你的弹药堆放区必须含超过 25 × 猎人数的弩箭。这些额外弹药会被你的弩手矮人使用。）（来源）</p>
+<p>矮人自己决定用什么弹药，因此他们可能浪费所有精良金属弩箭训练，最终战斗只用木弩箭，尽管 AI 设计上训练用较差弹药。注意弩手矮人装备弩箭需要有 quivers（箭袋）。它们不在 “Uniform”（制服）菜单标签中指派，而是由需要它们的矮人自动取回。</p>
+<h3><span class="mw-headline" id="Equipment_use_and_storage">装备使用与储存</span></h3>
+<h4>把装备存放在营房中</h4>
+<p>旧版本中，有不止一件要穿的士兵不会用距离决定下一件剩余装备。因此最好把所有矮人可用品保持在小区域，理想近营房。矮人装备 gear 的方式自 v0.50.01 略有变化，所以不确定这是否仍必要。</p>
+<p>矮人不共享武器与盔甲，即使同小队、即使装备当前未被其他小队成员使用。例如你不能为四名矮人一组轮班守卫准备一套盔甲。一人下班时可能脱下盔甲（若设穿平民衣物），但接班矮人不会捡起并穿上它。小队每名矮人都需要自己的制服。</p>
+<h3><span class="mw-headline" id="Changing_equipment">更换装备</span></h3>
+<p>假设你开始用 “Leather armor”（皮甲）制服，然后锻出一些金属盔甲，现在想把小队换到金属盔甲。在 “Equip”（装备）菜单中，你可进入 “Assign uniform”（指派制服）子菜单，左侧显示标准 Leather、Metal 与 Archer 制服（若未删）。要换整支小队，用小队名旁复选框选小队，再选左侧制服（metal），它将被应用。只希望你有足够金属盔甲、且 Urist 去取它！</p>
+<p>装备也可在个人层面更改，例如想在产出时加入金属 gear 或神器。这从 “Equip” 菜单点位置名旁 “Details”（详情）按钮，再更改指派的 “Mat”（材料）、“Color”（颜色），甚至装备类型。然后必须点 “Confirm”（确认）按钮保存，或在文本框输入名称按 “Confirm and save uniform”（确认并保存制服）。</p>
+<p>矮人不会总是立刻取其军事装备。下班矮人有时宁愿做平民工作而非穿盔甲；默认小队下班穿平民衣物，因此他们直到被指派主动命令、或例程改为强制下班装备 gear，才会装备。给小队一个命令会让他们上班，并更 hustly（ hustle：更急切地）去收集装备。</p>
+<h3><span class="mw-headline" id="Equipping_bone_and_shell_armor">装备骨甲与壳甲</span></h3>
+<p>装备骨甲与壳甲的一个特性是，它们在 “Uniform”（制服）子菜单的 “Mat”（材料）中未明确列出。部分绕过此问题：骨与壳几乎分别是它们颜色的唯一可默认用于制盔甲的材料。因此，要向预设制服模板添加骨或壳盔甲物品，你需要以 “Color”（颜色）为 “white”（白）的骨或 “dark green”/“gray”（深绿/灰）的壳添加特定类型盔甲（如头盔），从而得到例如 “white helm”（白头盔）。此绕法对壳甲只部分有效，例如铁制盔甲是灰色；对骨甲只有在你没有用白色金属（如 Aluminum Breastplate（铝胸甲）、Platinum Helm（铂头盔）或 Silver Low Boot（银低筒靴））制成的独特神器盔甲时才有效。它还要求盔甲模板为 “Exact matches only”（仅精确匹配）（不是 “Partial matches okay”（部分匹配可）），用 “Uniform” 子菜单底部按钮。</p>
+<p>一些壳颜色取自 raws（不保证在制服颜色设置列表中）：</p>
+<ul><li>Pond turtle（池龟）– dark green（深绿）</li>
+<li>Mussel（贻贝）– gray（灰）</li>
+<li>Oyster（牡蛎）– gray</li>
+<li>Nautilus（鹦鹉螺）– stripes brown white（棕白条纹）</li>
+<li>Giant tortoise（巨龟）– ecru（米黄）</li>
+<li>Armadillo（犰狳）– mottled gray pink（斑灰粉）</li>
+<li>Desert tortoise（沙漠龟）– brown（棕）</li>
+<li>Snapping turtle（拟鳄龟）– dark green</li>
+<li>Alligator snapping turtle（鳄鱼 snapping 龟）– dark green</li>
+<li>Giant snail（巨蜗牛）– brown</li>
+<li>Giant moon snail（巨月螺）– red（红）</li></ul>
+<h3><span class="mw-headline" id="Equipping_leather_shields">装备皮盾</span></h3>
+<p>皮革在 “New shield”（新盾）界面不是可选材料。然而，它统一的棕色意味着你可以命令矮人只用棕色盾牌、相当确信他们会只选皮盾。皮与木作为盾材相当相似，但若你的制革匠比木匠做更好盾，你可能想用他们的产品。Highwood（高木）盾在这种制服设置下也是选项，若其价值适当高会被选。</p>
+<h2><span class="mw-headline" id="Orders">命令</span></h2>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:252px;"><span class="img-ph">🖼 Squad_menu_v50_04.png</span></div></div></div>
+<p>让你的军事真正做事是第二步。小队通过排程（scheduling）接收被动命令，你可经 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单随时给直接命令，攻击一个或多个特定目标或驻扎某特定地点。</p>
+<p>被动命令是小队在无直接命令时遵循的编程。被动命令通常用于训练与防御，直接命令用于把战斗带到敌人面前。主小队菜单主要用于直接命令，Schedule（排程）子菜单用于被动命令。本文聚焦主动命令；被动命令详情见 scheduling。</p>
+<p>遵循直接命令的小队可自由前往被命令处，不受任何区域限制。</p>
+<h3><span class="mw-headline" id="Selecting_squads.2Fsoldiers">选择小队/士兵</span></h3>
+<p>需要时，士兵可被送去执行特定任务，以 satiate the blood god（ appease 鲜血之神）/保卫要塞。这些命令取消后，你的矮人会回到被动命令（上班时）或平民生活（下班时）。注意，你的矮人可能继续向先前目标移动并 milling about（徘徊）一段时间。因此（且因取消命令会使矮人立刻丢下破旧衣物），最好在取消命令前把矮人命令回安全区域。</p>
+<p>在 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单中，你可点小队名旁复选框选一支或多支小队以发命令。要给小队内单名矮人发命令：点小队第三按钮（<span class="img-ph">🖼 Interface_assign_squad_position.jpg</span>）查看小队位置，点一名（或多名）矮人名旁复选框，然后菜单底部出现的命令、装备、排程按钮仅应用于所选矮人。</p>
+<p>若小队下班时你给命令，他们会先切到上班状态再执行，这可能意味着他们需先取新装备，尽管他们常在放弃并移向目标前不会取齐所有已指派 gear。</p>
+<p>可给你的矮人五种主动命令：<span class="img-ph">🖼 Interface_squad_attack.jpg</span> 攻击、<span class="img-ph">🖼 Interface_squad_station.jpg</span> 驻扎、<span class="img-ph">🖼 Interface_squad_patrol.jpg</span> 巡逻、<span class="img-ph">🖼 Interface_squad_burrow.jpg</span> 区域防御、<span class="img-ph">🖼 Interface_squad_train.jpg</span> 训练，以及 <span class="img-ph">🖼 Interface_squad_cancel.jpg</span> 取消命令。它们通过点小队菜单底部六个图标之一选。</p>
+<h3><span class="mw-headline" id="Attack_order">攻击命令</span></h3>
+<p>攻击命令 <span class="img-ph">🖼 Interface_squad_attack.jpg</span>，有时称 kill command（击杀命令），指示你的小队追击并攻击一个或多个特定目标。这是非常 unsubtle 的方式，把“去杀目标或被杀”的命令打进你矮人被酒精浸透的脑子。攻击命令可用于追击携走你珍贵 loot（战利品）的 kobold thief（狗头人盗贼）或 goblin snatcher（哥布林绑匪），或在绝望时可能是你矮人收到的最后命令。</p>
+<p>选执行 kill command 的小队后，点剑图标开始指定 Attack targets（攻击目标）。你有若干选项：默认（或点左下 <span class="img-ph">🖼 Button_single_select.jpg</span> 图标）为 single select mode（单选模式），点选一个或多个个体目标。可点左下 <span class="img-ph">🖼 Button_box_select.jpg</span> 图标切到 box select mode（框选模式），在地图上画选区。左击框选时，出现含选区内可能目标清单的新菜单。要继续加选，右击并画更多选区。一旦对 single 或 box 选的目标满意，可点 “Confirm”（确认）发命令、看矮人 happily（ happily： happily）跑执行，或点 “Cancel”（取消）退出菜单、不发攻击命令。</p>
+<p>小队每名矮人会移向目标直到进入打击距离。远程攻击者不会聪明地如爬到射箭塔顶——若你想让他们从特定位置开火，用驻扎命令代替。若他们已在可安全开火处，可先切断通向目标的通道再发 kill order。若他们驻在射箭塔而被命令杀可 path（寻路）到的生物，哪怕当前有清晰射击线，他们也可能冲向敌人。</p>
+<p>此命令在目标被杀后自动取消。若目标被笼陷阱捕获，你的小队会站在笼上等新命令；当笼中目标被运到动物堆放区时，被命令杀它的矮人会跟随笼被运、在它被堆放后等在旁，直到取消 kill command。</p>
+<p>矮人做这事 energetic（energetic： energetic） excess（ excess： excess），还会攻击附近任何其他生物。因此，精确攻击敌方小组成员极难；若你的矮人无法打倒目标，真没办法把他们从战斗中撤出——do-or-die（不是死就是活）。未知这是缺陷还是 feature。v0.34.07</p>
+<h3><span class="mw-headline" id="Station_order">驻扎命令</span></h3>
+<p>从 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单，驻扎命令 <span class="img-ph">🖼 Interface_squad_station.jpg</span>（又称 move order（移动命令））通过选小队、点绿色箭头图标、点地图位置发出。</p>
+<p>小队每名矮人会在你指定点周 3 格内选一个随机（reachable）点——在那个 7×7 框内——并直接移向该点。这意味着，若有路径，矮人可能顺从地移动到墙或其他障碍 “wrong”（错误）侧，若那些方格在 7×7 框内。矮人站在那里，直到你取消命令、给新命令、或敌人进入视野。另外，若某矮人被饥饿、干渴或疲惫压倒，他会处理需求再回小队当前 assignment。</p>
+<p>上班士兵会在移向驻扎点途中或抵达后追击并攻击他们见到的敌对目标。敌对目标可能包括 deemed dangerous（ deemed dangerous： deemed dangerous）的某些野生生物。若矮人失去敌人视线，会回所选驻扎点。</p>
+<h3><span class="mw-headline" id="Patrol_route_order">巡逻路线命令</span></h3>
+<p>巡逻路线命令 <span class="img-ph">🖼 Interface_squad_patrol.jpg</span> 指派小队在命令激活期间持续沿你选路径行走。这可用来分散矮人、提升 ambush-spotting（伏击发现）潜力，或让弩手进出战斗、在返回前放松并装填。</p>
+<p>巡逻命令通过在 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单点第三命令图标（三个红 X 由虚线连接）发出。点此图标打开 route（路线）子菜单，其中可从列表选、检查或删除已有路线。若无理想路线，可点 “Create new route”（创建新路线）开始。因路线必须保存才能使用且可被其他小队选，建议在子菜单顶部文本框输入描述性名称再按 enter。最后，你可开始点地图定义矮人要行走的点顺序。重要的是记住矮人不会精确沿显示路径走。相反，他们会从当前位置 path（寻路）到你指定点周 3 格内随机点（与驻扎命令相同规则），遵循普通要塞模式寻路规则。[待核实]</p>
+<p>与驻扎命令类似，上班士兵会在抵达驻扎点前或沿路线时追击并攻击他们见到的敌对目标。敌对目标可能包括 deemed dangerous 的某些野生生物。若矮人失去敌人视线，会回巡逻路线。</p>
+<h3><span class="mw-headline" id="Defend_burrow_order">保卫区域命令</span></h3>
+<p>若你经 <span class="img-ph">🖼 Ui_U.png</span> <kbd>U</kbd> Burrows（区域）菜单定义了区域，可命令士兵保卫它。他们会分散在区域周并自动攻击进入区域的敌对生物，或附近可见者。未知士兵保卫区域时限于其视线，还是仅意识到敌人存在。这可用来设置 “zone”（区域）防御，比创建多重重叠的驻扎或巡逻命令需要更少复杂设置。</p>
+<p>保卫区域命令 <span class="img-ph">🖼 Interface_squad_burrow.jpg</span> 通过点 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单底部的 ‘shield’（盾）图标、选要保卫的区域、点 “Confirm”（确认）发出。</p>
+<h3><span class="mw-headline" id="Train_order">训练命令</span></h3>
+<p>训练是成功军事的必要部分，但设置适当排程可能比快速训练并上班的简单小队值得的花更多时间。这就是主动 Train order（训练命令）<span class="img-ph">🖼 Interface_squad_train.jpg</span> 的用途。它允许你通过在 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队菜单用小队名旁复选框选它们、点 ‘training’（训练）斧图标，快速给任意数量小队发连续训练命令。</p>
+<p>要训练，你的矮人必须被指派到 valid barracks（有效营房）训练。这可通过 <span class="img-ph">🖼 Ui_z.png</span> <kbd>z</kbd> zone 菜单点 “Barracks”（营房）蓝色横幅按钮指定营房区域。要训练于营房，小队必须从 zones 菜单指派：点 add squad（添加小队）（<span class="img-ph">🖼 Ui_assign_squad.jpg</span>），再点你小队名旁 training 图标 <span class="img-ph">🖼 Ui_barracks_training.jpg</span> 切成绿色，把他们指派在那里训练。</p>
+<h3><span class="mw-headline" id="Cancelling_orders">取消命令</span></h3>
+<p>在 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队画面点带斜线的红圈图标，会取消 <span class="img-ph">🖼 Interface_squad_cancel.jpg</span> 所选小队的主动命令，把他们送回平民或预排程军事生活。若矮人取消命令时正积极交战，他们可能不会立即脱离，视 personality（个性）而定 [待核实]；因此，把他们深深送入不熟悉地域时要小心。</p>
+<h2><span class="mw-headline" id="Order_scheduling">命令排程</span></h2>
+<p>全文：Scheduling（排程）</p>
+<p>从 <span class="img-ph">🖼 Ui_q.png</span> <kbd>q</kbd> 小队-“Schedule”（排程）菜单，你可相当快地通过用小队名旁复选框选要指派的小队、再点你想让小队遵循的 routine（例程），激活任一你定义的例程。这会把整个小队的命令排程设为你所选，直到给主动命令或更改例程。</p>
+<p>要编辑现有例程或创建新例程，你需要访问 squad schedule 菜单。这可直接从小队菜单点 “Schedule”（排程）再 “Clear”（清除）并 “Edit”（编辑）任一可见例程、点 “Add/edit routines”（添加/编辑例程），或 alternatively 用 “View monthly schedule”（查看月排程）逐月编辑。设置命令排程的细节在 scheduling 页面描述。</p>
+<h2><span class="mw-headline" id="Bugs">缺陷</span></h2>
+<ul><li>矮人处理装备冲突 poorly（ poorly： poorly），常导致装备不齐的军事。Bug：535</li>
+<li>军事矮人可能不断执行 “pickup equipment”（拾取装备）工作。Bug：2687</li>
+<li>军事装备干扰平民装备（picks/axes/crossbows/quivers）。Bug：1451</li>
+<li>弩手矮人可能不自动装备弹药。Bug：0012008</li></ul>
+<h2><span class="mw-headline" id="Troubleshooting">故障排除</span></h2>
+<p>让矮人收集并穿上已指派装备可能有挑战。已知问题如下：</p>
+<ul><li>矮人取指派装备 forever（永远）久</li>
+<li>发出 “station”（驻扎）命令近你的装备堆放区应促使矮人收集装备再上班。若他们仍不齐装，检查下列问题。</li>
+<li>某些平民衣物与盔甲冲突（帽子与鞋是常见罪魁）。Bug：0010899</li>
+<li>切换 “Replace clothing”（替换衣物）强制矮人穿指派盔甲。（装备齐后可切换回，矮人会自动加回任何不冲突的平民衣物。）</li>
+<li>矮人不完全装备手与/或脚。</li>
+<li>为确保矮人能完全装备足部，你需要复制 FIRST foot layer（第一足层）。确认详情后的矮人装备列表应读作 “socks, socks, boots”（袜、袜、靴）或 “boots, boots, socks”（靴、靴、袜）。手装因某种原因不需要此绕法，但足装需要。若你只装备 “socks, boots”（袜、靴）或 “boots, socks”（靴、袜），他们只会取第一项中的一项，分别导致 1 袜 2 靴或 2 袜 1 靴。此绕法也只适用于 “Uniform Replaces Clothing”（制服替换衣物）已设的制服。穿在衣物上的制服应参考下一提示。</li>
+<li>矮人即使应兼容，也不会在手与脚上穿多层装备。</li>
+<li>矮人丢下已指派装备。</li>
+<li>确保他们被命令下班时穿制服，并禁用所有采矿、狩猎、伐木劳作（这些劳作与军装冲突）。</li>
+<li>矮人不断抱怨 “equipment mismatch”（装备不匹配）。</li>
+<li>这是 “informative”（信息性）消息，常因矮人试图把装备换为稍好版本，或因储存缺陷暂时无法取已存装备而起。</li>
+<li>矮人穿破旧衣物。</li>
+<li>指派的衣物通常不会被新替换品换下，导致压力。从矮人制服移除衣物（布制装备），并可选切换 “over clothing”（穿在衣物上）以允许矮人自动收集、穿、替换平民衣物。</li>
+<li>矮人不取弩箭。</li>
+<li>确保你有足够箭袋与弩箭。旧版本猎人默认被指派 100 支弩箭，无论有无猎人都保持预留。此数字不再可见或可编辑 v0.50.01，可能仍导致问题。</li>
+<li>你最初创建小队并被问制服时，用此选择决定为小队预留多少弹药。任何有远程矮人的小队必须用远程制服创建。创建后无法编辑此设置，若想在创建后给小队加远程矮人，你必须删除并重建小队。创建后可编辑或更改制服，甚至把矮人从远程换近战或反之，只要小队最初用远程武器创建就会预留弹药、小队成员就能取弹药。</li>
+<li>矮人有错误的弩箭 stuck in inventory（卡在库存）。</li>
+<li>弩箭目前不能为不同用途指派 v0.50.04（如战斗对训练），矮人可能完全不取它们。Bug：0012008</li>
+<li>矮人装备后移动极慢。</li>
+<li>这是盔甲重量所致——大多数金属盔甲很重。防止的最佳法是训练 armor user（盔甲使用者）技能，减少穿盔甲的负重惩罚，因即使最强壮的矮人也会被全套盔甲拖慢。战斗训练会提升矮人的盔甲使用者技能与力量（训练某些 other skills 也会）。力量增加让他们能搬运更多重量，但这是极慢过程。</li></ul>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_menu" title="Template:V50 menu"><span title="View this template">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_menu" class="new" title="Template talk:V50 menu (page does not exist)"><span title="Discuss this template">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_menu"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+菜单标签</div></th></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">生物</th><td><div style="padding: 0em 0.25em">Citizens • Pets/Livestock • Others • Dead/Missing</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">任务</th><td><div style="padding: 0em 0.25em">Tasks</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">地点</th><td><div style="padding: 0em 0.25em">Places</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Zones • Locations • Stockpiles • Workshops • Farm plots</th><td><div style="padding: 0em 0.25em">Labor</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Work details • Standing orders • Kitchen • Stone use</th><td><div style="padding: 0em 0.25em">Work orders</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Work orders</th><td><div style="padding: 0em 0.25em">Nobles and Administrators</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Nobles and Administrators</th><td><div style="padding: 0em 0.25em">Objects</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Artifacts • Symbols • Named objects • Written content</th><td><div style="padding: 0em 0.25em">Justice</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Open cases • Closed cases • Cold cases • Fortress Guard • Convicts • Intelligence</th><td><div style="padding: 0em 0.25em">Other</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">Civilization and World Info • Designations menu • Status • Stocks • Squads</th><td><div style="padding: 0em 0.25em"></div></td></tr></tbody></table>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_military" title="Template:V50 military"><span title="View this template">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_military" class="new" title="Template talk:V50 military (page does not exist)"><span title="Discuss this template">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_military"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+军事与防御</div></th></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">常见问题与指南</th><td><div style="padding: 0em 0.25em">Military quickstart • Defense guide</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">管理士兵</th><td><div style="padding: 0em 0.25em">Soldiers • Scheduling and alerts • Squads interface • Equipment • Training • Marksdwarf training • Missions</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">设计建议</th><td><div style="padding: 0em 0.25em">Military design • Security design • Trap design</div></td></tr>
+<tr><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%;">入侵者</th><td><div style="padding: 0em 0.25em">Ambush • Megabeast • Semi-megabeast • Siege • Thief • Werebeast</div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

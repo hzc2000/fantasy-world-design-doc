@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temperature - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Temperature" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Temperature.html">英文原页</a></nav>
+<h1>Temperature<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Temperature" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（6 节）</summary><ul><li style="margin-left:0px"><a href="#Unit_Conversions">1 单位换算</a></li><li style="margin-left:0px"><a href="#Reference_Numbers">2 参考数值</a></li><li style="margin-left:0px"><a href="#Temperature_in_Materials">3 材料中的温度</a></li><li style="margin-left:0px"><a href="#Temperature_Calculations">4 温度计算</a></li><li style="margin-left:0px"><a href="#Bugs">5 错误</a></li><li style="margin-left:0px"><a href="#See_also">6 参见</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Temperature">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。 temperature 作出发地选择见 <a href="../pages/Climate.html">Climate</a>（气候）。</p>
+<p>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Giant_mosquito_sprite.png</span>——This feature has one or more outstanding <b><a href="../pages/Bugs.html">bugs</a></b>. Please view the Bugs section for details.（此功能有未修复错误，见 Bugs 节。）</p>
+<p><b>温度（Temperature）</b>——按定义——是可测量量，代表某区域或物体的冷热程度。温度也是区域气候（climate）乃至群系（<a href="Biome.html">biome</a>）的重要元素。在《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》与现实生活中，测量温度有两种单位，不过游戏使用一种自创、独有的额外单位。现实单位是摄氏度（Celsius，°C）与开尔文（Kelvin，K）；其它单位如雷氏度（Réaumur，°r/°Re/°Ré）、华氏度（Fahrenheit，°F）或兰氏度（Rankine，°R/°Ra）也有提议并偶尔使用。游戏使用的独特单位无确定名称，社区与本 wiki 全篇用“<a href="../pages/Urist.html">Urist</a>”（°U）指代以减少混淆。</p>
+<p>冒险模式（<a href="../pages/Adventure_mode.html">adventure mode</a>）中，玩家角色周围环境的温度始终显示在右上角。靠近影响温度的元素与生物（例如靠近 <a href="../pages/Fire_man.html">fire man</a>（火焰人））也会改变温度读数。</p>
+<p>《Dwarf <a href="../pages/Fortress.html">Fortress</a>》中的温度以游戏自有的、无名温度刻度测量，社区 termed（称为）“degrees Urist”（Urist 度）。温度以十六位无符号整数（sixteen-bit <a href="../pages/Unsigned.html">unsigned</a> integers）储存，最小值 0 °U，技术上限 65535 °U（2¹⁶-1），但内部限制为 60000 °U，因为 60001 °U 用于被设为 NONE（无）的温度。浮点值不被考虑；出现小数时，游戏要么 sheared off（截断）要么 round away（舍入）。例如 2999.999 会被舍入到 3000。Urist 与华氏度（Fahrenheit）刻度逻辑相关，因此换算公式为：</p>
+<table class="wt"><tr><td><code>[URIST]</code></td><td>=</td><td><code>[FAHRENHEIT] + 9968</code></td></tr>
+<tr><td></td><td>=</td><td><code>[RANKINE] + 9508.33</code></td></tr>
+<tr><td></td><td>=</td><td><code>[CELSIUS] * 9/5 + 10000</code></td></tr>
+<tr><td></td><td>=</td><td><code>[KELVIN] * 9/5 + 9508.33</code></td></tr></table>
+<p>根据 <a href="../pages/Toady_One.html">Toady One</a> 在 <a href="Future_of_the_Fortress.html">Future of the Fortress</a>（要塞的未来）帖中的说法，高级世界生成（advanced <a href="../pages/Worldgen.html">worldgen</a>）设置中使用的温度刻度，与常规 Urist 度的关系是“local temp = <a href="../pages/World.html">world</a> temp * 0.75 + 10000”。此刻度似乎不用于游戏其它任何地方。</p>
+<h2 id="Unit_Conversions">1 单位换算（Unit Conversions）</h2>
+<p>部分参考数值（°U/°C/°F）：</p>
+<table class="wt"><tr><th>事件/地点（Event / <a href="../pages/Location.html">location</a>）</th><th>原生 °U（<a href="../pages/Native.html">Native</a> °U）</th><th>°C</th><th>°F</th></tr>
+<tr><td><a href="Alcohol.html">Alcohol</a> freezes（酒精冻结）</td><td>9850</td><td>-83.3 °C</td><td>-118 °F</td></tr>
+<tr><td>Lowest survivable temperature（最低可存活温度）</td><td>9900</td><td>-55.5 °C</td><td>-68 °F</td></tr>
+<tr><td><a href="../pages/Outside.html">Outside</a>, <a href="../pages/Freezing.html">freezing</a> climate (varies)（户外冻结气候，可变）</td><td>9960</td><td>-22.2 °C</td><td>-8 °F</td></tr>
+<tr><td><a href="../pages/Underground.html">Underground</a>, <a href="Glacier.html">glacier</a> <a href="Ice.html">ice</a>（地下冰川冰）</td><td>9990</td><td>-5.5 °C</td><td>22 °F</td></tr>
+<tr><td><a href="Water.html">Water</a> freezes（水冻结）</td><td>10000</td><td>0 °C</td><td>32 °F</td></tr>
+<tr><td><a href="Nether-cap.html">Nether-cap</a>（冥帽菌）</td><td>10000</td><td>0 °C</td><td>32 °F</td></tr>
+<tr><td>Underground（地下）</td><td>10015</td><td>8.3 °C</td><td>47 °F</td></tr>
+<tr><td><a href="Dwarf.html">Dwarf</a>/<a href="Human.html">human</a> homeotherm（矮人/人类恒温）</td><td>10067</td><td>37.2 °C</td><td>99 °F</td></tr>
+<tr><td>Tiles next to <a href="Magma.html">magma</a> (<a href="../pages/Warm_stone.html">warm stone</a>)（紧邻岩浆的图块，暖石）</td><td>10075</td><td>41.6 °C</td><td>107 °F</td></tr>
+<tr><td>Highest survivable temperature（最高可存活温度）</td><td>10078</td><td>43.3 °C</td><td>110 °F</td></tr>
+<tr><td>Outside, scorching climate (varies)（户外酷热气候，可变）</td><td>10080</td><td>44.4 °C</td><td>112 °F</td></tr>
+<tr><td>Water boils（水沸腾）</td><td>10180</td><td>100 °C</td><td>212 °F</td></tr>
+<tr><td>Ignition of organic <a href="../pages/Materials.html">materials</a>（有机材料燃点）</td><td>10508</td><td>282.2 °C</td><td>540 °F</td></tr>
+<tr><td><a href="Wood.html">Wood</a> <a href="Fire.html">fire</a> (max)（木火最高）</td><td>10708</td><td>393.3 °C</td><td>740 °F</td></tr>
+<tr><td><a href="Material.html">Material</a> is <a href="../pages/Fire-safe.html">fire-safe</a>（材料防火）</td><td>11000</td><td>555.5 °C</td><td>1,032 °F</td></tr>
+<tr><td>Common <a href="Stone.html">stone</a> melts (varies)（普通石料熔化，可变）</td><td>11500</td><td>833.3 °C</td><td>1,532 °F</td></tr>
+<tr><td><a href="Coal.html">Coal</a> fire (max)（煤火最高）</td><td>11640</td><td>911.1 °C</td><td>1,672 °F</td></tr>
+<tr><td>Magma（岩浆）</td><td>12000</td><td>1,111.1 °C</td><td>2,032 °F</td></tr>
+<tr><td>Material is <a href="../pages/Magma-safe.html">magma-safe</a>（材料岩浆安全）</td><td>12000</td><td>1,111.1 °C</td><td>2,032 °F</td></tr>
+<tr><td><a href="../pages/Creatures.html">Creatures</a> made of flame/fire（火焰/火生物）</td><td>14000</td><td>2,222.2 °C</td><td>4,032 °F</td></tr>
+<tr><td><a href="../pages/Dragonfire.html">Dragonfire</a>（龙火）</td><td>50000</td><td>22,222.2 °C</td><td>40,032 °F</td></tr></table>
+<p>＊ Absolute Zero（绝对零度）在内部舍入到整数以避免小数。若更精确换算，为 9508.33 °U。有趣的是《Dwarf Fortress》的温度可远低于绝对零度，物理上不可能；考虑到《Dwarf Fortress》还允许永动机（<a href="../pages/Perpetual_motion.html">perpetual motion</a>），有时最好别问问题。</p>
+<p>带 overline（上划线）的值是截断值，末尾数字无限循环，所以 45.738 实际是 45.738888888888-，8 无限循环。</p>
+<h2 id="Reference_Numbers">2 参考数值（Reference Numbers）</h2>
+<p><a href="../pages/Boiling_point.html">Boiling point</a> of water（水沸点）：10180 °U；<a href="../pages/Dwarven.html">Dwarven</a> <a href="../pages/Body.html">body</a> temperature（矮人体温）：10067 °U；Freezing point of water（水冰点）：10000 °U；Freezing point of ≈89% ABV（≈89% ABV 冰点）：9850 °U；Highest possible temperature（最高可能温度）：60000 °U（技术上 65535，但 60001 作 NONE）。</p>
+<h2 id="Temperature_in_Materials">3 材料中的温度（Temperature in Materials）</h2>
+<p>温度对游戏材料有重要约束，决定许多与物态（states of matter）和热/冷损伤相关的材料性质。它们由材料定义令牌（material definition <a href="../pages/Tokens.html">tokens</a>）在材料 <a href="../pages/RAW.html">raw</a> 文件中定义，多数以温度作输入字段：</p>
+<ul><li><code>[MELTING_POINT]</code> — 固体材料熔化或液体材料冻结的温度。《Dwarf Fortress》中熔点与冰点完全一致；这与许多现实材料（可过冷，supercooled）相反。</li>
+<li><code>[BOILING_POINT]</code> — 材料沸腾或冷凝的温度。水沸点 10180 °U。</li>
+<li><code>[IGNITE_POINT]</code> — 材料燃点。</li>
+<li><code>[HEATDAM_POINT]</code> — 材料开始受热损伤的温度。无热损伤点（或异常高）的燃烧物品受热损伤极慢，需烧 9 个月 16.8 天才会消失。</li>
+<li><code>[COLDDAM_POINT]</code> — 材料开始受冷损伤的温度。</li>
+<li><code>[SPEC_HEAT]</code> — 决定材料加热或冷却所需时间。高比热容量材料储存更多热量，影响周围更久才达平衡。此令牌输入不是温度，而是材料的比热容量。</li>
+<li><code>[MAT_FIXED_TEMP]</code> — 材料温度可被强制为某定值。唯一使用此令牌的标准材料是 nether-cap 木（nether-cap wood），其温度永远停在水的熔点。若材料固定温度介于冷损伤与热损伤点之间，由它制成的物品永不受冷/热损伤。这使 nether-caps 尽管是木材却防火（fire-safe）且岩浆安全（magma-safe）。</li></ul>
+<p>测试 <a href="../pages/Mod.html">mod</a> 时要记住的重要一点：固定温度处理方式下，给材料固定温度不会按此改变其实际温度——相反，其温度将被永久锁定在之前值。移除材料的固定温度， however，会让所有由它制成的物品加热或冷却直至与周围达平衡。容器的固定温度影响其内容物，但你不能把水装进 nether-cap 水桶来冻结它，因为水要到低于 10000 °U 才冻结。无机材料的固定温度没有……（原文续接以原页为准）。</p>
+<h2 id="Temperature_Calculations">4 温度计算（Temperature Calculations）</h2>
+<p>《Dwarf Fortress》的温度转移相当简单——每 <a href="../pages/Tick.html">tick</a>（刻），暴露于更热/更冷环境（或另一物品）中的物品，按差值（°U）除以该物品比热调整其温度。小数保留，但计算中不使用。例如，一块 <a href="../pages/Lignite.html">lignite</a>（褐煤，[SPEC_HEAT:409]）在 10015 °U（地下室温）下暴露于岩浆（12000 °U）时，第一 tick 加热 (12000-10015)/409 = 4.853 °U，随后逐渐变慢。要达燃点 11440，需在岩浆中待总计 517 ticks，100 <a href="../pages/FPS.html">FPS</a> 下超过 5 秒。</p>
+<p>温度计算是 <a href="../pages/Lag.html">lag</a>（卡顿）已知成因。若帧率是关切，可在设置中禁用温度计算。禁用后，效果如水冻结、融化或蒸发、或生物与物品受温度相关损伤都不会发生。</p>
+<p>禁用温度计算时，矮人会拒绝踏上 <a href="../pages/Cast.html">cast</a> <a href="Obsidian.html">obsidian</a> <a href="../pages/Tile.html">tile</a>（或任何先前占过岩浆的图块）。<a href="Bug.html">Bug</a>：8391。偶尔，即使温度计算仍启用，也会发生。Bug：1272</p>
+<h2 id="Bugs">5 错误（Bugs）</h2>
+<ul><li>（见上文两个 Bug：8391、1272。）</li></ul>
+<h2 id="See_also">6 参见（See also）</h2>
+<ul><li><a href="Climate.html">Climate（气候）</a></li>
+<li><a href="Material_science.html">Material science（材料学）</a></li></ul>
+<p><b>Materials（材料）导航框</b>：More（更多）：<a href="../pages/Gems.html">Gems</a>（宝石）· <a href="../pages/Metals.html">Metals</a>（金属）· <a href="../pages/Stones.html">Stones</a>（石料）；<a href="Creature.html">Creature</a>（生物材料）：<a href="Blood.html">Blood</a> · <a href="Bone.html">Bone</a> · <a href="Cartilage.html">Cartilage</a> · <a href="Cheese.html">Cheese</a> · <a href="../pages/Chitin.html">Chitin</a> · <a href="Egg.html">Egg</a> · <a href="../pages/Fat.html">Fat</a> · <a href="../pages/Feather.html">Feather</a> · <a href="../pages/Hair.html">Hair</a> (<a href="../pages/Wool.html">Wool</a> · <a href="../pages/Yarn.html">Yarn</a>) · <a href="../pages/Hoof.html">Hoof</a> · <a href="Horn.html">Horn</a> · <a href="../pages/Ichor.html">Ichor</a> · <a href="Leather.html">Leather</a> · <a href="Milk.html">Milk</a> · <a href="../pages/Meat.html">Meat</a> · <a href="../pages/Nail.html">Nail</a> · <a href="../pages/Nervous_tissue.html">Nervous tissue</a> · Organs · <a href="../pages/Parchment.html">Parchment</a> · <a href="../pages/Pearl.html">Pearl</a> · <a href="../pages/Scale.html">Scale</a> · <a href="../pages/Shell.html">Shell</a> · <a href="Silk.html">Silk</a> · <a href="../pages/Skin.html">Skin</a> · <a href="../pages/Spit.html">Spit</a> · <a href="../pages/Sweat.html">Sweat</a> · <a href="../pages/Tallow.html">Tallow</a> · <a href="../pages/Tears.html">Tears</a> · <a href="../pages/Teeth.html">Teeth</a> · <a href="../pages/Wax.html">Wax</a>；<a href="../pages/Plant_fiber.html">Plant（植物材料）：Fiber</a> (<a href="../pages/Paper.html">Paper</a> · <a href="../pages/Slurry.html">Slurry</a>) · <a href="../pages/Flower.html">Flower</a> · <a href="Fruit.html">Fruit</a> · <a href="../pages/Leaf.html">Leaf</a> · <a href="../pages/Oil.html">Oil</a> · <a href="Plant.html">Plant</a> powders (<a href="Dye.html">Dye</a> · <a href="../pages/Flour.html">Flour</a> · <a href="../pages/Sugar.html">Sugar</a>) · <a href="Seed.html">Seed</a> (<a href="../pages/Press_cake.html">Press cake</a>) · Wood；Creature/Plant（生物/植物共有）：Alcohol · <a href="Cloth.html">Cloth</a>/<a href="../pages/Thread.html">Thread</a> · <a href="../pages/Extract.html">Extract</a> (<a href="../pages/Golden_salve.html">Golden salve</a> · <a href="../pages/Gnomeblight.html">Gnomeblight</a> · <a href="../pages/Honey.html">Honey</a> · <a href="../pages/Royal_jelly.html">Royal jelly</a> · <a href="../pages/Syrup.html">Syrup</a> · <a href="../pages/Venom.html">Venom</a>) · <a href="../pages/Glob.html">Glob</a> · <a href="../pages/Liquids.html">Liquids</a> · <a href="Soap.html">Soap</a>；Inorganic（无机物）：<a href="Metal.html">Metal</a> · <a href="../pages/Milk_of_lime.html">Milk of lime</a> · <a href="../pages/Soil.html">Soil</a> (<a href="Clay.html">Clay</a> · <a href="Sand.html">Sand</a>) · Stone (<a href="Ash_glaze.html">Ash glaze</a> · <a href="Earthenware.html">Earthenware</a> · <a href="Gem.html">Gem</a> · <a href="../pages/Gypsum_plaster.html">Gypsum plaster</a> · <a href="../pages/Porcelain.html">Porcelain</a> · <a href="../pages/Quicklime.html">Quicklime</a> · <a href="../pages/Stoneware.html">Stoneware</a> · <a href="../pages/Tin_glaze.html">Tin glaze</a>)；Hardcoded（硬编码）：<a href="Amber.html">Amber</a> · <a href="Ash.html">Ash</a> · <a href="../pages/Coral.html">Coral</a> · <a href="../pages/Filth.html">Filth</a> · <a href="Fuel.html">Fuel</a>（燃料）· <a href="Glass.html">Glass</a> · <a href="../pages/Grime.html">Grime</a> · Ice · <a href="../pages/Lye.html">Lye</a> · Magma · <a href="../pages/Mud.html">Mud</a> · <a href="../pages/Pearlash.html">Pearlash</a> · <a href="Potash.html">Potash</a> · <a href="Salt.html">Salt</a> · <a href="../pages/Unknown_substance.html">Unknown substance</a> · <a href="../pages/Vomit.html">Vomit</a> · Water；Glitch（故障类）：<a href="../pages/Unknown_material.html">Unknown material</a> · <a href="../pages/Unknown_frozen_creature_substance.html">Unknown frozen creature substance</a> · <a href="../pages/Unknown_frozen_plant_substance.html">Unknown frozen plant substance</a>。另见：Material <a href="../pages/‼SCIENCE‼.html">science</a>（材料学）。Temperature（温度，本页）在本框中未单列条目，但 Materials 导航包含 Temperature 相关条目链接（见原页）。</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

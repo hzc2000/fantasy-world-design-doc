@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cassowary man - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Cassowary_man" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Cassowary_man.html">英文原页</a></nav>
+<h1>Cassowary man<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 310537（2025-08-18T09:14:38Z）· <a href="https://dwarffortresswiki.org/index.php/Cassowary_man" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<table class="wikitable"><tbody>
+<tr><th>Cassowary <a href="../pages/Man.html">man</a>（食火鸡人）</th><td><span class="img-ph">🖼 Cassowary man sprite.png</span> c</td></tr>
+<tr><th>肖像（Portrait）</th><td><span class="img-ph">🖼 Cassowary man portrait.png</span> <a href="../pages/Urist.html">Urist</a> <a href="../pages/Likes.html">likes</a> <a href="Cassowary.html">cassowary</a> men for their casques.（乌瑞斯特喜欢食火鸡人的头盔冠。）</td></tr>
+<tr><th>生态群系（<a href="Biome.html">Biome</a>）</th><td><a href="../pages/Tropical.html">Tropical</a> Moist <a href="../pages/Broadleaf_forest.html">Broadleaf Forest</a>（热带湿润阔叶林）</td></tr>
+<tr><th>变体（Variations）</th><td>Cassowary - Cassowary man - <a href="../pages/Giant_cassowary.html">Giant cassowary</a></td></tr>
+<tr><th>属性（<a href="../pages/Attributes.html">Attributes</a>）</th><td><a href="../pages/Alignment.html">Alignment</a>（阵营）：<a href="../pages/Savage.html">Savage</a>（野蛮）<br>· <a href="../pages/Learns.html">Learns</a>（可学习）· Egglaying（产卵）· <a href="../pages/Humanoid.html">Humanoid</a>（类人形）<br>Cannot be tamed（不可驯服）</td></tr>
+<tr><th>体型（<a href="../pages/Size.html">Size</a>）</th><td>Birth（出生）：600 cm<sup>3</sup><br>Mid（中）：30,000 cm<sup>3</sup><br>Max（最大）：60,000 cm<sup>3</sup></td></tr>
+<tr><th>年龄（<a href="Age.html">Age</a>）</th><td>Adult at（成年，岁）：1<br>Max age（最大年龄）：60-80</td></tr>
+<tr><td colspan="2">Cannot be butchered（不可屠宰）</td></tr></tbody></table>
+<p>一种 brightly-colored <a href="../pages/Person.html">person</a> with the <a href="../pages/Head.html">head</a> of a cassowary（具食火鸡头部的鲜艳色人）。</p>
+<p>Cassowary men 是 common cassowary（普通食火鸡）的 humanoid versions（类人形版本），a species of unremarkable <a href="../pages/Animal_people.html">animal people</a>（不起眼动物人的一物种），found in savage tropical moist broadleaf <a href="../pages/Forests.html">forests</a>（见于野蛮热带湿润阔叶林）。They are exactly the size of <a href="../pages/Dwarves.html">dwarves</a> when adults（成年时恰与矮人一样大），and spawn in groups of 5-10 individuals（以 5-10 个体成群生成），though they are unlikely to pose any danger to your <a href="../pages/Fortress.html">fortress</a> unless provoked（不过除非被激怒，它们 unlikely to pose any danger（不太可能威胁你的要塞）。）</p>
+<p>像其他野蛮动物人一样，cassowary men 可能偶尔加入文明，成为正式公民，可能作访客出现在你的要塞，或在冒险者模式中可玩。</p>
+<p>Some dwarves <a href="../pages/Like.html">like</a> cassowary men for their casques.（有些矮人喜欢食火鸡人的头盔冠。）</p>
+<p><span class="img-ph">🖼</span> A cassowary woman. <a href="Art.html">Art</a> by MommaCabbit（食火鸡女人。MommaCabbit 绘）</p>
+<h2><span class="mw-headline" id="Raws"><a href="../pages/Raws.html">Raws</a>（原始数据）</span></h2>
+<pre>[CREATURE:CASSOWARY_MAN]
+[COPY_TAGS_FROM:BIRD_CASSOWARY]
+[APPLY_CREATURE_VARIATION:ANIMAL_PERSON]
+[GO_TO_END]
+[SELECT_CASTE:MALE]
+[CASTE_NAME:cassowary man:cassowary men:cassowary man]
+[SELECT_CASTE:FEMALE]
+[CASTE_NAME:cassowary woman:cassowary women:cassowary woman]
+[SELECT_CASTE:ALL]
+[APPLY_CREATURE_VARIATION:PUNCH_ATTACK]
+[APPLY_CREATURE_VARIATION:KICK_ATTACK]
+[APPLY_CREATURE_VARIATION:TALON_SCRATCH_ATTACK]
+[APPLY_CREATURE_VARIATION:BEAK_BITE_ATTACK]
+[APPLY_CREATURE_VARIATION:STANDARD_BIPED_GAITS:900:691:482:251:1900:2900] 35 kph
+[APPLY_CREATURE_VARIATION:STANDARD_CLIMBING_GAITS:2990:2257:1525:731:4300:6100] 12 kph
+[APPLY_CREATURE_VARIATION:STANDARD_SWIMMING_GAITS:2990:2257:1525:731:4300:6100] 12 kph
+[APPLY_CREATURE_VARIATION:STANDARD_CRAWLING_GAITS:2990:2257:1525:731:4300:6100] 12 kph
+[GO_TO_START]
+[NAME:cassowary man:cassowary men:cassowary man]
+[DESCRIPTION:A brightly-colored person with the head of a cassowary.]
+[POPULATION_NUMBER:5:10]
+[CLUSTER_NUMBER:1:5]
+[MAXAGE:60:80]
+[CREATURE_TILE:'c']
+[COLOR:0:0:1]</pre>
+<p>文末导航框：V · T · E <a href="../pages/Creatures.html">Creatures</a>（生物）——Races 种族（5 主族＋9 动物人）、Birds 鸟类（38 组，含 Cassowary（man · <a href="../pages/Giant.html">giant</a>））、<a href="../pages/Bugs.html">Bugs</a> 虫类（20 组）、<a href="Desert.html">Desert</a> 沙漠（3 组）、Domestic 家养（22 种）、<a href="Mountain.html">Mountain</a> 山地（6 组）、<a href="../pages/Ocean.html">Ocean</a> 海洋（约 48 种）、<a href="River.html">River</a>/<a href="Lake.html">Lake</a> 河流/湖泊（13 组）、<a href="../pages/Temperate.html">Temperate</a> 温带（约 36 组）、Tropical 热带（约 52 组）、<a href="../pages/Tundra.html">Tundra</a> 苔原（5 组）、<a href="../pages/Subterranean.html">Subterranean</a> 地下（约 46 种）、Mammals 哺乳类（7 组）、Reptiles 爬行类（5 组）、Miscellaneous 杂项（3 种）、Fantasy 奇幻（18 种）、<a href="../pages/Extinct.html">Extinct</a> 灭绝（约 78 种）与水生灭绝（31 种）、<a href="../pages/Night_creatures.html">Night creatures</a> 夜之生物（12 种）、Semi-megabeasts 半巨兽（4 种）、<a href="../pages/Megabeasts.html">Megabeasts</a> 巨兽（6 种）、<a href="../pages/Hidden_fun_stuff.html">Hidden Fun Stuff</a> 隐藏乐子（3 种）、Nonexistent 不存在（3 种）。条目名保留英文。另见：Vermins、<a href="../pages/Random_creature_profile.html">Random creature profile</a>。</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

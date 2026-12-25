@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engraving - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Engraving" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Engraving.html">英文原页</a></nav>
+<h1>Engraving<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325406（2026-11-29T05:57:56Z）· <a href="https://dwarffortresswiki.org/index.php/Engraving" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="text-decoration:none; color:#ff0000">!!未知!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Engraving" title="DF2014:Engraving"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p>对已<a href="Smoothing.html" title="Smoothing">打磨</a>或建造的<a href="Wall.html" title="Wall">墙壁</a>和<a href="Floor.html" title="Floor">地板</a>进行<b>雕刻（engraving）</b>，能进一步提高其价值，并赋予其<a href="Quality.html" class="mw-redirect" title="Quality">品质</a>等级。目前是否矮人们会看雕刻尚不清楚（先前版本中他们不会），但若会，毫无疑问能满足他们欣赏艺术的<a href="Personality_need.html" title="Personality need">需求</a>。<sup>[待核实]</sup> 品质达到 -Well-crafted-（精良级）及以上的雕刻通常是对先前事件的记述，但也可能是对<a href="Preferences.html" title="Preferences">雕刻者所关心事物</a>的描绘，无论所雕刻者热爱还是绝对厌恶它。你可以点击雕刻来查看其内容。
+</p><p>任何已打磨的建造地块或非 <code>[SOIL]</code> 天然地块都可雕刻，哪怕是 <a href="../pages/Slade.html">slade</a>，以及仅因故障才存在于地质层中的材料。<sup>[待核实]</sup> 雕刻过的冰称为“Sculpted <a href="Ice.html">Ice</a>”（雕冰）。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Process"><span class="tocnumber">1</span> <span class="toctext">流程</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Toggling"><span class="tocnumber">2</span> <span class="toctext">开关</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Removal"><span class="tocnumber">3</span> <span class="toctext">去除</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Effects_on_room_value"><span class="tocnumber">4</span> <span class="toctext">对房间价值的影响</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Room_Value_Exploit"><span class="tocnumber">4.1</span> <span class="toctext">房间价值漏洞利用</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-6"><a href="#Bugs"><span class="tocnumber">5</span> <span class="toctext">错误</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Process">流程</span></h2>
+<div class="floatright"><span class="img-ph">🖼 Engraved preview.png</span></div><p>你只能雕刻非土壤（<a href="../pages/Soil.html">soil</a>）的地板和墙壁。但打磨过的和建造的墙壁/地板都可以雕刻。地块的构成材质对雕刻过程没有影响，所以建造的木/玻璃墙可以像天然石墙一样雕刻。区域用 <span class="img-ph">🖼 Ui_v.png</span><kbd>v</kbd> <span class="img-ph">🖼 Ui_vm.png</span><kbd>m</kbd> 打磨过后（建造物不需要），你可以用 <span class="img-ph">🖼 Ui_v.png</span><kbd>v</kbd> <span class="img-ph">🖼 Ui_vg.png</span><kbd>g</kbd> 指定其为雕刻。矮人必须启用雕刻（Engraving）工作明细、且打磨粗糙洞穴地块时还须启用切石（<a href="../pages/Stone.html">Stone</a> Cutting）工作明细。
+</p><p>地块被指定后，先点击指定的地块，再点击“specify <a href="../pages/Image.html">image</a>”（指定图像）按钮可选择雕刻的主题或内容。必须在游戏未暂停之前完成。若未做选择，雕刻内容就由执行此项工作的雕刻者决定。请注意，雕刻玻璃地板会去除其透明度。
+</p><p>雕刻是<strong>有方向的</strong>——只有雕刻者完成时所站地块所在房间，才会获得雕刻价值加成。一面墙地块的整块都会被雕刻，无法只雕一面。雕刻地板能去除其上的任何液体，如血液或呕吐物，使这个过程成为清洁地板的好办法。
+</p><p>只用高技艺雕刻者，会产出高质量雕刻，从而提高房间和要塞价值。
+</p>
+<h2><span class="mw-headline" id="Toggling">开关</span></h2>
+<p>游戏中有开关雕刻显示的设置，但目前它不起作用<sup>[待核实]</sup>，无论是手动把雕刻指定为隐藏，还是更改设置都不行。
+</p>
+<h2><span class="mw-headline" id="Removal">去除</span></h2>
+<p>品质和/或内容不令人满意的地板雕刻（如大象踩踏矮人的雕刻），可通过在其上指定雕刻矿车轨道来去除：<span class="img-ph">🖼 Ui_v.png</span><kbd>v</kbd> <span class="img-ph">🖼 Ui_vt.png</span><kbd>t</kbd>。轨道然后可通过打磨石头去除，得到新鲜的光滑石地块，准备再次尝试雕刻。
+</p><p>建造地板上的雕刻有错误使其难以去除——简单拆掉建造地板再建回去，会导致雕刻重现，只是不带描述文字了。
+</p><p>去除位于石材上的建造地板雕刻：先拆掉地板，再打磨地板。<span class="img-ph">🖼 Ui_vm.png</span> 这会让雕刻神奇地重现，现在就可以在其上铺新的建造地板了。作为打磨的替代，你也可以雕刻矿车轨道。
+</p><p>去除位于土壤上的建造地板雕刻：先拆掉地板，然后建一堵墙，在墙上切箭缝，毁掉这堵墙，再重建你的建造地板。
+</p><p>两种方法都会把地板重置为全新状态，让你重新开始。
+</p><p>天然墙壁上的地板雕刻，也可以通过让岩浆流过它们来去除，地块会恢复为打磨形态。
+</p><p>墙壁雕刻只能通过移除墙壁来去除——天然墙壁用采矿，建造墙壁用 <span class="img-ph">🖼 Ui_m.png</span><kbd>m</kbd> <span class="img-ph">🖼 Ui_mx.png</span><kbd>x</kbd> 拆除。
+</p><p>移除雕刻过的天然墙壁/地板会去除雕刻，且不会触发负面想法。但用除拆建造物之外任何方法去除大师级雕刻，会给雕刻者发送一条信息和不快想法，开采带有杰作的天然墙壁也一样。
+</p>
+<h2><span class="mw-headline" id="Effects_on_room_value">对房间价值的影响</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:247px;"><span class="img-ph">🖼 V50_engrave_preview.png</span>  <div class="thumbcaption">地板中间区域已被雕刻。左面和下面的墙也已雕刻，但上面的没有。</div></div></div><p>雕刻如何影响房间价值已大幅变化，以至于甚至必须先理解墙壁和地板地块本身的价值。<a rel="nofollow" class="external autonumber" href="https://www.reddit.com/r/dwarffortress/comments/zzqlfu/steam_version_room_value_calculations_demystified/">[1]</a> 简而言之，在几乎所有情况下，现在最好先用高价值材料放置墙壁/地板，再对它们雕刻。放置方式用砖块、粗石块还是金属条都无关紧要，只要它是建造物（<a href="../pages/Construction.html">Construction</a>）。
+</p><p>地板地块的价值计算为 [<a href="../pages/Floor.html">floor</a> origin multiplier][地板起源倍率] × [floor <a href="../pages/Material_value.html">material value</a>][地板材质价值] + [engraving bonus][雕刻加成]
+</p>
+<table class="wikitable"><caption>地板起源倍率（Floor Origin Multipliers）</caption>
+<tbody><tr>
+<th>起源（Origin）</th>
+<th>倍率（Multiplier）</th></tr>
+<tr>
+<td><a href="../pages/Smooth.html">smooth</a> <a href="../pages/Cave.html">cave</a> floor（打磨过的洞穴地板）</td>
+<td>4×</td></tr>
+<tr>
+<td>constructed floor（建造地板）</td>
+<td>7×</td></tr>
+<tr>
+<td>rough <a href="Cave.html">cave</a> floor（粗糙洞穴地板）</td>
+<td>1×</td></tr></tbody></table>
+<p>若地板被雕刻，附加的雕刻加成为 [10] × [floor <a href="Material.html">material</a> <a href="../pages/Value.html">value</a>][地板材质价值] × [<a href="../pages/Quality.html">quality</a> <a href="Value.html">value</a> modifier][品质价值修正]，修正值如下：
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th>指定（<a href="../pages/Designation.html">Designation</a>）</th>
+<th>描述（Description）</th>
+<th>价值修正（Value Modifier）</th></tr>
+<tr>
+<td>Engraving</td>
+<td>—</td>
+<td>1×</td></tr>
+<tr>
+<td>-Engraving-</td>
+<td>Well-crafted（精良制作）</td>
+<td>2×</td></tr>
+<tr>
+<td>+Engraving+</td>
+<td>Finely-crafted（精细制作）</td>
+<td>3×</td></tr>
+<tr>
+<td>*Engraving*</td>
+<td>Superior quality（优良品质）</td>
+<td>4×</td></tr>
+<tr>
+<td>≡Engraving≡</td>
+<td><a href="../pages/Exceptional.html">Exceptional</a>（卓越）</td>
+<td>5×</td></tr>
+<tr>
+<td>☼Engraving☼</td>
+<td>Masterful（大师级）</td>
+<td>12×</td></tr></tbody></table>
+<p>若矮人偏好雕刻所用石材类型，其在他们眼中的价值翻倍。但雕刻实际描绘的图像对价值<i>毫无</i>影响。
+</p><p>牢记以上所有：例如，你在房间里放置一块金砖地板，该地板地块会使房间价值增加 (7) × (30) = 210☼。若再用大师级雕刻该地板地块，它额外值 (10) × (30) × (12) = 3600☼，总计 3810☼。因为两次计算都用到地板材质价值，在你打算雕刻的地板地块上使用高价值材料，能让它们所在房间的价值暴涨！
+</p><p>但若一块地板地块存在于不止一个指定房间，所有重叠房间的价值都会降为<b>零</b>。共享一扇没有两侧相邻墙地块的门（即房间是双开门而非单门），也会意味着共享门下的地块。但两堵墙之间只有一扇单门不会造成重叠惩罚，这让房屋内的内部办公室和卧室得以运作。只需取消指定那些在多个房间指定中重叠的地板地块，就能消除此惩罚。不过，并非所有房间指定都会触发此惩罚。当你看到房间名称变红并加上“Overlapping.”（重叠）时，就知道惩罚已触发。
+</p><p>墙壁雕刻同理，为 [<a href="../pages/Wall.html">wall</a> origin multiplier][墙壁起源倍率] × [wall material value][墙壁材质价值] + [engraving bonus][雕刻加成]
+</p>
+<table class="wikitable"><caption>墙壁起源倍率（Wall Origin Multipliers）</caption>
+<tbody><tr>
+<th>起源（Origin）</th>
+<th>倍率（Multiplier）</th></tr>
+<tr>
+<td>natural cave wall（天然洞穴墙壁）</td>
+<td>1×</td></tr>
+<tr>
+<td>smooth cave wall（打磨过的洞穴墙壁）</td>
+<td>5×</td></tr>
+<tr>
+<td>constructed wall（建造墙壁）</td>
+<td>9×</td></tr></tbody></table>
+<p>若墙壁被雕刻，附加雕刻加成是 [10] × [wall material value][墙壁材质价值] × [quality value modifier][品质价值修正]，使用与上相同的修正值。但墙壁雕刻是<i>有方向的</i>，只为雕刻者完成时所站地板地块所在房间提供价值。
+</p><p>与地板地块不同，墙壁可存在于多个房间指定中。同一堵墙在两个或更多指定房间中不会造成房间价值惩罚，尽管雕刻只计入其中一个房间（依雕刻方向）。
+</p>
+<h3><span class="mw-headline" id="Room_Value_Exploit">房间价值漏洞利用</span></h3>
+<p>由于墙壁与房间和门的交互方式，以及房间不必连通，你可以利用这些规则提高要塞里所有卧室的价值。据 Reddit 用户 TBTerra 所述：
+</p>
+<div class="thumb tright"><div class="thumbinner" style="width:202px;"><span class="img-ph">🖼 Zone_value_breaking_example.png</span>  <div class="thumbcaption">步骤 2 和 3。</div></div></div>
+<ol><li>建一行墙，两侧各留 1 格空隙（若你的雕刻者真的很厉害，这可能只需要 2-3 格长）</li>
+<li>用你能弄到的最贵材料做这堵墙两侧的地板线（铝或铂很棒；钢和金也可以），让你的最佳雕刻者去雕刻它们</li>
+<li>在所有这些雕刻地块上放门，放什么门其实无所谓，它们会给价值 2-3k 的地板地块增加 10-100 的价值</li>
+<li>为每个房间把门和墙都加上（这是一个方便的矩形）。墙让门可共享，门让雕刻地板可共享。</li></ol>
+<p>为达最佳效果，将此装置藏在区域的东南角，否则区域图标可能会变得相当混乱
+</p>
+<h2><span class="mw-headline" id="Bugs">错误</span></h2>
+<ul><li>尽管冰墙上雕刻的<a href="Quality.html" class="mw-redirect" title="Quality">品质</a>评级显示正确，冰<i>地板</i>上雕刻的品质在查看地块时不显示，只在检视雕刻时显示。这会造成雕刻冰地板没有品质等级的错误印象。<span class=""><sup><a href="#Bugs">Bug</a>：<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=13543">13543</a></sup></span></li>
+<li>冰制地板上的雕刻被描述为“雕刻在墙上”而非“雕刻在地板上”。<span class=""><sup><a href="#Bugs">Bug</a>：<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=3920">3920</a></sup></span></li>
+<li>建造地板上的雕刻会在拆除地板并放置新地板，或拆除地板并打磨其下天然地板时神奇重现。</li></ul>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:322px;"><span class="img-ph">🖼 Engraving_preview.jpg</span>  <div class="thumbcaption">印度文明的雕刻。</div></div></div></div>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

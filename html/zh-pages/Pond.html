@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pond - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Pond" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Pond.html">英文原页</a></nav>
+<h1>Pond<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 312005（2025-12-07T03:07:39Z）· <a href="https://dwarffortresswiki.org/index.php/Pond" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Zone" class="mw-redirect" title="DF2014:Zone"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:<a href="../pages/Zones.html">Zones</a> <a href="Menu.html">menu</a> v50.03.png</span></figure>
+<p><b>区域</b>（<a href="../pages/Zone.html">Zone</a>）是你的公民工作、社交、休息或履行特定职责的区域，如<a href="Fishing.html" class="mw-redirect" title="Fishing">钓鱼</a>（<a href="../pages/Fishing.html">fishing</a>）、倾倒物品，或收集<a href="Water.html" title="Water">水</a>（water）。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Usage">1 用法（Usage）</a></li><li><a href="#Zone_Types">2 区域类型（Zone Types）</a><ul><li><a href="#Meeting_area">2.1 集会区（Meeting area）</a></li><li><a href="#Office">2.2 办公室（Office）</a></li><li><a href="#Bedroom">2.3 卧室（Bedroom）</a></li><li><a href="#Dormitory">2.4 宿舍（Dormitory）</a></li><li><a href="#Dining_hall">2.5 餐厅（Dining hall）</a></li><li><a href="#Barracks">2.6 营房（Barracks）</a></li><li><a href="#Pen.2FPasture">2.7 围栏/牧场（Pen/Pasture）</a></li><li><a href="#Archery_range">2.8 射箭场（Archery range）</a></li><li><a href="#Pit.2FPond">2.9 坑/塘（Pit/Pond）</a></li><li><a href="#Garbage_Dump">2.10 垃圾场（Garbage Dump）</a></li><li><a href="#Water_source">2.11 水源（Water source）</a></li><li><a href="#Animal_Training">2.12 动物训练（Animal Training）</a></li><li><a href="#Dungeon">2.13 地牢（Dungeon）</a></li><li><a href="#Tomb">2.14 坟墓（Tomb）</a></li><li><a href="#Fishing">2.15 钓鱼（Fishing）</a></li><li><a href="#Gather_Fruit">2.16 采果（Gather Fruit）</a></li><li><a href="#Sand_collection">2.17 采砂（Sand collection）</a></li><li><a href="#Clay_collection">2.18 采黏土（Clay collection）</a></li></ul></li><li><a href="#Quality_and_value">3 品质与价值（Quality and value）</a><ul><li><a href="#What_counts_towards_room_value">3.1 何计入房间价值</a></li><li><a href="#Value_calculation">3.2 价值计算</a></li><li><a href="#Values_of_floor_tiles">3.3 地板图块价值</a></li><li><a href="#Values_of_wall_tiles">3.4 墙面图块价值</a></li><li><a href="#Overlapping_Rooms">3.5 房间重叠</a></li><li><a href="#Building_optimally">3.6 最优建造</a></li><li><a href="#Breaking_room_value">3.7 刷房间价值</a></li></ul></li></ul></details>
+<h2><span class="mw-headline" id="Usage">用法（Usage）</span></h2>
+<p>区域可放置于任何<a href="Revealed_tile.html" title="Revealed tile">已揭示图块</a>（<a href="../pages/Revealed_tile.html">revealed tile</a>）上，包括空地上、河流上方、建筑或堆栈之上，或墙面之上。放置方式有三：矩形（rectangular）、绘制（draw）、或（某些区域）多选（multi）。在区域（Zones）<a href="Menu.html" title="Menu">菜单</a>（menu）（<span class="img-ph">🖼 Ui_z.png</span> <kbd>z</kbd>）中选择区域类型会打开区域创建菜单。由此可选择以矩形创建（点区域两角）或直接绘制（点击添加单个方块）。随时可启用擦除，用矩形与绘制从区域移除方块。所示数字表示所选地面图块数……
+</p><p>与<a href="StockPiles.html" class="mw-redirect" title="Stockpiles">堆栈</a>（<a href="../pages/StockPiles.html">stockpiles</a>）不同，多个区域可重叠，但这能大降其价值，见<a href="Zone.html#Overlapping_Rooms" title="Zone">下文</a>。
+</p><p>对需要家具的区域类型，可从 Paint 切换到 Multi 模式，在此模式可在一组房间上画矩形，每个对该区域类型有效的房间将是单独区域。所示数字为最后所画矩形创建的区域数，撤销按钮只撤销最后创建的矩形。此将以家具建筑（已建或仅指定）为中心向外定义每间房，触及墙面（含对角）；这要求游戏能知晓房间边界，即四周墙面与进出通道——门、楼梯或斜坡。<a href="../pages/DFHack.html">DFHack</a> 工具 <code>burial</code> 可为每个已建棺材创建 1×1 坟墓区，无需墙面或门。
+</p><p>某些区域创建后可进一步指定为<a href="Location.html" title="Location">地点</a>（<a href="../pages/Locations.html">locations</a>）。方法：先创建相关区域，再点 Add <a href="../pages/Location.html">Location</a> 按钮（<span class="img-ph">🖼 Ui_location_add.png</span>）将其进一步指定为地点。多个区域可加入同一地点，使其可跨多房间。
+</p><p>某些情形（pen/<a href="../pages/Pasture.html">pasture</a>、<a href="../pages/Pit.html">pit</a>/pond）还可从同一菜单设附加命令。区域位置仅在区域菜单中可见，地面上任何物品都会遮住区域图块。区域大小无上限。
+</p>
+<h2><span class="mw-headline" id="Zone_Types">区域类型（Zone Types）</span></h2>
+<h3><span class="mw-headline" id="Meeting_area">集会区（<a href="../pages/Meeting_area.html">Meeting area</a>）</span></h3>
+<figure>🖼 <span class="fname">File:<a href="../pages/Meeting.html">Meeting</a> <a href="../pages/Icon.html">icon</a> preview.png</span></figure><p><b>集会区</b>（Meeting area zones）是闲置矮人与动物聚集的区域。指定集会区后，可保持原样，或改成<a href="Tavern.html" title="Tavern">酒馆</a>（<a href="../pages/Tavern.html">tavern</a>）、<a href="Temple.html" title="Temple">神殿</a>（<a href="../pages/Temple.html">temple</a>）、<a href="Library.html" title="Library">图书馆</a>（library）、<a href="Guildhall.html" title="Guildhall">行会大厅</a>（<a href="../pages/Guildhall.html">guildhall</a>）或<a href="Hospital.html" class="mw-redirect" title="Hospital">医院</a>（hospital），但动物不会聚集到集会区，这些区被指派给神殿、酒馆或行会大厅等特定地点（据推测，但尚未测试，图书馆或医院亦然）。此外，<a href="Immigration.html" title="Immigration">移民</a>（<a href="../pages/Immigrants.html">immigrants</a>）会在集会区聚集，直到其“<a href="../pages/Migrant.html">migrant</a>（移民）”状态消退。注意，你<a href="Embark.html" title="Embark">出发时</a>带来的<a href="Wagon_(embark).html" title="Wagon (embark)">货车</a>（<a href="Wagon.html">wagon</a>）在你指定自有第一个集会区前即构成集会区（至少只要出发货车仍在，若其他集会区全指派到动物的不聚集地点，它便构成动物集会区）。若你起始于敌对环境，尽快指定集会区便很重要，好让你的矮人与动物迅速脱离危险。至少有一个集会区（任何形式）是好主意：它使休假矮人与动物能聚集在要塞内不受攻击处。塞满矮人的集会区会提升闲人的<a href="Social_skill.html" title="Social skill">社交技能</a>（<a href="../pages/Social_skills.html">social skills</a>）。它使闲置矮人稍微没那么闲。因为几乎每个矮人至少偶尔访问集会区……
+</p><p>不建议让动物长时间在拥挤集会区磨蹭，因为它们会与矮人与其他动物打架。母鸡情形下这可能无关紧要，但同样适用于你的<a href="Dog.html#War_dogs" title="Dog">战犬</a>（<a href="../pages/War.html">war</a> <a href="../pages/Dogs.html">dogs</a>）（尽管这部分有益，因为你全部矮人都会因偶尔被咬获得战斗经验，尤其是不停磨蹭的儿童）。
+</p><p>若集会区改为行会大厅或神殿，区图标会随房间品质改变。行会大厅图标为 <span class="img-ph">🖼 Meeting quality0 sprite.png</span> 与 <span class="img-ph">🖼 Meeting quality1 sprite.png</span>。神殿图标为 <span class="img-ph">🖼 Temple quality0 sprite.png</span>、<span class="img-ph">🖼 Temple quality1 sprite.png</span> 与 <span class="img-ph">🖼 Temple quality2 sprite.png</span>。矮人可能<a href="Petition.html" title="Petition">请愿</a>（<a href="../pages/Petition.html">petition</a>）建不同品质的此类房间。
+</p>
+<h3><span class="mw-headline" id="Office">办公室（<a href="../pages/Office.html">Office</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Office.html" title="Office">Office</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Office medium icon.png</span></figure><p>办公室是某些<a href="Noble.html" title="Noble">贵族</a>（<a href="../pages/Nobles.html">nobles</a>）所需的区域，需要一把<a href="Chair.html" class="mw-redirect" title="Chair">椅子</a>（chair）。<a href="Manager.html" title="Manager">经理</a>（Managers）会用椅子验证与检查<a href="Work_orders.html" title="Work orders">工单</a>（<a href="../pages/Work_orders.html">work orders</a>）。<a href="BookKeeper.html" title="Bookkeeper">记账员</a>（<a href="../pages/BookKeeper.html">bookkeeper</a>）会用办公室更新<a href="Stock.html" class="mw-redirect" title="Stock">库存记录</a>（stockrecords）并提高记录精度。被分到办公室的矮人有时会在自有办公室<a href="Eat.html" class="mw-redirect" title="Eat">进食</a>（<a href="../pages/Eat.html">eat</a>），若要塞未指定公共<a href="Dining_hall.html" class="mw-redirect" title="Dining hall">餐厅</a>（<a href="../pages/Dining_hall.html">dining hall</a>），但这不提供任何快乐<a href="Thought.html" title="Thought">想法</a>（thought），无论办公室装饰得多<a href="#Quality_and_value">豪华</a>（luxuriously decorated），甚至可能在椅子旁无<a href="Table.html" title="Table">桌子</a>（<a href="../pages/Table.html">table</a>）时产生负面想法。
+</p><h3><span class="mw-headline" id="Bedroom">卧室（<a href="Bedroom.html">Bedroom</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Bedroom.html" title="Bedroom">Bedroom</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Bedroom medium icon.png</span></figure><p>卧室是单个矮人（及其配偶与子女）睡觉与存放财物的区域。需要一张<a href="Bed.html" title="Bed">床</a>（bed）。可建柜子存矮人<a href="Wear.html" title="Wear">旧</a>（old）衣物；可建箱子存<a href="Coins.html" class="mw-redirect" title="Coins">硬币</a>（<a href="../pages/Coins.html">coins</a>）、<a href="Finished_Goods.html" class="mw-redirect" title="Finished Goods">戒指、权杖</a>（<a href="../pages/Rings.html">rings</a>, scepters）等财物。无柜子或低<a href="Personality_facet.html#ORDERLINESS" title="Personality facet">条理性</a>（orderliness）人格面的矮人会把旧衣到处乱扔。
+</p><h3><span class="mw-headline" id="Dormitory">宿舍（<a href="Dormitory.html">Dormitory</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Dormitory.html" title="Dormitory">Dormitory</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Bedroom medium icon.png</span></figure><p>宿舍是含多张<a href="Bed.html" title="Bed">床</a>（<a href="../pages/Beds.html">beds</a>）的区域，未被分到卧室的全部矮人都在此睡觉。然而，睡宿舍会产生负面<a href="Thought.html" title="Thought">想法</a>（thought）（没正经房间睡过后的尴尬）。
+</p><h3><span class="mw-headline" id="Dining_hall">餐厅（Dining hall）</span></h3>
+<dl><dd><i>主条目：<a href="Dining_hall.html" class="mw-redirect" title="Dining hall">Dining hall</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Dining medium icon.png</span></figure><p>餐厅是矮人进食的区域。需要一张或多张<a href="Table.html" title="Table">桌子</a>（tables）。
+</p><h3><span class="mw-headline" id="Barracks">营房（<a href="Barracks.html">Barracks</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Barracks.html" title="Barracks">Barracks</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Barracks medium icon.png</span></figure><p>营房区是<a href="Military.html" title="Military">军事</a>（military）人员睡觉、训练或存放装备的区域。
+</p><h3><span id="Pen/Pasture"></span><span class="mw-headline" id="Pen.2FPasture">围栏/牧场（Pen/Pasture）</span></h3>
+<dl><dd><i>主条目：<a href="Pasture.html" title="Pasture">Pasture</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Pasture medium icon.png</span></figure><p>围栏或牧场用于关驯养动物。创建后，动物必须从区域信息菜单逐只指派。矮人会自动把指派动物拖到围栏或牧场。家畜往往聚集于<a href="Meeting_area.html" class="mw-redirect" title="Meeting area">集会区</a>（meeting areas），食草动物亦然，这很可能导致饿死——除非你的集会区因某种原因长满<a href="Grass.html" title="Grass">草</a>（grass）或真菌。<b><a href="../pages/Raws.html">raws</a> 中带“<a href="Grazer.html">grazer</a>”<a href="Token.html">token</a> 的任何驯养生物都应指派到牧场。包括骡子、牛、山羊、马、牦牛、独角兽等。</b>动物通常不会走出指派牧场，哪怕它未围墙，然而动物受敌人威胁会弃位，必须被拖回去，露天牧场也可能导致入侵者手中过早屠宰。由于宠物可指派到 pen/pastures，且区域可在<a href="Dwarven_atom_smasher.html" title="Dwarven atom smasher">矮人原子粉碎机</a>（<a href="../pages/Dwarven_atom_smasher.html">dwarven atom smasher</a>）下创建，这是防<a href="Catsplosion.html" title="Catsplosion">猫爆</a>（catsplosions）最简单方法之一。
+</p><h3><span class="mw-headline" id="Archery_range">射箭场（<a href="../pages/Archery_range.html">Archery range</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Archery_range.html" class="mw-redirect" title="Archery range">Archery range</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:<a href="../pages/Archery.html">Archery</a> medium icon.png</span></figure><p>射箭场供<a href="Marksdwarves.html" class="mw-redirect" title="Marksdwarves">神射手</a>（<a href="../pages/Marksdwarves.html">marksdwarves</a>）使用（或通过改 <a href="../pages/RAW.html">raw</a> 用<a href="Bow.html" title="Bow">弓矮人</a>（bowdwarves）与<a href="Blowgun.html" title="Blowgun">吹箭手</a>（blowgunners））。神射手会拾起最近的弩箭并射向靶子。用尽弩箭后，神射手会获得快乐想法（在射箭场练习后感到愉悦）。神射手在射箭场练习的经验获取仅为<a href="Experience.html" title="Experience">一半</a>（half the amount），相比用<a href="Advanced_marksdwarf_training_guide.html" class="mw-redirect" title="Advanced Marksdwarf Training Guide">活靶</a>（live <a href="../pages/Target.html">target</a>）。但它易于设置且需要微操少得多。注意，神射手不能贴着<a href="Archery_target.html" title="Archery target">射箭靶</a>（archery target）射击。而且靶周边至少需 1 图块可走外围，练习才能进行。
+</p><h3><span id="Pit/Pond"></span><span class="mw-headline" id="Pit.2FPond">坑/塘（Pit/Pond）</span></h3>
+<table role="presentation"><tbody><tr><td><span class="img-ph">🖼 Warning icon.png</span> <b>警告！（Warning!）</b></td></tr></tbody></table>
+<p>多次报告称，敌对生物在坑押（pitting）时会逃出关押。每个洞上方禁止的紧闭舱口似乎能防逃脱。更多见 <a href="Mass_pitting.html" title="Mass pitting">Mass pitting</a>（大规模坑押）。若洞边是墙而非空地，它们会允许<a href="Climber.html" title="Climber">抓攀</a>（grabbing and <a href="../pages/Climbing.html">climbing</a>），你可能想挖出悬边（overhang），或至少<a href="Smoothing.html" title="Smoothing">磨平</a>（<a href="../pages/Smooth.html">smooth</a>）这些墙面。
+</p>
+<figure>🖼 <span class="fname">File:Pit medium icon.png</span></figure><p>坑/塘（Pit/Pond）需要一条<a href="Ramp.html" title="Ramp">斜坡</a>（<a href="../pages/Ramp.html">ramp</a>）或旁边有地板的洞，矮人可站在上面。须从斜坡或洞的顶部指定区域，使区域指定悬浮于坑/塘地板上方的空地。默认区域为坑（pit）。在区域信息菜单按对应图标切换坑与塘（<span class="img-ph">🖼 Ui Pit.png</span>/<span class="img-ph">🖼 Ui Pond.png</span>）。
+</p><p>生物可指派到坑/塘（<span class="img-ph">🖼 Ui assign <a href="Creature.html">creature</a>.png</span>）。若生物被<a href="Cage.html" title="Cage">关笼</a>（caged），矮人会把它从笼中放出（而非把笼搬到坑）。矮人会把兽引至坑并扔入。若坑是斜坡而非洞，生物随后会爬回出坑；与坑有其他出口路径时亦然（对会飞生物包括直回洞上方）。注意，某些（或全部？）敌对生物在从笼中释放时可能逃逸，并可能攻击开笼的矮人。此外，矮人拒绝坑押矮人，无论敌友。
+</p>
+<table role="presentation"><tbody><tr><td>关于涉及敌对生物的坑设计，更多信息见 <a href="Mass_pitting.html" title="Mass pitting">Mass pitting</a>。</td></tr></tbody></table>
+<p>坑与塘的真正区别仅在于：矮人会试图用<a href="Bucket.html" title="Bucket">桶</a>（bucket）从水源携水填塘。他们站在斜坡或洞顶部旁边的地板，把水抛到斜坡上或洞中。哪怕洞上盖有禁止的<a href="Floor_Hatch.html" class="mw-redirect" title="Floor hatch">地板舱口</a>（<a href="../pages/Floor_Hatch.html">floor hatch</a>）也行。每桶水使下方图块水深增加 1/7。水倒出桶后，矮人或放下桶做别的任务，或选继续用手中桶再填一格塘区图块。水深达 6/7 时，矮人停止排班 Fill Pond 任务。指定塘区是<a href="Irrigation.html" title="Irrigation">灌溉</a>（irrigation）的一招，用于在无土壤区制<a href="Mud.html" title="Mud">泥</a>（<a href="../pages/Mud.html">mud</a>）以<a href="Farming.html" title="Farming">耕作</a>（farming）。目前，无论指定塘区多大，同时只有一名矮人会试图填塘。要快速填大片，必须指定多个小塘区（或同区多个重叠区域）。
+</p><p>要制黑曜石或以清水净化滞水，塘区须在岩浆/滞水池上方多指定一图块，使水在接触表面前完整下落一整图块。
+</p><p>若你指定多个塘作水源，矮人可能没完没了用一塘的水填另一塘，造成无用差役的循环；尽管其他无事矮人做此任务不会交到朋友，这可能不受欢迎。只有开了<a href="Hauling.html#Water_hauling" title="Hauling">运水</a>（<a href="../pages/Water_hauling.html">water hauling</a>）劳工的矮人才会填塘。
+</p><p>人工塘被视为与 Murky Pools（浑浊池）相同——你只会从中钓到池鱼（即乌龟）。若想钓河鱼，必须在河流原始图块钓鱼（或用某 DFHack 小 trick 把新图块标记为河流一部分）。
+</p><dl><dd>另见 <a href="Irrigation.html#via_Buckets" title="Irrigation">桶灌溉</a>（<a href="../pages/Irrigating.html">irrigating</a> via bucket）</dd></dl>
+<h3><span class="mw-headline" id="Garbage_Dump">垃圾场（<a href="../pages/Garbage_dump.html">Garbage Dump</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Garbage_dump.html" title="Garbage dump">Garbage dump</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Trash medium icon.png</span></figure><p>垃圾场区是矮人投掷被标记倾倒物品的区域——或由物品信息菜单手动设倾倒状态，或经 <span class="img-ph">🖼 Ui_i.png</span> <kbd>i</kbd> 与 <span class="img-ph">🖼 Ui_ip.png</span> <kbd>ip</kbd>……（源文后半段为按键说明，UI 键位原样保留）。
+</p><p>注意，若垃圾区指定在悬崖或洞旁（任何空地，无论自然或矮人所造），垃圾会被扔进空地。若倾倒区指定在通向下一层的<a href="Ramp.html" title="Ramp">斜坡</a>（ramp）上方，一些矮人可能走下斜坡倾倒物品，另一些可能径自从上方把物品扔到那些矮人身上，伤死他们。
+</p><p>垃圾场之名可能不当，因它更像物质压缩区。具体细节超越人类理解；然而，矮人确实能把无限物质压缩进唯一图块，只要它被指定为垃圾场。若 <a href="Urist.html" title="Urist">Urist</a> 又找不到他最喜欢的某双巨魔毛袜子，他应想到去最近垃圾场这物质黑洞中寻找，它可能舒适地嵌在数十亿块岩石之间。
+</p>
+<h3><span class="mw-headline" id="Water_source">水源（<a href="../pages/Water_source.html">Water source</a>）</span></h3>
+<figure>🖼 <span class="fname">File:Water medium icon.png</span></figure><p>矮人会用这些区域取水，以解无酒之渴、照顾另一名口渴矮人（Give Water 任务），或填<a href="#Pit.2FPond">塘区</a>（Pond zone）。只有<i>紧邻</i>（adjacent）水的图块才算可用水源——因此，若想放单图块区，应把区域放在水旁地面图块，而非水本身之上。此区<i>不应</i>与<a href="Well.html" title="Well">井</a>（<a href="../pages/Wells.html">wells</a>）共用——那是冗余的，因井本身已算作其自己的水源。
+</p><p>若此区不存在，任何水源都可用。若至少一个水源区存在，矮人只会从这些区取水。
+</p><p>记住，自然水体通常含水生野兽，其中一些可能攻击你的矮人，或至少惊吓平民并打断其任务。往往最好径自指定一处安全水体为水源，使矮人不被允许在别处饮水/钓鱼。
+</p><p>通常生物无法通过<a href="Well.html" title="Well">井</a>（<a href="../pages/Well.html">well</a>）攻击任何矮人，只要井不在与湖/河顶部同一 <a href="../pages/Z.html">z</a> 层之上，因此建井可让矮人安全取到凶兽栖居之水（只要它们不会攀爬）。
+</p><p>河中有危险鱼时，一招是挖人工<a href="Channel.html" title="Channel">沟渠</a>（channel），在沟渠与河流本体间放<a href="Grate.html" title="Grate">栅格</a>（<a href="../pages/Grate.html">grate</a>），因鱼无法穿栅格游泳，但栅格仍让水通过。然而，小心<a href="Grate.html#Bugs" title="Grate">flow 与 wall 栅格的 bug</a>——用 U 形隧道顶 <i><a href="Floor.html">floor</a></i> 栅格取水可能更安全。若使用完全隔离、以<a href="Pump.html" class="mw-redirect" title="Pump">泵</a>（<a href="../pages/Pump.html">pump</a>）过滤水填满的光滑蓄水池，它仍可能需要保护，因为操作泵的矮人正站在其水源图块旁。在河或沟渠上放地板栅格也可防矮人落入。
+</p><p><a href="Carp.html" title="Carp">鲤鱼</a>（Carp）与其他非害兽鱼离开水会窒息，故某些情形下可能把湖或塘的水抽干。反之，开放水体（河流或海洋）不仅无法暂时排干，哪怕眼下无危险，危险也可能之后到达。
+</p>
+<h3><span class="mw-headline" id="Animal_Training">动物训练（<a href="../pages/Animal_Training.html">Animal Training</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Animal_Training.html" class="mw-redirect" title="Animal Training">Animal Training</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Animaltraining medium icon.png</span></figure><p>动物训练区允许<a href="Animal_trainer.html" title="Animal trainer">动物训练</a>（animal <a href="../pages/Training.html">training</a>）。除在训练区或<a href="Pasture.html" title="Pasture">牧场</a>（pasture）中、或被<a href="Restraint.html" title="Restraint">拴</a>（<a href="../pages/Restraint.html">restraint</a>）住外，动物无法被训练。要驯化，它们必须在<a href="Cage.html" title="Cage">笼</a>（cage）中。
+</p><p>制作动物训练区时，建议建带<a href="Door.html" title="Door">门</a>（door）的小房间，必要时可关闭。训练区应与牧场合并以关野兽。这将确保你的动物在未被训练时不会逃走。
+</p>
+<h3><span class="mw-headline" id="Dungeon">地牢（<a href="Dungeon.html">Dungeon</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Jail.html" class="mw-redirect" title="Jail">Jail</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Dungeon medium icon.png</span></figure><p>地牢是为<a href="Justice.html" title="Justice">矮人司法</a>（<a href="../pages/Dwarven.html">dwarven</a> justice）设计的房间；每间房必须有 1 个金属<a href="Cage.html" title="Cage">笼</a>（cage）或一根<a href="Restraint.html" title="Restraint">绳/链</a>（<a href="../pages/Rope.html">rope</a>/<a href="Chain.html">chain</a>）。囚犯经司法界面选定关押后，<a href="Fortress_guard.html" title="Fortress guard">要塞哨兵</a>（fortress <a href="../pages/Guard.html">guard</a>）/<a href="Sheriff.html" title="Sheriff">治安官</a>（<a href="../pages/Sheriff.html">sheriff</a>）会把生物锁进所选链或笼。囚犯关押期间会持续产生坏想法。于是经一些微操，你可拯救违反<a href="Mayor.html" title="Mayor">市长</a>（<a href="../pages/Mayor.html">mayor</a>）出口禁令的可怜无辜<a href="Cheese_maker.html" title="Cheese maker">奶酪匠</a>（<a href="../pages/Cheese_maker.html">cheese maker</a>）免于过度压力——在他们被锁上后立刻拆链。推荐用链而非笼，因为被链生物仍可接触链旁 8 图块，可达床、食物堆栈、椅桌，并能欣赏若由<a href="Gold.html" title="Gold">金</a>（gold）、<a href="Platinum.html" title="Platinum">铂</a>（platinum）等贵金属所制链。关笼囚犯完全依赖闲置矮人送食饮（且只送水不送酒！）。故他们比被链囚犯更可能饿死（前提是你在一旁指定可达的食物与饮品堆栈）。再者，睡笼底地板如预料般<a href="Stress.html" title="Stress">很不愉快</a>（not very pleasant）。
+</p><h3><span class="mw-headline" id="Tomb">坟墓（<a href="../pages/Tomb.html">Tomb</a>）</span></h3>
+<dl><dd><i>主条目：<a href="Tomb.html" title="Tomb">Tomb</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Tomb medium icon.png</span></figure><p>坟墓指定给特定矮人（<span class="img-ph">🖼 <a href="../pages/Interface.html">Interface</a> <a href="Dwarf.html">dwarf</a> face.jpg</span>），或宠物尸体（<span class="img-ph">🖼 Interface tomb <a href="../pages/Pet.html">pet</a>.png</span>），以安葬或纪念，防止<a href="Ghosts.html" class="mw-redirect" title="Ghosts">鬼魂</a>（<a href="../pages/Ghosts.html">ghosts</a>）出现。坟墓区只能容纳一名矮人。坟墓的首要功能是让贵族开心：某些贵族要求自有坟墓，贵族越自重，对品质要求越高。某些情形下，若“低位”矮人有更高品质坟墓，贵族会产生不开心想法，然而触发该想法的坟墓品质门槛尚不清楚。此外，若要求坟墓的贵族年末尚未为其建成坟墓，或坟墓未达其<a href="#Quality_and_value">期望品阶</a>（desired rank），该贵族每年也会产生坏想法。贵族还可能在坟墓中存某些钟爱物品。要算正式安葬，至少其现有身体部位的<i>一半</i>（向上取整，故不少于一）必须下葬。
+</p><h3><span class="mw-headline" id="Fishing">钓鱼（Fishing）</span></h3>
+<figure>🖼 <span class="fname">File:Fishing medium icon.png</span></figure><p>矮人<a href="Fishing.html" class="mw-redirect" title="Fishing">钓鱼</a>（fishing）时优先用这些区域，用至耗尽后才转下一水源。与水源一样，只有<i>紧邻</i>（adjacent）水的图块才算可用图块。远方渔矮人在遥远<a href="River.html" title="River">河流</a>（river）或<a href="Pool.html" class="mw-redirect" title="Pool">水潭</a>（<a href="../pages/Pool.html">pool</a>）钓鱼，若被攻是严重防御隐患，故指定较安全的钓鱼区，并可选在<a href="Standing_orders.html" title="Standing orders">常令</a>（<a href="../pages/Standing_orders.html">standing orders</a>）菜单限制区外钓鱼，有助保护渔矮人安全。矮人可隔<a href="Grate.html" title="Grate">栅格</a>（grate）甚至<a href="Well.html" title="Well">井</a>（well）钓鱼，前提是活动区下方 1 z 层图块有水。
+</p><p><a href="Captured_live_fish.html" title="Captured live fish">捕活鱼</a>（<a href="../pages/Capture_live_fish.html">capture live fish</a>）任务<i>只能</i>在指定钓鱼区进行。
+</p>
+<h3><span class="mw-headline" id="Gather_Fruit">采果（Gather <a href="Fruit.html">Fruit</a>）</span></h3>
+<figure>🖼 <span class="fname">File:Gather medium icon.png</span></figure><p>此将自动化该区植物采集任务，若你想让矮人从地面（<span class="img-ph">🖼 Ui gather fallen fruits.png</span>）、<a href="Shrub.html" title="Shrub">灌木</a>（<a href="../pages/Shrubs.html">shrubs</a>）（<span class="img-ph">🖼 Ui gather shrubs.png</span>）与树木（<span class="img-ph">🖼 Ui gather <a href="../pages/Trees.html">trees</a>.png</span>）采集果实，这是必需的。若指定区有结果树，矮人会取<a href="Stepladder.html" title="Stepladder">梯子</a>（<a href="../pages/Stepladder.html">stepladder</a>）爬上树。用梯子矮人会把收获果实掉到地上供他人收集搬运。细节可在子菜单设置。
+</p><h3><span class="mw-headline" id="Sand_collection">采砂（<a href="Sand.html">Sand</a> collection）</span></h3>
+<dl><dd><i>主条目：<a href="Glass_Industry.html#Collecting_sand" title="Glass industry">Glass industry#Collecting sand</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Sandpit medium icon.png</span></figure><p><b>采砂</b>（sand collection）区允许开了<a href="Item_hauling.html" class="mw-redirect" title="Item hauling">物品搬运</a>（<a href="../pages/Item_hauling.html">item hauling</a>）劳工的矮人用闲置<a href="Bag.html" title="Bag">袋</a>（bag）装<a href="Sand.html" title="Sand">砂</a>（sand）供<a href="Glass_Industry.html" title="Glass industry">玻璃产业</a>（<a href="../pages/Glass_Industry.html">glass industry</a>）使用。‘collect sand（采砂）’任务在<a href="Glass_furnace.html" title="Glass furnace">玻璃窑</a>（glass <a href="../pages/Furnace.html">furnace</a>）创建。
+</p><h3><span class="mw-headline" id="Clay_collection">采黏土（<a href="Clay.html">Clay</a> collection）</span></h3>
+<dl><dd><i>主条目：<a href="Ceramic_industry.html#Clay_collection" title="Ceramic industry">Ceramic industry#Clay collection</a></i></dd></dl>
+<figure>🖼 <span class="fname">File:Claypit medium icon.png</span></figure><p><b>采黏土</b>（clay collection）区允许开了<a href="Item_hauling.html" class="mw-redirect" title="Item hauling">物品搬运</a>（item hauling）劳工的矮人制<a href="Clay.html" title="Clay">黏土</a>（clay）供<a href="Ceramic_industry.html" title="Ceramic industry">陶瓷产业</a>（ceramic <a href="Industry.html">industry</a>）使用。‘collect clay（采黏土）’任务在<a href="Kiln.html" title="Kiln">窑</a>（<a href="../pages/Kiln.html">kiln</a>）创建。
+</p><h2><span class="mw-headline" id="Quality_and_value">品质与价值（<a href="../pages/Quality.html">Quality</a> and <a href="Value.html">value</a>）</span></h2>
+<p>多数矮人对房间期望不高——公共餐厅与宿舍对大众便足够，尽管把餐厅做高品质并给他们单独居所，会给他们快乐<a href="Thoughts.html" class="mw-redirect" title="Thoughts">想法</a>（<a href="../pages/Thoughts.html">thoughts</a>），有助避免<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气</a>（tantrums）。另一方面，<a href="Nobles.html" class="mw-redirect" title="Nobles">贵族</a>（Nobles）要求含特定<a href="Furniture.html" title="Furniture">家具</a>（furniture）、达到特定最低品质的房间。不满足这些要求会造成<a href="Emotion.html" title="Emotion">压力想法</a>（stressful thoughts），可能阻止他们发挥全部能力。
+</p><p>更 impressive 区域产生的想法，其减压价值强于平淡或不起眼区域产生的想法。
+</p><p>你可在主人简介（<a href="../pages/Profile.html">profile</a>）的“<a href="../pages/Rooms.html">Rooms</a>（房间）”标签查看房间当前品阶。每种个人房间有 8 个品阶名：
+</p>
+<table class="wikitable">
+<tbody><tr><th>Bedroom <a href="../pages/Name.html">name</a>（卧室名）</th><th><a href="../pages/Dining_Room.html">Dining room</a> name（餐厅名）</th><th>Office Name（办公室名）</th><th>Grave Name（坟墓名）</th><th>Numeric Value（数值价值）</th></tr>
+<tr><td>Meager <a href="../pages/Quarters.html">Quarters</a></td><td>Meager Dining <a href="../pages/Room.html">Room</a></td><td><a href="../pages/Meager_office.html">Meager Office</a></td><td>Grave</td><td style="text-align:right;">0</td></tr>
+<tr><td>Modest Quarters</td><td>Modest Dining Room</td><td>Modest Office</td><td>Servant's <a href="../pages/Burial.html">Burial</a> Chamber</td><td style="text-align:right;">100</td></tr>
+<tr><td>Quarters</td><td>Dining Room</td><td>Office</td><td>Burial Chamber</td><td style="text-align:right;">250</td></tr>
+<tr><td>Decent Quarters</td><td>Decent Dining Room</td><td>Decent Office</td><td>Tomb</td><td style="text-align:right;">500</td></tr>
+<tr><td><a href="../pages/Fine.html">Fine</a> Quarters</td><td>Fine Dining Room</td><td>Splendid Office</td><td>Fine Tomb</td><td style="text-align:right;">1000</td></tr>
+<tr><td>Great Bedroom</td><td>Great Dining Room</td><td><a href="../pages/Throne_room.html">Throne Room</a></td><td>Mausoleum</td><td style="text-align:right;">1500</td></tr>
+<tr><td>Grand Bedroom</td><td>Grand Dining Room</td><td>Opulent Throne Room</td><td>Grand Mausoleum</td><td style="text-align:right;">2500</td></tr>
+<tr><td>Royal Bedroom</td><td>Royal Dining Room</td><td>Royal Throne Room</td><td>Royal Mausoleum</td><td style="text-align:right;">10000</td></tr></tbody></table>
+<p>注意：未指派（或公共）房间可能被其他描述符引用，如快乐想法“……dined in a <a href="../pages/Legendary.html">legendary</a> dining room……（在传奇餐厅进餐）”。
+</p>
+<h3><span class="mw-headline" id="What_counts_towards_room_value">何计入房间价值（What counts towards <a href="../pages/Room_value.html">room value</a>）</span></h3>
+<p>房间价值可粗分 3 类：墙、地板与家具（一切可放置物归此，包括门）。
+</p><p>房间家具价值简单计算：数房间内每件家具并加总其<a href="Item_value.html" title="Item value">物品价值</a>（<a href="../pages/Item_values.html">item values</a>）。由于 v50 品质价值 nerf（削弱），家具抬高房间价值效果打折。
+</p><p><a href="Display_furniture.html" title="Display furniture">展示家具</a>（<a href="../pages/Display_furniture.html">Display furniture</a>）计入房间价值。但<i>展示在其中的</i>（<a href="../pages/Items.html">items</a> displayed in it）物品仅当矮人对其有<a href="Preference.html" class="mw-redirect" title="Preference">偏好</a>（<a href="../pages/Preference.html">preference</a>）时才计。所以若你的国王喜欢<a href="Sword.html" title="Sword">剑</a>（swords），展示柜中任何剑都计入房间价值，其他任何物品（如<a href="Crossbow.html" title="Crossbow">弩</a>（crossbow）），无论多贵，都不计。
+</p><p>与先前版本偏好自然表面不同，现<i>放置</i>（placed）地板与墙价值高于自然者，墙价值略高于地板。墙与地板价值也是加总各单图块计算，但先要算单图块价值……
+</p>
+<h3><span class="mw-headline" id="Value_calculation">价值计算（Value calculation）</span></h3>
+<p>最终房间价值公式与早期 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 版本相比大变。多亏 TBTerra 的研究<sup>[1]</sup>，新公式已被发现（此处仅作小幅编辑收录）。
+</p>
+<ul><li><b><a href="Item_value.html#Material_multipliers" title="Item value">材料价值</a>（<a href="../pages/Material_value.html">Material value</a>）</b>——物品、地板、墙等因所制材料而得的价值。<i>常见材料类型：</i>自然空间如天空、水或岩浆为 1，木材为 1，岩石为 1–3，矿石/金属为 2–40，宝石为 2–60</li>
+<li><b>v50 前品质倍数（Pre v50 quality multiplier）</b>——仍在某些地方使用。</li>
+<li><b>当前品质倍数（Current quality multiplier）</b>——用于物品。</li>
+<li><b>品质奖励（Quality bonus）</b>——在倍数之后加上的固定奖励。</li></ul>
+<table class="wikitable" style="text-align:right; margin:auto;">
+<tbody><tr style="text-align:center;">
+<th rowspan="2">Quality（品质）</th>
+<th colspan="2">Quality multiplier（品质倍数）</th>
+<th rowspan="2">Quality bonus（品质奖励）</th></tr>
+<tr style="text-align:center;">
+<th>Pre v50（v50 前）</th>
+<th>Current（当前）</th></tr>
+<tr>
+<td style="text-align:center;">-well crafted-</td>
+<td>2</td>
+<td>1.1</td>
+<td>3</td></tr>
+<tr>
+<td style="text-align:center;">+finely crafted+</td>
+<td>3</td>
+<td>1.2</td>
+<td>6</td></tr>
+<tr>
+<td style="text-align:center;">*superior*</td>
+<td>4</td>
+<td>4⁄3 ≈ 1.3</td>
+<td>10</td></tr>
+<tr>
+<td style="text-align:center;">≡<a href="../pages/Exceptional.html">exceptional</a>≡</td>
+<td>5</td>
+<td>1.5</td>
+<td>15</td></tr>
+<tr>
+<td style="text-align:center;">☼masterful☼</td>
+<td>12</td>
+<td>2.0</td>
+<td>30</td></tr>
+<tr>
+<td style="text-align:center;"><a href="../pages/Artifact.html">Artifact</a></td>
+<td>120</td>
+<td>20.0</td>
+<td>300</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Values_of_floor_tiles">地板图块价值（<a href="../pages/Values.html">Values</a> of floor tiles）</span></h3>
+<p>单地板图块价值取决于它是原始洞穴地板、磨平洞穴地板，还是放置地板。
+</p>
+<dl><dt>raw <a href="Cave.html">cave</a> floor（原始洞穴地板）</dt>
+<dd>1 × 材料价值</dd>
+<dt><a href="../pages/Smoothed.html">smoothed</a> cave floor（磨平洞穴地板）</dt>
+<dd>4 × 材料价值</dd>
+<dt>placed floor（放置地板）</dt>
+<dd>7 × 材料价值</dd></dl>
+<p>此外，若地板被雕刻，再加 10 × 材料价值 × 旧品质倍数。
+</p>
+<h3><span class="mw-headline" id="Values_of_wall_tiles">墙面图块价值（Values of <a href="Wall.html">wall</a> tiles）</span></h3>
+<p>同样，价值取决于图块是原始石、磨平石还是放置墙。（同材料类型的巨石、锭与砖块价值相同。）
+</p>
+<dl><dt>original wall（原始墙）</dt>
+<dd>1 × 材料价值</dd>
+<dt>smoothed wall（磨平墙）</dt>
+<dd>5 × 材料价值</dd>
+<dt>placed wall（放置墙）</dt>
+<dd>9 × 材料价值</dd></dl>
+<p>墙面<a href="Engraving.html" title="Engraving">雕刻</a>（Engraving）不总是简单。要使雕刻墙为房间价值加其雕刻，房间必须同时含墙本身<i>与</i>雕刻者雕刻时所站位置。这意味着两区共用的雕刻墙只为其中一区加价值——雕刻者当时站在哪区便为哪区。
+</p><p>墙雕刻价值为 10 × 旧品质倍数 × 材料价值。
+</p>
+<h3><span class="mw-headline" id="Overlapping_Rooms">房间重叠（Overlapping Rooms）</span></h3>
+<figure>🖼 <span class="fname">File:Overlapping zones preview.png</span></figure>
+<p>当房间指定共享地板图块时，同区某些区域标签会以红字改名为“Overlapping (Zone)（重叠（区域））”。选中重叠区时，玩家可用区域名两侧可点击箭头选择区域层。处于此状态的区域价值被设为 0<sup>[2]</sup>。两间房或四十间房共用一件家具，价值无区别。
+</p><p>共用墙面则没问题，共用门也允许，只要房间含与门相邻的墙。共用门时，其所在地板图块也共用。
+</p><p><a href="Location.html" title="Location">地点</a>（Locations）有独立价值，故不受重叠区影响（例如，<i>Dining Hall/Tavern</i> 与 <i><a href="Meeting_hall.html">Meeting Hall</a>/Temple</i> 重叠时，Dining 与 Meeting 大厅价值会为 0，但 Temple 与 Tavern 将共享相同价值<sup>[3]</sup>）。
+</p>
+<h3><span class="mw-headline" id="Building_optimally">最优建造（<a href="Building.html">Building</a> optimally）</span></h3>
+<p>若你高价值材料有限（或有很多房间想提升），又不想滥用墙共用等 glitch（漏洞），下面是最佳利用高价值材料的方法：
+</p>
+<ol><li>把高价值材料用在地板图块，而非家具。像样雕过地板价值为 37–57 × 材料价值；只有杠杆中的机构能接近。</li>
+<li>欲提升房间之间的门地板尤其重要，因为它为两房间都计数。</li>
+<li>雕刻重做很麻烦（自然地板需刻轨并磨平再雕；建筑地板需建墙、刻堡垒、拆堡垒并重铺地板）。为减少重做雕刻的额外工作，把最高价值图块留给你最有经验的雕刻者去做，使其一次得到高品质。</li></ol>
+<h3><span class="mw-headline" id="Breaking_room_value">刷房间价值（Breaking room value）</span></h3>
+<p>自 v50 起，无任何要求房间必须单块连通。这与墙共用结合，允许对铂墙做些……不算公平的 <a href="Cheese.html">cheese</a>（刷法）——铂墙仿佛为每间卧室所有。加上“how to <a href="../pages/Break.html">break</a> room value（如何刷房间价值）”一节的 trick，你能以低至 4 铂与 6 基本木/石让每间房达皇家品质。
+</p><p>所以你不在乎用 glitch 与非连通房间。下面是以最小努力与资源刷房间价值的方法：
+</p>
+<figure>🖼 <span class="fname">File:Zone value breaking example.png</span><br>步骤 2 与 3。</figure>
+<ol><li>筑一堵墙线，两侧各留 1 图块间隔（若雕刻者真够好，这或许只需 2–3 长）。</li>
+<li>把墙两侧地板线用你能弄到的最贵材料做（铝或铂很棒，钢与金也可），并让最佳雕刻者雕它们。</li>
+<li>在所有雕刻图块上放门，种类无关紧要，因为它们为 2–3k 价值地板图块加 10–100 价值。</li>
+<li>对<i>同一 <a href="Z-level.html" title="Z-level">z 层</a></i>（<a href="../pages/Z-level.html">z-level</a>）的每间房加入门与墙（这是方便矩形）。墙使门可共用，门使雕刻地板可共用。</li>
+<li>为最优效果把这藏在你区域的东南角，否则区域图标会相当混乱。</li></ol>
+<p>你也可把同一 z 层的任意空间，如天空、岩浆或水，划为区域一部分以提升价值。因为标准 4×4 出发含 192×192=36864 图块，每块价值为一，指定整层天空会瞬间造出皇家品质区。
+</p>
+<table class="collapsible collapsed infobox"><tbody><tr><th style="text-align:center;">区域（Zones）</th></tr>
+<tr><td><b>平民（<a href="../pages/Civilian.html">Civilian</a>）</b>：Meeting area · Bedroom · Dormitory · Dining hall · Pit/Pond · Garbage <a href="../pages/Dump.html">dump</a> · Water source · Tomb</td></tr>
+<tr><td><b>产业（Industry）</b>：Pen/Pasture · Fishing · Gather fruit · Sand collection · Clay collection</td></tr>
+<tr><td><b>政务（Government）</b>：Office · Dungeon</td></tr>
+<tr><td><b>军事（Military）</b>：Barracks · Archery range · Animal training</td></tr></tbody></table>
+<table class="collapsible collapsed infobox"><tbody><tr><th style="text-align:center;">菜单标签（Menu Tabs）</th></tr>
+<tr><td><b>生物（<span class="img-ph">🖼 Ui_u.png</span> <kbd>u</kbd>）</b>：Citizens · <a href="../pages/Pets.html">Pets</a>/<a href="../pages/Livestock.html">Livestock</a> · Others · <a href="../pages/Dead.html">Dead</a>/Missing<br />
+<b>任务（<span class="img-ph">🖼 Ui_t.png</span> <kbd>t</kbd>）</b>：Tasks<br />
+<b>地点（<span class="img-ph">🖼 Ui_P.png</span> <kbd>P</kbd>）</b>：Zones · Locations · Stockpiles · <a href="../pages/Workshops.html">Workshops</a> · <a href="../pages/Farm_Plots.html">Farm plots</a><br />
+<b>劳工（<span class="img-ph">🖼 Ui_y.png</span> <kbd>y</kbd>）</b>：Work details · Standing <a href="../pages/Orders.html">orders</a> · <a href="Kitchen.html">Kitchen</a> · <a href="Stone.html">Stone</a> use<br />
+<b>工单（<span class="img-ph">🖼 Ui_o.png</span> <kbd>o</kbd>）</b>：Work orders<br />
+<b>贵族与管理者（<span class="img-ph">🖼 Ui_n.png</span> <kbd>n</kbd>）</b>：Nobles and Administrators<br />
+<b>物品（<span class="img-ph">🖼 Ui_O.png</span> <kbd>O</kbd>）</b>：<a href="../pages/Artifacts.html">Artifacts</a> · <a href="../pages/Symbols.html">Symbols</a> · <a href="../pages/Named_objects.html">Named objects</a> · Written <a href="../pages/Content.html">content</a><br />
+<b>司法（<span class="img-ph">🖼 Ui_j.png</span> <kbd>j</kbd>）</b>：Open cases · Closed cases · Cold cases · Fortress Guard · Convicts · Intelligence<br />
+<b>其他（Other）</b>：<a href="../pages/Civilization_and_World_Info.html">Civilization and World Info</a> · <a href="../pages/Designations_menu.html">Designations menu</a> · <a href="../pages/Status.html">Status</a> · <a href="Stocks.html">Stocks</a> · <a href="../pages/Squads.html">Squads</a></td></tr></tbody></table>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

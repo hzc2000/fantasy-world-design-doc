@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Skill" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Skill.html">英文原页</a></nav>
+<h1>Skill<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325594（2026-12-03T00:07:50Z）· <a href="https://dwarffortresswiki.org/index.php/Skill" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p><i>另见：<a href="Combat_skill.html" title="Combat skill">Combat skill（战斗技能）</a></i></p>
+<div class="floatright"><span class="img-ph">🖼 <a href="../pages/File.html">File</a>:Skill_preview.png</span></div><p><b>技能（<a href="../pages/Skills.html">Skills</a>）</b>被一些<a href="Dwarves.html" class="mw-redirect" title="Dwarves">矮人</a>和其他<a href="Creature.html" title="Creature">生物</a>用来完成游戏中的几乎每一项任务。技能等级越高，矮人完成相应任务的速度就越快和（或）效果就越好。每当使用某项技能时，该技能都会获得<a href="Experience.html" title="Experience">经验</a>，使矮人进阶到更高的技能等级。技能也可以通过<a href="Demonstration.html" class="mw-redirect" title="Demonstration">示范</a>来教授，既可以通过<a href="Guildhall.html" title="Guildhall">行会大厅（guildhall）</a>，也可以通过<a href="Military.html" title="Military">军事</a><a href="Training.html" title="Training">训练</a>。有些物种的<a href="Creatures.html" title="Creatures">生物</a>天生就带有自然技能（例如<a href="Cat.html" title="Cat">猫（cat）</a>和<a href="Monkey.html" title="Monkey">猴子（monkey）</a>拥有传奇等级的攀爬技能）。</p>
+<p>如果矮人长时间不使用某项技能，该技能就会被标记为“<a href="../pages/Rusty.html">rusty</a>（生锈）”。如果生锈的技能继续闲置，最终会被标记为“very rusty（非常生锈）”，在游戏中显示为“V rusty”。技能停留在“very rusty”状态（<i>更</i>长）的时间后，会逐渐遭受永久的经验损失。在游戏中无法得知某项技能是否已经掉级，但任何能读取精确经验值（XP）的工具都会显示掉级的技能为达到下一技能等级所需经验的 100%——详见下文<a href="#Skill_rust">生锈（Rust）</a>一节。</p>
+<p>要查看矮人拥有哪些技能，将鼠标悬停在他们身上并点击，进入矮人的“Overview（概览）”菜单。在那里可以看到并进入“Skills（技能）”标签页；其中“<a href="Labor.html">Labor</a>（劳工）”“<a href="Combat.html">Combat</a>（战斗）”和“Social（社交）”是矮人使用的三大类技能。“Other Skills（其他技能）”涵盖主要类别之外的所有技能，如游泳和使用乐器。最后，“<a href="../pages/Knowledge.html">Knowledge</a>（知识）”用于<a href="Knowledge.html" title="Knowledge">知识系统</a>。</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Skill_level_names"><span class="tocnumber">1</span> <span class="toctext">技能等级名称</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Skills_in_use"><span class="tocnumber">2</span> <span class="toctext">使用中的技能</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Legacy-style_skill_checks"><span class="tocnumber">2.1</span> <span class="toctext">旧式技能判定</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Skill_penalties"><span class="tocnumber">3</span> <span class="toctext">技能惩罚</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Professions"><span class="tocnumber">4</span> <span class="toctext">职业</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Skills.2C_attributes_and_facets"><span class="tocnumber">5</span> <span class="toctext">技能、属性与侧面</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Skill_rust"><span class="tocnumber">6</span> <span class="toctext">技能生锈</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Performances"><span class="tocnumber">7</span> <span class="toctext">表演</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Skill_level_names">技能等级名称</span></h2>
+<p>技能等级的名称按达到它们所需的经验依次如下：</p>
+<table class="wikitable">
+<tbody><tr>
+<th>等级（Rank）</th>
+<th>技能名称</th>
+<th>备注</th></tr>
+<tr><td>0</td><td><small>Not</small></td><td>（无技能）</td></tr>
+<tr><td>0</td><td><small><a href="../pages/Dabbling.html">Dabbling</a></small></td><td>该等级不会在“仔细准备出发（prepare for journey carefully）”界面上显示。</td></tr>
+<tr><td>1</td><td><small><a href="../pages/Novice.html">Novice</a></small></td><td></td></tr>
+<tr><td>2</td><td><small>Adequate</small></td><td></td></tr>
+<tr><td>3</td><td><small>Competent</small></td><td></td></tr>
+<tr><td>4</td><td><small>Skilled</small></td><td></td></tr>
+<tr><td>5</td><td><small><a href="../pages/Proficient.html">Proficient</a></small></td><td>“仔细准备出发”时矮人可能达到的最高起始技能等级。</td></tr>
+<tr><td>6</td><td><small>Talented</small></td><td></td></tr>
+<tr><td>7</td><td><small>Adept</small></td><td></td></tr>
+<tr><td>8</td><td><small>Expert</small></td><td></td></tr>
+<tr><td>9</td><td><small>Professional</small></td><td></td></tr>
+<tr><td>10</td><td><small>Accomplished</small></td><td></td></tr>
+<tr><td>11</td><td><small>Great</small></td><td>在指定<a href="Weapons.html" class="mw-redirect" title="Weapons">武器</a>专精（包括<a href="Wrestling.html" title="Wrestling">摔角（wrestling）</a>）方面达到该等级或以上的角色是<a href="Elite.html" title="Elite">精英（elite）</a>。</td></tr>
+<tr><td>12</td><td><small><a href="../pages/Master.html">Master</a></small></td><td></td></tr>
+<tr><td>13</td><td><small>High Master</small></td><td></td></tr>
+<tr><td>14</td><td><small><a href="../pages/Grand_master.html">Grand Master</a></small></td><td>在<a href="Object_testing_arena.html" title="Object testing arena">物体测试竞技场（object testing arena）</a>中任何生物可能达到的最高技能。</td></tr>
+<tr><td>15+</td><td><small><a href="../pages/Legendary.html">Legendary</a></small></td><td></td></tr></tbody></table>
+<p>页面质量评级：TATTERED（破烂）· <a href="../pages/Fine.html">FINE</a>（良好）· SUPERIOR（优良）· <a href="../pages/Exceptional.html">EXCEPTIONAL</a>（卓越）· <a href="../pages/Masterwork.html">MASTERWORK</a>（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V">更多信息（More Info）</a></p>
+<h2><span class="mw-headline" id="Skills_in_use">使用中的技能</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:272px;"><span class="img-ph">🖼 File:Legendary_v50_anim.gif</span><div class="thumbcaption">闪烁的传奇矮人们。</div></div></div><p>技能在游戏内从不以“等级数字”提及，但实际上游戏就是这样对待它们的。“Dabbling”并不算一个功能等级，“Novice”是 1 级，“Legendary”则是 15 级及以上的所有等级。</p>
+<p>所有技能升一级所需的经验为（400 + 100 × 新等级），也就是说 Novice 需要 500 点经验，从 Grand Master 升到 Legendary 需要 1900 点经验，总计需要 18000 点经验。</p>
+<p>许多技能的实际等级可以超过 15 级，即“Legendary”。<a href="Farming.html" title="Farming">Farming（农耕）</a>、<a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">采集植物（plant gathering）</a>和<a href="Fishing.html" class="mw-redirect" title="Fishing">捕鱼（fishing）</a>使用一套较旧的产量计算公式，其效果相当于把技能等级上限锁定在“Legendary+10”，但大多数其他制作技能使用下列公式来决定成品的<a href="Quality.html" class="mw-redirect" title="Quality">品质（quality）</a>：</p>
+<ol><li>找出有效技能等级（即 Novice=1，Legendary=15），<i>不设上限（uncapped）</i>，并应用状态惩罚（见下文）</li>
+<li>为<a href="Item_quality.html" title="Item quality">物品品质（item quality）</a>掷“点数”：<code>rand(0..10) + rand(0..(level * 5) / 2) + rand(0..(level * 5) / 2)</code>（其中 <code>rand(0..N)</code> 返回 0 到 N 之间的一个整数，含端点）</li>
+<li>为<a href="Physical_attribute.html" class="mw-redirect" title="Physical attribute">身体属性（physical attribute）</a>加点数：<code>(rand(0..phys_attr1) / 100) + (rand(0..phys_attr2) / 250) + (rand(0..phys_attr3) / 250)</code>（针对实际与该技能关联的属性）</li>
+<li>为<a href="Mental_attribute.html" class="mw-redirect" title="Mental attribute">精神属性（mental attribute）</a>加点数：<code>(rand(0..ment_attr1) / 100) + (rand(0..ment_attr2) / 250) + (rand(0..ment_attr3) / 250)</code>（见上）</li>
+<li>根据<a href="Personality_need.html" title="Personality need">专注度（focus）</a>（或缺乏专注）调整点数：<code>points = (points * current_focus) / undistracted_focus</code></li>
+<li><b>再次</b>应用状态惩罚，这次作用于“点数”</li>
+<li>如果你有带 Luck（幸运幸运修正）的<a href="Syndrome.html" title="Syndrome">诅咒（或祝福）[Curse (or Blessing)]</a>，将其应用于点数：<code>points = (points * luck_mul_percent) / 100</code></li>
+<li>如果正在制作的物品符合制作者的物品<a href="Preference.html" class="mw-redirect" title="Preference">偏好（preference）</a>，加 10 点</li>
+<li>如果正在制作的物品符合制作者的材料<a href="Preference.html" class="mw-redirect" title="Preference">偏好（preference）</a>，加 10 点</li>
+<li>将点数代入下列公式：
+<ul><li>0-21 - 基础品质（base <a href="../pages/Quality.html">quality</a>）</li>
+<li>22-29 - Well-crafted（精制）</li>
+<li>30-34 - Fine（精良）</li>
+<li>35-44 - Superior（优良）</li>
+<li>45-54 - Exceptional（卓越）</li>
+<li>55+ - 1/3 Masterwork（大师之作），2/3 Exceptional（卓越）</li></ul></li></ol>
+<p>对于自定义的<a href="Reaction.html" title="Reaction">反应（reaction）</a>，物品品质点数的掷骰可以修改。<code>[<a href="Reaction.html#SKILL_ROLL_RANGE" title="Reaction">SKILL_ROLL_RANGE</a>:11:5]</code> 是默认行为，其中 11 是固定掷骰 <code>rand(0..10)</code>（即一次 d11-1 掷骰）的范围大小，5 是等级掷骰的系数。</p>
+<p>匹配的材料偏好或匹配的物品偏好各值，平均而言，相当于四个技能等级。由于两者都是对基础点数的固定加成，它们对低技能工人尤其有帮助。属性的影响较小：要获得相当于一个技能等级的加成（平均值），主要属性需要 500 点，次要属性需要 1250 点。（这大约相当于<a href="Thoughts_and_preferences.html" title="Thoughts and preferences">想法与偏好</a>界面中<a href="Attribute.html" title="Attribute">属性</a>描述的两个或五个“档次（tier）”。）</p>
+<p>带或不带品质的劳工（labor）通常都关联一个时间周期，技能等级会大幅缩短这个时间。Legendary 技能可以将完成一项工作所需的全部时间压缩到只剩一个动作，从而以指数级提高生产率。</p>
+<p>战斗技能可以向上扩展到实际中不可能达到的程度，这意味着仅仅在某项战斗技能上达到 Legendary，只是意味着他们刚刚开始攀登《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>（矮人要塞）》传奇战士的行列。一个 Legendary +100 的战士会比“区区” Legendary +10 的战士更稳定地命中并造成更高伤害，尽管要达到那里需要多出将近四分之三百万点经验。</p>
+<h3><span class="mw-headline" id="Legacy-style_skill_checks">旧式技能判定</span></h3>
+<p>如上所述，<a href="Farming.html" title="Farming">农耕（farming）</a>、<a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">采集植物（plant gathering）</a>和<a href="Fishing.html" class="mw-redirect" title="Fishing">捕鱼（fishing）</a>使用一种较旧的算法，将技能等级转换为 0-5 范围内的数字。对于这三项技能，结果用于决定物品<i>数量</i>而不是品质——捕鱼和采集直接决定数量，农耕则是<a href="Farming.html#Exact_yield_mechanics" title="Farming">稍加调整后</a>决定数量。该判定似乎不受<a href="Personality_need.html" title="Personality need">专注度（focus）</a>或<a href="Attribute.html" title="Attribute">属性（attribute）</a>的影响。</p>
+<p>该算法如下：</p>
+<ul><li>从 0 开始。</li>
+<li>以 (skill in 5) 的概率加 1。（在 Proficient 或以上时必定发生。）</li>
+<li>以 (skill in 10) 的概率加 1。（在 Accomplished 或以上时必定发生。）</li>
+<li>以 (skill in 15) 的概率加 1。（在 Legendary 时必定发生。）</li>
+<li>以 (skill in 20) 的概率加 1。（在 Legendary+5 或以上时必定发生。）</li>
+<li>以 (skill in 25) 的概率<i>三分之一的时间</i>加 1。（因此该技能在此用途下上限为 Legendary+10。）</li></ul>
+<p>结果就是鱼的数量、采集到的灌木数量，或作物产量的一个系数。</p>
+<h2><span class="mw-headline" id="Skill_penalties">技能惩罚</span></h2>
+<p>患有各种状态疾病的矮人，其所有技能等级都会降低，导致他们工作更慢，并在相关情况下生产出低<a href="Quality.html" class="mw-redirect" title="Quality">品质（quality）</a>的货物。后者对<a href="Wood_cutting.html" class="mw-redirect" title="Wood cutting">砍树（wood cutting）</a>或<a href="Furnace_Operating.html" class="mw-redirect" title="Furnace operating">操作熔炉（furnace operating）</a>这类不涉及品质的任务并不重要，但如果你正在打造物品的<a href="Smith.html" class="mw-redirect" title="Smith">铁匠（smith）</a>因饥饿或缺乏睡眠而眼窝深陷，你可能想推迟制作例如<a href="Platinum.html" title="Platinum">铂（platinum）</a><a href="Statue.html" title="Statue">雕像（statue）</a>或<a href="Steel.html" title="Steel">钢（steel）</a><a href="Armor.html" title="Armor">胸甲（breastplate）</a>。例如，不处在战斗恍惚状态、疼痛超过某一程度的矮人，其所有掷骰都会减半。</p>
+<p>下列每种状态疾病都会影响矮人的技能：</p>
+<ul><li>恶心（Nausea）- 降低 50%<sup>1</sup></li>
+<li>气喘（Winded）- 降低 50%<sup>1</sup></li>
+<li>眩晕（Stunned）- 降低 50%<sup>1</sup></li>
+<li>头晕（Dizzy）- 降低 50%<sup>1</sup></li>
+<li>发烧（Fever）- 降低 50%<sup>1</sup></li>
+<li>失明（<a href="../pages/Blind.html">Blind</a>）- 降低 75%<sup>1</sup></li>
+<li>极度疼痛（Extreme <a href="../pages/Pain.html">Pain</a>）- 降低 75%<sup>12</sup></li>
+<li>疲惫（<a href="../pages/Tired.html">Tired</a>）- 降低 25%<sup>1</sup></li>
+<li>过度劳累（Over-Exert）- 两次降低 25%<sup>1</sup></li>
+<li>精疲力竭（Exhausted）- 三次降低 25%<sup>1</sup></li>
+<li>脱水（Dehydrated）- 降低 50%</li>
+<li>饥饿（<a href="../pages/Starving.html">Starving</a>）- 降低 50%</li>
+<li>非常困倦（Very Drowsy）- 降低 50%</li>
+<li><a href="Vampire.html" title="Vampire">渴血（Thirsty for Blood）</a> - 根据严重程度降低 25% 或 50%</li></ul>
+<dl><dd><sup>1</sup> - 不适用于处于狂怒（<a href="../pages/Enraged.html">Enraged</a>）状态、处于<a href="Martial_trance.html" title="Martial trance">战斗恍惚（Martial trance）</a>状态或正在<a href="Tantrum.html" class="mw-redirect" title="Tantrum">发脾气（Tantrum）</a>的矮人</dd>
+<dd><sup>2</sup> - 不适用于处于<a href="Strange_mood.html" title="Strange mood">怪心情（Strange mood）</a>或<a href="Insane.html" class="mw-redirect" title="Insane">疯狂（Insane）</a>的矮人（不过他们本来也不会进行技能掷骰）</dd></dl>
+<p>值得注意的是，同时患有多种状态疾病会导致惩罚<b>叠加（compounded）</b>——例如，同时眩晕（Stunned）和头晕（Dizzy）会使所有技能等级下降 75%。</p>
+<h2><span class="mw-headline" id="Professions">职业</span></h2>
+<p>技能被归入“职业”类别（见下表），每种类别由一种特定颜色表示。在经典版（<a href="../pages/Classic.html">classic</a>）中，矮人的显示颜色反映其当前职业（除非启用了<a href="Settings.html#Dye_display" title="Settings">显示服装染料的选项</a>），该职业由他们技能的最高等级（而非<a href="Experience.html" title="Experience">经验</a>）决定；在 <a href="../pages/Premium.html">premium</a> 版中，其姓名和服装的颜色会改变。职业不会以任何方式影响技能或任务，职业只是最高技能的反映，也是区分不同类型技能矮人的一种粗略方式。它并不完美，但在列表或群体中寻找特定矮人时可以帮助你。</p>
+<p>于是（假设那是他们最高的技能），你的 <a href="../pages/Miner.html">Miner</a>（矿工）的姓名总是浅灰色，<a href="Metal.html">Metal</a> Worker（金属工人）总是深灰色，<a href="../pages/Mason.html">Mason</a>（石匠，及 <a href="../pages/Engraver.html">Engraver</a> 雕刻师）总是白色，<a href="../pages/Mechanic.html">Mechanic</a>（机械师，及 <a href="../pages/Siege_engineer.html">Siege Engineer</a> 攻城工程师和 <a href="../pages/Pump_operator.html">Pump Operator</a> 泵操作员）总是红色，那一波波棕色的<a href="Migrant.html" class="mw-redirect" title="Migrant">移民（migrant）</a>都是某种类型的“<a href="Farmer.html">Farmer</a>（农民）”。这并不是说矮人没有其他类别的技能——那些技能可能只是低于决定其当前职业颜色的最高技能——所以一定要检查每位新来者；但那是他们目前最强的技能，也就是他们当前的颜色/职业。没有技能等级超过<a href="Skill.html#Skill_level_names" title="Skill">入门（dabbling）</a>的矮人，其列出的“职业”显示为“<a href="../pages/Peasant.html">peasant</a>（平民）”，属于青绿色的“杂项（miscellaneous）”类别。唯一的例外是你们任命的某些<a href="Noble.html" title="Noble">贵族（noble）</a>职位，它们属于 <a href="../pages/Administrator.html">Administrator</a>（管理员）类别的洋红色/紫色。任命新贵族会把那种洋红色应用到新“贵族”矮人身上，无论他之前的职业是什么。</p>
+<p>随着技能提升，职业会改变。当某一新类别中的技能提升到高于其他类别所有技能的等级，从而形成新的“最高”状态时，矮人会相应地改变列出的职业和显示颜色。这一变化会伴随一条简短的<a href="Announcement.html" title="Announcement">公告（announcement）</a>。</p>
+<table style="margin: 0 auto"><tbody><tr><td valign="top">
+<p>🖼 <b>Miner</b>：<a href="Miner.html" title="Miner">Miner</a><sup>R</sup></p>
+<p>🖼 <b><a href="Woodworker.html" title="Woodworker">Woodworker</a></b>：<a href="Bowyer.html" title="Bowyer">Bowyer</a><sup>Q</sup>、<a href="Carpenter.html" title="Carpenter">Carpenter</a><sup>Q</sup>、<a href="Wood_cutter.html" title="Wood cutter">Wood cutter</a><sup>R</sup></p>
+<p>🖼 <b><a href="Stoneworker.html" title="Stoneworker">Stoneworker</a></b>：<a href="Engraver.html" title="Engraver">Engraver</a><sup>Q</sup>、<a href="Stonecutter.html" title="Stonecutter">Stonecutter</a><sup>R</sup>、<a href="Stone_carver.html" title="Stone carver">Stone carver</a><sup>Q</sup>、<a href="Mason.html" title="Mason">Mason</a><sup>Q</sup></p>
+<p>🖼 <b><a href="Ranger.html" title="Ranger">Ranger</a></b>：<a href="Ambusher.html" title="Ambusher">Ambusher</a>、<a href="Animal_caretaker.html" title="Animal caretaker">Animal caretaker</a>、<a href="Animal_Dissector.html" title="Animal dissector">Animal dissector</a><sup>R</sup>、<a href="Animal_trainer.html" title="Animal trainer">Animal trainer</a>、<a href="Trapper.html" title="Trapper">Trapper</a><sup>Q</sup></p>
+<p>🖼 <b><a href="Doctor.html" title="Doctor">Doctor</a></b>：<a href="Bone_doctor.html" title="Bone doctor">Bone doctor</a>、<a href="Crutch-walker.html" title="Crutch-walker">Crutch-walker</a>、<a href="Diagnostician.html" title="Diagnostician">Diagnostician</a>、<a href="Surgeon.html" title="Surgeon">Surgeon</a>、<a href="Suturer.html" title="Suturer">Suturer</a>、<a href="Wound_dresser.html" title="Wound dresser">Wound dresser</a></p>
+</td><td valign="top">
+<p>🖼 <b><a href="Farmer.html" title="Farmer">Farmer</a></b>：<a href="Beekeeper.html" title="Beekeeper">Beekeeper</a><sup>Q</sup>、<a href="Brewer.html" title="Brewer">Brewer</a><sup>R</sup>、<a href="Butcher.html" title="Butcher">Butcher</a><sup>R</sup>、<a href="Cheese_maker.html" title="Cheese maker">Cheese maker</a><sup>R</sup>、<a href="Cook.html" title="Cook">Cook</a><sup>Q</sup>、<a href="Dyer.html" title="Dyer">Dyer</a><sup>Q</sup>、<a href="Gelder.html" title="Gelder">Gelder</a>、<a href="Planter.html" title="Planter">Planter</a><sup>O</sup>、<a href="Herbalist.html" title="Herbalist">Herbalist</a><sup>O</sup>、<a href="Lye_maker.html" title="Lye maker">Lye maker</a><sup>R</sup>、<a href="Milker.html" title="Milker">Milker</a><sup>R</sup>、<a href="Miller.html" title="Miller">Miller</a><sup>R</sup>、<a href="Potash_maker.html" title="Potash maker">Potash maker</a><sup>R</sup>、<a href="Presser.html" title="Presser">Presser</a><sup>R</sup>、<a href="Shearer.html" title="Shearer">Shearer</a><sup>R</sup>、<a href="Soaper.html" title="Soaper">Soaper</a><sup>R</sup>、<a href="Spinner.html" title="Spinner">Spinner</a><sup>R</sup>、<a href="Tanner.html" title="Tanner">Tanner</a><sup>R</sup>、<a href="Thresher.html" title="Thresher">Thresher</a><sup>R</sup>、<a href="Wood_burner.html" title="Wood burner">Wood burner</a><sup>R</sup></p>
+<p>🖼 <b><a href="Fishery_Worker.html" title="Fishery worker">Fishery worker</a></b>：<a href="Fish_cleaner.html" title="Fish cleaner">Fish cleaner</a><sup>R</sup>、<a href="Fish_dissector.html" title="Fish dissector">Fish dissector</a><sup>R</sup>、<a href="Fisherdwarf.html" title="Fisherdwarf">Fisherdwarf</a><sup>O</sup></p>
+<p>🖼 <b><a href="Metalsmithing.html" class="mw-redirect" title="Metalsmithing">Metalsmith</a></b>：<a href="Armorsmith.html" title="Armorsmith">Armorsmith</a><sup>Q</sup>、<a href="Furnace_Operator.html" title="Furnace operator">Furnace operator</a><sup>R</sup>、<a href="Metal_crafter.html" title="Metal crafter">Metal crafter</a><sup>Q</sup>、<a href="Blacksmith.html" title="Blacksmith">Blacksmith</a><sup>Q</sup>、<a href="Weaponsmith.html" title="Weaponsmith">Weaponsmith</a><sup>Q</sup></p>
+</td><td valign="top">
+<p>🖼 <b><a href="Jeweler.html" title="Jeweler">Jeweler</a></b>：<a href="Gem_cutter.html" title="Gem cutter">Gem cutter</a><sup>Q</sup>、<a href="Gem_setter.html" title="Gem setter">Gem setter</a><sup>Q</sup></p>
+<p>🖼 <b><a href="Craftsdwarf.html" title="Craftsdwarf">Craftsdwarf</a></b>：<a href="Bookbinder.html" title="Bookbinder">Bookbinder</a><sup>Q</sup>、<a href="Bone_carver.html" title="Bone carver">Bone carver</a><sup>Q</sup>、<a href="Clothier.html" title="Clothier">Clothier</a><sup>Q</sup>、<a href="Glassmaker.html" title="Glassmaker">Glassmaker</a><sup>Q</sup>、<a href="Glazer.html" title="Glazer">Glazer</a><sup>Q</sup>、<a href="Leatherworker.html" title="Leatherworker">Leatherworker</a><sup>Q</sup>、<a href="Papermaker.html" title="Papermaker">Papermaker</a><sup>Q</sup>、<a href="Potter.html" title="Potter">Potter</a><sup>Q</sup>、<a href="Stone_crafter.html" title="Stone crafter">Stone crafter</a><sup>Q</sup>、<a href="Strand_extractor.html" title="Strand extractor">Strand extractor</a><sup>R</sup>、<a href="Wax_worker.html" title="Wax worker">Wax worker</a><sup>Q</sup>、<a href="Weaver.html" title="Weaver">Weaver</a><sup>Q</sup>、<a href="Wood_crafter.html" title="Wood crafter">Wood crafter</a><sup>Q</sup></p>
+<p>🖼 <b><a href="Engineer.html" title="Engineer">Engineer</a></b>：<a href="Mechanic.html" title="Mechanic">Mechanic</a><sup>Q</sup>、<a href="Pump_operator.html" title="Pump operator">Pump operator</a><sup>R</sup>、<a href="Siege_engineer.html" title="Siege engineer">Siege engineer</a><sup>Q</sup>、<a href="Siege_operator.html" title="Siege operator">Siege operator</a></p>
+<p>🖼 <b>其他工种（Other <a href="../pages/Jobs.html">Jobs</a>）</b>：<a href="Knapper.html" title="Knapper">Knapper</a></p>
+<p>🖼 <b><a href="Administrator.html" title="Administrator">Administrator</a></b>：<a href="Appraiser.html" title="Appraiser">Appraiser</a>、<a href="Organizer.html" title="Organizer">Organizer</a>、<a href="Record_keeper.html" title="Record keeper">Record keeper</a></p>
+</td><td valign="top">
+<p>🖼 <b><a href="Military.html" title="Military">Military</a></b>：<a href="Archer.html" class="mw-redirect" title="Archer">Archer</a>、<a href="Armor_user.html" class="mw-redirect" title="Armor user">Armor user</a>、<a href="Axeman.html" class="mw-redirect" title="Axeman">Axeman</a>、<a href="Biter.html" class="mw-redirect" title="Biter">Biter</a>、<a href="Blowgunner.html" class="mw-redirect" title="Blowgunner">Blowgunner</a>、<a href="Bowman.html" class="mw-redirect" title="Bowman">Bowman</a>、<a href="Crossbowman.html" title="Crossbowman">Crossbowman</a>、<a href="Dodger.html" class="mw-redirect" title="Dodger">Dodger</a>、<a href="Discipline.html" title="Discipline">Discipline</a>、<a href="Fighter.html" class="mw-redirect" title="Fighter">Fighter</a>、<a href="Hammerman.html" class="mw-redirect" title="Hammerman">Hammerman</a>、<a href="Kicker.html" class="mw-redirect" title="Kicker">Kicker</a>、<a href="Knife_user.html" class="mw-redirect" title="Knife user">Knife user</a>、<a href="Lasher.html" class="mw-redirect" title="Lasher">Lasher</a>、<a href="Maceman.html" class="mw-redirect" title="Maceman">Maceman</a>、<a href="Military_Tactics.html" title="Military tactics">Military tactics</a>、<a href="Misc._Object_user.html" class="mw-redirect" title="Misc. object user">Misc. object user</a>、<a href="Pikeman.html" class="mw-redirect" title="Pikeman">Pikeman</a>、<a href="Shield_User.html" class="mw-redirect" title="Shield user">Shield user</a>、<a href="Spearman.html" class="mw-redirect" title="Spearman">Spearman</a>、<a href="Striker.html" class="mw-redirect" title="Striker">Striker</a>、<a href="Swordsman.html" class="mw-redirect" title="Swordsman">Swordsman</a>、<a href="Thrower.html" title="Thrower">Thrower</a>、<a href="Wrestler.html" class="mw-redirect" title="Wrestler">Wrestler</a></p>
+<p>🖼 <b><a href="Broker.html" title="Broker">Broker</a></b>：<a href="Comedian.html" title="Comedian">Comedian</a>、<a href="Conversationalist.html" title="Conversationalist">Conversationalist</a>、<a href="Flatterer.html" title="Flatterer">Flatterer</a>、<a href="Intimidator.html" class="mw-redirect" title="Intimidator">Intimidator</a>、<a href="Judge_of_intent.html" title="Judge of intent">Judge of intent</a>、<a href="Liar.html" title="Liar">Liar</a>、<a href="Negotiator.html" class="mw-redirect" title="Negotiator">Negotiator</a>、<a href="Persuader.html" title="Persuader">Persuader</a></p>
+</td><td valign="top">
+<p>🖼 <b>杂项（Miscellaneous）</b>：<a href="Climber.html" title="Climber">Climber</a>、<a href="Concentration.html" title="Concentration">Concentration</a>、<a href="Consoler.html" title="Consoler">Consoler</a>、<a href="Leader.html" title="Leader">Leader</a>、<a href="Observer.html" title="Observer">Observer</a>、<a href="Pacifier.html" class="mw-redirect" title="Pacifier">Pacifier</a>、<a href="Reader.html" title="Reader">Reader</a>、<a href="Rider.html" title="Rider">Rider</a>、<a href="Schemer.html" title="Schemer">Schemer</a>、<a href="Student.html" title="Student">Student</a>、<a href="Swimmer.html" title="Swimmer">Swimmer</a>、<a href="Teacher.html" title="Teacher">Teacher</a>、<a href="Tracker.html" title="Tracker">Tracker</a></p>
+<p>🖼 <b>表演（<a href="../pages/Performance.html">Performance</a>）</b>：<a href="Dancer.html" title="Dancer">Dancer</a>、<a href="Singer.html" title="Singer">Singer</a>、<a href="Musician.html" title="Musician">Musician</a>、<a href="Poet.html" title="Poet">Poet</a>、<a href="Speaker.html" title="Speaker">Speaker</a>、<a href="Keyboardist.html" title="Keyboardist">Keyboardist</a>、<a href="Stringed_instrumentalist.html" title="Stringed instrumentalist">Stringed instrumentalist</a>、<a href="Wind_instrumentalist.html" title="Wind instrumentalist">Wind instrumentalist</a>、<a href="Percussionist.html" title="Percussionist">Percussionist</a></p>
+<p>🖼 <b><a href="Scholar.html" title="Scholar">Scholar</a></b>：<a href="Critical_thinker.html" title="Critical thinker">Critical thinker</a>、<a href="Logician.html" title="Logician">Logician</a>、<a href="Mathematician.html" title="Mathematician">Mathematician</a>、<a href="Astronomer.html" title="Astronomer">Astronomer</a>、<a href="Chemist.html" title="Chemist">Chemist</a>、<a href="Geographer.html" title="Geographer">Geographer</a>、<a href="Optics_engineer.html" title="Optics engineer">Optics engineer</a>、<a href="Fluid_engineer.html" title="Fluid engineer">Fluid engineer</a>、<a href="Wordsmith.html" title="Wordsmith">Wordsmith</a>、<a href="Writer.html" title="Writer">Writer</a></p>
+<p>🖼 <b>未使用（Unused）</b>：<a href="Balance.html" title="Balance">Balance</a>、<a href="Coordination.html" title="Coordination">Coordination</a>、<a href="Druid.html" title="Druid">Druid</a>、<a href="Mod_skill.html" title="Mod skill">Skill 1</a>、<a href="Mod_skill.html" title="Mod skill">Skill 2</a>、<a href="Mod_skill.html" title="Mod skill">Skill 3</a>、<a href="Mod_skill.html" title="Mod skill">Skill 4</a>、<a href="Mod_skill.html" title="Mod skill">Skill 5</a>、<a href="Mod_skill.html" title="Mod skill">Skill 6</a>、<a href="Mod_skill.html" title="Mod skill">Skill 7</a>、<a href="Mod_skill.html" title="Mod skill">Skill 8</a>、<a href="Mod_skill.html" title="Mod skill">Skill 9</a>、<a href="Mod_skill.html" title="Mod skill">Skill 10</a></p>
+</td></tr></tbody></table>
+<p><sup>Q</sup> 主要影响所生产物品的品质<br>
+<sup>O</sup> 主要影响所生产物品的数量（产量）<br>
+<sup>R</sup> 主要影响物品的生产速度，或该技能的执行速度</p>
+<h2><span id="Skills,_attributes_and_facets"></span><span class="mw-headline" id="Skills.2C_attributes_and_facets">技能、属性与侧面</span></h2>
+<ul><li><b>技能和<a href="Attribute.html" title="Attribute">属性（attributes）</a></b>:
+<ul><li>.. 都是通过在它们所关联的活动中被使用来训练的。</li>
+<li>.. 都影响这些活动未来的成功率，如制作品质、工作速度、战斗生存能力、准确度和伤害。</li>
+<li>矮人的职业由其等级最高的技能组决定。</li>
+<li>制作技能会因<a href="Preferences.html" title="Preferences">偏好（preferences）</a>而提升，使矮人能制作出超越其技能等级的物品。</li>
+<li>矮人最高的可触发怪心情的技能决定怪心情期间的潜在神器类型。</li></ul></li></ul>
+<ul><li><b><a href="Personality_facet.html" title="Personality facet">侧面（Facets）</a></b>:
+<ul><li>可以被改变（至少信念会通过争论而改变）。</li>
+<li>甚至会影响哪些<a href="Social_skill.html" title="Social skill">社交技能（social skill）</a>获得经验 <i>（如果矮人有 X 侧面，他就不会在 X 技能上获得经验）</i>。</li>
+<li>在进行某些活动时提供<a href="Thought.html" title="Thought">想法（thought）</a>。</li>
+<li>影响<a href="Artifact.html" class="mw-redirect" title="Artifact">神器（artifact）</a>材料的选择。</li></ul></li></ul>
+<p>总的来说，如下所示：</p>
+<pre>Thought &lt;--triggers-- Activity ----trains----&gt; Attribute
+   ^          ,----------|                         |
+modifies   modifies    trains                   increases
+   | ,--------'          |                         |
+   | v                   v                         v
+ Facet --influences--&gt; Skill --increases--&gt; Dwarf performance
+   |           ,---------|
+ item        item        |
+material     type    determines
+   |  ,--------'         |
+   v  v                  v
+Artifact &lt;--chosen-- Profession
+             dwarf
+</pre>
+<p>由于同样的技能可以被各种职业使用，同样的<a href="Attribute.html" title="Attribute">属性（attributes）</a>也可以被各种技能训练，这使得<a href="Cross-training.html" title="Cross-training">交叉训练（cross-training）</a>成为可能。</p>
+<p>由于<a href="Personality_facet.html" title="Personality facet">侧面（facets）</a>会限制某些技能的学习，而某些贵族职位又需要这些技能，于是需要：</p>
+<ul><li>避免把永远学不会某项技能的矮人任命到需要该技能的贵族职位：
+<ul><li><i>任命一位<a href="Personality_facet.html" title="Personality facet">直率（straightforward）</a><sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Skill" class="new" title="Talk:Skill (page does not exist)"><span title="该标签附近的页面内容可能不准确或不属实。">Verify</span></a>]</sup>的矮人担任<a href="Broker.html" title="Broker">经纪人（broker）</a>，会得到一位<a href="Consoler.html" title="Consoler">安慰者（consoler）</a>、非<a href="Flatterer.html" title="Flatterer">奉承者（flatterer）</a>、非<a href="Liar.html" title="Liar">说谎者（liar）</a>的经纪人</i>。</li></ul></li>
+<li>任命具有<a href="Personality_facet.html" title="Personality facet">侧面（facet）</a>所带来有用效果的矮人担任能从中获益的职业：
+<ul><li><i>把一位<a href="Personality_facet.html" title="Personality facet">不自律（undisciplined）</a><sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Skill" class="new" title="Talk:Skill (page does not exist)"><span title="该标签附近的页面内容可能不准确或不属实。">Verify</span></a>]</sup>的矮人安排到重要岗位上，会招致<a href="Fun.html" class="mw-redirect" title="Fun">乐子（fun）</a></i>。</li>
+<li><i>把一位<a href="Personality_facet.html#ANGER_PROPENSITY" title="Personality facet">易怒（angry）</a>的矮人任命为<a href="Soldier.html" title="Soldier">士兵（soldier）</a>，会得到更多的<a href="Status_icon.html" title="Status icon">狂怒（enraged）</a>加成。</i></li></ul></li></ul>
+<h2><span class="mw-headline" id="Skill_rust">技能生锈</span></h2>
+<p>每项技能都有下列一组与种姓（<a href="../pages/Caste.html">caste</a>）相关的改进与衰减计数器：</p>
+<p><code><a href="Creature_Token.html#SKILL_RATE" title="Creature token">[SKILL_RATE]</a></code>（默认是 <code>[<a href="Creature_Token.html#SKILL_RATE" title="Creature token">SKILL_RATE</a>:100:8:16:16]</code>）</p>
+<ul><li>你获得的改进点数的百分比（默认 100）</li>
+<li>未使用计数器上限（默认 8）</li>
+<li>生锈计数器上限（默认 16）</li>
+<li>降级计数器上限（默认 16）</li></ul>
+<p>每天一次，每项技能的“未使用”计数器增加 1，如果达到上限（且该技能从未被使用），它会归零并增加生锈计数器。当生锈计数器达到上限时，它会归零，给技能增加一“层”锈（最多 6 层），并增加降级计数器。当降级计数器达到上限时，它会归零，技能等级被<i>永久</i>降低 1 级（必须重新练回来）。按默认数值，大约需要 4 个半月锈才会开始，2 年 3 个月锈才会达到上限，6 年后实际技能等级才开始衰减。</p>
+<p>在《<a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a>》中附加在技能后的 <span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">Rusty</span> 和 <span style="color: #C0C0C0; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">V.Rusty</span> 描述由下列条件决定：</p>
+<ul><li>Rusty（生锈）：技能等级大于 0，且锈层数至少为原始技能等级的 50%。</li>
+<li>Very Rusty（非常生锈）：技能等级大于或等于 4，且锈层数至少为原始技能等级的 75%。</li></ul>
+<p>由于技能最多获得 6 层锈，只有“Skilled”到“Expert”之间的技能能显示为“V. Rusty”，只有“Master”或更低的技能能显示为“Rusty”——更高等级的技能会悄悄积累锈，直到最终被降级到“High Master”以下，此时锈才会显现出来。</p>
+<p>每当获得经验时，该技能的“未使用”计数器归零，其“锈”和“降级”计数器<i>减少（decremented）</i> 1，并根据获得的经验量去除一层或多层锈：</p>
+<ul><li>获得经验点的 50%（向下取整，加 1）会损失</li>
+<li><i>损失</i>经验点的 10%（向下取整，加 1）用于去除锈的<i>层数</i></li>
+<li>如果去除的锈<i>多于</i>已积累的锈，那么经验惩罚设定为每剩余一层锈 10 点，再减 10</li></ul>
+<p>例如，一个有 6 层锈的矮人完成了一项通常授予 30 点经验的工作，其中 16 点（30 的 50%，加 1）会损失（实际获得 14 点技能经验），并去除 2 层锈（16 的 10%，向下取整，加 1）。如果该技能只有 1 层锈，一次工作就能把它磨掉而不会损失任何经验。</p>
+<h2><span class="mw-headline" id="Performances">表演</span></h2>
+<p>随机生成的音乐<a href="Instrument.html" title="Instrument">乐器（instrument）</a>和音乐作品也被视为技能，并从使用中获得经验，尽管尚不清楚更高的技能等级会影响什么，也不清楚这些与表演相关的技能是否会生锈。</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

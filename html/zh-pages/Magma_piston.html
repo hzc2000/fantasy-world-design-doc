@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magma piston - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Magma_piston" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Magma_piston.html">英文原页</a></nav>
+<h1>Magma piston<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 304278（2024-11-11T01:32:27Z）· <a href="https://dwarffortresswiki.org/index.php/Magma_piston" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p><span class="img-ph">🖼 Announce <a href="../pages/Migrant.html">migrant</a> <a href="../pages/Icon.html">icon</a>.png</span> 本条目自 DF2014:Magma piston 迁移而来，对 DF 当前版本（v53.17）可能不准确。更多信息见相应页面。质量评级：!!<a href="../pages/Unknown.html">UNKNOWN</a>!!（未知）· xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<table class="wikitable"><tbody><tr><td>Part of a number of articles on Projects（本条目是有关 Projects 项目的一系列文章之一）<br><span class="img-ph">🖼 PumpStackTopView.png</span><br><b>Basic（基础）</b>：<a href="../pages/Aqueduct.html">Aqueduct</a>（水渠）• <a href="../pages/Archery_tower.html">Archery tower</a>（箭塔）• <a href="../pages/Atom_smasher.html">Atom smasher</a>（原子粉碎机）• <a href="Danger_room.html">Danger room</a>（危险房）• <a href="../pages/Dam.html">Dam</a>（水坝）• <a href="../pages/Garbage_dump.html">Garbage dump</a>（垃圾场）• <a href="../pages/Mass.html">Mass</a> <a href="../pages/Pit.html">pit</a>（屠杀坑）• <a href="../pages/Moat.html">Moat</a>（壕沟）• <a href="../pages/Pit_trap.html">Pit trap</a>（陷阱坑）• <a href="../pages/Reservoir.html">Reservoir</a>（水库）• <a href="../pages/Sally_port.html">Sally port</a>（出击门）• <a href="../pages/Swimming_pool.html">Swimming pool</a>（游泳池）• <a href="../pages/Tower.html">Tower</a>（塔）• <a href="../pages/Tree_farm.html">Tree farm</a>（树场）<br><b>Advanced（高级）</b>：<a href="Drowning_chamber.html">Drowning chamber</a>（淹溺室）• Magma piston（岩浆活塞）• <a href="../pages/Obsidian.html">Obsidian</a> <a href="../pages/Farm.html">farm</a>（黑曜石农场）• <a href="../pages/Pump_stack.html">Pump stack</a>（泵堆）• <a href="../pages/Silk_farm.html">Silk farm</a>（丝绸农场）• <a href="../pages/Water_reactor.html">Water reactor</a>（水反应堆）</td></tr></tbody></table>
+<p><a href="Magma.html">Magma</a> pistons（岩浆活塞）用于把岩浆移到 near the surface（近地表处）。此法由玩家开发，作为 <a href="../pages/Pump.html">pump</a> stacks（泵堆）的替代方案。Magma pistons 被使用是因为它们 require less <a href="../pages/Time.html">time</a> and fewer precious <a href="../pages/Materials.html">materials</a> to <a href="../pages/Construct.html">construct</a> than pump stacks（建造所需时间和贵重材料比泵堆少）。然而，magma pistons 比 pump stacks 稍复杂，所以理解如何操作与建造它们需要更多时间。</p>
+<h2><span class="mw-headline" id="The_concept">原理（The concept）</span></h2>
+<p>The piston method（活塞法）基于 clever abuse of <a href="Cave-in.html">cave-in</a> <a href="../pages/Physics.html">physics</a>（对塌方物理的巧妙利用）。基本原理是围绕一根 huge <a href="../pages/Stone.html">stone</a> <a href="../pages/Pillar.html">pillar</a>（巨大的石柱）（hundreds of z-levels tall 数百 <a href="../pages/Z.html">z</a> 层高）<a href="Channel.html">channel</a> out（挖沟）出一个区域，它将成为把岩浆驱到顶部的“piston（活塞）”。把活塞 resting on a single <a href="../pages/Support.html">support</a>（放在单个支撑上），然后在其底部挖出一个 tank（槽），用泵从 <a href="../pages/Magma_sea.html">magma sea</a>（岩浆海）抽岩浆灌入。（Beware：<a href="../pages/Building.html">building</a> the piston directly over the magma <a href="../pages/Sea.html">sea</a> will NOT work.（注意：直接在岩浆海上建活塞行不通。）The piston must be made entirely of natural (non-constructed) <a href="../pages/Walls.html">walls</a>.（活塞必须 entirely 由 natural（非建造的）walls（墙）构成。））Tank 灌满后，<a href="../pages/Removing.html">removing</a> its support（移除其支撑）让活塞 drop（落下）。<a href="../pages/Liquids.html">Liquids</a> displaced by a cave-in（塌方挤开的液体）will "teleport" straight up to the nearest available space（会“传送”直上最近的可用空间）；此处最近的可用空间就是你先前 thoughtful prepared（精心准备）在活塞顶部的 catchment area（集水区）。</p>
+<p>简单岩浆活塞如下图所示：</p>
+<p><b>Key（图例）：</b><br># = <a href="../pages/Wall.html">Wall</a>（墙）<br>~ = Magma（岩浆）<br><a href="../pages/%s.html">S</a> = Support（支撑）<br>_ = <a href="../pages/Floor_Hatch.html">Floor hatch</a> or <a href="Bridge.html">bridge</a> (your choice)（地板舱口或桥，二选一）</p>
+<p><b>Basic magma piston design (side view)（基本岩浆活塞设计，侧视图）</b></p>
+<pre>#
+_
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+~
+~
+S
+~
+~
+#
+#
+#
+#
+#
+#
+#
+#</pre>
+<p>When the support is destroyed（支撑被毁时），中间的墙段会 <a href="../pages/Fall.html">fall</a> down into the magma（落入岩浆）。The magma will teleport to the top of the piston（岩浆将传送到活塞顶部），如下图：</p>
+<pre>#
+_
+~
+~
+~
+_
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+~
+#
+#
+#
+~
+#
+#
+#
+#</pre>
+<h2><span class="mw-headline" id="Construction">建造（<a href="../pages/Construction.html">Construction</a>）</span></h2>
+<p>Magma piston 由 4-5 个部分构成：catchment area（集水区）、magma reservoir（岩浆水库）、support（支撑）、piston（活塞），以及 <a href="Obsidian.html">obsidian</a> caster（可选，黑曜石铸造器）。</p>
+<h3><span class="mw-headline" id="Catchment_area">集水区（Catchment area）</span></h3>
+<p>The catchment area is located at the top of the piston.（集水区位于活塞顶部。）After the piston is dropped, the magma will spread out around the catchment area.（活塞落下后，岩浆会在集水区周围摊开。）In a repeating magma piston, some of the magma is used to <a href="../pages/Cast.html">cast</a> obsidian on top of the piston, in <a href="../pages/Order.html">order</a> to reuse it.（在可重复岩浆活塞中，一些岩浆用于在活塞顶部 cast obsidian（铸造黑曜石），以便复用它。）The volume and <a href="../pages/Size.html">size</a> of the catchment area must be carefully calculated to ensure that you won't have too much or too little magma above the piston for casting.（集水区的体积与大小必须仔细计算，确保活塞上方岩浆不会太多或太少以致无法铸造。）Ideally, you want the <a href="../pages/Depth.html">depth</a> of the magma above the piston to be 2.（理想情况下，你希望活塞上方岩浆深度为 2。）If the <a href="Depth.html">depth</a> is 1, then the magma might <a href="../pages/Evaporate.html">evaporate</a> and you won't be able to repair your piston.（若深度为 1，岩浆可能 evaporate（蒸发），你将无法 repair（修复）你的活塞。）If the depth is greater than 2, then you're wasting magma if you cast it into obsidian.（若深度大于 2，把它 cast into obsidian（铸成黑曜石）就是浪费岩浆。）You can also make the catchment area multiple z-levels deep.（你也可把集水区做成多个 <a href="../pages/Z-level.html">z-level</a> 深。）If you <a href="../pages/Need.html">need</a> a catchment area smaller than possible with <a href="../pages/Bridges.html">bridges</a> or floodgates, you may use a floor-less <a href="../pages/Floodgate.html">floodgate</a> to prevent the magma entering that square, while keeping the piston free to fall.（若你需要比桥或水闸可能做到的更小的集水区，你可用无地板水闸（floor-less <a href="Floodgate.html">floodgate</a>）阻止岩浆进入该格，同时使活塞仍可自由落下。）</p>
+<h3><span class="mw-headline" id="Magma_reservoir">岩浆水库（Magma reservoir）</span></h3>
+<p>The magma reservoir is dug out near the magma sea.（岩浆水库挖在岩浆海附近。）You can't actually drop the piston directly into the magma sea because the bottom of the magma sea is <a href="../pages/Semi-molten_rock.html">semi-molten rock</a>, and it will completely destroy any piston dropped into it.（你实际上不能把活塞直接 drop 进岩浆海，因为岩浆海底是 semi-molten <a href="../pages/Rock.html">rock</a>（半熔岩石），它 will completely destroy any piston dropped into it（会完全摧毁落入其中的任何活塞）。）The magma reservoir is artificial, so it won't have a <a href="../pages/Floor.html">floor</a> made of semi-molten <a href="Rock.html">rock</a>. This will allow the piston to <a href="../pages/Rest.html">rest</a> on the <a href="Floor.html">floor</a> of your reservoir.（岩浆水库是 artificial（人工的），所以其地板不会由半熔岩构成。这将允许活塞 resting on the floor of your reservoir（停在水库地板上）。）The magma reservoir <a href="../pages/Needs.html">needs</a> three parts: a magma inlet, a magma drain, and an access corridor.（岩浆水库需要三部分：magma inlet（岩浆入口）、magma drain（岩浆排水口）与 access corridor（通道走廊）。）After letting magma in, and dropping the piston, you'll want to <a href="../pages/Dig.html">dig</a> out the bottom of the piston so you can drop it again.（放进岩浆并 drop 活塞后，你会想 dig out 活塞底部好再次 drop 它。）To do that, you need to drain any excess magma and let your workers in through the access corridor.（为此，你须 drain 任何 excess magma（多余岩浆），并让工人经通道走廊进入。）</p>
+<h3><span class="mw-headline" id="Support">支撑（Support）</span></h3>
+<p>The support is what prevents your piston from dropping until you decide to pull the firing <a href="Lever.html">lever</a>.（Support 是阻止活塞在你决定 pull the firing lever（拉动发射杠杆）之前落下的东西。）The support can be located either at the bottom of the piston, as shown in the simplified diagram, or at the side of the piston (shown in the following diagram).（支撑可位于活塞底部（如简化图所示），或活塞侧面（如下图所示）。）If the support is at the bottom of the piston, then the support and the <a href="../pages/Mechanism.html">mechanism</a> it uses must both be <a href="../pages/Magma-safe.html">magma-safe</a>.（若支撑在活塞底部，则支撑及其使用的 mechanism（机关）两者都必须 magma-safe（耐岩浆）。）If it's at the side, then neither need to be magma-safe.（若在侧面，则两者都无需耐岩浆。）Here's an example of a side-mounted support:（这是一个侧装支撑的例子：）</p>
+<p><b>Key（图例）：</b><br># = <a href="Wall.html">Wall</a>（墙）<br>P = Piston（活塞）<br>X = Up/Down <a href="../pages/Stairs.html">stairs</a>（上下楼梯）<br>S = Support（支撑）<br>_ = Floor <a href="../pages/Hatch.html">hatch</a> or bridge (your choice)（地板舱口或桥，二选一）<br>= = Constructed floor（建造地板）</p>
+<p><b>Side-mounted support（侧装支撑）</b></p>
+<pre>X
+#
+#
+_
+P
+P
+P
+_
+#
+X
+#
+#
+P
+P
+P
+#
+X
+_
+=
+=
+P
+P
+P
+#
+X
+S
+P
+P
+P
+#
+X
+#
+#
+P
+P
+P
+#</pre>
+<p>In this diagram, you can see the catchment area at the top, and the piston in the middle of the shaft. The support <a href="../pages/Structure.html">structure</a> is to the left. When the support element collapses, the two constructed <a href="../pages/Floors.html">floors</a> will become unsupported, and then the piston will <a href="../pages/Collapse.html">collapse</a>. The stairs and hatch to the left of the constructed floors allows for convenient reconstruction of the support.（此图中，你可见顶部集水区、中轴活塞、左侧支撑结构。支撑元件 collapses（塌陷）时，两块 constructed floors（建造地板）将失去支撑，然后活塞将 collapse（塌落）。建造地板左侧的 stairs 与 hatch 方便 reconstruction of the support（重建支撑）。）</p>
+<h3><span class="mw-headline" id="Piston">活塞（Piston）</span></h3>
+<p>The piston is the <a href="../pages/Heart.html">heart</a> of the scheme. It may be 100-200 z-levels long, so it will take quite a while for your miners to dig it out. You may encounter trouble with <a href="../pages/Caverns.html">caverns</a>. Ideally, you should scout out the caverns and find a clear <a href="../pages/Path.html">path</a> straight down. If you can't find such a path, you can fix the problem as follows:（活塞是此方案的心脏。它可能 100-200 z-levels 长，所以你的 miners（矿工）挖出来要花 quite a while（不少时间）。你可能遇到 trouble with caverns（洞穴麻烦）。Ideally（理想情况下），you should scout out the caverns and find a clear path straight down.（你应 scouting 洞窟，找一条直通向下的 clear path（净路径）。）If you can't find such a path, you can fix the problem as follows:（若找不到，你可按如下修复问题：）</p>
+<p><b><a href="Cavern.html">Cavern</a> problem（洞穴问题图）</b></p>
+<pre>#
+X
+P
+P
+P
+X
+#
+#
+X
+P
+P
+P
+X
+#
+#
+X
+P
+P
+.
+.
+.
+#
+X
+P
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+#
+#
+#
+.
+.
+.
+#
+#
+#
+#
+#
+#
+#
+#
+#</pre>
+<p><a href="../pages/First.html">First</a>, <a href="../pages/Smooth.html">smooth</a>（平滑）the top and bottom, <a href="../pages/Like.html">like</a> so:（第一，平滑顶部与底部，如下：）</p>
+<pre>#
+X
+P
+P
+P
+X
+#
+#
+X
+P
+P
+P
+X
+#
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+#
+#
+#
+#
+#
+#
+#
+#</pre>
+<p>Now drop the top of the piston on to the floor of the cavern. You can use a cave-in to destroy the stairs quickly, if you <a href="../pages/Remove.html">remove</a> all up-stairs first.（现在把活塞顶部 drop 到洞穴地板上。若先 remove 全部 up-stairs（上楼梯），你可用 cave-in（塌方）quickly 毁掉 stairs。图略。）</p>
+<h3><span class="mw-headline" id="Obsidian_caster">黑曜石铸造器（Obsidian caster）</span></h3>
+<p>The obsidian caster is what allows you to rebuild your piston and get more magma. It's an application of techniques drawn from <a href="../pages/Obsidian_farming.html">obsidian farming</a>. The caster just needs to precisely <a href="../pages/Dump.html">dump</a> <a href="../pages/Water.html">water</a> into the catchment area in order to form obsidian. A caster is composed of two parts: a <a href="Water.html">water</a> inlet, and a retracting bridge. Here's a sample design:（黑曜石铸造器使你能 rebuild 活塞并 get more magma（得到更多岩浆）。它是从 obsidian <a href="Farming.html">farming</a>（黑曜石 farming 养殖）借来技术的一应用。Caster 只需 precisely dump water into the catchment area（精确往集水区倾水）以形成 obsidian。Caster 由两部分构成：water inlet（水入口）与 retracting bridge（可缩回的桥）。这是一个样板设计：）</p>
+<p><b>Key（图例）：</b><br># = Wall（墙）<br>P = Piston（活塞）<br>F = Closed floodgate（关水闸）<br>± = Retracting bridge with water（带水的可缩回桥）<br>± = Retracting bridge with magma（带岩浆的可缩回桥）<br>~ = Magma（岩浆）<br>~ = Water（水）</p>
+<p><b>Obsidian caster（黑曜石铸造器图）</b></p>
+<pre>#
+~
+~
+~
+~
+~
+#
+#
+#
+#
+F
+#
+#
+#
+#
+#
+±
+±
+±
+#
+#
+#
+#
+#
+±
+~
+~
+~
+±
+#
+#
+P
+P
+P
+#</pre>
+<p>When you retract the bridge at the top, the water will fall straight down, and you'll get the following result:（当你 retract 顶部桥时，水将 straight down（直落），你将得到如下结果：）</p>
+<pre>#
+~
+~
+~
+~
+~
+#
+#
+#
+#
+F
+#
+#
+#
+#
+#
+#
+#
+#
+#
+±
+P
+P
+P
+±
+#
+#
+P
+P
+P
+#</pre>
+<h2><span class="mw-headline" id="Operation">操作（Operation）</span></h2>
+<p>可重复岩浆活塞的一般操作程序如下：<br>1. Pull your firing lever to collapse the side support, thus dropping the piston into the magma.（拉你的发射杠杆塌掉侧支撑，从而把活塞 drop 进岩浆。）<br>2. In the magma reservoir, close the inlet and open the drain to empty the magma and allow workers in later.（在岩浆水库中关闭入口、打开排水口清空岩浆，好让工人之后进来。）<br>3. Retract the bridge of the obsidian caster to drop water onto magma and rebuild the piston.（缩回黑曜石铸造器的桥，把水 drop 到岩浆上并 rebuild 活塞。）<br>4. Extend the bridge of the obsidian caster and open the inlet floodgate, to refill your caster's water supply.（伸出黑曜石铸造器的桥并打开入口水闸，refill 猜测供水。）<br>5. Reconstruct the side support and re-link it to your firing lever.（Reconstruct 侧支撑并 re-link 到发射杠杆。）<br>6. Pump/drain any magma you want to use out of the catchment area.（把你要用的岩浆 pump/drain 从集水区抽出/排走。）<br>7. Allow workers into the magma reservoir when it's safe and empty, and dig out the bottom of the piston.（集水区 safe and empty 时让工人进岩浆水库，挖活塞底部。）<br>8. Get the workers out of the reservoir and lock the <a href="../pages/Door.html">door</a>.（让工人出水库并锁门。）<br>9. In the magma reservoir, close the drain and open the inlet to fill it with magma.（在岩浆水库关闭排水口、打开入口灌岩浆。）<br>10. Remember to close the inlet floodgate of your obsidian caster.（记住关闭黑曜石铸造器的入口水闸。）<br>11. Make sure that your side-support is clear.（确保侧支撑 clear（无碍）。）<br>12. When the magma reservoir is full, use your firing lever to restart the process.（岩浆水库满后，用发射杠杆重启流程。）</p>
+<h2><span class="mw-headline" id="More_information">更多信息（More information）</span></h2>
+<p>The original discussion of this trick, including how to make the piston reusable, can be found in this forum <a href="../pages/Thread.html">thread</a>.（此 trick 的原讨论，包括如何使活塞 reusable（可复用），见此论坛帖。）<br>That being said, I will <a href="../pages/Link.html">link</a> this here so that those who attempt this concept in the <a href="../pages/Premium_version.html">premium version</a> have access to this guide.（话虽如此，我在此放链接，好让想在 <a href="../pages/Premium.html">premium</a> <a href="../pages/Version.html">version</a>（高级版）尝试此概念的人能获取本指南。）<br><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2924657714" rel="nofollow" class="external autonumber">https://steamcommunity.com/sharedfiles/filedetails/?id=2924657714</a></p>
+<h2><span class="mw-headline" id="Magma_Piston_-_Updated_9th_December_2023">Magma Piston - Updated 9th December 2023（岩浆活塞——2023 年 12 月 9 日更新）</span></h2>
+<p>So here I will begin the editing of a new chapter in magma pistons after the premium version has been released. The work that Fenwah and others on bay12forums began is <a href="../pages/Still.html">still</a> going on.（所以在此，我将开始编辑 premium version 发布后岩浆活塞新篇章。Fenwah 与 bay12forums 上其他人开始的工作仍在继续。）</p>
+<p>This page teaches you to:（本页教你：）<br>• Finding the right spot using <a href="../pages/Dwarven.html">Dwarven</a> Sonar（用矮人声呐找对地点）<br>• Induce multi floor cave-in (to channel multiple floors very fast)（诱发多层塌方，快速挖通多层）<br>• Magma Tapping (breaking into the magma sea to get a source of magma for magma reservoir)（采岩浆：打通岩浆海为岩浆水库取岩浆源）<br>• Using <a href="../pages/Portable_drain.html">portable drain</a> (For draining magma)（使用便携式排水口排岩浆）<br>• Using Supports to drop the piston (massive pillar of rock, 120 <a href="../pages/Blocks.html">blocks</a> high)（用支撑 drop 活塞——120 块高的巨岩柱）<br>• Using water to reload the piston（用水 reload 活塞）</p>
+<h2><span class="mw-headline" id="Dwarven_Sonar">矮人声呐（Dwarven Sonar）</span></h2>
+<p>Now, how to do it? it is mentioned as follows:（现在怎么做？如下所述：）<br>Go to build -&gt; farming -&gt; <a href="../pages/Farm_plot.html">farm plot</a>（去 build 建→farming 农业→<a href="Farm.html">farm</a> <a href="../pages/Plot.html">plot</a> 农田）<br>Drag and drop a square at any plot that is suitable for farming, but make sure to only select the starter <a href="../pages/Tile.html">tile</a> and not the placement click.（在任何适合 farming 的 plot 上拖放一个方块，但务必只选 starter tile（起始图块），不要点 placement click（放置点击）。）<br>Now drag a big square, do not end the placement, max size plot, now <a href="../pages/Scroll.html">scroll</a> to lower tiles（现在拖一个大方块，不结束放置，取最大尺寸 plot，现在 scroll 到较低图块）<br>When you drag the mouse wheel and go below, the <a href="../pages/Places.html">places</a> where farm plot is place-able is visible（拖鼠标滚轮向下时，可放农田处便可见）<br><a href="../pages/Underground.html">Underground</a> in undiscovered <a href="../pages/Regions.html">regions</a>, where there is farm plot, there is a cavern（地下未探明区域里，能放农田处便有洞穴 cavern）<br>I have shown a gif of how to do it below, it shows what is written here applied, in full.（下文我放了如何做的 gif，完整展示这里写的应用。）<br>We have discovered 3 caverns in the mentioned manner.（我们以所述方法发现了 3 个洞穴。）<br>Where ever there is a cavern, it is visible by a different manner in placement pop-up（凡有洞穴处，放置弹窗里以不同方式可见）<br>Now when you discover the caverns, <a href="../pages/Note.html">note</a> the levels where you discover them and dig carefully.（发现洞穴后，记下发现它们的 levels（层级）并小心挖掘。）<br>Cancel the placement option（取消放置选项）<br>Here is the big Gif, I have cropped the empty frames in the GIf. The relevant frames are kept in here.（这是大 Gif，我已裁掉空帧。相关帧保留于此。）</p>
+<p>1 <span class="img-ph">🖼</span> The Sonar in action（声呐运作中）</p>
+<h2><span class="mw-headline" id="Detailed_Video">详细视频（Detailed Video）</span></h2>
+<p>5th April 2023（2023 年 4 月 5 日）：<br>YouTube video（YouTube 视频）：Magma Piston Video（岩浆活塞视频）</p>
+<h2><span class="mw-headline" id="Making_a_Portable_Drain">制作便携式排水口（Making a Portable Drain）</span></h2>
+<p>A portable drain is a mine-cart <a href="../pages/Dumping.html">dumping</a> infinite amounts of water in a wall.（便携式排水口是一个 mine-cart（矿车），向 wall（一面墙）倾倒 infinite amounts of water（无限量的水）。）</p>
+<p>A quick TL;DR（快速要点）：<br>• Make a <a href="../pages/Track_stop.html">track stop</a> dumping into wall（做一个向墙倾倒的 track stop 轨道终止点）<br>• <a href="../pages/Place.html">Place</a> (Magma-safe <a href="Material.html">material</a> for magma) mine-cart on it with empty conditions/give or take <a href="../pages/StockPiles.html">stockpiles</a>/（放一辆（岩浆用 magma-safe 材料制）mine-cart 在上面，条件为空/不予不取库存）<br>• Make sure the set-up is made one floor below the <a href="../pages/Region.html">region</a> to be drained（确保这一 setup 建在待排区域下方一层）<br>• one can place a pump, pumping <a href="../pages/Fluid.html">fluid</a> in to the mine-cart but then that needs automation（可放泵把流体 pump 进矿车，但那需要 automation 自动化）</p>
+<p>1. What you need is:（你需要：）<br>A mine-cart -&gt; Material depends on what you intend it for.（一辆矿车——材料依你打算的用途而定。）<br>A proper track stop - that - dumps - in to - a - wall, (maximum friction)（一个 proper track stop——向一面墙倾倒，最大摩擦）</p>
+<p>2. This is my portable magma drain design:（这是我的便携岩浆排水口设计：）<br>1 <span class="img-ph">🖼</span> Portable Drain Layout example（便携排水口布局示例）<br>Water -&gt; Any mine-cart（水→任意矿车）<br>Magma -&gt; Magma-safe material for <a href="../pages/Cart.html">cart</a>（岩浆→矿车用耐岩浆材料）<br>The <a href="../pages/Location.html">location</a> of the drain is important.（排水口位置很重要。）<br>I usually channel a <a href="../pages/Room.html">room</a> and make it 1-Z <a href="../pages/Level.html">level</a> low, so the entire magma goes to the <a href="Cart.html">cart</a> and drainsup, leaving the upper floor totally empty when needed. （我通常 channel 一间房并使之低 1-Z level，这样全部岩浆去矿车并 drainup 排光，需要时上层完全清空。）<br>This will clear it up.（这会清干净。）<br>2 <span class="img-ph">🖼</span> Portable Drain <a href="../pages/Logic.html">Logic</a>（便携排水口逻辑）</p>
+<p>3. Now we set the <a href="Iron.html">IRON</a> drain dump stop:（现在设 IRON drain dump stop 铁排水倾倒点：）<br>3 <span class="img-ph">🖼</span> Drain Dump <a href="../pages/Designation.html">designation</a>（排水倾倒指定）</p>
+<p>4. Now we set the drain dump mine-cart（现在设排水倾倒矿车）<br>Go to set mine-cart <a href="Hauling.html">hauling</a> <a href="../pages/Routes.html">routes</a>, add a new <a href="../pages/Route.html">route</a>, then look at the index described below:（去设 mine-cart hauling routes 搬运路线，新增一条路线，再看下面描述的索引：）<br>4 <span class="img-ph">🖼</span> <a href="../pages/Minecart.html">Minecart</a> <a href="../pages/Icons.html">icons</a> explained（矿车图标说明）</p>
+<p>5. Now we do this:（现在这样做：）<br>Set track stop to the Iron track stop we made（把 track stop 设为我们上面做的铁 track stop）<br>Set an IRON mine-cart to the stop（给该点设一辆铁矿车）<br><a href="../pages/Delete.html">delete</a> every single conditions and leave it empty（删掉每一个条件并留空）<br>We do not want any conditions in it, we do not want it to take or give from any <a href="../pages/Stockpile.html">stockpile</a>, nor do we want it to take any specific <a href="../pages/Item.html">item</a>. So we leave the below tab empty, except for the names（我们不要任何条件、不想它从任何 <a href="Stockpile.html">stockpile</a> take 或 give，也不想它 take 任何 specific item（特定物品）。所以下面标签页除名称外留空）<br>So I will re-cap this:（小结一下：）<br>1. Add new track stop.（新增 track stop。）2. Click on iron track stop and <a href="../pages/Name.html">name</a> it.（点铁 track stop 并命名。）3. Click on add mine-cart and add iron mine-cart.（点加矿车并加铁矿车。）4. Name the track-stop if you will.（需要时给 track-stop 命名。）5. Remove all conditions.（移除全部条件。）6. Let the <a href="../pages/Items.html">items</a> to be placed in be empty.（让待放置物品为空。）7. That should do it.（这样就行了。）</p>
+<p>6. Now if the dumping into a wall and mine-cart with all empty and normal placement is there then it will work absolutely fine. There is only one way to test, fill it up with water or magma, it will drain the floors above its current floors, it will drain up to only 6/7 of the floor it is placed on. So the reason for its one floor lower placement. It is very important that you don't place the dump on the same floor as your desired draining floor.（现在若向墙倾倒且矿车全空、常规放置无误，它会 absolutely fine（完全正常）工作。测试只有一个办法，给它灌满水或岩浆，它会 drain 它所在层上方的 floors（楼层），只 drain 到其所在地板的 6/7。所以它是 placed one floor lower（放低一层）的原因。Very important（非常重要）的是，不要把 dump 放在与你想排的 draining floor（排水地板）同层。）</p>
+<h2><span class="mw-headline" id="Magma_Tapping">采岩浆（Magma Tapping）</span></h2>
+<p>Magma Tapping has various methods, I will try to depict a very simple method:（采岩浆有 various methods（各种方法），我试着描绘一个非常简单的方法：）<br>But before hand, there is a section in-game:（但先看游戏的一节：）<br>Under <a href="../pages/Labour.html">Labour</a> Tab（在劳工标签页下）<br>Go to <a href="Stone.html">Stone</a> use（去 Stone use 石材使用）<br>This list gives you the list of <a href="../pages/Magma_safe.html">magma safe</a> materials, so in my case, I had a lot of <a href="../pages/Dolomite.html">dolomite</a>, so I selected (Allow dolomite to be used in normal stone <a href="../pages/Jobs.html">jobs</a>). So I could make some magma safe <a href="../pages/Grates.html">grates</a> and stuff. Another <a href="../pages/Good.html">good</a> idea is to use iron for all these magma operations.（该列表给你 magma safe materials（耐岩浆材料）清单，我的情形里我有很多 dolomite（白云石），所以我选了（Allow dolomite to be used in normal stone jobs 允许白云石用于普通石活）。这样我就能做些 magma safe grates（耐岩浆栅格）之类。另一个好主意是所有 magma operations（岩浆作业）都用 iron（铁）。）</p>
+<p>So this is an approximate list of materials you'd want ready before going for magma pump（所以这是你在做 magma pump（岩浆泵）前想要备好的大致材料清单）<br>Iron <a href="../pages/Pipe_Section.html">Pipe Section</a> X 1（铁管段 ×1）<br>Iron Blocks X 4 or 8（铁块 ×4 或 ×8）<br>Enormous Iron Cork-Screw X 1（巨大铁开瓶器 ×1）<br>Iron <a href="../pages/Flood_gate.html">Flood Gate</a> X 2（铁水闸 ×2）<br>Iron Grates X 1（铁栅格 ×1）<br>Iron <a href="../pages/Mechanisms.html">Mechanisms</a> X as per need, because later on, we are going to need these a lot（按需 × 的铁机关，后面我们将大量需要它们）<br>Iron Mine-cart（一辆铁矿车）<br>A Portable Drain (I will teach this)（一个便携式排水口，我会教这个）<br>This is what you are looking forward to（这就是你所期待的）</p>
+<p>1 <span class="img-ph">🖼</span> Portable Drain Layout example（便携排水口布局示例）<br>This is my Pump :（这是我的 Pump 泵：）<br>2 <span class="img-ph">🖼</span> Magma Pump（岩浆泵）<br>This is magma below the Pump, the tile of magma has been channelled.（这是泵下方的岩浆，该图块岩浆已 channel（挖成沟）。）<br>3 <span class="img-ph">🖼</span> View below the pump shown above（上泵下方视图）<br>Place the pump such that it is one tile ahead of the tile it is sucking from and place the direction of pumping carefully. We place the iron <a href="../pages/Bars.html">bars</a> so that <a href="../pages/Creatures.html">creatures</a> don't come from underneath the magma into the <a href="../pages/Fortress.html">fortress</a>. The materials are made of iron so that the pump doesn't burn. The <a href="Door.html">Door</a> is placed as a precaution in case things don't work out as intended.（放泵使之在吸水图块前方一格，并 careful 放好 pumping 方向。我们放 iron <a href="Bars.html">bars</a>（铁栏）使 creatures 不从岩浆底下进要塞。材料用铁使泵不烧坏。Door（门）是 precaution（以防万一）放的，万一事情不按 intended（预期）走。）<br>4 <span class="img-ph">🖼</span> Pumps working logic（泵工作原理）<br>This is how it is intended to work, don't mind the burning trash, it just shows how non-fire proof materials <a href="../pages/Melt.html">melt</a> to magma, whereas the <a href="../pages/Pump_operator.html">pump, operator</a>, <a href="../pages/Grate.html">grate</a>, door and bars are safe, even the floodgate is safe and <a href="../pages/Sound.html">sound</a>.（这是 intended（预期）的工作方式，别管 burning trash（燃烧的垃圾），它只展示 non-fire proof materials（非防火材料）如何 melt to magma（熔成岩浆），而 pump、<a href="../pages/Operator.html">operator</a>、grate、door 与 bars 都安全，连 floodgate 都 safe and sound（安然无恙）。）<br>5 <span class="img-ph">🖼</span> Magma being pumped Gif <a href="../pages/File.html">File</a>（岩浆被泵抽 Gif 文件）<br>Now you know how to do it hopefully, good luck with the tapping. Some tips, when you hit warm rock, be exceptionally careful with it. Dig little little upwards and sideways to discover from what z level the warm <a href="../pages/Rocks.html">rocks</a> start, above that <a href="../pages/Layer.html">layer</a> will be the pump. Also, better to have all materials ready before a <a href="../pages/Magma_man.html">magma man</a> pays a visit through the hole you made in the magma sea. Yes, that will be the best I can explain it to you my dear <a href="../pages/Reader.html">reader</a>.（希望你现在知道怎么做了，good luck with the tapping（采岩浆好运）。一些 tips（提示）：hit warm rock（撞见暖岩）时 exceptionally careful（格外小心）。Dig little little upwards and sideways（一点点向上向侧挖）以发现 warm rocks 从哪个 z level（z 层）开始，那层上方将是 pump。还有，all materials ready（所有材料备好）再让 magma <a href="../pages/Man.html">man</a>（岩浆人）通过你在岩浆海打的洞来访更好。是的，我亲爱的读者，这是我能给你的最好解释了。）</p>
+<h2><span class="mw-headline" id="Cave-in_organising_and_executing">组织并执行塌方（Cave-in organising and executing）</span></h2>
+<p>This is how a multi-floor cave-in is organised. This is the youtube video describing what is to be explained below now :（这是一个 multi-floor cave-in（多层塌方）如何组织。描述下文将讲内容的 youtube 视频如下：）<br>Planned Mass Cave-in（计划中的大规模塌方）</p>
+<p><a href="../pages/Image.html">Image</a>（图） <span class="img-ph">🖼</span> <a href="../pages/Cave_in.html">Cave in</a> logic（塌方逻辑）</p>
+<p>We dig out the piston but the floors... 100 or perhaps 120.. 120 floor channelling? nah dude... This is a better alternative, a 100 or 120 floor <a href="../pages/Digging.html">digging</a> itself takes an in-game <a href="../pages/Year.html">year</a> or so. So what we do is, above all these floors, make a support. on this support is a 5x5 square floor. This 5x5 square has a 3x3 hole in the centre. Attach the support to a lever, when all 100 or 120 floors are dug out, you just make sure all <a href="../pages/Dwarves.html">dwarves</a> and creatures are away from these floors or it is instant <a href="../pages/Death.html">death</a>. So when you pull the lever, this 5x5 drops exactly on similar 5x5 floors supporting the piston. Every single floor below is destroyed. But the oiston is intact. Why? because it is supported by a support. So all that is left here is the piston alone, <a href="../pages/Clean.html">clean</a> and beautiful. Now in our case, why is a piston shown? Why is this example describing a piston? Why a piston in a cave in? Because, that video shows the magma piston that is to be used in our guide and that video is a great example of how to clean multiple floors. Yes, even TwistedLogicgaming destroyed an entire <a href="../pages/Island.html">island</a> with a floor collapse. So now enough chit <a href="../pages/Chat.html">chat</a>, lets go to a small summary.</p>
+<h2><span class="mw-headline" id="What_have_we_learnt_so_far_and_why.3F_">我们迄今学到了什么、为什么？</span></h2>
+<p>We have learnt（我们学到了）<br>To find the caverns to suitably dig for the piston.（寻找适合挖活塞的洞穴。）<br>To cause a massive cave-in to dig the circumference of the magma piston.（诱发 massive cave-in（大规模塌方）挖出岩浆活塞周圈。）<br>To carefully pump magma in a designated place.（在指定地点 carefully pump 岩浆。）<br>And then to drain it very effectively.（然后 very effectively（非常有效地）排掉它。）</p>
+<h2><span class="mw-headline" id="Magma_Piston_2">岩浆活塞（Magma Piston）</span></h2>
+<p>Video is right here :（视频在此：）<br>Firing a Magma Piston（发射一座岩浆活塞）<br>Let us get into this, this below image is just for reference: a <a href="../pages/General.html">general</a> understanding of the entire process:（我们进入正题，下图仅供参考：整个流程的一般理解：）<br>1 <span class="img-ph">🖼</span> Artistic Depiction of a Magma Piston（岩浆活塞的艺术描绘）<br>This is the top level : The Obsidian Regenerator（这是顶层：Obsidian Regenerator 黑曜石再生器）<br>An obsidian Regenerator servers one purpose,to recreate the blocks we dig at the base at the piston. The way this works is, we have a retracting bridge on exactly top of the magma piston <a href="../pages/Head.html">head</a>. This retractable bridge will have water on top of it 7/7. This draw bridge is covered on all sides. Water inlet and outlet is floodgate controlled. When we retract, the water 7/7 exactly falls down on the piston head creating 2/7 (minimum magma to be present) magma to obsidian. This completes the regeneration.</p>
+<p>2 <span class="img-ph">🖼</span> A ready position obsidian regenerator（就位状态的黑曜石再生器）<br>This is the level where magma <a href="../pages/Forges.html">forges</a> will be build:（这是将建 magma forges（岩浆熔炉）的层：）<br>When magma is pumped here, there needs to be micro-management else this magma that is being pumped will freely <a href="Flow.html">flow</a> and become cold. If this magma entirely becomes cold, then the obsidian regenerator won't work. This causes the entire project to be fu(k3d because the absence of magma makes the entire repeatability of the project to fail. So a <a href="../pages/Save.html">save</a> before first pump is always advised.（岩浆 pump 到此处时需要 micro-management（精细管理），否则正被 pumping 的岩浆会 freely flow（自由流淌）并 become cold（变冷）。若岩浆 entirely becomes cold（全变冷），obsidian regenerator 就不会工作。This causes the entire project to be fu(k3d（这使整个项目完蛋），because the absence of magma makes the entire repeatability of the project to fail.（因为缺岩浆使整个项目的可重复性失败。）So a save before first pump is always advised.（所以 first pump 前 save 一次总是明智的。））<br>In this image, there are series of channels and slots dug out for the <a href="../pages/Forge.html">Forge</a> placement. There are several levers controlling &lt;Magma-Safe&gt; draw-bridges below.（此图中有为 Forge placement（熔炉安放）挖出的一系列 channels（沟渠）与 slots（槽）。有数个 levers 控制着下方的 &lt;Magma-Safe&gt; draw-bridges 可缩回桥。）<br>3 <span class="img-ph">🖼</span> Piston Head（活塞头）<br>This is where the magma floods in:（这是岩浆灌入之处：）<br>The bridges control the <a href="../pages/Magma_flow.html">magma flow</a>. Every single draw bridge is retracted before the first pump. The floodgate is a critical part and a grate <a href="Installation.html">installation</a> is highly advised. Sequential opening and repeating of pumping further opening the bridges to allow more and more magma flow to make it minimum 4/4. In the first three piston drops, one <a href="../pages/Magma_Forge.html">magma forge</a> will be running. Took me 3 pumps and mirco-management to get it running honestly（老实说我花了 3 次 pump 与 mirco-management（拼写原文如此）才让它跑起来）<br>4 <span class="img-ph">🖼</span> Magma Control Slots（岩浆控制槽）<br>This is how it looks post piston drop:（活塞 drop 后是这样：）<br>The support has been pulled by the lever, the entire pillar/piston falls down. Upon falling down the area occupied by magma which is replaced by the piston is instantly teleported on top of it, hence the name "Magma Piston" also depicted in the fan-art posted before.（Support 已被 lever pulled（拉下），整个 pillar/piston（柱/活塞）落下。落下时，原被岩浆占据、被活塞取代的区域 instantly teleported（瞬间传送）到顶上——hence the name "Magma Piston"（故名“岩浆活塞”），也绘于先前 fan-art（同人画）中。）<br>5 <span class="img-ph">🖼</span> The top of the piston post activation（活塞顶部，激活后）</p>
+<p>This is how the bottom design is:（底部设计是这样：）<br>6 <span class="img-ph">🖼</span> Piston Bottom Support（活塞底支撑）<br>This is how it looks when flooded with magma and piston drops down:（被岩浆 flooded 且活塞 drop 下来时是这样：）<br>7 <span class="img-ph">🖼</span> Activated magma piston（已激活的岩浆活塞）</p>
+<p>Magma Piston types -（岩浆活塞类型——）<br>magma pistons are of two types specifically :（岩浆活塞 specifically 有两种：）<br>Re-usable:-（可复用型：）one such as ours with only a single z-level dropping into magma. This single z-level can be easily regenerated with water drop on magma at the piston top surface as shown in video（如我们这种只掉单个 z-level 进岩浆的。此单个 z-level 可用视频所示在活塞顶面 water drop on magma（往岩浆滴水）easily regenerated（容易再生）。）<br>Non-re-usable:-（一次性型：）the one which is made for a single time use, use like a magma moat... what happens in this is, the piston literally drops in a massive tank full of magma, multiple z-levels deep. Such as 10 Length x 10 Breadth x 5 Levels, so 3,500 units of magma to be transferred. The upper surface must be prepared <a href="../pages/Well.html">well</a> to hold this magma as well to use else it can <a href="Flood.html">flood</a> the <a href="../pages/Fort.html">fort</a> leading massive <a href="../pages/Fun.html">Fun</a>.（为单次使用而造的，像 magma moat 岩浆壕沟一样用……发生的是，piston literally drops（活塞字面上落）进一个装满岩浆的 massive tank（大槽），multiple z-levels deep（深好几 z 层）。如 10 Length × 10 Breadth × 5 Levels（长10×宽10×5层），so 3,500 units of magma to be transferred（要转移 3,500 单位岩浆）。上表面必须 well prepared（好好准备）以 hold 住这岩浆以供使用，否则可 flood the fort（淹没要塞）leading massive Fun（导致大乐子）。）<br>multiple z-level regeneration is not possible so this is a single use massive piston. Does the trick though.（multi z-level regeneration 不可能，所以是 single use massive piston（单次使用的大活塞）。Does the trick though.（不过管用。））</p>
+<h2><span class="mw-headline" id="Cavern_between_piston">活塞间的洞穴（Cavern between piston）</span></h2>
+<p>The Problem of Cavern occurring in between the piston parts.（活塞部件之间出现洞穴的问题。）<br>Firstly, for a project like this, exploration of caverns is primarily advised. Radar isn't sufficient to pull off the direct exploration. The problem occurs when there is a small cavern and there ain't no perfect spot without cavern occurring in between the piston. So this is the method to solve that problem.（首先，对这种项目 primarily advised（首要建议）探索洞穴。仅 radar（雷达）不足以完成直接探索。问题发生在有小洞穴、且没有 perfect spot（完美地点）能避开 piston 之间洞穴时。下面是解决此问题的方法。）<br>1. Make the top and bottom piston. The bottom piston is held by a support. The top piston is to be dropped but not directly. <a href="../pages/Keep.html">keep</a> top and bottom ready.（做顶与底活塞。底活塞由支撑托住。顶活塞将 drop 但不是 directly（直接）。让顶底都 ready（备好）。）<br>2. Every single thing in between the top and bottom of pistons to be dug clean. Nothing but air between the top and bottom.（顶底之间所有东西都 dig clean（挖干净）。顶底之间只有空气。）<br>3. Now the top side piston column may have un-even bottom and the top-surface of the bottom piston can be un-even. We make it smooth 3x3 on top and bottom so that the mating surfaces are clean and 3x3 with nothing in between.（现在顶侧活塞柱底部可能 un-even（不平），底活塞顶面也可能不平。我们把顶底各做 smooth 3x3，使 mating surfaces（配合面）干净、3x3 其间无物。）<br>4. Drop top piston on bottom piston.（把顶活塞 drop 到底活塞上。）<br>5. Now the part where the piston top is there , 1z level below is your magma pumping chamber and obsidian retainer tank is to be on its top and so on...（现在活塞顶所在处下方 1z level 是你的 magma pumping chamber（岩浆泵室），obsidian retainer tank（黑曜石保持槽）要在其上方，等等……）<br>6. Now during your pumping process, somehow using the retainer and a very well <a href="Thought.html">thought</a> out process you can increase the piston length but it is tedious.（现在 pumping 过程中， somehow 用 retainer 与 well thought out process（精心设计的流程）你可增加活塞长度，但 tedious（繁琐）。）<br>7. So TLDR; clean the area between top and bottom surfaces between piston. Make mating faces clean 3x3 / 10 x 10 or whatever. drop topside and make the surfaces connect. Make arrangements and start pumping.（所以 TLDR（太长不看版）：clean 活塞顶底面之间区域。Make mating faces clean（配合面做干净）3x3 / 10 x 10 或任意。drop topside（落顶侧）使两面 connect（连接）。安排好开始 pumping。）</p>
+<h2><span class="mw-headline" id="The_Significance_of_retracting_bridge">可缩回桥的重要性（The Significance of retracting bridge）</span></h2>
+<p>In the room where magma is teleported above the piston when it drops is because the magma doesn't drip below. What is the use of teleporting massive amounts of magma and it legit drips down to where it was pumped from... One more factor is, if water <a href="../pages/Were.html">were</a> to fall in alone the pillar and connect to a piece of magma, it will attach the piston with the channel around leading to process disruption. Floor grates, flood gates didn't work in my case. Magma safe retractable bridges work excellently.</p>
+<h2><span class="mw-headline" id="Mega_Piston_Regnerator">Mega Piston Regnerator（超级活塞再生器，原文拼写）</span></h2>
+<p>1 <span class="img-ph">🖼</span> Page 1（第 1 页）<br>2 <span class="img-ph">🖼</span> Page 2（第 2 页）</p>
+<h2><span class="mw-headline" id="Compound_Magma_Piston">复合岩浆活塞（Compound Magma Piston）</span></h2>
+<p>Very advanced stuff, basically, you make pump <a href="../pages/Stack.html">stack</a> in between and place a gigantic piston at the top. If there is a huge gap in between two caverns, the design can be implemented in between them. You can use reducer pistons or something like that as well.</p>
+<p>1 <span class="img-ph">🖼</span> Page 3（第 3 页）</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

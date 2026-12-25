@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demon - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Demon" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Demon.html">英文原页</a></nav>
+<h1>Demon<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 321786（2026-10-16T01:29:53Z）· <a href="https://dwarffortresswiki.org/index.php/Demon" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（11 节）</summary><ul><li style="margin-left:16px"><a href="#Overview">概述</a></li><li style="margin-left:16px"><a href="#Their_interaction_with_the_world">它们与世界的关系</a></li><li style="margin-left:16px"><a href="#Demon_generation">恶魔生成</a></li><li style="margin-left:16px"><a href="#Strategy">策略</a></li><li style="margin-left:32px"><a href="#Containment">封堵</a></li><li style="margin-left:32px"><a href="#Traps">陷阱</a></li><li style="margin-left:32px"><a href="#Ranged_combat">远程战斗</a></li><li style="margin-left:32px"><a href="#Melee_combat">近战战斗</a></li><li style="margin-left:32px"><a href="#Clean-up">清理</a></li><li style="margin-left:16px"><a href="#Killed_demons">击杀恶魔</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Demon">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p><span class="img-ph">🖼 Spoiler2010.png</span> 本篇文章包含大量剧透。如果你不想游戏体验被剧透，请不要往下滚动！</p>
+<p><span class="img-ph">🖼 Demon preview.png</span> <span class="img-ph">🖼 Demon <a href="../pages/Icon.html">icon</a>.png</span> <a href="../pages/Demons.html">Demons</a> &amp;（恶魔，符号 &amp;）是程序生成的生物，栖息于 <a href="../pages/Underworld.html">Underworld</a>（地下世界）。这些庞大、恶毒且极其强大的巨兽，是 <a href="../pages/Fortress_mode.html">fortress mode</a> 和 <a href="Adventurer_mode.html">adventurer mode</a> 中最强大的敌人之一。它们不能在 <a href="Object_testing_arena.html">object testing arena</a>（物体测试场）中生成。图形上，demons 使用的是随机生成的生物精灵，带随机颜色，形似赋予它们的生成外观。同样的设置也用于其他程序生成的生物，如 <a href="../pages/Megabeasts.html">megabeasts</a>（巨兽）、angels（天使）和某些 experiments（实验体）。</p>
+<h2 id="Overview">概述</h2>
+<p><span class="img-ph">🖼 Assdemon.png</span></p>
+<p>Demons inhabit the Underworld（恶魔栖息于地下世界）。它们在 <a href="../pages/Worldgen.html">worldgen</a> 时随机生成，为每位玩家创造独特的 <a href="../pages/Fun.html">fun</a>（乐趣）。可能的恶魔示例包括由 <a href="../pages/Ash.html">ash</a>（灰烬）制成的、渴望血液的 <a href="../pages/Giant.html">giant</a> centipedes（巨型蜈蚣），没有眼睛、吐毒液的 mosquitoes（蚊子），以及拥有 giant clicking mandibles（巨大咔哒作响下颚）的 emaciated fruitbats（消瘦果蝠）。世界生成时创造的不同 demon 类型数量与世界大小密切相关，并可通过 <a href="Advanced_world_generation.html">advanced world generation</a>（高级世界生成）直接控制——在 advanced <a href="World_generation.html">world generation</a> 中把 “Number of Demon Types”（恶魔类型数量）设为 0 而生成的世界将完全没有恶魔。</p>
+<p>所有 demons 都共享某些特征——它们是 supernatural（超自然）、<a href="../pages/Fanciful.html">fanciful</a>（奇幻）、邪恶阵营的生物，以一个随机颜色的 &amp;（ampersand，符号 &amp;）表示。它们都能在 <a href="../pages/Water.html">water</a> 和 <a href="Magma.html">magma</a> 中游泳并呼吸，并 destroy <a href="../pages/Buildings.html">buildings</a>（摧毁建筑物）。此外，它们对 <a href="../pages/Traps.html">traps</a>（陷阱）、<a href="../pages/Pain.html">pain</a>（疼痛）、fear（恐惧）、nausea（恶心）、stunning（眩晕）、exertion（劳累）、dizziness（头晕）、fevers（发热）、<a href="Fire.html">fire</a>（火）、任何种类的毒药免疫，且体温恒定，因此不受极热极冷影响（哪怕是由暗示相反的 <a href="../pages/Materials.html">materials</a> 制成）。约一半拥有 extravision（超视力）。它们体型非常大（<a href="../pages/Size.html">size</a> 10,000,000，小于 <a href="../pages/Megabeast.html">megabeast</a>，但大于 giant（巨人），是 <a href="Dwarf.html">dwarf</a> 的 167 倍）。<span class="img-ph">🖼 Demon Size.png</span> 它们不需要 <a href="../pages/Sleep.html">sleep</a>（睡眠）、<a href="Food.html">food</a>（食物）或 <a href="../pages/Drink.html">drink</a>（饮品）。所有非 unique demons 起始时在以下战斗技能上达到 Accomplished（能干）水平：<a href="../pages/Wrestling.html">wrestling</a>（摔跤）、biting（撕咬）、striking（打击）、kicking（踢）、fighting（格斗）、<a href="../pages/Archery.html">archery</a>（射箭）、<a href="../pages/Dodging.html">dodging</a>（闪避）和 observing（观察）。Unique demons 在相同技能上以 <a href="../pages/Grand_master.html">Grand Master</a>（宗师）起步。所有 unique demons 以及约一半的非 unique demons 拥有 intelligence（智能）（<code>[CAN_LEARN]</code> + <code>[CAN_SPEAK]</code>），所以你面对的 demons 可能已经把技能练到比起始时更高；不过，它们的技能不能 <a href="../pages/Rust.html">rust</a> 到更低的水平。首波恶魔恰好在你打开 Underworld 后一帧生成；生成数量从 10 到 100 以上不等。栖息于 Underworld 的 demons 以 1-5 个体的群组生成。其 <a href="../pages/Population.html">population</a> 规模（<a href="../pages/Raws.html">raws</a> 中指定为 5-10）似乎无关，因为游戏使 Underworld 的所有 inhabitants（居民）都以无限数量生成。只要 Underworld 未被封印，demons 就会由于（功能上）无限的 populations 而无限地从地图边缘徘徊进来。</p>
+<p>Demons 在除 <a href="../pages/Agility.html">agility</a>（敏捷）外的每项 <a href="../pages/Physical_attributes.html">physical attributes</a>（身体属性）上都有大加成，在 <a href="../pages/Focus.html">focus</a>（专注）和 <a href="../pages/Willpower.html">willpower</a>（意志力）这两项 <a href="../pages/Mental_attributes.html">mental attributes</a>（精神属性）上也有大加成（此外还有 analytical ability 分析能力、<a href="../pages/Memory.html">memory</a> 记忆、<a href="../pages/Linguistic_ability.html">linguistic ability</a> 语言能力和 <a href="../pages/Social_awareness.html">social awareness</a> 社交意识，但那些不太相关）。许多（但非全部）能够飞行。它们可能拥有各种特殊攻击，包括 webbing（喷网）、fire-breath（火焰呼吸）、poisonous appendages（带毒附肢）、toxic spittle（毒性唾液）或 <a href="../pages/Poison.html">poison</a> breath（毒气呼吸）。Inorganic 或 <a href="../pages/Zombie.html">zombie</a> demons 尤其难杀；它们可被 bisection（剖成两半）、decapitation（斩首）、或用 <a href="../pages/Blunt.html">blunt</a> <a href="../pages/Weapons.html">weapons</a>（钝器）pulping（压成肉泥）杀死（inorganic blobs 无机团块只能以此方式被杀），但这远超普通 dwarf 的能力范围。</p>
+<p>每个物种的 demons 可以全无性别、全雄、全雌，或同时有雄性和雌性 castes（种姓）。后者若有足够时间可以 <a href="../pages/Breeding.html">breeding</a>（繁殖）。所有 demons 出生即成年，出生后立即达到 full size（全尺寸）。它们的 <a href="../pages/Pet.html">pet</a> <a href="../pages/Value.html">value</a>（宠物价值）为 2000☼，但不能被驯服，且你捕获一只的可能性相当低。如果你停用了 compressed saves（压缩存档），一个世界中 demons 的 raws（以及 <a href="../pages/Forgotten_Beasts.html">forgotten beasts</a>、<a href="../pages/Titans.html">titans</a>、<a href="../pages/Werebeasts.html">werebeasts</a> 等）可以在其存档文件夹的 <a href="../pages/World.html">world</a>.dat 中找到。Blob/inorganic demons 倾向于无性别且 non-sapient（无智慧），但需要更多研究。</p>
+<p>由于 demons 有些 spoilery（剧透性）性质——新玩家不太可能知道它们的存在，当他们无可避免挖得太深时造成极大惊吓——资深《矮人要塞》玩家常通过给 demons 起昵称来隐藏其存在，最著名的是 <a href="../pages/Hidden_fun_stuff.html">Hidden Fun Stuff</a>（隐藏的乐趣）和 <a href="../pages/Clowns.html">clowns</a>（小丑），Underworld 则被称为它们的 “<a href="../pages/Circus.html">circus</a>”（马戏团）。Unique demons（如上所述）由此通常称为 the ringleaders（领头的，原文 ringleaders 马戏团领班）。</p>
+<p><a href="../pages/Dwarves.html">Dwarves</a> 可能因为 horrifying features（可怖特征）、rhythmic undulations（有节奏的蠕动）或 bloated appearance（胀满外观）而喜欢某个 demon 物种。</p>
+<h2 id="Their_interaction_with_the_world">它们与世界的关系</h2>
+<p><span class="img-ph">🖼 Demon desc v50 preview.png</span></p>
+<p>某些类型的 demons，那些被描述为 “being twisted into <a href="../pages/Humanoid.html">humanoid</a> form”（被扭曲成人形）的，并标记为 <code>[UNIQUE_DEMON]</code> 而非 <code>[DEMON]</code>（在 world.dat 中），会偶尔逃出 underworld。这通过一位 <a href="../pages/Deity.html">deity</a>（神祇）用 <a href="../pages/Artifact.html">artifact</a> <a href="../pages/Slab.html">slab</a>（神器石板）进行的一次 ritual（仪式）完成。最常见的是该 demon 与 <a href="Deity.html">deity</a> 共享一个 <a href="../pages/Sphere.html">sphere</a>（领域），不过这不是必需条件。一旦它们来到 mortal world（凡间），就会取得对 <a href="Goblin.html">goblin</a> <a href="../pages/Civilization.html">civilization</a>（哥布林文明）的统治权——世界中每个 goblin <a href="Faction.html">faction</a>（哥布林派系）都由一只 unique demon 领导，而试图通过 advanced world generation 创造一个没有 demons 的世界，会导致 <a href="../pages/Goblins.html">goblins</a> 被锁在 underworld 里，直到某个人矮文明挖得太深。如 <a href="../pages/Legends_mode.html">legends mode</a> 中所述，这些 demons 会偶尔前往世界深处，并驯服居住在那里的生物——最具体地说是带有 <code>[PET_EXOTIC]</code> <a href="Token.html">token</a> 的物种——从 giant rats（巨鼠）到 voracious <a href="../pages/Cave.html">cave</a> crawlers（贪婪的洞穴爬行者）和 <a href="Cave.html">cave</a> <a href="../pages/Dragons.html">dragons</a>（洞穴龙）。据推测，这就是 goblin <a href="../pages/Civilizations.html">civilizations</a> 获得这些生物并在 <a href="../pages/Sieges.html">sieges</a> 中使用它们的方式。</p>
+<p>当一个 <a href="../pages/Dwarven.html">dwarven</a> <a href="Civilization.html">civilization</a> 在 worldgen 中挖得太深时，也可能 arising demons（出现恶魔）——那些矮人有机会击退它们，但大多数时候，要塞会被 demonic ruler（恶魔统治者）率领的 goblins 接管。</p>
+<p>在 goblins 的 <a href="../pages/Dark.html">dark</a> fortresses（黑暗要塞）内发现的是由 <a href="../pages/Slade.html">slade</a>（板岩）制成的 demonic spires（恶魔尖塔），其最下层直接通往 Underworld。它们还会创造 <a href="Slade.html">slade</a> vaults（板岩金库），其宝藏由极其强大危险的 angels 守护。如果你能击退那些 freakishly strong beings（畸强存在）（别指望能做到），你可以在 <a href="../pages/Vault.html">vault</a> 中心找到包含 demon's true <a href="../pages/Name.html">name</a>（恶魔真名）的 slab（石板）。得知这个名字后，你的 <a href="../pages/Adventurer.html">adventurer</a> 可以选择把它 banish back to Underworld（放逐回地下世界），或把它 bind to your servitude（缚为你的仆役）。尽管后者会让你有一名 next to unkillable super <a href="../pages/Soldier.html">soldier</a>（近乎不可杀的超级士兵）站在你这边，但这更像一种 bragging-rights reward（吹牛奖励）——光是过 angels 那关就需要你差不多是人中之神了。</p>
+<p><span class="img-ph">🖼 Demon banish.png</span> 把一只恶魔放逐回 Underworld</p>
+<p><span class="img-ph">🖼 Demon compel service.png</span> 强迫一只恶魔为你服务</p>
+<p>在 fortress mode 中，goblin <a href="../pages/Law-giver.html">law-giver</a> demons 可能作为 goblin <a href="Siege.html">siege</a> 的一部分到来，且大多数时间非常危险。<sup>[<a href="https://dwarffortresswiki.org/index.php/Talk:Demon">Verify</a>]</sup></p>
+<p>Demons 可以（且在大多数情况下会）从其控制的地点传播 sphere-aligned <a href="../pages/Evil.html">evil</a>（领域一致的邪恶）。<a href="../pages/Nightmare.html">Nightmare</a>（噩梦）或 darkness（黑暗）demons 会传播充满 <a href="../pages/Bogeymen.html">bogeymen</a>（夜妖）的 <a href="../pages/Regions.html">regions</a>（区域），<a href="../pages/Death.html">death</a> demons 会传播 reanimating evil regions（复活邪恶区域），以此类推。如果该 demon 被杀或其地点被 conquer（征服）或 razed（摧毁）（例如通过一次 <a href="../pages/Raid.html">raid</a> 袭击），evil-spreading（邪恶传播）可以被 reversible（逆转）。</p>
+<p>取决于它们的 <a href="../pages/Spheres.html">spheres</a>，demons 也可能被授予类似 necromancers（死灵法师）的 abilities（能力）。<a href="Death.html">Death</a> demons 能够 create experiments（创造实验体）并 raise corpses and <a href="../pages/Intelligent_undead.html">intelligent undead</a>（唤起尸体与智慧不死生物），不过它们在 <a href="../pages/World_gen.html">world gen</a> 中不会唤起 corpses，因为那些 corpses 会对它们所统治的 goblins 怀有敌意。Nightmare demons 可能能够 summon nightmares and bogeymen（召唤噩梦与夜妖）。</p>
+<h2 id="Demon_generation">恶魔生成</h2>
+<p>生成一只 demon 时，游戏先生成一张 demon subtypes（恶魔亚型）表（<a href="../pages/Flying.html">flying</a> <a href="../pages/Spirit.html">spirit</a> 飞行精灵、unique 独特、humanoid beast 类人野兽、beast 野兽与 "whatever"“随便什么”其他）及其 difficulties（难度）。Subtype 决定可用的随机生物档案，humanoid demons 要求 humanoidable <a href="../pages/Shape.html">shape</a>（可类人化形状，与 werebeasts 相同），flying <a href="../pages/Spirits.html">spirits</a> 则由像 <a href="../pages/Snow.html">snow</a>（雪）或 flame（火焰）那样 intangible <a href="Material.html">material</a>（无形物质）制成。Demon 的 <code>[DIFFICULTY]</code> 在生成期间用于设定其 size（大小）。</p>
+<p>一只 demon 会 receive spheres（获得领域），从 evil spheres 列表（例如 misery 悲惨、death 死亡或 torture 折磨）中选一个，再加一到两个不冲突的 non-good spheres（非善良领域）。与其它程序生物一样，它们根据其 <a href="Creature.html">creature</a> <a href="../pages/Profile.html">profile</a>（生物档案）被 <a href="../pages/Tweak.html">tweak</a>（微调）。它会被授予几项 “extra”（额外）特征，如一条 tail（尾巴）、一条 trunk（象鼻般的长鼻）或一个 <a href="../pages/Shell.html">shell</a>（壳），以及一句 flavorful descriptor（富于味道的描述，如 “it knows and intones the names of all it encounters”，意为“它知晓并吟诵它遇到的所有对象的名字”）。一项对 evil <a href="../pages/Creatures.html">creatures</a> 常见的 tweak 是移除某项特征（如它们的 eyes 眼睛、nose 鼻子或 <a href="../pages/Skin.html">skin</a> 皮肤）。除非其 creature profile 已有特殊攻击，否则 demons 会获得一项 strong <a href="../pages/Attack.html">attack</a> tweak（强力攻击微调），如 poisonous sting（毒刺）、toxic breath（毒气呼吸）或 fire breath（火焰呼吸）。</p>
+<p>Demons 有一套多样的 name generation scheme（命名生成方案），由一个 base noun（基础名词，demon、devil 等）和一个源于其特征的 adjective（形容词，如颜色、material 或 species profile）构成。Corporeal demons（实体恶魔）命名为 demon、devil、fiend、brute 或 monster 之一。Intangible demons（无形恶魔）则改为在 spirit、<a href="../pages/Ghost.html">ghost</a>、banshee、haunt、phantom、specter 或 wraith 中选取。</p>
+<h2 id="Strategy">策略</h2>
+<p>在所有玩家面临的挑战中，击败一群 demons 之所以可能是最困难的，除非你使用某些 <a href="Trap.html">trap</a> schemes（陷阱方案）——即便如此，你也需要采取特殊预防措施。</p>
+<h3 id="Containment">封堵</h3>
+<p>Containment（封堵）是处理 demons 最简单的策略。一堵简单的 constructed <a href="../pages/Wall.html">wall</a>（建造墙）就能挡住任何 demon。由于它们有 <a href="../pages/Building_destroyer.html">building destroyer</a>（建筑破坏者）身份，demons 无法用 locked <a href="../pages/Doors.html">doors</a>（锁着的门）封堵。不过，不可毁的 artifact-quality portals（神器级门户）可以挡住它们，一些 <a href="../pages/Bridges.html">bridges</a>（桥）也可以。由于 <a href="../pages/Building_destroyers.html">building destroyers</a> 只能毁坏同一 <a href="../pages/Z-level.html">z-level</a> 上的物体，楼梯／沟渠上的 <a href="../pages/Floor_grate.html">floor grate</a>（地板格栅）或 <a href="../pages/Forbidden.html">forbidden</a> <a href="../pages/Hatch_Cover.html">hatch cover</a>（禁止的舱口盖）也会阻挡移动。如果需要进入该区域 reset a trap（重置陷阱），把 demons 从 artifact <a href="../pages/Furniture.html">furniture</a>（神器家具）旁引开可能很难。若使用 bridges，要注意任何落在 demon 身上的 raising <a href="Bridge.html">bridge</a> 都会解体，而且 demons 的内部温度很容易远超 <a href="../pages/Steel.html">steel</a> 或 <a href="../pages/Iron.html">iron</a> 的熔点，使它们在经过时导致桥解体。由于它们数量众多，containment 是任何击败其尝试中重要的一部分——打两个 25 只的 <a href="../pages/Group.html">group</a> 比打一个 50 只的 group 容易得多。</p>
+<p>有位特别绅士的 Bay12 论坛用户 AussieGuy（AussieGuy），找到一种辅助把一整次 demonic invasion 一次性处置掉的 ingenious（精妙）方法：一种名为 “the dwarven checkerboard”（矮人棋盘格）的矮人小聪明。(Source 来源)</p>
+<p>当使用 forbidden hatches 来控制 demons 的流量时，注意某些 demons 可能以 CANOPENDOORS 未设置的方式生成，所以一旦你 unforbid 那道舱口盖，只有能开门的 demons 会穿门而过——不能开门的那些会停留在舱口盖后面，哪怕它 passable（可通行）。</p>
+<h3 id="Traps">陷阱</h3>
+<p>由于所有 demons 都 avoid traps（避开陷阱），捕捉 demons 可能非常困难——但不是不可能。当 demons 被 webbed（被网缠住）时，它们变得 vulnerable to traps（易受陷阱影响），所以若你能找到办法把 <a href="../pages/Web.html">web</a> 弄到你的陷阱上，demons 会像任何其它生物（包括你自己的 dwarves！）一样受影响。</p>
+<p>否则，可以使用 advanced triggered traps（高级触发陷阱）。Demons 不会触发 <a href="../pages/Pressure_plates.html">pressure plates</a>（压力板），但若你能 contain 他们，retracting upright spikes（收回直立尖刺）、casting them into <a href="../pages/Obsidian.html">obsidian</a>（将它们浇铸进黑曜石）、或 caving a portion of <a href="../pages/Mountain.html">mountain</a> onto them（塌一截山到它们身上）都有效。任何涉及此类陷阱的计划都必须既能 bait（诱饵）demons 到你想要的位置，又能 <a href="../pages/Keep.html">keep</a> them where you want them（让它们留在你想要的位置）。<a href="../pages/Tame_animals.html">Tame animals</a> 似乎能很好地作诱饵，但它们被杀时需要更换。Bridges 可用来 contain demons，但要警惕上文所述的解体风险。</p>
+<p>许多 traps 都需要以应对极端温度的潜力来设计。<a href="Obsidian.html">Obsidian</a> trappers 会发现浇铸过程中使用的 <a href="Water.html">water</a> 在接触 magma 之前 boiling into <a href="../pages/Steam.html">steam</a>（沸腾成蒸汽）。Frequently（频繁地），由 fire 或 steam 制成的 demons 在死亡时会 explode（爆炸），把附近的生物和 <a href="Furniture.html">furniture</a> 烧烫。这种效果可能摧毁 upright spikes，使你留下一间装满 demons 的 trap chamber（陷阱室），而你却没有办法处理它们。Demons 不会 directly destroy supports（直接摧毁支撑），但足够热的 demon 可能 just through <a href="../pages/Heat.html">heat</a> <a href="../pages/Damage.html">damage</a>（仅通过热量伤害）就造成附近 supports 的毁坏。一名 clever dwarf 也许能找到办法把这转化为优势，如果这种生物存在的话，只可惜并非如此。</p>
+<h3 id="Ranged_combat">远程战斗</h3>
+<p>Ranged <a href="Combat.html">combat</a> 听起来很吸引人，尤其面对在死亡时以 unimaginable heat（难以想象的热量）爆炸的 demons，但应仔细考虑。大多数 demons 的远程攻击远比 <a href="../pages/Marksdwarves.html">marksdwarves</a> 的更强。由弱材料制成的 demons 可被 <a href="../pages/Bolts.html">bolts</a> 轻易 <a href="../pages/Kill.html">kill</a> 或 dismember，但由更强材料组成的 inorganic demons 只会 suffered chipped "<a href="../pages/Bones.html">bones</a>"（遭受“骨头”崩裂）。</p>
+<p><a href="../pages/Fortifications.html">Fortifications</a>（工事）很吸引人，因为它们可直接挖进 <a href="Adamantine.html">adamantine</a>（精金），而且无需 ever exposing your <a href="../pages/Fortress.html">fortress</a> to a <a href="../pages/Path.html">path</a> to the demons（让要塞暴露出通往 demons 的路径）就能做到。哪怕是由 steam 制成的 demons，除非 <a href="../pages/Fortification.html">fortification</a> submerged in 7/7 water or magma（被 7/7 的水或岩浆淹没），否则无法穿过。用 <a href="Syndrome.html">syndrome</a> attacks（综合征攻击）的 demons 即使没有 pathway 也可能透过 fortifications 攻击你，尽管它们似乎这么做得不如有通路时频繁。</p>
+<p>话虽如此，若你能 contain 住一群由弱材料组成的 demons，marksdwarves 可以非常 effective（有效）。</p>
+<h3 id="Melee_combat">近战战斗</h3>
+<p>Demons 是非常 frightening 的 <a href="../pages/Melee.html">melee</a> opponents（可怕的近战对手），因为单只就 nearly the size of a megabeast（大小近似巨兽）、extremely fast（极快），且拥有 tremendous natural <a href="../pages/Combat_skills.html">combat skills</a>（巨大的天然战斗技能）。这已经够糟了，但它们往往成页地来而非个体。不过，demons 在 melee combat（近战）中仍可被击败。</p>
+<p>尽管攻击强大，许多 demons 由非常 flimsy materials（脆弱材料）构成，如 <a href="../pages/Salt.html">salt</a>（盐）、snow（雪）、steam（蒸汽）或 <a href="../pages/Filth.html">filth</a>（污垢）。强力一拳就能 decapitate（斩首）这类生物。然而，有些 demons 可由硬得多的材料制成，把一只由 minerals（矿物）或 armor-quality <a href="Metal.html">metal</a>（盔甲级金属）组成的 demon 放倒可能非常困难。Blunt weapons 对弱材料 demons 可谓 reasonably effective（相当有效），尽管钝的地位也能 sever limbs and <a href="../pages/Body_parts.html">body parts</a>（切断肢体与身体部位），但远不如它们对付承受痛楚与失血的 earthly foes（尘世敌人）那样有效；没有 internal organs 或 <a href="../pages/Blood.html">blood</a> loss（失血），<a href="../pages/Piercing.html">piercing</a> weapons（穿刺武器）相对无效。好的 <a href="../pages/Slashing.html">slashing</a> weapons（劈砍武器）可靠地放倒任何材料类型的 demons。</p>
+<p>Melee combat 的挑战在于如何处理数量 enormous（庞大）、强大的战斗者，同时保护自己免受 area-of-effect syndrome attacks（范围综合征攻击）和 death explosions（死亡爆炸）。通过 labyrinthine battleground（迷宫式战场）restricting visibility（限制视野）是个不错的起点。Area effects 提示用 successive small waves of melee dwarves（一波波小型近战矮人纵队）迎战，但若 dwarves 太少，他们会被 hundreds of angry demons（成百上千愤怒的恶魔）在造成任何 dent（击破口）之前屠杀。</p>
+<p>在所有情况下，你的 demon-fighting melee dwarves 应装备得非常好、护甲精良（<a href="Steel.html">steel</a> 和 adamantine 钢与精金），并在相关 combat <a href="../pages/Skills.html">skills</a> 中至少在某些（若非全部）达到 <a href="../pages/Legendary.html">Legendary</a>（传奇）。</p>
+<h3 id="Clean-up">清理</h3>
+<p>不幸的是，demons 一波被处理后，还没结束。Syndrome-bearing dust and <a href="Blood.html">blood</a>（带综合征的尘与血）可能遍布战场和你的幸存者，可能很难 isolate and contain（隔离和封堵）。有些 dwarves 可能把 burning <a href="../pages/Items.html">items</a>（燃烧物品）从与非常 <a href="../pages/Hot.html">hot</a> demons 的遭遇中带回来。幸存者都应穿过一浅水池 shallow <a href="../pages/Pool.html">pool</a> of water，把自己和装备冲洗干净并扑灭任何火焰。任何用于战斗的通路最好 <a href="../pages/Abandon.html">abandon</a> and walled up（放弃并封墙）。Demons 会继续像地表 wildlife 一样从地图边缘进入 Underworld，但走的路径与初始波次不同，甚至有 simple unobstructed path（简单无碍通道）通往你的要塞时也满足于在 Underworld 中游荡。</p>
+<h2 id="Killed_demons">已击杀恶魔</h2>
+<p>只有 unintelligent demons（无智能恶魔）才可被 butchered（屠宰），屠宰它们会产出类似于 forgotten beasts 的产品，包括 copious amounts of <a href="../pages/Meat.html">meat</a> and bones（大量的肉与骨）、vividly-colored <a href="../pages/Hair.html">hair</a>（色泽鲜明的毛发）、feathers（羽毛）、scales or <a href="../pages/Chitin.html">chitin</a>（鳞片或甲壳）、以及如果 demon 有的话 <a href="../pages/Shells.html">shells</a>（壳）。从 demons 处获得的所有材料 <a href="../pages/Value_multiplier.html">value multiplier</a> 为 1，不比它们的 mundane counterparts（凡俗同类）好多少。</p>
+<p>Inorganic demons 不能被屠宰，杀掉它们后你只能得到一具 massive demonic <a href="../pages/Corpse.html">corpse</a>（巨大的恶魔尸体），用于某种 dwarven trick（矮人小聪明）。</p>
+<p>Demons 恐怕不知道，尽管它们的利爪与火焰无法 <a href="../pages/Pierce.html">pierce</a> 封住它们的 adamantine，一把简单的 <a href="../pages/Copper.html">copper</a> <a href="../pages/Pick.html">pick</a>（铜镐）（或任何其它 kind of pick 镐种）只要花足够时间和努力，就能 <a href="../pages/Dig.html">dig</a> right through it（直接挖穿它）。但愿 <a href="../pages/Armok.html">Armok</a> 禁止这些 unholy creatures（不圣生物）碰到任何一把这样的镐。</p>
+<p><span class="img-ph">🖼 D4Dwarf.png</span> 本篇或章节已被评为 <a href="../pages/D_for_dwarf.html">D for Dwarf</a>（矮人 D 级）。其中可能包含机智的幽默、不那么机智的幽默、糟糕的幽默、内部笑话、流行文化引用和对 Bay12 论坛的引用。不要相信你读到的一切，如果你错过了一些引用，也不要担心——那是不可避免的。</p>
+<table class="wt"><tr><th>矮人语（Dwarven）：</th><td>uthgúr</td></tr><tr><th>精灵语（<a href="../pages/Elven.html">Elven</a>）：</th><td>slevina</td></tr><tr><th>哥布林语（Goblin）：</th><td>arstruk</td></tr><tr><th>人类语（<a href="../pages/Human.html">Human</a>）：</th><td>rohir</td></tr></table>
+<p><b>恶魔名称与生成代码（demon_names，原始文件，未译）</b></p>
+<pre>demon_names={
+    {name="demon",names="demons",name_adj="demonic",cond=function(options) return true end},
+    {name="devil",names="devils",name_adj="devilish",cond=function(options) return true end},
+    {name="fiend",names="fiends",name_adj="fiendish",cond=function(options) return true end},
+    {name="brute",names="brutes",name_adj="brutish",cond=function(options) return adj_exploitable_check(options.fadj) end},
+    {name="monster",names="monsters",name_adj="monster",cond=function(options) return true end},
+    {name="spirit",names="spirits",name_adj="spirit",cond=function(options) return options.intangible end},
+    {name="ghost",names="ghosts",name_adj="ghost",cond=function(options) return options.intangible end},
+    {name="banshee",names="banshees",name_adj="banshee",cond=function(options) return options.intangible end},
+    {name="haunt",names="haunts",name_adj="haunt",cond=function(options) return options.intangible end},
+    {name="phantom",names="phantoms",name_adj="phantom",cond=function(options) return options.intangible end},
+    {name="specter",names="specters",name_adj="specter",cond=function(options) return options.intangible end},
+    {name="wraith",names="wraiths",name_adj="wraith",cond=function(options) return options.intangible end},
+}
+
+creatures.demon.default=function(demon_type,difficulty,tok)
+    local tbl={}
+    local l2=get_debug_logger(2)
+    l2(tok,demon_type,difficulty)
+    local options={
+        is_evil=true,
+        pick_sphere_rcm=true,
+        strong_attack_tweak=true,
+        always_nobreathe=true,
+        force_goo=true,
+        intangible_flier=true,
+        fixed_temp=10040,
+        forced_odor_chance=2,
+        forced_odor_string="brimstone",
+        forced_odor_level=90,
+        sickness_name="demon sickness",
+        feature_flavor_adj=true,
+        fire_immune=true,
+        token=tok
+    }
+    if demon_type=="unique" then
+        tbl=split_to_lines(tbl,[[
+[UNIQUE_DEMON]
+[SPREAD_EVIL_SPHERES_IF_RULER]
+
+[NATURAL_SKILL:WRESTLING:14]
+[NATURAL_SKILL:BITE:14]
+[NATURAL_SKILL:GRASP_STRIKE:14]
+[NATURAL_SKILL:STANCE_STRIKE:14]
+[NATURAL_SKILL:MELEE_COMBAT:14]
+[NATURAL_SKILL:RANGED_COMBAT:14]
+[NATURAL_SKILL:DODGING:14]
+[NATURAL_SKILL:SITUATIONAL_AWARENESS:14]
+
+[CAN_LEARN][CAN_SPEAK][DIFFICULTY:10]
+        ]])
+        options.humanoidable_only=true
+        options.can_learn=true
+    else
+        tbl=split_to_lines(tbl,[[
+[DEMON]
+
+[NATURAL_SKILL:WRESTLING:10]
+[NATURAL_SKILL:BITE:10]
+[NATURAL_SKILL:GRASP_STRIKE:10]
+[NATURAL_SKILL:STANCE_STRIKE:10]
+[NATURAL_SKILL:MELEE_COMBAT:10]
+[NATURAL_SKILL:RANGED_COMBAT:10]
+[NATURAL_SKILL:DODGING:10]
+[NATURAL_SKILL:SITUATIONAL_AWARENESS:10]
+        ]])
+        if(demon_type=="humanoid_beast") then options.humanoidable_only=true end
+        if one_in(2) then 
+            tbl[#tbl+1]="[CAN_LEARN][CAN_SPEAK]"
+            options.can_learn=true
+        end
+        tbl=split_to_lines(tbl,[[
+[LARGE_ROAMING]
+[LARGE_PREDATOR][DIFFICULTY:]]..tostring(difficulty)..[[
+[BIOME:SUBTERRANEAN_CHASM]
+[UNDERGROUND_DEPTH:5:5]
+[POPULATION_NUMBER:5:10]
+[CLUSTER_NUMBER:1:5]
+]])
+        options.fallback_pref_str="horrifying features"
+    end
+    pick_random({
+        function()
+            tbl[#tbl+1]="[CASTE:FEMALE]"
+            tbl[#tbl+1]="[FEMALE]"
+            tbl[#tbl+1]="[CASTE:MALE]"
+            tbl[#tbl+1]="[MALE]"
+            tbl[#tbl+1]="[SELECT_CASTE:ALL]"
+        end,
+        function()
+            tbl[#tbl+1]="[MALE]"
+        end,
+        function()
+            tbl[#tbl+1]="[FEMALE]"
+        end,
+        function()
+            tbl[#tbl+1]="[NO_GENDER]"
+        end
+    })()
+    tbl=split_to_lines(tbl,[[[PHYS_ATT_RANGE:STRENGTH:450:1050:1150:1250:1350:1550:2250]
+[PHYS_ATT_RANGE:TOUGHNESS:450:1050:1150:1250:1350:1550:2250]
+[PHYS_ATT_RANGE:ENDURANCE:450:1050:1150:1250:1350:1550:2250]
+[PHYS_ATT_RANGE:RECUPERATION:450:1050:1150:1250:1350:1550:2250]
+[PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500]
+[MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000]
+[MENT_ATT_RANGE:FOCUS:1250:1500:1750:2000:2500:3000:5000]
+[MENT_ATT_RANGE:WILLPOWER:1250:1500:1750:2000:2500:3000:5000]
+[MENT_ATT_RANGE:PATIENCE:0:333:666:1000:2333:3666:5000]
+[MENT_ATT_RANGE:MEMORY:1250:1500:1750:2000:2500:3000:5000]
+[MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250]
+[MENT_ATT_RANGE:MUSICALITY:0:333:666:1000:2333:3666:5000]
+[MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500]
+[PERSONALITY:ANXIETY_PROPENSITY:0:0:0]
+[PERSONALITY:DEPRESSION_PROPENSITY:0:0:0]
+[PERSONALITY:BASHFUL:0:0:0]
+[PERSONALITY:STRESS_VULNERABILITY:0:0:0]
+[PERSONALITY:FRIENDLINESS:0:0:0]
+[PERSONALITY:ASSERTIVENESS:100:100:100]
+[PERSONALITY:DISDAIN_ADVICE:100:100:100]
+[PERSONALITY:CHEER_PROPENSITY:0:0:0]
+[PERSONALITY:GRATITUDE:0:0:0]
+[PERSONALITY:TRUST:0:0:0]
+[PERSONALITY:ALTRUISM:0:0:0]
+[PERSONALITY:SWAYED_BY_EMOTIONS:0:0:0]
+[PERSONALITY:CRUELTY:100:100:100]
+[PERSONALITY:PRIDE:100:100:100]
+[PERSONALITY:GREED:100:100:100]
+[NO_DRINK][NO_EAT][NO_SLEEP]
+[BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]
+[BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110]
+[MAGMA_VISION]
+[EVIL]
+[FANCIFUL]
+[SUPERNATURAL]
+]])
+    add_regular_tokens(tbl,options)
+    local available_sphere_cur={}
+    local available_sphere={}
+    options.spheres={}
+    l2("Starting spheres")
+    for k,v in pairs(world.spheres) do
+        available_sphere_cur[k]=true
+        available_sphere[k]=true
+    end
+    --ANY SPHERE COLLECTION + ONE EVIL + NO PURE GOOD/CIVIS/FLUFF STUFF
+    available_sphere_cur.AGRICULTURE=false;
+    available_sphere_cur.BALANCE=false;
+    available_sphere_cur.CHARITY=false;
+    available_sphere_cur.CONSOLATION=false;
+    available_sphere_cur.COURAGE=false;
+    available_sphere_cur.DUTY=false;
+    available_sphere_cur.FAMILY=false;
+    available_sphere_cur.FERTILITY=false;
+    available_sphere_cur.FESTIVALS=false;
+    available_sphere_cur.FORGIVENESS=false;
+    available_sphere_cur.FREEDOM=false;
+    available_sphere_cur.GENEROSITY=false;
+    available_sphere_cur.HAPPINESS=false;
+    available_sphere_cur.HEALING=false;
+    available_sphere_cur.HOSPITALITY=false;
+    available_sphere_cur.JUSTICE=false;
+    available_sphere_cur.LABOR=false;
+    available_sphere_cur.LOVE=false;
+    available_sphere_cur.LOYALTY=false;
+    available_sphere_cur.MARRIAGE=false;
+    available_sphere_cur.MERCY=false;
+    available_sphere_cur.OATHS=false;
+    available_sphere_cur.PEACE=false;
+    available_sphere_cur.PREGNANCY=false;
+    available_sphere_cur.RAINBOWS=false;
+    available_sphere_cur.REVELRY=false;
+    available_sphere_cur.SACRIFICE=false;
+    available_sphere_cur.TRADE=false;
+    available_sphere_cur.TRAVELERS=false;
+    available_sphere_cur.TRUTH=false;
+    available_sphere_cur.VALOR=false;
+    available_sphere_cur.WISDOM=false;
+    local branch_number=trandom(2)+1
+    while branch_number &gt; 0 do
+        local candidates={}
+        -- not cleverness, just paranoia
+        if branch_number&lt;=1 then
+            for k,v in ipairs(evil_spheres) do
+                if available_sphere_cur[v] then candidates[#candidates+1]=v end
+            end
+        end
+        if #candidates==0 then
+            for k,v in pairsByKeys(available_sphere_cur) do
+                if v then candidates[#candidates+1]=k end
+            end
+        end
+        if #candidates then
+            local new_s = pick_random(candidates)
+            add_sphere_mpp(options.spheres,new_s,available_sphere,available_sphere_cur)
+            while one_in(2) do
+                candidates={}
+                for k,v in pairsByKeys(world.spheres[new_s].friends) do
+                    if available_sphere_cur[k] then
+                        candidates[#candidates+1]=k
+                    end
+                end
+                new_s = pick_random(candidates)
+                if new_s then
+                    add_sphere_mpp(options.spheres,new_s,available_sphere,available_sphere_cur)
+                else
+                    break
+                end
+            end
+        end
+        branch_number = branch_number-1
+    end
+    l2("Done with spheres")
+    options.beast_only=demon_type=="humanoid_beast" or demon_type=="beast"
+    if demon_type=="flying_spirit" then
+        options.always_insubstantial=true
+        options.always_make_uniform=true
+    end
+    populate_sphere_info(tbl,options)
+    local rcp=get_random_creature_profile(options)
+    local body_size = difficulty==6 and (400000+trandom(9)*10000 + trandom(11)*1000) or (10000000)
+    add_body_size(tbl,math.max(body_size, rcp.min_size),options)
+    tbl[#tbl+1]="[CREATURE_TILE:'&amp;']"
+    build_procgen_creature(rcp,tbl,options)
+    tbl[#tbl+1]="[GO_TO_START]"
+    options.flavor_adj = options.flavor_adj or {}
+    options.potential_end_phrase = options.potential_end_phrase or {}
+    local name_str=""
+    if (#options.flavor_adj&gt;0 or #options.potential_end_phrase&gt;0) and one_in(3) then
+        if trandom(#options.flavor_adj + #options.potential_end_phrase) &gt; #options.flavor_adj then
+            options.eadj=pick_random(options.potential_end_phrase)
+            local name=pick_random_conditional(demon_names,"cond",options)
+            name_str=name.name..options.eadj..":"..name.names..options.eadj..":"..name.name_adj..options.eadj
+        else
+            options.fadj=pick_random(options.flavor_adj)
+            local name=pick_random_conditional(demon_names,"cond",options)
+            name_str=options.fadj.." "..name.name..":"..options.fadj.." "..name.names..":"..name.name_adj
+        end
+    elseif not options.name_mat or #options.name_mat==0 then
+        local name=pick_random_conditional(demon_names,"cond",options)
+        name_str=rcp.name_string.." "..name.name..":"..rcp.name_string.." "..name.names..":"..rcp.name_string.." "..name.name_adj
+    else
+        local name=pick_random_conditional(demon_names,"cond",options)
+        local nmm=pick_random(options.name_mat)
+        if one_in(2) then
+            name_str=name.name.." of "..nmm..":"..name.names.." of "..nmm..":"..name.name.." of "..nmm
+        else
+            name_str=nmm.." "..name.name..":"..nmm.." "..name.names..":"..nmm..":"..name.name_adj
+        end
+    end
+    if name_str=="" then
+        local name=pick_random_conditional(demon_names,"cond",options)
+        name_str=rcp.name_string.." "..name.name..":"..rcp.name_string.." "..name.names..":"..rcp.name_string.." "..name.name_adj
+    end
+    if name_str=="" then
+        name_str="glitch demon:glitch demons:glitch demon"
+    end
+    tbl[#tbl+1]="[NAME:"..name_str.."]"
+    tbl[#tbl+1]="[CASTE_NAME:"..name_str.."]"
+    return {raws=tbl,weight=1}
+end</pre>
+<p><b>示例原始文件（Example raws，摘自 0.47 world.sav，未译）</b></p>
+<pre>Example raws (as extracted from 0.47 world.sav) [OBJECT:CREATURE] [CREATURE:DEMON_1] [NAME:brine brute:brine brutes:brine brute] [CASTE_NAME:brine brute:brine brutes:brine brute] [GENERATED] [DEMON] [NATURAL_SKILL:WRESTLING:10] [NATURAL_SKILL:BITE:10] [NATURAL_SKILL:GRASP_STRIKE:10] [NATURAL_SKILL:STANCE_STRIKE:10] [NATURAL_SKILL:MELEE_COMBAT:10] [NATURAL_SKILL:RANGED_COMBAT:10] [NATURAL_SKILL:DODGING:10] [NATURAL_SKILL:SITUATIONAL_AWARENESS:10] [LARGE_ROAMING] [LARGE_PREDATOR] [DIFFICULTY:10] [BIOME:SUBTERRANEAN_CHASM] [UNDERGROUND_DEPTH:5:5] [POPULATION_NUMBER:5:10] [CLUSTER_NUMBER:1:5] [FEMALE] [PHYS_ATT_RANGE:STRENGTH:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:TOUGHNESS:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:ENDURANCE:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:RECUPERATION:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500] [MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:FOCUS:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:WILLPOWER:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:PATIENCE:0:333:666:1000:2333:3666:5000] [MENT_ATT_RANGE:MEMORY:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250] [MENT_ATT_RANGE:MUSICALITY:0:333:666:1000:2333:3666:5000] [MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500] [PERSONALITY:ANXIETY_PROPENSITY:0:0:0] [PERSONALITY:DEPRESSION_PROPENSITY:0:0:0] [PERSONALITY:BASHFUL:0:0:0] [PERSONALITY:STRESS_VULNERABILITY:0:0:0] [PERSONALITY:FRIENDLINESS:0:0:0] [PERSONALITY:ASSERTIVENESS:100:100:100] [PERSONALITY:DISDAIN_ADVICE:100:100:100] [PERSONALITY:CHEER_PROPENSITY:0:0:0] [PERSONALITY:GRATITUDE:0:0:0] [PERSONALITY:TRUST:0:0:0] [PERSONALITY:ALTRUISM:0:0:0] [PERSONALITY:SWAYED_BY_EMOTIONS:0:0:0] [PERSONALITY:CRUELTY:100:100:100] [PERSONALITY:PRIDE:100:100:100] [PERSONALITY:GREED:100:100:100] [NO_DRINK] [NO_EAT] [NO_SLEEP] [BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110] [BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110] [MAGMA_VISION] [EVIL] [FANCIFUL] [SUPERNATURAL] [AMPHIBIOUS] [PETVALUE:2000] [GRASSTRAMPLE:20] [BUILDINGDESTROYER:2] [ALL_ACTIVE] [SWIMS_INNATE] [TRAPAVOID] [NOPAIN] [NOSTUN] [NONAUSEA] [NOFEAR] [NOEXERT] [NO_DIZZINESS] [NO_FEVERS] [LARGE_PREDATOR] [SPHERE:FISHING] [SPHERE:HUNTING] [SPHERE:MISERY] [SPHERE:TORTURE] [BODY_SIZE:0:0:10000000] [CREATURE_TILE:'&amp;'] [NO_THOUGHT_CENTER_FOR_MOVEMENT] [BODY:RCP_BASIC_BODY_STANCE_WITH_HEAD_FLAG:RCP_TWO_FLIGHTLESS_WINGS] [TISSUE:UNIFORM_TIS] [TISSUE_NAME:tissue:NP] [TISSUE_MATERIAL:SALT] [TISSUE_MAT_STATE:SOLID_POWDER] [MUSCULAR] [FUNCTIONAL] [STRUCTURAL] [RELATIVE_THICKNESS:1] [CONNECTS] [TISSUE_SHAPE:LAYER] [TISSUE_LAYER:BY_CATEGORY:ALL:UNIFORM_TIS] [BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS] [BODY_DETAIL_PLAN:HUMANOID_HEAD_POSITIONS] [BODY_DETAIL_PLAN:HUMANOID_RELSIZES] [NOT_LIVING] [NOT_BUTCHERABLE] [COLOR:7:0:1] [NOBREATHE] [EXTRAVISION] [FLIER] [FIXED_TEMP:10040] [FIREIMMUNE] [GAIT:SWIM:Maximum Swim Speed:725:10:3:2175:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:SWIM:Faster Swim:1450:5:3:2175:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:SWIM:Fast Swim:2175:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:SWIM:Swim:2900:NO_BUILD_UP:0] [GAIT:SWIM:Slow Swim:3900:NO_BUILD_UP:0] [GAIT:SWIM:Creeping Swim:5900:NO_BUILD_UP:0] [GAIT:FLY:Maximum Flight Speed:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:FLY:Faster Flight:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:FLY:Fast Flight:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:FLY:Fly:900:NO_BUILD_UP:0] [GAIT:FLY:Slow Flight:1900:NO_BUILD_UP:0] [GAIT:FLY:Hover:2900:NO_BUILD_UP:0] [GAIT:WALK:Scramble:725:10:3:2175:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:WALK:Faster Crawl:1450:5:3:2175:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:WALK:Fast Crawl:2175:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:WALK:Crawl:2900:NO_BUILD_UP:0] [GAIT:WALK:Slow Crawl:5900:NO_BUILD_UP:0] [GAIT:WALK:Creep:8900:NO_BUILD_UP:0] [GAIT:CRAWL:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:CRAWL:Faster Crawl:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:CRAWL:Fast Crawl:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:CRAWL:Crawl:900:NO_BUILD_UP:0] [GAIT:CRAWL:Slow Crawl:1900:NO_BUILD_UP:0] [GAIT:CRAWL:Creep:2900:NO_BUILD_UP:0] [DESCRIPTION:A towering slug composed of salt. It has wings and it has a gaunt appearance.] [PREFSTRING:horrifying features]</pre>
+<p><b>示例 UNIQUE_DEMON 原始文件（摘自 0.47 world.sav，未译）</b></p>
+<pre>Example [UNIQUE_DEMON] raws (as extracted from 0.47 world.sav) [OBJECT:CREATURE] [CREATURE:DEMON_3] [NAME:clear devil:clear devils:clear devilish] [CASTE_NAME:clear devil:clear devils:clear devilish] [GENERATED] [UNIQUE_DEMON] [SPREAD_EVIL_SPHERES_IF_RULER] [NATURAL_SKILL:WRESTLING:14] [NATURAL_SKILL:BITE:14] [NATURAL_SKILL:GRASP_STRIKE:14] [NATURAL_SKILL:STANCE_STRIKE:14] [NATURAL_SKILL:MELEE_COMBAT:14] [NATURAL_SKILL:RANGED_COMBAT:14] [NATURAL_SKILL:DODGING:14] [NATURAL_SKILL:SITUATIONAL_AWARENESS:14] [CAN_LEARN] [CAN_SPEAK] [DIFFICULTY:10] [NO_GENDER] [PHYS_ATT_RANGE:STRENGTH:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:TOUGHNESS:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:ENDURANCE:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:RECUPERATION:450:1050:1150:1250:1350:1550:2250] [PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500] [MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:FOCUS:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:WILLPOWER:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:PATIENCE:0:333:666:1000:2333:3666:5000] [MENT_ATT_RANGE:MEMORY:1250:1500:1750:2000:2500:3000:5000] [MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250] [MENT_ATT_RANGE:MUSICALITY:0:333:666:1000:2333:3666:5000] [MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500] [PERSONALITY:ANXIETY_PROPENSITY:0:0:0] [PERSONALITY:DEPRESSION_PROPENSITY:0:0:0] [PERSONALITY:BASHFUL:0:0:0] [PERSONALITY:STRESS_VULNERABILITY:0:0:0] [PERSONALITY:FRIENDLINESS:0:0:0] [PERSONALITY:ASSERTIVENESS:100:100:100] [PERSONALITY:DISDAIN_ADVICE:100:100:100] [PERSONALITY:CHEER_PROPENSITY:0:0:0] [PERSONALITY:GRATITUDE:0:0:0] [PERSONALITY:TRUST:0:0:0] [PERSONALITY:ALTRUISM:0:0:0] [PERSONALITY:SWAYED_BY_EMOTIONS:0:0:0] [PERSONALITY:CRUELTY:100:100:100] [PERSONALITY:PRIDE:100:100:100] [PERSONALITY:GREED:100:100:100] [NO_DRINK] [NO_EAT] [NO_SLEEP] [BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110] [BODY_APPEARANCE_MODIFIER:BROADNESS:90:95:98:100:102:105:110] [MAGMA_VISION] [EVIL] [FANCIFUL] [SUPERNATURAL] [AMPHIBIOUS] [PETVALUE:2000] [GRASSTRAMPLE:20] [BUILDINGDESTROYER:2] [ALL_ACTIVE] [SWIMS_INNATE] [TRAPAVOID] [NOPAIN] [NOSTUN] [NONAUSEA] [NOFEAR] [NOEXERT] [NO_DIZZINESS] [NO_FEVERS] [LARGE_PREDATOR] [SPHERE:BLIGHT] [SPHERE:DEATH] [SPHERE:MURDER] [SPHERE:TWILIGHT] [BODY_SIZE:0:0:10000000] [CREATURE_TILE:'&amp;'] [BODY:RCP_UPPER_BODY:RCP_LOWER_BODY:RCP_NECK:RCP_HEAD:RCP_TWO_PART_ARMS:RCP_TWO_PART_LEGS:RCP_TAIL:RCP_4_FINGERS:RCP_4_TOES:RCP_LUNGS:RCP_HEART:RCP_GUTS:RCP_THROAT:RCP_SPINE:RCP_UPPER_SPINE:RCP_BRAIN:RCP_SKULL:RCP_MOUTH:RCP_TONGUE:RCP_TEETH:RCP_RIBS] [CANOPENDOORS] [EQUIPS] [BODY_DETAIL_PLAN:STANDARD_MATERIALS] [REMOVE_MATERIAL:SKIN] [REMOVE_MATERIAL:HAIR] [USE_MATERIAL_TEMPLATE:SCALE:SCALE_TEMPLATE] [BODY_DETAIL_PLAN:STANDARD_TISSUES] [REMOVE_TISSUE:SKIN] [REMOVE_TISSUE:HAIR] [USE_TISSUE_TEMPLATE:SCALE:SCALE_TEMPLATE] [BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:SCALE:FAT:MUSCLE:BONE:CARTILAGE] [BODY_DETAIL_PLAN:STANDARD_HEAD_POSITIONS] [BODY_DETAIL_PLAN:HUMANOID_HEAD_POSITIONS] [BODY_DETAIL_PLAN:HUMANOID_RIBCAGE_POSITIONS] [BODY_DETAIL_PLAN:HUMANOID_RELSIZES] [USE_MATERIAL_TEMPLATE:SINEW:SINEW_TEMPLATE] [TENDONS:LOCAL_CREATURE_MAT:SINEW:200] [LIGAMENTS:LOCAL_CREATURE_MAT:SINEW:200] [HAS_NERVES] [NOBREATHE] [EXTRAVISION] [FIXED_TEMP:10040] [SELECT_MATERIAL:SCALE] [STATE_COLOR:ALL_SOLID:CLEAR] [COLOR:0:0:1] [SELECT_TISSUE_LAYER:HEART:BY_CATEGORY:HEART] [PLUS_TISSUE_LAYER:SCALE:BY_CATEGORY:THROAT] [TL_MAJOR_ARTERIES] [USE_MATERIAL_TEMPLATE:GOO:GOO_TEMPLATE] [BLOOD:LOCAL_CREATURE_MAT:GOO:LIQUID] [USE_MATERIAL_TEMPLATE:CLAW:NAIL_TEMPLATE] [USE_TISSUE_TEMPLATE:CLAW:CLAW_TEMPLATE] [TISSUE_LAYER:BY_CATEGORY:FINGER:CLAW:FRONT] [TISSUE_LAYER:BY_CATEGORY:TOE:CLAW:FRONT] [USE_MATERIAL_TEMPLATE:POISON:CREATURE_EXTRACT_TEMPLATE] [ENTERS_BLOOD] [SYNDROME] [SYN_NAME:demon sickness] [SYN_AFFECTED_CLASS:GENERAL_POISON] [SYN_IMMUNE_CREATURE:DEMON_3:ALL] [SYN_INJECTED] [SYN_CONTACT] [SYN_INHALED] [SYN_INGESTED] [CE_DROWSINESS:SEV:100:PROB:100:START:565:PEAK:1649:END:4938:RESISTABLE:SIZE_DELAYS:SIZE_DILUTES] [SECRETION:LOCAL_CREATURE_MAT:POISON:LIQUID:BY_CATEGORY:ALL:SCALE] [FIREIMMUNE] [ATTACK:PUNCH:BODYPART:BY_TYPE:GRASP] [ATTACK_SKILL:GRASP_STRIKE] [ATTACK_VERB:punch:punches] [ATTACK_CONTACT_PERC:100] [ATTACK_PREPARE_AND_RECOVER:2:2] [ATTACK_FLAG_WITH] [ATTACK_PRIORITY:MAIN] [ATTACK:KICK:BODYPART:BY_TYPE:STANCE] [ATTACK_SKILL:STANCE_STRIKE] [ATTACK_VERB:kick:kicks] [ATTACK_CONTACT_PERC:100] [ATTACK_PREPARE_AND_RECOVER:2:2] [ATTACK_FLAG_WITH] [ATTACK_PRIORITY:MAIN] [ATTACK_FLAG_BAD_MULTIATTACK] [ATTACK:BITE:CHILD_BODYPART_GROUP:BY_CATEGORY:HEAD:BY_CATEGORY:TOOTH] [ATTACK_SKILL:BITE] [ATTACK_VERB:bite:bites] [ATTACK_CONTACT_PERC:100] [ATTACK_PENETRATION_PERC:100] [ATTACK_PREPARE_AND_RECOVER:2:2] [ATTACK_FLAG_EDGE] [ATTACK_PRIORITY:MAIN] [ATTACK_FLAG_CANLATCH] [ATTACK:FSCRATCH:CHILD_TISSUE_LAYER_GROUP:BY_TYPE:GRASP:BY_CATEGORY:ALL:CLAW] [ATTACK_SKILL:GRASP_STRIKE] [ATTACK_VERB:scratch:scratches] [ATTACK_CONTACT_PERC:100] [ATTACK_PENETRATION_PERC:100] [ATTACK_PREPARE_AND_RECOVER:2:2] [ATTACK_FLAG_EDGE] [ATTACK_PRIORITY:MAIN] [ATTACK:TSCRATCH:CHILD_TISSUE_LAYER_GROUP:BY_TYPE:STANCE:BY_CATEGORY:ALL:CLAW] [ATTACK_SKILL:STANCE_STRIKE] [ATTACK_VERB:scratch:scratches] [ATTACK_CONTACT_PERC:100] [ATTACK_PENETRATION_PERC:100] [ATTACK_PREPARE_AND_RECOVER:2:2] [ATTACK_FLAG_EDGE] [ATTACK_PRIORITY:MAIN] [ATTACK_FLAG_BAD_MULTIATTACK] [SELECT_MATERIAL:ALL] [MAT_FIXED_TEMP:10040] [HEATDAM_POINT:NONE] [COLDDAM_POINT:NONE] [IGNITE_POINT:NONE] [GAIT:SWIM:Maximum Swim Speed:725:10:3:2175:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:SWIM:Faster Swim:1450:5:3:2175:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:SWIM:Fast Swim:2175:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:SWIM:Swim:2900:NO_BUILD_UP:0] [GAIT:SWIM:Slow Swim:3900:NO_BUILD_UP:0] [GAIT:SWIM:Creeping Swim:5900:NO_BUILD_UP:0] [GAIT:WALK:Sprint:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:WALK:Run:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:WALK:Jog:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:WALK:Walk:900:NO_BUILD_UP:0] [GAIT:WALK:Stroll:1900:NO_BUILD_UP:0] [GAIT:WALK:Creep:2900:NO_BUILD_UP:0] [GAIT:CRAWL:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:CRAWL:Faster Crawl:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:CRAWL:Fast Crawl:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:CRAWL:Crawl:900:NO_BUILD_UP:0] [GAIT:CRAWL:Slow Crawl:1900:NO_BUILD_UP:0] [GAIT:CRAWL:Creep:2900:NO_BUILD_UP:0] [GAIT:CLIMB:Scramble:225:10:3:675:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50] [GAIT:CLIMB:Faster Climb:450:5:3:675:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20] [GAIT:CLIMB:Fast Climb:675:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10] [GAIT:CLIMB:Climb:900:NO_BUILD_UP:0] [GAIT:CLIMB:Slow Crawl:1900:NO_BUILD_UP:0] [GAIT:CLIMB:Slow Climb:1900:NO_BUILD_UP:0] [GAIT:CLIMB:Creep:2900:NO_BUILD_UP:0] [DESCRIPTION:A gigantic eyeless chameleon twisted into humanoid form. It squirms and fidgets. Its clear scales are large and set far apart. Beware its noxious secretions!]</pre>
+<p><span class="img-ph">🖼 Story tell <a href="../pages/Indicator.html">indicator</a>.png</span></p>
+<p><b>生物（Creatures）</b> 种族（Races）：Dwarf · <a href="Elf.html">Elf</a> · Goblin · <a href="Human.html">Human</a> · <a href="../pages/Kobold.html">Kobold</a> | <a href="../pages/Amphibian_man.html">Amphibian man</a> · <a href="../pages/Antman.html">Antman</a> · <a href="../pages/Bat_man.html">Bat man</a> · <a href="../pages/Cave_fish_man.html">Cave fish man</a> · <a href="../pages/Cave_swallow_man.html">Cave swallow man</a> · <a href="../pages/Olm_man.html">Olm man</a> · <a href="../pages/Reptile_man.html">Reptile man</a> · <a href="../pages/Rodent_man.html">Rodent man</a> · <a href="../pages/Serpent_man.html">Serpent man</a></p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

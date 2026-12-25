@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reaction - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Reaction" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Reaction.html">英文原页</a></nav>
+<h1>Reaction<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 324451（2026-11-01T22:51:48Z）· <a href="https://dwarffortresswiki.org/index.php/Reaction" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Reaction" title="DF2014:Reaction"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<table class="vertical-navbox nowraplinks"><tbody><tr><th><a href="Modding.html" title="Modding">模组（Modding）</a><hr /></th>
+</tr><tr>
+<th>
+<big><a href="Token.html" title="Token">代码（Tokens）</a></big></th>
+</tr><tr>
+<td>
+<a href="Audio.html" title="Audio">Audio</a> · <a href="Biome_token.html" title="Biome token">Biome</a> · <a href="Graphics_token.html" title="Graphics token">Graphics</a> · <a href="Graphics.html#Tile_Page" title="Graphics">Tile page</a> · <a href="Interaction_token.html" title="Interaction token">Interaction</a> · <a href="Mod_info_token.html" title="Mod info token">Mod info</a> · <a href="Plant_token.html" title="Plant token">Plant</a> · <a href="Speech_file.html" title="Speech file">Speech</a> · <a href="Sphere.html#Sphere_tokens" title="Sphere">Sphere</a> · <a href="Syndrome.html#The_anatomy_of_a_syndrome" title="Syndrome">Syndrome</a> · <a href="World_token.html" title="World token">World</a></td>
+</tr><tr>
+<th>
+身体代码</th>
+</tr><tr>
+<td>
+<a href="Body_token.html" title="Body token">Body</a> · <a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan</a> · <a href="Bodygloss.html" title="Bodygloss">Bodygloss</a> · <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue</a></td>
+</tr><tr>
+<th>
+生物代码</th>
+</tr><tr>
+<td>
+<a href="Creature_Token.html" title="Creature token">Creature</a> · <a href="Creature_mannerism_token.html" title="Creature mannerism token">Creature mannerism</a> · <a href="Personality_facet.html" title="Personality facet">Personality facet</a> · <a href="Creature_variation_token.html" title="Creature variation token">Creature variation</a> · <a href="Procedural_graphics_layer.html" title="Procedural graphics layer">Procedural graphics layer</a></td>
+</tr><tr>
+<th>
+描述符代码</th>
+</tr><tr>
+<td>
+<a href="Descriptor_color_token.html" title="Descriptor color token">Descriptor color</a> · <a href="Color.html" title="Color">Color</a> · <a href="Descriptor_pattern_token.html" title="Descriptor pattern token">Descriptor pattern</a> · <a href="Descriptor_shape_token.html" title="Descriptor shape token">Descriptor shape</a></td>
+</tr><tr>
+<th>
+实体代码</th>
+</tr><tr>
+<td>
+<a href="Entity_token.html" title="Entity token">Entity</a> · <a href="Ethic.html" title="Ethic">Ethic</a> · <a href="Language_token.html" title="Language token">Language</a> · <a href="Personality_value.html" title="Personality value">Value</a> · <a href="Position_token.html" title="Position token">Position</a> (<a href="Variable_positions.html" title="Variable positions">Variable positions</a>)</td>
+</tr><tr>
+<th>
+工作代码</th>
+</tr><tr>
+<td>
+<a href="Building_token.html" title="Building token">Building</a> · <a href="Labor_token.html" title="Labor token">Labor</a> · <a class="mw-selflink selflink">Reaction</a> · <a href="Skill_token.html" title="Skill token">Skill</a> · <a href="Unit_type_token.html" title="Unit type token">Unit type</a></td>
+</tr><tr>
+<th>
+物品代码</th>
+</tr><tr>
+<td>
+<a href="Item_token.html" title="Item token">Item type</a> · <a href="Item_definition_token.html" title="Item definition token">Item definition</a> · <a href="Ammo_token.html" title="Ammo token">Ammo</a> · <a href="Armor_token.html" title="Armor token">Armor</a> · <a href="Instrument_token.html" title="Instrument token">Instrument</a> · <a href="Tool_token.html" title="Tool token">Tool</a> · <a href="Trap_component_token.html" title="Trap component token">Trap component</a> · <a href="Weapon_token.html" title="Weapon token">Weapon</a></td>
+</tr><tr>
+<th>
+材质代码</th>
+</tr><tr>
+<td>
+<a href="Material_token.html" title="Material token">Material type</a> · <a href="Material_definition_token.html" title="Material definition token">Material definition</a> · <a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">Inorganic material definition</a></td>
+</tr><tr>
+<th>
+<hr /><big><a href="../pages/Lua.html">Lua</a></big></th>
+</tr><tr>
+<td>
+<a href="Lua_scripting.html" title="Lua scripting">Scripting</a> · <a href="Lua_script_examples.html" title="Lua script examples">Examples</a> · <a href="Lua_functions.html" title="Lua functions">Functions</a></td>
+</tr><tr><td><div class="noprint plainlinks hlist navbar mini"><div><span class="nv-view"><a href="https://dwarffortresswiki.org/index.php/Template:V50_modding" title="Template:V50 modding"><span title="View this template">v</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-talk"><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_modding" class="new" title="Template talk:V50 modding (page does not exist)"><span title="Discuss this template">t</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-edit"><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_modding"><span title="Edit this template">e</span></a></span></div></div></td></tr>
+</tbody></table>
+<p><br />
+
+</p><p><b>反应（<a href="../pages/Reactions.html">Reactions</a>）</b>是模块化、可编辑的公式，它取特定的成分或称反应物（reagents），用它们生产出想要的物品。大多数制造工作是<a rel="nofollow" class="external text" href="https://github.com/DFHack/df-structures/blob/master/df.job.xml">硬编码</a>的——例如做床或造玻璃——但也有少数是数据驱动的，而且（有时）添加新的工作相当简单。另有一页列出自定义<a href="Reaction_Examples.html" title="Reaction examples">反应示例</a>。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="zh" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Reaction_differences_between_modes"><span class="tocnumber">1</span> <span class="toctext">模式间的反应差异</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Anatomy_of_a_reaction"><span class="tocnumber">2</span> <span class="toctext">反应的结构</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Reaction_identifier"><span class="tocnumber">2.1</span> <span class="toctext">反应标识符</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Reaction_name"><span class="tocnumber">2.2</span> <span class="toctext">反应名称</span></a>
+<ul>
+<li class="toclevel-3 tocsection-5"><a href="#Name"><span class="tocnumber">2.2.1</span> <span class="toctext">名称</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-6"><a href="#Building"><span class="tocnumber">2.3</span> <span class="toctext">建筑</span></a>
+<ul>
+<li class="toclevel-3 tocsection-7"><a href="#Building_name"><span class="tocnumber">2.3.1</span> <span class="toctext">建筑名称</span></a></li>
+<li class="toclevel-3 tocsection-8"><a href="#Building_key"><span class="tocnumber">2.3.2</span> <span class="toctext">建筑快捷键</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-9"><a href="#Category"><span class="tocnumber">2.4</span> <span class="toctext">类别</span></a>
+<ul>
+<li class="toclevel-3 tocsection-10"><a href="#Defining_a_category"><span class="tocnumber">2.4.1</span> <span class="toctext">定义类别</span></a></li>
+<li class="toclevel-3 tocsection-11"><a href="#Adding_reactions_to_an_existing_category"><span class="tocnumber">2.4.2</span> <span class="toctext">将反应加入已有类别</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-12"><a href="#Reagents"><span class="tocnumber">2.5</span> <span class="toctext">反应物</span></a>
+<ul>
+<li class="toclevel-3 tocsection-13"><a href="#Name_2"><span class="tocnumber">2.5.1</span> <span class="toctext"><span>名称</span></span></a></li>
+<li class="toclevel-3 tocsection-14"><a href="#Quantity"><span class="tocnumber">2.5.2</span> <span class="toctext">数量</span></a></li>
+<li class="toclevel-3 tocsection-15"><a href="#Item_token"><span class="tocnumber">2.5.3</span> <span class="toctext">物品代码</span></a></li>
+<li class="toclevel-3 tocsection-16"><a href="#Material_token"><span class="tocnumber">2.5.4</span> <span class="toctext">材质代码</span></a></li>
+<li class="toclevel-3 tocsection-17"><a href="#Modifiers"><span class="tocnumber">2.5.5</span> <span class="toctext">修正剂</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-18"><a href="#Products"><span class="tocnumber">2.6</span> <span class="toctext">产品</span></a>
+<ul>
+<li class="toclevel-3 tocsection-19"><a href="#Probability"><span class="tocnumber">2.6.1</span> <span class="toctext">概率</span></a></li>
+<li class="toclevel-3 tocsection-20"><a href="#Quantity_2"><span class="tocnumber">2.6.2</span> <span class="toctext">数量</span></a></li>
+<li class="toclevel-3 tocsection-21"><a href="#Item_token_2"><span class="tocnumber">2.6.3</span> <span class="toctext">物品代码</span></a></li>
+<li class="toclevel-3 tocsection-22"><a href="#Material_token_2"><span class="tocnumber">2.6.4</span> <span class="toctext">材质代码</span></a></li>
+<li class="toclevel-3 tocsection-23"><a href="#Product_modifiers"><span class="tocnumber">2.6.5</span> <span class="toctext">产品修正剂</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-24"><a href="#Improvements"><span class="tocnumber">2.7</span> <span class="toctext">改进</span></a>
+<ul>
+<li class="toclevel-3 tocsection-25"><a href="#Probability_2"><span class="tocnumber">2.7.1</span> <span class="toctext">概率</span></a></li>
+<li class="toclevel-3 tocsection-26"><a href="#Reagent_name"><span class="tocnumber">2.7.2</span> <span class="toctext">反应物名称</span></a></li>
+<li class="toclevel-3 tocsection-27"><a href="#Improvement_type"><span class="tocnumber">2.7.3</span> <span class="toctext">改进类型</span></a></li>
+<li class="toclevel-3 tocsection-28"><a href="#Material_token_3"><span class="tocnumber">2.7.4</span> <span class="toctext">材质代码</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-29"><a href="#Other_tokens"><span class="tocnumber">2.8</span> <span class="toctext">其它代码</span></a>
+<ul>
+<li class="toclevel-3 tocsection-30"><a href="#Fuel"><span class="tocnumber">2.8.1</span> <span class="toctext">燃料</span></a></li>
+<li class="toclevel-3 tocsection-31"><a href="#Skill"><span class="tocnumber">2.8.2</span> <span class="toctext">技能</span></a></li>
+<li class="toclevel-3 tocsection-32"><a href="#Max_multiplier"><span class="tocnumber">2.8.3</span> <span class="toctext">最大倍率</span></a></li>
+<li class="toclevel-3 tocsection-33"><a href="#Automatic"><span class="tocnumber">2.8.4</span> <span class="toctext">自动</span></a></li>
+<li class="toclevel-3 tocsection-34"><a href="#Mode_enabled"><span class="tocnumber">2.8.5</span> <span class="toctext">模式启用</span></a></li>
+<li class="toclevel-3 tocsection-35"><a href="#Description"><span class="tocnumber">2.8.6</span> <span class="toctext">描述</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-36"><a href="#Reaction_classes_and_products"><span class="tocnumber">3</span> <span class="toctext">反应类别与产品</span></a>
+<ul>
+<li class="toclevel-2 tocsection-37"><a href="#Reaction_classes"><span class="tocnumber">3.1</span> <span class="toctext">反应类别</span></a></li>
+<li class="toclevel-2 tocsection-38"><a href="#Material_reaction_products"><span class="tocnumber">3.2</span> <span class="toctext">材质反应产品</span></a></li>
+<li class="toclevel-2 tocsection-39"><a href="#Item_reaction_products"><span class="tocnumber">3.3</span> <span class="toctext">物品反应产品</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-40"><a href="#Reactions_and_world_generation"><span class="tocnumber">4</span> <span class="toctext">反应与世界生成</span></a></li>
+<li class="toclevel-1 tocsection-41"><a href="#Full_token_list"><span class="tocnumber">5</span> <span class="toctext">完整代码列表</span></a></li>
+<li class="toclevel-1 tocsection-42"><a href="#Examples"><span class="tocnumber">6</span> <span class="toctext">示例</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Reaction_differences_between_modes">模式间的反应差异</span></h2>
+<p>在<a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式</a>中，反应与特定建筑绑定，并且必须加入某个文明的<a href="Entity_token.html" title="Entity token">实体文件</a>，该文明才能使用它。这有个有用的效果：可以把新物品和新材质（如特殊<a href="Wood.html" title="Wood">木材</a>或<a href="Metal.html" title="Metal">金属</a>）限制在拥有相应反应的文明身上——例如，如果你给自定义文明一个生产“star <a href="Metal.html">metal</a>”（星金）或其它自定义材质的反应，只有他们能生产它。独占的非 <code><a href="Inorganic_material_definition_token.html#SPECIAL" title="Inorganic material definition token">[SPECIAL]</a></code> 金属，如 <a href="Steel.html" title="Steel">steel</a>（钢），可能出现在<a href="Bandit.html" class="mw-redirect" title="Bandit">强盗</a>和其它能用所有材质的实体身上。
+</p><p>在<a href="Adventure_mode.html" class="mw-redirect" title="Adventure mode">冒险模式</a>中，反应在 <span class="img-ph">🖼 Adv ui x.png</span><kbd>x</kbd> 创造菜单中自由可用，任何冒险者都能免费使用。反应物可以拿在手里或丢在地上，但不能在背包或箭袋里使用。冒险模式的反应有几个 <a href="../pages/Bug.html">bug</a>，其中最主要的是你无法选择液体反应物。<sup style="font-size: 80%;">[<a href="https://dwarffortresswiki.org/index.php/Talk:Reaction" title="Talk:Reaction"><span title="The page content near this tag is possibly inaccurate or nonfactual.">待核实</span></a>]</sup>
+</p>
+<h2><span class="mw-headline" id="Anatomy_of_a_reaction">反应的结构</span></h2>
+<p>反应位于 reaction_x 文件中（如 reaction_smelter 或 reaction_other）。所有反应文件必须以文件名开头，接着是 <code>[OBJECT:REACTION]</code> 代码，它告诉游戏该文件包含反应定义。
+</p><p>反应本身通常遵循以下结构：
+</p>
+<pre>  [REACTION:&lt;identifier&gt;]
+     [NAME:&lt;name&gt;]
+     [BUILDING:&lt;BUILDING NAME&gt;:&lt;BUILDING KEY&gt;]
+     [REAGENT:A:150:BAR:NONE:POTASH:NONE]
+     [PRODUCT:100:1:BAR:NONE:PEARLASH:NONE][PRODUCT_DIMENSION:150]
+     [FUEL] 
+     [SKILL:&lt;SKILL TOKEN&gt;]
+     [MAX_MULTIPLIER:&lt;multiplier&gt;]
+     [AUTOMATIC]
+     [ADVENTURE_MODE_ENABLED]
+     [DESCRIPTION:&lt;description&gt;]
+</pre>
+<ul><li><i><a href="#Reaction_identifier">标识符（identifier）</a></i>：反应的内部 ID。</li>
+<li><i><a href="#Reaction_name">名称（name）</a></i>：反应的名称，在要塞模式或冒险模式的菜单中对玩家可见。</li>
+<li><i><a href="#Building">建筑（building）</a></i>：该反应使用的建筑 ID，以及相关的键盘快捷键。</li>
+<li><i><a href="#Reagents">……反应物……</a></i>：零个或多个反应物（成分），它们必须在库存中存在，反应才可能进行。</li>
+<li><i><a href="#Products">……产品……</a></i>：零个或多个由该反应创造的产品。</li>
+<li><i><a href="#Fuel">燃料（fuel）</a></i>：（可选）如果存在，该反应需要木炭、焦炭或岩浆动力作坊。</li>
+<li><i><a href="#Skill">技能（skill）</a></i>：（可选）该反应所需且由它训练的技能。</li>
+<li><i><a href="#Max_multiplier">倍率（multiplier）</a></i>：（可选）如果存在，该反应每次工作只会进行指定次数；用于限制接受整叠物品作反应物的反应的产量。</li>
+<li><i><a href="#Automatic">自动（automatic）</a></i>：（可选）如果存在，只要该反应可能进行，它就会自动排入队列。</li>
+<li><i><a href="#Adventure_mode_enabled">冒险模式启用（adventure mode enabled）</a></i>：（可选）如果存在，玩家可以在冒险模式中使用该反应。</li>
+<li><i><a href="#Description">描述（description）</a></i>：（可选）如果存在，在作坊中选中该反应时会显示弹出描述（v50 中不起作用）。</li></ul>
+<h3><span class="mw-headline" id="Reaction_identifier">反应标识符</span></h3>
+<p>REACTION 代码为你的反应赋予一个唯一的 ID。
+</p>
+<pre>   [REACTION:&lt;reaction identifier&gt;]
+</pre>
+<p><i>反应标识符（reaction identifier）</i>可以是任意东西，只要它在 <a href="../pages/RAW.html">raw</a> 数据文件中是唯一的。养成一个好习惯：给每个名称加上与你的模组名称相关的简短前缀或后缀，确保没有别人做出完全相同的反应、从而在他们的模组和你的模组一起运行时搞乱游戏。它在实体定义中通过 <code><a href="Entity_token.html#PERMITTED_REACTION" title="Entity token">[PERMITTED_REACTION]</a></code> 被引用，以允许该实体使用该反应。
+</p>
+<h3><span class="mw-headline" id="Reaction_name">反应名称</span></h3>
+<p>REACTION_NAME 代码为你的反应在游戏中赋予一个描述性名称。
+</p>
+<pre>   [REACTION_NAME:&lt;name&gt;]
+</pre>
+<h4><span class="mw-headline" id="Name">名称</span></h4>
+<p>它可以是任何内容，是该反应在其所属建筑的工作列表中显示的方式，因此应当描述这个反应。例如，<b>Tan a <a href="../pages/Hide.html">hide</a></b>（鞣一张兽皮）是默认的制革反应的名称。一般来说，为与已有反应一致，应写成简短的描述性动词短语，首字母大写。
+</p>
+<h3><span class="mw-headline" id="Building">建筑</span></h3>
+<p><a href="../pages/Building.html">BUILDING</a> 代码把反应指派给一座建筑。加上多个 <a href="Building.html">BUILDING</a> 代码会使该反应在所有指定的建筑中可用。完全省略 BUILDING 代码会使该反应在要塞模式中无法使用（常用于把某些反应限制在<a href="Reaction.html#Adventure_Mode_enabled" title="Reaction">冒险模式</a>）。
+</p>
+<pre>   [BUILDING:&lt;building name&gt;:&lt;building key&gt;]
+</pre>
+<ul><li><a href="#Building_name"><i>建筑名称（building name）：</i></a>该反应出现的建筑的 ID。</li>
+<li><a href="#Building_key"><i>建筑快捷键（building key）：</i></a>在指定建筑中排队该反应的快捷键。</li></ul>
+<h4><span class="mw-headline" id="Building_name">建筑名称</span></h4>
+<p>这是进行该反应的建筑的 ID。有效的建筑名称如下：
+</p>
+<ul><li><a href="../pages/Ashery.html">ASHERY</a> - <a href="Ashery.html" title="Ashery">Ashery</a>（制灰坊）</li>
+<li><a href="../pages/Bowyer.html">BOWYER</a> - <a href="Bowyer's_Workshop.html" title="Bowyer's workshop">Bowyer's workshop</a>（制弓坊）</li>
+<li><a href="Carpenter.html">CARPENTER</a> - <a href="Carpenter's_Workshop.html" title="Carpenter's workshop">Carpenter's workshop</a>（木匠作坊）</li>
+<li><a href="../pages/Clothes.html">CLOTHES</a> - <a href="Clothier's_shop.html" title="Clothier's shop">Clothier's shop</a>（裁缝店）</li>
+<li>CRAFTSMAN - <a href="Craftsdwarf's_Workshop.html" title="Craftsdwarf's workshop">Craftsdwarf's workshop</a>（工匠作坊）</li>
+<li><a href="../pages/Dyer.html">DYER</a> - <a href="Dyer's_shop.html" title="Dyer's shop">Dyer's shop</a>（染坊）</li>
+<li><a href="Farmer.html">FARMER</a> - <a href="Farmer's_Workshop.html" title="Farmer's workshop">Farmer's workshop</a>（农夫作坊）</li>
+<li><a href="../pages/Glass.html">GLASS</a> - <a href="Glass_furnace.html" title="Glass furnace">Glass furnace</a>（玻璃熔炉）</li>
+<li><a href="../pages/Kiln.html">KILN</a> - <a href="Kiln.html" title="Kiln">Kiln</a>（窑炉）和 <a href="Magma_Kiln.html" title="Magma kiln">Magma kiln</a>（岩浆窑炉）</li>
+<li><a href="../pages/Kitchen.html">KITCHEN</a> - <a href="Kitchen.html" title="Kitchen">Kitchen</a>（厨房）</li>
+<li><a href="../pages/Leather.html">LEATHER</a> - <a href="Leather_works.html" title="Leather works">Leather works</a>（制革坊）</li>
+<li><a href="../pages/Mason.html">MASON</a> - <a href="Stoneworker's_workshop.html" title="Stoneworker's workshop">Stoneworker's workshop</a>（石工作坊）</li>
+<li><a href="../pages/Metalsmith.html">METALSMITH</a> - <a href="Metalsmith's_forge.html" title="Metalsmith's forge">Metalsmith's forge</a>（金属锻造炉）</li>
+<li><a href="../pages/Millstone.html">MILLSTONE</a> - <a href="Millstone.html" title="Millstone">Millstone</a>（磨石）</li>
+<li><a href="../pages/Quern.html">QUERN</a> - <a href="Quern.html" title="Quern">Quern</a>（手磨）</li>
+<li><a href="Siege.html">SIEGE</a> - <a href="Siege_Workshop.html" title="Siege workshop">Siege workshop</a>（攻城作坊）</li>
+<li><a href="../pages/Smelter.html">SMELTER</a> - <a href="Smelter.html" title="Smelter">Smelter</a>（冶炼炉）和 <a href="Magma_Smelter.html" title="Magma smelter">Magma smelter</a>（岩浆冶炼炉）</li>
+<li><a href="../pages/Still.html">STILL</a> - <a href="Still.html" title="Still">Still</a>（蒸馏器）</li>
+<li><a href="../pages/Tanner.html">TANNER</a> - <a href="Tanner's_Shop.html" title="Tanner's shop">Tanner's shop</a>（鞣皮坊）</li>
+<li><a href="Wood.html">WOOD</a> - <a href="Wood_furnace.html" title="Wood furnace">Wood furnace</a>（木炉）</li>
+<li>任何自定义（raw 定义的）建筑，例如：
+<ul><li>SOAP_MAKER - <a href="Soap_maker's_workshop.html" title="Soap maker's workshop">Soap maker's workshop</a>（制皂作坊）</li>
+<li>SCREW_PRESS - <a href="Screw_press.html" title="Screw press">Screw press</a>（螺旋压榨机）</li></ul></li></ul>
+<h4><span class="mw-headline" id="Building_key">建筑快捷键</span></h4>
+<p>它过去用于定义游戏过程中在作坊里排队该反应所用的快捷键。在当前版本中不起作用。<small><sup>v50.01</sup></small>
+</p>
+<h3><span class="mw-headline" id="Category">类别</span></h3>
+<p>类别（Categories）是建筑反应菜单的自定义子菜单。反应不一定需要类别，但如果你有很多反应，类别对于整理和向玩家呈现这些反应来说是无价的。
+</p><p>类别可以无限嵌套——你可以有类别里的类别里的类别里的类别里的类别里的类别……但从实际角度看，嵌套超过 2 层并不推荐。
+</p><p>类别将按字母顺序显示，先看文件名，再看类别名称。它们目前对冒险模式的反应没有影响。
+</p>
+<h4><span class="mw-headline" id="Defining_a_category">定义类别</span></h4>
+<p>每个类别都需要在某个反应中定义，通常是应当出现在其菜单中的那个反应。类别只需要定义一次。
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（<a href="Token.html">Token</a>）
+</th>
+<th>参数（Arguments）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr>
+<td>CATEGORY</td>
+<td>类别 ID（Category ID）</td>
+<td>类别 ID 是该类别的唯一标识符。它只在 raw 中使用，不会出现在游戏中。
+<p>如果你在同一个反应中定义多个类别——例如，你打算把反应嵌套两层，而还没有定义上层类别——反应最终将出现在该反应定义中<i>最后一个</i> CATEGORY 代码所指的类别里。
+</p>
+</td></tr>
+<tr>
+<td>CATEGORY_NAME</td>
+<td>字符串（String）</td>
+<td>类别在游戏中显示的名称。
+</td></tr>
+<tr>
+<td>CATEGORY_DESCRIPTION</td>
+<td>字符串（String）</td>
+<td>（可选）如果存在，当在建筑菜单中高亮该类别时，此字符串会显示在“有用提示（Helpful Hint）”框中。
+</td></tr>
+<tr>
+<td>CATEGORY_PARENT</td>
+<td>类别 ID（Category ID）</td>
+<td>（可选）如果存在，该类别将成为所指类别的子菜单，而不是该反应建筑的子菜单。
+</td></tr>
+<tr>
+<td>CATEGORY_KEY</td>
+<td>快捷键代码（<a href="../pages/Hotkey.html">Hotkey</a> token）</td>
+<td>（可选）如果存在，可用给定的快捷键从其上级菜单（无论是建筑还是上级类别）选中该类别。使用上方 BUILDING KEY 相同的格式。
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Adding_reactions_to_an_existing_category">将反应加入已有类别</span></h4>
+<p>只需要在你的反应定义中包含代码 [CATEGORY:&lt;category_id&gt;]，如果该类别存在，你的反应就会加入其菜单。你只能把反应加入自定义类别。
+</p><p>每个反应只能属于一个类别。
+</p>
+<h3><span class="mw-headline" id="Reagents">反应物</span></h3>
+<p><a href="../pages/Reagent.html">REAGENT</a>（反应物）有点复杂。它们是反应将使用的成分。你可以在一个反应中定义任意多个。
+</p>
+<pre>   [REAGENT:&lt;name&gt;:&lt;quantity&gt;:&lt;item token&gt;:&lt;material token&gt;][...modifiers...]
+</pre>
+<ul><li><i><a href="#Reagent_name">名称（name）</a></i>：反应物的名称，仅在该反应内部有效。</li>
+<li><i><a href="#Quantity">数量（quantity）</a></i>：该反应将使用的物品数量。</li>
+<li><i><a href="#Item_token">物品代码（item token）</a></i>：你所需的物品的类型（及子类型）。</li>
+<li><i><a href="#Material_token">材质代码（material token）</a></i>：该物品应由何种材质制成。</li>
+<li><i><a href="#Modifiers">……修正剂……</a></i>：零个或多个代码，当物品类型与材质类型不足以区分时，进一步明确可接受的类型。</li></ul>
+<h4><span class="mw-headline" id="Name_2"><span id="Reagent_name">名称</span></span></h4>
+<p>名称字段是反应内部用于识别反应物的小字符串，玩家看不见，它仅在该反应内部有效，不需要在所有反应中唯一，所以你可以反复重用相同的名称，尽管同一单个反应内的每个反应物必须有不同的名称。
+</p><p>默认反应中，大多数反应物简单地命名为 <b>A</b>、<b>B</b> 等等，不过 <b>TOOLSTONE</b>、<b><a href="../pages/FLUX.html">FLUX</a></b> 或 <b>seeds</b>（种子）这样的名称也能同样有效地工作。PRODUCT 可以引用这个名称——例如，如果容器 <b>B</b> 被指定为反应物，PRODUCT_TO_CONTAINER:B 就指明该容器。
+</p>
+<h4><span class="mw-headline" id="Quantity">数量</span></h4>
+<p>该反应需要多少本反应物。对大多数物品类型来说，这就是所需的数量。不过，有些其它物品类型——具体是金属条、布、线、团块、液体、粉末和纸或羊皮纸——则使用表示一个（或多个）此类物品所含材质大小的数字。例如，REAGENT:A:<i><b>10</b></i>:<i><b><a href="../pages/Toy.html">TOY</a></b></i>:NONE:NONE:NONE 是十件独立的、实心的玩具物品，而 REAGENT:A:<i><b>10</b></i>:<i><b><a href="../pages/Thread.html">THREAD</a></b></i>:NONE:NONE:NONE 是随机一卷线中极小的一部分。哪些物品使用何种大小的数量，可参见 <a href="Reaction.html#PRODUCT_DIMENSION" title="Reaction">PRODUCT_DIMENSION</a> 代码的说明。
+</p><p>如果某个反应物处于一叠之中，或者该反应只使用有尺寸物品总量的一部分，该反应将消耗整叠物品，或尽可能多地消耗该有尺寸物品，并相应地放大产物。这种行为可用 <a href="Reaction.html#MAX_MULTIPLIER" title="Reaction">MAX_MULTIPLIER</a> 代码控制。
+</p>
+<h4><span class="mw-headline" id="Item_token">物品代码</span></h4>
+<p><a href="Item_token.html" title="Item token">物品代码</a>的格式为 ITEM_TYPE:ITEM_SUBTYPE（物品类型：物品子类型）。
+</p><p>ITEM_TYPE 是你所需的物品类别，例如 <a href="Weapon.html">WEAPON</a>（武器）、TOY（玩具）或 SKIN_TANNED（鞣皮）。
+</p><p>ITEM_SUBTYPE 是你所需的确切物品的名称。例如 ITEM_WEAPON_SPEAR 或 ITEM_TOY_PUZZLEBOX。有些物品，如箭袋或背包，或石块或金属块，没有子类型，只需要填物品代码；所以如果你要求这些物品，应把子类型设为 NONE。子类型在本地 raw 数据文件中定义，确切名称可通过查看 corresponding 对应文件得知。
+</p><p>对反应物而言，物品代码也可以设为 ANY_RAW_MATERIAL:NONE（允许 <a href="../pages/Bar.html">BAR</a>、<a href="../pages/Boulder.html">BOULDER</a>、POWDER_MISC 或 <a href="../pages/Glob.html">GLOB</a>）或 ANY_CRAFT:NONE（允许 <a href="../pages/Figurine.html">FIGURINE</a>、<a href="../pages/Amulet.html">AMULET</a>、<a href="../pages/Scepter.html">SCEPTER</a>、<a href="../pages/Crown.html">CROWN</a>、<a href="../pages/Ring.html">RING</a>、<a href="../pages/Earring.html">EARRING</a> 或 <a href="../pages/Bracelet.html">BRACELET</a>）。在内部，这两个特殊值都会被转换成 NONE:NONE，并仅仅设定特殊修正剂（类似于 [BUILDMAT]）——它们不能用于任何其它场合。
+</p><p>为向后兼容，反应物还可以用 “METAL_ORE:metal_id”（金属矿石：金属id）代替物品代码与材质代码两者——这等价于使用带修正剂 [METAL_ORE:metal_id] 的反应物 <a href="Boulder.html">BOULDER</a>:NONE:NONE:NONE（见下文）。
+</p><p>当没有指定物品类型时（如 NONE:NONE），如果合格物品在桶里，工人们将找不到它们（至少当反应物是 <a href="Plant.html">PLANT</a> 或 PLANT_GROWTH 类型时）。这很可能是一个 <a href="Bug.html">bug</a>。
+</p>
+<h4><span class="mw-headline" id="Material_token">材质代码</span></h4>
+<p><a href="Material_token.html" title="Material token">材质代码</a>有几种形式。对大多数反应物来说，通常是 INORGANIC:MATERIAL_ID 或 NONE:NONE（以便用其它修正剂代码允许多种材质）。
+</p><p>有些反应允许玩家在创建工作之后（或在<a href="Reaction.html#material_token_2" title="Reaction">某些情况下</a>，按产品选择护甲尺寸）选择具体材质，方法是点击作坊队列中工作旁边的 <span class="img-ph">🖼 Mag <a href="Glass.html">glass</a> <a href="../pages/Icon.html">icon</a>.png</span>。要在你的反应中允许这种行为，反应物的材质必须这样指定：
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>物品类型（<a href="../pages/Item.html">Item</a> Type）
+</th>
+<th>材质（<a href="Material.html">Material</a>）
+</th>
+<th>备注（<a href="../pages/Notes.html">Notes</a>）
+</th></tr>
+<tr>
+<td><a href="Bar.html">BAR</a><br /><a href="../pages/Blocks.html">BLOCKS</a><br />BOULDER<br />ROUGH<br />SMALLGEM</td>
+<td>INORGANIC:NONE</td>
+<td>它们在材质选择菜单中都显示为“石头”（<a href="../pages/Stone.html">stone</a>），并列出所有无机材质，不论任何材质修正剂代码，如 [ITEMS_METAL]。有机材质制成的 BAR 与 BLOCKS，以及黏土制成的 BOULDER，被排除在外。
+</td></tr>
+<tr>
+<td>SKIN_TANNED 或 WOOD</td>
+<td>NONE:NONE</td>
+<td>
+</td></tr>
+<tr>
+<td>其它物品类型（Other Item Types）</td>
+<td>NONE:NONE</td>
+<td>如果包含了 [ANY_LEATHER_MATERIAL] 以外的材质修正剂代码，它们就会出现。
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Modifiers">修正剂</span></h4>
+<p>反应物也可以在 REAGENT 代码之后加上额外的代码，以修改它们的行为。
+</p><p>一般来说，如果你把反应物的某个字段设为 NONE，该反应在这个字段上就不会加以区分。例如，如果你要求一个 BOULDER 反应物却把材质留为 NONE:NONE，它会抓取任何可用的 BOULDER 类型物品，不论材质。然后可以用修正剂把它限制在某些宽泛的材质类别上。
+</p><p>以下是所有已知反应物修正剂的列表：
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（Token）
+</th>
+<th>参数（Arguments）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr><td>ANY_BONE_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Bone.html">BONE</a>] 代码。</td></tr>
+<tr><td>ANY_GEM_MATERIAL</td><td></td><td>反应物材质必须带有 [IS_GEM] 代码。</td></tr>
+<tr><td>ANY_HORN_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Horn.html">HORN</a>] 代码。</td></tr>
+<tr><td>ANY_LEATHER_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="Leather.html">LEATHER</a>] 代码。</td></tr>
+<tr><td>ANY_PEARL_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Pearl.html">PEARL</a>] 代码。</td></tr>
+<tr><td>ANY_PLANT_MATERIAL</td><td></td><td>反应物材质必须从属于某个 PLANT（植物）对象。</td></tr>
+<tr><td>ANY_SHELL_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Shell.html">SHELL</a>] 代码。</td></tr>
+<tr><td>ANY_SILK_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Silk.html">SILK</a>] 代码。</td></tr>
+<tr><td>ANY_SOAP_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Soap.html">SOAP</a>] 代码。</td></tr>
+<tr><td>ANY_STONE_MATERIAL</td><td></td><td>反应物材质必须带有 [IS_STONE] 代码。</td></tr>
+<tr><td>ANY_STRAND_TISSUE</td><td></td><td>反应物由具有 TISSUE_SHAPE:STRANDS 的组织制成，用于匹配头发和羊毛。必须与 USE_BODY_COMPONENT 一起使用。</td></tr>
+<tr><td>ANY_TOOTH_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Tooth.html">TOOTH</a>] 代码。</td></tr>
+<tr><td>ANY_WOOD_MATERIAL</td><td></td><td>反应物材质必须带有 [WOOD] 代码。</td></tr>
+<tr><td>ANY_YARN_MATERIAL</td><td></td><td>反应物材质必须带有 [<a href="../pages/Yarn.html">YARN</a>] 代码。</td></tr>
+<tr><td>BUILDMAT</td><td></td><td>反应物必须是通用的<a href="Building_material.html" title="Building material">建筑材料</a>——BAR、BLOCKS、BOULDER 或 WOOD。</td></tr>
+<tr><td>CAN_USE_ARTIFACT</td><td></td><td>反应物可以是神器。与此一起使用 [PRESERVE_REAGENT] 是强烈建议的。</td></tr>
+<tr><td>CONTAINS</td><td><ul><li><a href="#Reagent_name">反应物名称</a></li></ul></td><td>反应物是一个装着指定反应物的容器（其中<i>反应物名称</i>是反应物的本地定义名）。</td></tr>
+<tr><td>CONTAINS_LYE</td><td></td><td>反应物必须是装有至少一件由 <a href="../pages/Lye.html">LYE</a> 制成的 LIQUID_MISC 类型物品的 <a href="../pages/Barrel.html">BARREL</a>（木桶）或 <a href="../pages/Tool.html">TOOL</a>（工具）。不建议使用这个代码，因为它对桶不起作用（改为使用 [CONTAINS:lye]——注意冒号——并配一个相应的 lye 反应物 [REAGENT:lye:150:LIQUID_MISC:NONE:LYE]）。</td></tr>
+<tr><td>DOES_NOT_ABSORB</td><td></td><td>反应物材质必须 ABSORPTION:0。</td></tr>
+<tr><td>DOES_NOT_DETERMINE_PRODUCT_AMOUNT</td><td></td><td>反应物数量在生产额外产出时被忽略。通常用于容器，这样<a href="Stack.html" title="Stack">叠</a>反应物才能正确地产出额外产出。</td></tr>
+<tr><td>EMPTY</td><td></td><td>如果反应物是容器，它必须为空。</td></tr>
+<tr><td>FIRE_BUILD_SAFE</td><td></td><td>反应物材质必须在接近 11000 的温度下为固态且稳定。只对 BAR、BLOCKS、BOULDER、WOOD 和 <a href="../pages/Anvil.html">ANVIL</a> 的物品起作用——其它所有物品都视为不安全。</td></tr>
+<tr><td>FOOD_STORAGE_CONTAINER</td><td></td><td>反应物是 <a href="Barrel.html">BARREL</a>，或带有 FOOD_STORAGE 用途的 TOOL。</td></tr>
+<tr><td>GLASS_MATERIAL</td><td></td><td>反应物材质必须带有 IS_GLASS 代码。全部 3 种<a href="Glass.html" title="Glass">玻璃</a>都硬编码了此代码。</td></tr>
+<tr><td>HARD_ITEM_MATERIAL</td><td></td><td>反应物材质必须带有 [ITEMS_HARD] 代码。</td></tr>
+<tr><td>HAS_EDGE</td><td></td><td>反应物必须有刃口。</td></tr>
+<tr><td>HAS_ITEM_REACTION_PRODUCT</td><td><ul><li>PRODUCT_ID</li></ul></td><td>反应物材质必须带有 PRODUCT_ID 指定的物品反应产品——详情见<a href="Reaction.html#Item_reaction_products" title="Reaction">下文</a>。它可以与 HAS_MATERIAL_REACTION_PRODUCT 互换使用。</td></tr>
+<tr><td>HAS_MATERIAL_REACTION_PRODUCT</td><td><ul><li>PRODUCT_ID</li></ul></td><td>反应物材质必须带有 PRODUCT_ID 指定的材质反应产品——详情见<a href="Reaction.html#Material_reaction_products" title="Reaction">下文</a>。</td></tr>
+<tr><td>HAS_TOOL_USE</td><td><ul><li><a href="Tool_token.html#TOOL_USE" title="Tool token">TOOL_USE 值</a></li></ul></td><td>反应物必须是带有特定 TOOL_USE 值的<a href="Tool.html" title="Tool">工具</a>。反应物的物品类型必须是 TOOL:NONE，这样才有意义。</td></tr>
+<tr><td>IS_CRAFTED_ARTIFACT<sup>[待核实]</sup></td><td></td><td>反应物物品必须是神器。</td></tr>
+<tr><td>IS_DIVINE_MATERIAL</td><td></td><td>反应物材质必须带有 [DIVINE] 代码。</td></tr>
+<tr><td>IS_SAND_MATERIAL</td><td></td><td>反应物材质必须带有 [SOIL_SAND] 代码。</td></tr>
+<tr><td>MAGMA_BUILD_SAFE</td><td></td><td>反应物材质必须在接近 12000 的温度下为固态且稳定。只对 BAR、BLOCKS、BOULDER、WOOD 和 <a href="Anvil.html">ANVIL</a> 的物品起作用——其它所有物品都视为不安全。</td></tr>
+<tr><td>METAL_ITEM_MATERIAL</td><td></td><td>反应物材质必须带有 [ITEMS_METAL] 代码。</td></tr>
+<tr><td>METAL_ORE</td><td><ul><li>金属 ID（Metal ID）</li></ul></td><td>反应物材质必须是指定金属的矿石。</td></tr>
+<tr><td>MIN_DIMENSION</td><td><ul><li>整数（Integer）</li></ul></td><td>反应物物品尺寸必须至少为<i>整数</i>。反应物的物品类型必须是 BAR、POWDER_MISC、LIQUID_MISC、<a href="../pages/Drink.html">DRINK</a>、THREAD、<a href="../pages/Cloth.html">CLOTH</a> 或 GLOB，这才起作用。见下文 <a href="Reaction.html#PRODUCT_DIMENSION" title="Reaction">PRODUCT_DIMENSION</a>。</td></tr>
+<tr><td>NO_EDGE_ALLOWED</td><td></td><td>反应物不能有刃口，所以必须是钝器。用打制法生产的尖石和大多数武器/弹药类型不能使用此代码。</td></tr>
+<tr><td>NOT_ARTIFACT<sup>[待核实]</sup></td><td></td><td>反应物物品不能是神器。</td></tr>
+<tr><td>NOT_CONTAIN_BARREL_ITEM</td><td></td><td>如果反应物是容器，它不能装有<a href="Lye.html" title="Lye">lye</a>（碱液）或<a href="Milk.html" title="Milk">牛奶</a>。指定了 [EMPTY] 时不必用此代码。</td></tr>
+<tr><td>NOT_ENGRAVED</td><td></td><td>反应物不能被雕刻过。例如，纪念石板不能被雕刻。</td></tr>
+<tr><td>NOT_IMPROVED</td><td></td><td>反应物尚未被装饰。</td></tr>
+<tr><td>NOT_PRESSED</td><td></td><td>反应物不能处于 SOLID_PRESSED 状态。</td></tr>
+<tr><td>NOT_WEB</td><td></td><td>反应物必须是被收集的（以区分丝线与蜘蛛网）。只对 THREAD 类型物品有意义。</td></tr>
+<tr><td>ON_GROUND</td><td></td><td>反应物必须在地面上。从储存区抓取。不从库存（工作坊、马车）抓取，且在作坊中的反应会造成无限收集。</td></tr>
+<tr><td>POTASHABLE（已弃用）</td><td></td><td>[CONTAINS_LYE] 的别名。</td></tr>
+<tr><td>PRESERVE_REAGENT</td><td></td><td>反应物不会被销毁（这是正常效果），在反应完成时保留。通常用于容器。</td></tr>
+<tr><td>REACTION_CLASS</td><td><ul><li>CLASS_ID</li></ul></td><td>反应物材质必须带有 CLASS_ID 指定的反应类别——详情见<a href="Reaction.html#Reaction_classes" title="Reaction">下文</a>。</td></tr>
+<tr><td><a href="../pages/Unrotten.html">UNROTTEN</a></td><td></td><td>反应物不能是腐烂的，主要针对有机材质。</td></tr>
+<tr><td>USE_BODY_COMPONENT</td><td></td><td>反应物必须是身体部位（<a href="../pages/Corpse.html">CORPSE</a> 或 CORPSEPIECE）。即使你的反应物物品类型是 CORPSE 或 CORPSEPIECE 也必须使用，否则它会匹配任何物品。</td></tr>
+<tr><td>WEB_ONLY</td><td></td><td>反应物必须是未经扰动的（以区分丝线与蜘蛛网）。只对 THREAD 类型物品有意义。</td></tr>
+<tr><td>WORTHLESS_STONE_ONLY</td><td></td><td>反应物材质必须是非<a href="Economic.html" class="mw-redirect" title="Economic">经济</a>的。</td></tr>
+<tr><td>WOVEN_ITEM</td><td></td><td>反应物必须是织物材质制成的衣物，即植物布、丝绸或纱线布。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Products">产品</span></h3>
+<p>产品（Products）是反应的最终产物。一个反应可以有任意多个产品。
+</p><p>产品与反应物几乎完全相同，只是它们不需要命名、不能有未定义的字段，而且不用数量字段来决定产品尺寸。相反，代码 [PRODUCT_DIMENSION:X] 加在 PRODUCT 代码之后，决定产品的尺寸。
+</p><p>产品可以直接生产到容器中，使用 [PRODUCT_TO_CONTAINER:<i>名称</i>] 代码，其中<i>名称</i>是某个<a href="#Reagent_name">反应物的名称</a>。这要求该反应物带有 [PRESERVE_REAGENT] 代码。
+</p><p>用上面的风格重述，我们有：
+</p>
+<pre>  [PRODUCT:&lt;probability&gt;:&lt;quantity&gt;:&lt;item token&gt;:&lt;material token&gt;][...modifiers...]
+</pre>
+<h4><span class="mw-headline" id="Probability">概率</span></h4>
+<p>反应完成时该产品被生产的百分比几率。必须是整数。
+</p>
+<h4><span class="mw-headline" id="Quantity_2">数量</span></h4>
+<p>决定生产多少个该产品。对物品类型 <a href="../pages/Ammo.html">AMMO</a>、<a href="../pages/Remains.html">REMAINS</a>、<a href="../pages/Meat.html">MEAT</a>、<a href="../pages/Fish.html">FISH</a>、FISH_RAW、PLANT、PLANT_GROWTH、DRINK、<a href="../pages/Cheese.html">CHEESE</a>、LIQUID_MISC、<a href="../pages/Coin.html">COIN</a> 和 <a href="../pages/Egg.html">EGG</a>，所得物品将以单个<a href="Stack.html" title="Stack">叠</a>形式创建，而所有其它物品类型则产出多个独立物品。
+</p><p>如果一个反应能接受成叠的输入物品，那么它会尝试进行足够多次的反应，以消耗尽可能多的完整组反应物——例如，如果反应“1 块肉 + 2 条鱼 -&gt; 3 块奶酪”得到一叠 5 块肉和 5 条鱼，它会生产 6 块奶酪，并剩下 3 块肉和 1 条鱼。使用 DOES_NOT_DETERMINE_PRODUCT_AMOUNT 代码可以把某个反应物排除在此计算之外——例如，反应“1 株植物 + 1 个木桶 -&gt; 5 份酒（装进木桶）”，对木桶使用此代码后，该反应可以按“5 株植物 + 1 个木桶 -&gt; 25 份酒”进行，而不是“5 株植物 + 5 个木桶 -&gt; 25 份酒”。
+</p>
+<h4><span class="mw-headline" id="Item_token_2">物品代码</span></h4>
+<p>你所生产物品的<a href="Item_token.html" title="Item token">物品代码</a>和子类型。
+</p><p>如果你的物品有<a href="Reaction.html#Item_reaction_products" title="Reaction">物品反应产品</a>，并且你希望物品类型和材质由某个反应物派生，你可以用 GET_ITEM_DATA_FROM_REAGENT:reagent:REACTION_PRODUCT_ID 代替物品代码<i>和</i>材质代码两者（见下一节）。你也可以指定 GET_ITEM_DATA_FROM_REAGENT:reagent:NONE，以直接复制源物品，不过这对尸体或预备餐等复杂物品不起作用。
+</p><p>对产品而言，此处也可以设为 <a href="../pages/Crafts.html">CRAFTS</a>:NONE，以产出至多三件随机<a href="Craft.html" class="mw-redirect" title="Craft">工艺品</a>。此值不能用于任何其它场合。
+</p>
+<h4><span class="mw-headline" id="Material_token_2">材质代码</span></h4>
+<p>描述该产品将由什么制成的<a href="Material_token.html" title="Material token">材质代码</a>。
+</p><p>如果你希望产品的材质由某个反应物派生，你可以用 GET_MATERIAL_FROM_REAGENT:reagent:NONE 代替材质代码，直接使用该反应物本身的材质；如果该反应物定义了<a href="Reaction.html#Material_reaction_products" title="Reaction">材质反应产品</a>，你可以用 GET_MATERIAL_FROM_REAGENT:reagent:REACTION_PRODUCT_ID 来使用它。
+</p><p>与为反应物选择材质类型类似，如果物品产品是护甲/衣物，并且实体文件中有相应的<a href="Entity_token.html#Available_resources" title="Entity token">护甲代码</a>，你将能通过点击工作任务的 <span class="img-ph">🖼 Mag glass icon.png</span> 为不同生物选择护甲/衣物尺寸。不过，这只有在产品材质是<a href="Modding_pitfalls.html#My_custom_armor_2Fclothing_reaction_won_27t_let_user_choose_size" title="Modding pitfalls">布、皮革或某些金属</a>，且该物品也被相关的原版作坊反应识别时，才起作用<sup>[待核实]</sup>。
+</p>
+<h4><span class="mw-headline" id="Product_modifiers">产品修正剂</span></h4>
+<p>零个或多个代码，进一步设定所得产品物品的属性或处置方式。
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（Token）
+</th>
+<th>参数（Arguments）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr><td>FORCE_EDGE</td><td></td><td>产品被赋予锋利的刃口。用于打制石器。</td></tr>
+<tr><td>PRODUCT_PASTE</td><td></td><td>产品以 SOLID_PASTE 状态创建。</td></tr>
+<tr><td>PRODUCT_PRESSED</td><td></td><td>产品以 SOLID_PRESSED 状态创建。</td></tr>
+<tr><td>PRODUCT_DIMENSION</td><td><ul><li>整数（Integer）</li></ul></td><td>为使用尺寸的物品指定产品的尺寸。对 BAR、DRINK、GLOB、LIQUID_MISC 和 POWDER_MISC 类型的物品，一件的尺寸为 150；一件 <a href="Cloth.html">CLOTH</a> 或 <a href="../pages/Sheet.html">SHEET</a> 的尺寸为 10000；一件 THREAD 的尺寸为 15000。对其它任何物品类型无影响。请注意：这不是产品的实际<a href="Storage.html" title="Storage">储存</a>体积，后者由物品代码硬编码。</td></tr>
+<tr><td>PRODUCT_TO_CONTAINER</td><td><ul><li><a href="#Reagent_name">名称（Name）</a></li></ul></td><td>把产品放入容器；<i>名称</i>必须是带有 [PRESERVE_REAGENT] 代码且物品类型为容器的某个反应物的名称。</td></tr>
+<tr><td>PRODUCT_TOKEN</td><td><ul><li><a href="#Reagent_name">名称（Name）</a></li></ul></td><td>允许以给定名称引用该产品，以便像反应物名称那样，作为参数向下传递给其它代码。</td></tr>
+<tr><td>TRANSFER_ARTIFACT_STATUS</td><td></td><td>把神器状态从反应物转移到产品。</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Improvements">改进</span></h3>
+<p>改进（Improvements）应用于已存在的反应物。一个反应可以有任意多个改进。
+</p><p>用上面的风格重述，我们有：
+</p>
+<pre>  [IMPROVEMENT:&lt;probability&gt;:&lt;reagent name&gt;:&lt;improvement type&gt;:&lt;material token&gt;]
+</pre>
+<h4><span class="mw-headline" id="Probability_2">概率</span></h4>
+<p>反应完成时，该改进被应用到反应物上的百分比几率。
+</p>
+<h4><span class="mw-headline" id="Reagent_name">反应物名称</span></h4>
+<p>将被改进的反应物的<a href="#Reagent_name">名称</a>。要起作用，该反应物必须带有 [PRESERVE_REAGENT]。
+</p>
+<h4><span class="mw-headline" id="Improvement_type">改进类型</span></h4>
+<p>可以使用以下改进类型：
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（Token）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr><td>COVERED</td><td>物品用 &lt;材质&gt; 镶嵌/嵌钉/装饰。</td></tr>
+<tr><td>GLAZED</td><td>物品用 &lt;材质&gt; 上釉。</td></tr>
+<tr><td>RINGS_HANGING</td><td>物品饰有 &lt;材质&gt; 制成的悬挂环。</td></tr>
+<tr><td>BANDS</td><td>物品用 &lt;材质&gt; 制成的带环绕。</td></tr>
+<tr><td>SPIKES</td><td>物品用 &lt;材质&gt; 制成的尖刺营造威势。</td></tr>
+<tr><td>PAGES</td><td>为<a href="Book.html" title="Book">书</a>添加书页。</td></tr>
+<tr><td>SPECIFIC</td><td>子类型为 <a href="../pages/Rollers.html">ROLLERS</a> 时，为<a href="Scroll.html" class="mw-redirect" title="Scroll">卷轴</a>添加 &lt;材质&gt; 制成的滚轴；子类型为 HANDLE 时，为物品添加 &lt;材质&gt; 制成的手柄；子类型为 TRACTION_BENCH_CHAIN 或 TRACTION_BENCH_ROPE 时，为物品添加 &lt;材质&gt; 制成的链条或绳索。</td></tr></tbody></table>
+<p>所有其它物品改进代码（ART_IMAGE、ITEMSPECIFIC、THREAD、CLOTH、SEWN_IMAGE 和 ILLUSTRATION）都被忽略。
+</p>
+<h4><span class="mw-headline" id="Material_token_3">材质代码</span></h4>
+<p>描述该装饰将由什么制成的<a href="Material_token.html" title="Material token">材质代码</a>。
+</p><p>如果你希望产品的材质由某个反应物派生，且该反应物定义了<a href="Reaction.html#Material_reaction_products" title="Reaction">材质反应产品</a>，你可以用 GET_MATERIAL_FROM_REAGENT:reagent:REACTION_PRODUCT_ID 代替材质代码。你也可以指定 GET_MATERIAL_FROM_REAGENT:reagent:NONE，以直接使用该反应物本身的材质。
+</p>
+<h3><span class="mw-headline" id="Other_tokens">其它代码</span></h3>
+<h4><span class="mw-headline" id="Fuel">燃料</span></h4>
+<p><a href="../pages/Fuel.html">FUEL</a> 代码意味着该反应需要焦炭或木炭才能进行。在岩浆作坊（<a href="Magma_Kiln.html" title="Magma kiln">岩浆窑炉</a>、<a href="Magma_Smelter.html" title="Magma smelter">岩浆冶炼炉</a>，或任何带有 [NEEDS_MAGMA] 的自定义建筑）中进行该反应时不需要燃料。
+</p>
+<h4><span class="mw-headline" id="Skill">技能</span></h4>
+<p><a href="Skill_token.html" title="Skill token">技能代码</a>决定该反应要求什么技能、训练什么技能；还决定技能提升的速度、这些技能提升使属性提升的速度，以及技能等级如何影响反应产品的品质。
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（Token）
+</th>
+<th>参数（Arguments）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr><td><a href="Skill.html">SKILL</a></td><td><ul><li><a href="Skill_token.html" title="Skill token">技能代码（Skill token）</a></li></ul></td><td>（可选）它标明进行该反应所需的技能，且该技能在反应进行时会得到训练。只能指定一个技能；如果定义了多个技能代码，只用最后一个。没有产品的反应不会获得经验。没有 SKILL 代码的反应会以默认时长完成。</td></tr>
+<tr><td>SKILL_IP</td><td><ul><li>整数（Integer）</li></ul></td><td>（可选，需要 SKILL 代码）这调整每次进行该反应时获得的技能量。默认值为 30；数值越高，技能提升越多。</td></tr>
+<tr><td>ATTRIBUTE_IP</td><td><ul><li>整数（Integer）</li></ul></td><td>（可选，需要 SKILL 代码）这调整该反应的技能提升所带来的<a href="Attribute.html" title="Attribute">属性</a>提升量。默认值为 10；数值越高，属性提升越多。</td></tr>
+<tr><td>SKILL_ROLL_RANGE</td><td><ul><li>范围（Range）</li>
+<li>倍率（Multiplier）</li></ul></td><td>（可选，需要 SKILL 代码）这改变技能等级影响反应产品品质的程度。默认是 [SKILL_ROLL_RANGE:11:5]。<i>范围</i>是基础“掷骰”，<i>倍率</i>决定矮人的技能能在多大程度上影响该反应；技能掷骰为 random(range) + random((技能等级 * 倍率)/2 + 1) + random((技能等级 * 倍率)/2 + 1)，其中 random(x) 给出一个从 0 到 x-1（含）的随机数（这也意味着范围的最小值为 1）。掷骰结果越高越好。两个数字都可降低以使技能判定更难。例如，默认值下一名熟练某技能的矮人技能等级为 5；其掷骰将是 random(11)+random(13)+random(13)，意味着这个矮人能掷出 0 到 34 之间的任意值；类似地，未训练的矮人能掷出 0 到 10，而传奇+0（技能 15）的矮人能掷出 0 到 84。如果改成 [SKILL_ROLL_RANGE:1:8]，那么熟练的矮人将是 random(1)+random(21)+random(21)，掷出 0 到 40，未训练的矮人永远掷 0，传奇矮人则一路高达 120。
+<p>因此，提高倍率永远会让传奇矮人更有效，即使基础掷骰被降到最小值 1，默认最高可达 84，而 [SKILL_ROLL_RANGE:1:6] 可达 90。
+</p>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Max_multiplier">最大倍率</span></h4>
+<p>[MAX_MULTIPLIER:&lt;#&gt;] 代码指定该反应进行的次数。这可以用来把成叠反应物的使用限制在指定数量，而不是整叠。
+</p>
+<h4><span class="mw-headline" id="Automatic">自动</span></h4>
+<p>AUTOMATIC 代码意味着只要反应物齐备，该反应就会自动排队。
+</p><p>此代码只对在<a href="Kiln.html" title="Kiln">窑炉</a>、<a href="Smelter.html" title="Smelter">冶炼炉</a>、<a href="Tanner's_Shop.html" title="Tanner's shop">鞣皮坊</a>、<a href="Kitchen.html" title="Kitchen">厨房</a>或自定义作坊中进行的工作起作用，且<a href="Standing_orders.html" title="Standing orders">常驻命令</a>可以限制哪些会触发；在<a href="Quern.html" title="Quern">手磨</a>、<a href="Millstone.html" title="Millstone">磨石</a>、<a href="Still.html" title="Still">蒸馏器</a>或<a href="Craftsdwarf's_Workshop.html" title="Craftsdwarf's workshop">工匠作坊</a>中进行的自定义反应不能设为自动。
+</p>
+<h4><span class="mw-headline" id="Mode_enabled">模式启用</span></h4>
+<p>有些反应代码使所有人能在某种模式下使用某个反应。这些代码不是互斥关系；例如，你可以把一个带有建筑的 <code><a href="Reaction.html#ADVENTURE_MODE_ENABLED" title="Reaction">[ADVENTURE_MODE_ENABLED]</a></code> 反应指派给某个实体，它的公民就能在<a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式</a>中在那座建筑里进行它。
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（Token）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr><td>ADVENTURE_MODE_ENABLED</td><td>所有<a href="Adventurer.html" class="mw-redirect" title="Adventurer">冒险者</a>可用，不论出身文明如何。冒险者要制作任何东西都必需此代码，因为他们不使用其出身文明可用的配方。</td></tr>
+<tr><td>FORTRESS_MODE_ENABLED</td><td>所有<a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式</a>游戏可用。在没有针对某个特定实体的 <code><a href="Entity_token.html#PERMITTED_REACTION" title="Entity token">[PERMITTED_REACTION]</a></code> 时，它生产的材质通常不会加入其文明资源。</td></tr>
+<tr><td>WORLDGEN_ENABLED</td><td>如果可能，该反应的产出将在世界生成时加入所有文明，使该文明可以交易或出发（<a href="Embark.html">embark</a>）携带它们。</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Description">描述</span></h4>
+<p>此功能是经典模式（<a href="../pages/Classic.html">Classic</a> Mode）独有的，因为在付费版（<a href="../pages/Premium.html">Premium</a>）中，鼠标悬停在作坊中的反应上不会弹出描述窗口。
+</p><p>[DESCRIPTION:&lt;string&gt;] 代码在建筑界面高亮该反应时提供文本描述。一个反应中可以定义多个 DESCRIPTION 代码，每个都会单独占一行。包含描述的弹出框总共限 325 个字符。或者，此代码可以通过把<i>字符串</i>替换为 USE_TOOL:&lt;ITEM_SUBTYPE&gt; 来引用已有工具定义中的 DESCRIPTION 代码；或用 USE_INSTRUMENT:&lt;ITEM_SUBTYPE&gt; 引用已有乐器定义。
+</p>
+<h2><span class="mw-headline" id="Reaction_classes_and_products">反应类别与产品</span></h2>
+<p>当你在鞣制兽皮或酿造酒精这类事情时，为每一种可能的原材料都设一个单独的反应既笨拙又糟糕。然而，你可以让反应本身向材质询问细节，用同一个反应处理它们。有三类标签决定这种行为。
+</p>
+<h3><span class="mw-headline" id="Reaction_classes">反应类别</span></h3>
+<p>最简单的代码是反应类别（reaction class）。如果把它加在材质上，一个反应就可以把反应物限制在只有那些带有指定任意 [REACTION_CLASS:whatever] 标识符的材质上。
+</p><p>我们想要一个把铁和助熔剂（flux）冶炼成生铁的反应。然而，有半打不同的石头都算作助熔剂。与其用六个几乎一模一样的反应把冶炼炉工作菜单塞满——它们都以白云石或石灰石或大理石得到相同的结果——我们用一个反应类别。
+</p>
+<pre>  [REACTION:PIG_IRON_MAKING]
+     [NAME:make pig iron bars]
+     [BUILDING:SMELTER:NONE]
+     [REAGENT:A:150:BAR:NO_SUBTYPE:METAL:IRON]
+     [REAGENT:B:1:BOULDER:NO_SUBTYPE:NONE:NONE]<b>[REACTION_CLASS:FLUX]</b>
+     [REAGENT:C:150:BAR:NO_SUBTYPE:COAL:NO_MATGLOSS]
+     [PRODUCT:100:1:BAR:NO_SUBTYPE:METAL:PIG_IRON][PRODUCT_DIMENSION:150]
+     [FUEL]
+     [SKILL:SMELT]
+</pre>
+<p>注意反应物 B 的材质要求是“NONE:NONE”。这意味着“任何种类的石块，只要它们带有名为 FLUX 的反应类别”。比如这里的方解石：
+</p>
+<pre>  [INORGANIC:CALCITE]
+     [USE_MATERIAL_TEMPLATE:STONE_TEMPLATE]
+     [STATE_NAME_ADJ:ALL_SOLID:calcite][DISPLAY_COLOR:7:7:1][TILE:'"']
+     <b>[REACTION_CLASS:FLUX]</b>
+     [ENVIRONMENT_SPEC:LIMESTONE:CLUSTER_SMALL:100]
+     [ENVIRONMENT_SPEC:MARBLE:CLUSTER_SMALL:100]
+     [MATERIAL_VALUE:2]
+     [IS_STONE]
+     [MELTING_POINT:12902]
+     [SOLID_DENSITY:2930]
+</pre>
+<p>标签本身可以是任何东西。它只用于在材质与反应之间找到匹配。请注意，有些反应类别对游戏本身有特殊意义——值得注意的是，<a href="Site_finder.html" title="Site finder">选址器（site finder）</a>知道“FLUX”应与“助熔石（<a href="../pages/Flux_stone.html">Flux stone</a>）”筛选器关联。
+</p>
+<h3><span class="mw-headline" id="Material_reaction_products">材质反应产品</span></h3>
+<p>但如果反应类别成员产出的材质并不都一样怎么办？如果一名鞣皮匠开始处理熊皮、马皮、一些龙鳞和一段人类皮肤，它们肯定不可能都产出通用的靴子皮革！不，反应必须有机会向“反应类别”询问该反应物应该变成什么。我们来声明一个材质反应产品（material reaction product）。
+</p>
+<pre>  [REACTION:TAN_A_HIDE]
+     [NAME:tan a hide]
+     [BUILDING:TANNER:CUSTOM_T]
+        [REAGENT:flaps of skin:1:NONE:NONE:NONE:NONE][USE_BODY_COMPONENT][UNROTTEN]
+           <b>[HAS_MATERIAL_REACTION_PRODUCT:TAN_MAT]</b>
+        [PRODUCT:100:1:SKIN_TANNED:NONE:<b>GET_MATERIAL_FROM_REAGENT:flaps of skin:TAN_MAT</b>]
+     [SKILL:TANNER]
+     [AUTOMATIC]
+</pre>
+<p>通常你有一些带 TAN_MAT 反应类别的新鲜身体部位，可以产出一些通用的 SKIN_TANNED，这里则更进一步。与其声明一种材质，如今可供裁缝的皮革成品卷（SKIN_TANNED）会变为皮肤碎片的材质反应产品（名为 TAN_MAT）在材质定义中所说的东西（GET_MATERIAL_FROM_REAGENT）。而它说了什么？
+</p>
+<pre>  [MATERIAL_TEMPLATE:SKIN_TEMPLATE]
+        [STATE_COLOR:ALL_SOLID:GRAY]
+        [STATE_NAME:ALL_SOLID:skin]
+        [STATE_ADJ:ALL_SOLID:skin]
+        ...
+        [ABSORPTION:100]
+        <b>[MATERIAL_REACTION_PRODUCT:TAN_MAT:LOCAL_CREATURE_MAT:LEATHER]</b>
+        [IMPLIES_ANIMAL_KILL]
+        [ROTS]
+</pre>
+<p>它说 TAN_MAT 挂钩的调用者总是产出那块皮肤所剥自生物的 LEATHER（LOCAL_CREATURE_MAT）。例如，从一条被屠宰的狗身上取下的皮肤会被变成狗皮革。把 SKIN_TEMPLATE 的 MATERIAL_REACTION_PRODUCT 改为 TAN_MAT:INORGANIC:<a href="Gold.html">GOLD</a>，你的鞣皮匠就会变成点石成金的迈达斯王。发挥你的想象力吧。
+</p><p>如果你要创建的物品应该由你所用原材料的<i>相同</i>材质制成（例如你把原木雕成练习矛），你可以用“NONE”代替 MATERIAL_REACTION_PRODUCT 代码：
+</p>
+<pre>  [REACTION:MAKE WOODEN TRAINING SPEAR]
+     [NAME:make wooden training spear]
+     [BUILDING:CARPENTER:NONE]
+     [REAGENT:log:1:WOOD:NONE:NONE:NONE][ANY_PLANT_MATERIAL]
+     [PRODUCT:100:1:WEAPON:ITEM_WEAPON_SPEAR_TRAINING:<b>GET_MATERIAL_FROM_REAGENT:log:NONE</b>]
+     [SKILL:CARPENTRY]
+</pre>
+<p>与反应类别一样，有些 MATERIAL_REACTION_PRODUCT 标识符对游戏本身有特殊意义——值得注意的是，<a href="Site_finder.html" title="Site finder">选址器</a>知道“FIRED_MAT”应与“黏土（<a href="../pages/Clay.html">Clay</a>）”筛选器关联，“CHEESE_MAT”在用<a href="Milk.html" title="Milk">牛奶</a>制作<a href="Cheese.html" title="Cheese">奶酪</a>时使用。
+</p>
+<h3><span class="mw-headline" id="Item_reaction_products">物品反应产品</span></h3>
+<p>物品反应产品（Item reaction products）是上述功能更强大的形式。材质反应产品只能影响预定最终产品由什么东西制成，而物品反应产品可以提前决定整个最终结果。物品与材质皆可。
+</p><p>暂时假设我们对皮革耳环和头发皇冠彻底厌倦了。我们想要一个拿布料、只产出合理东西的制作反应。
+</p>
+<pre>     [REACTION:TAILOR_THE_BEST_THING]
+           [NAME:weave something that makes sense]
+           [BUILDING:CRAFTSMAN]
+           [REAGENT:woven fabric:1:CLOTH:NONE:NONE:NONE]
+              <b>[HAS_ITEM_REACTION_PRODUCT:BEST_OPTION]</b>
+           [PRODUCT:100:1:<b>GET_ITEM_DATA_FROM_REAGENT:woven fabric:BEST_OPTION</b>]
+           [SKILL:CLOTHIER]
+</pre>
+<p>现在我们需要在材质中想出对应的标签。嗯……棉花又薄又软，所以它做贴身衣物相当不错。一件衬衫，也许？
+</p>
+<pre>        [PLANT:COTTON] Gossypium hirsutum / sp.
+                 [NAME:cotton plant][NAME_PLURAL:cotton plants][ADJ:cotton plant]
+                 [USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+                 [BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+                 [DRY][BIOME:ANY_TROPICAL]
+                 [VALUE:2]
+                 ...
+                 [USE_MATERIAL_TEMPLATE:THREAD:THREAD_PLANT_TEMPLATE]
+                    [MATERIAL_VALUE:2]
+                    <b>[ITEM_REACTION_PRODUCT:BEST_OPTION:ARMOR:ITEM_ARMOR_TUNIC:LOCAL_PLANT_MAT:THREAD]</b>
+                 ...
+</pre>
+<p>然后是黄麻布。那不是粗麻布吗？而他们用粗麻布做的唯一东西又是什么呢？
+</p>
+<pre>        [PLANT:JUTE] Corchorus capsularis / Corchorus olitorius
+                 [NAME:jute plant][NAME_PLURAL:jute plants][ADJ:jute plant]
+                 [USE_MATERIAL_TEMPLATE:STRUCTURAL:STRUCTURAL_PLANT_TEMPLATE]
+                 [BASIC_MAT:LOCAL_PLANT_MAT:STRUCTURAL]
+                 [DRY][BIOME:ANY_TROPICAL]
+                 [VALUE:2]
+                 ...
+                 [USE_MATERIAL_TEMPLATE:THREAD:THREAD_PLANT_TEMPLATE]
+                    [MATERIAL_VALUE:2]
+                    <b>[ITEM_REACTION_PRODUCT:BEST_OPTION:BAG:NONE:LOCAL_PLANT_MAT:THREAD]</b>
+                 ...
+</pre>
+<p>当然是袋子！等等，丝绸怎么样？
+</p>
+<pre>        [CREATURE:SPIDER_CAVE]
+                 [DESCRIPTION:A tiny underground bug, sought after for its thread.]
+                 [NAME:cave spider:cave spiders:cave spider]
+                 ...
+                 [USE_MATERIAL_TEMPLATE:SILK:SILK_TEMPLATE]
+                    <b>[ITEM_REACTION_PRODUCT:BEST_OPTION:PANTS:ITEM_PANTS_THONG:LOCAL_CREATURE_MAT:SILK]</b>
+                 ...
+</pre>
+<p>这可以一直继续下去，只要你愿意。ITEM_REACTION_PRODUCT 声明标识符，然后声明物品和材质（带子类型），就像普通反应的产品行那样。
+</p><p>请注意 MATERIAL_REACTION_PRODUCT 和 ITEM_REACTION_PRODUCT 使用相同的 ID，所以你不能同时有同名的材质反应产品与物品反应产品。还有，虽然你不能对一个 MATERIAL_REACTION_PRODUCT 使用 GET_ITEM_DATA_FROM_REAGENT（那里没有物品类型信息），但你<i>可以</i>对一个 ITEM_REACTION_PRODUCT 使用 GET_MATERIAL_FROM_REAGENT（以便强制你自己的物品类型）。
+</p>
+<h2><span class="mw-headline" id="Reactions_and_world_generation">反应与世界生成</span></h2>
+<p>往已存在的游戏中添加反应时，有几件事要留意。
+</p>
+<ul><li>大多数实体改动需要重新生成（regen），但把世界生成时已存在的反应的 PERMITTED_REACTION 代码加入存档目录中的实体文件，则不需要。</li>
+<li>往存档目录的 raw 中添加反应，需要重新生成世界。</li>
+<li>你可以用任意方式修改已有反应而不必重新生成世界，只要你不改动反应标识符。</li></ul>
+<h2><span class="mw-headline" id="Full_token_list">完整代码列表</span></h2>
+<p>为方便和易读起见，这是此前列出的反应代码的完整汇编，按字母顺序排列：
+</p>
+<table class="prettytable anchortable">
+<tbody><tr>
+<th>代码（Token）
+</th>
+<th>参数（Arguments）
+</th>
+<th>类型（Type）
+</th>
+<th>说明（Description）
+</th></tr>
+<tr><td><span id="ADVENTURE_MODE_ENABLED">&#160;</span><a href="#ADVENTURE_MODE_ENABLED">ADVENTURE_MODE_ENABLED</a></td><td></td><td></td><td>这个版本的反应可供冒险模式的漫游者使用，无需同时让家里要塞的矮人们也能用。使用此代码时，任何种族的冒险者都可用，无需编辑实体文件。如果指派给某座作坊且该文明有权限（access），此代码不阻止要塞模式使用。</td></tr>
+<tr><td><span id="FORTRESS_MODE_ENABLED">&#160;</span><a href="#FORTRESS_MODE_ENABLED">FORTRESS_MODE_ENABLED</a><small><sup>vLua beta</sup></small></td><td></td><td></td><td>这个反应在以任何文明玩<a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式</a>时都可访问，不论 <code><a href="Entity_token.html#PERMITTED_REACTION" title="Entity token">[PERMITTED_REACTION]</a></code> 如何。对兼容性或 <a href="Lua_scripting.html" title="Lua scripting">Lua 脚本</a>特别有用。</td></tr>
+<tr><td><span id="WORLDGEN_ENABLED">&#160;</span><a href="#WORLDGEN_ENABLED">WORLDGEN_ENABLED</a><small><sup>vLua beta</sup></small></td><td></td><td></td><td>把该反应提供的材质加入所有文明，不论 <code><a href="Entity_token.html#PERMITTED_REACTION" title="Entity token">[PERMITTED_REACTION]</a></code> 如何。</td></tr>
+<tr><td><span id="ANY_BONE_MATERIAL">&#160;</span><a href="#ANY_BONE_MATERIAL">ANY_BONE_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [<a href="Bone.html">BONE</a>] 代码。</td></tr>
+<tr><td><span id="ANY_GEM_MATERIAL">&#160;</span><a href="#ANY_GEM_MATERIAL">ANY_GEM_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [IS_GEM] 代码。</td></tr>
+<tr><td><span id="ANY_HORN_MATERIAL">&#160;</span><a href="#ANY_HORN_MATERIAL">ANY_HORN_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [<a href="Horn.html">HORN</a>] 代码。</td></tr>
+<tr><td><span id="ANY_LEATHER_MATERIAL">&#160;</span><a href="#ANY_LEATHER_MATERIAL">ANY_LEATHER_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [LEATHER] 代码。</td></tr>
+<tr><td><span id="ANY_PEARL_MATERIAL">&#160;</span><a href="#ANY_PEARL_MATERIAL">ANY_PEARL_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [PEARL] 代码。</td></tr>
+<tr><td><span id="ANY_PLANT_MATERIAL">&#160;</span><a href="#ANY_PLANT_MATERIAL">ANY_PLANT_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须从属于某个 PLANT 对象。</td></tr>
+<tr><td><span id="ANY_SHELL_MATERIAL">&#160;</span><a href="#ANY_SHELL_MATERIAL">ANY_SHELL_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [SHELL] 代码。</td></tr>
+<tr><td><span id="ANY_SILK_MATERIAL">&#160;</span><a href="#ANY_SILK_MATERIAL">ANY_SILK_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [<a href="Silk.html">SILK</a>] 代码。</td></tr>
+<tr><td><span id="ANY_SOAP_MATERIAL">&#160;</span><a href="#ANY_SOAP_MATERIAL">ANY_SOAP_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [<a href="Soap.html">SOAP</a>] 代码。</td></tr>
+<tr><td><span id="ANY_STONE_MATERIAL">&#160;</span><a href="#ANY_STONE_MATERIAL">ANY_STONE_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [IS_STONE] 代码。</td></tr>
+<tr><td><span id="ANY_STRAND_TISSUE">&#160;</span><a href="#ANY_STRAND_TISSUE">ANY_STRAND_TISSUE</a></td><td></td><td>反应物修正剂</td><td>反应物由具有 [TISSUE_SHAPE:STRANDS] 的组织制成，用于匹配头发和羊毛。必须与 [USE_BODY_COMPONENT] 一起使用。</td></tr>
+<tr><td><span id="ANY_TOOTH_MATERIAL">&#160;</span><a href="#ANY_TOOTH_MATERIAL">ANY_TOOTH_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [TOOTH] 代码。</td></tr>
+<tr><td><span id="ANY_WOOD_MATERIAL">&#160;</span><a href="#ANY_WOOD_MATERIAL">ANY_WOOD_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [WOOD] 代码。</td></tr>
+<tr><td><span id="ANY_YARN_MATERIAL">&#160;</span><a href="#ANY_YARN_MATERIAL">ANY_YARN_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [YARN] 代码。</td></tr>
+<tr><td><span id="ATTRIBUTE_IP">&#160;</span><a href="#ATTRIBUTE_IP">ATTRIBUTE_IP</a></td><td><ul><li>整数（Integer）</li></ul></td><td>技能修正剂</td><td>每次技能提升时获得的属性提升量。默认 10。</td></tr>
+<tr><td><span id="AUTOMATIC">&#160;</span><a href="#AUTOMATIC">AUTOMATIC</a></td><td></td><td></td><td>只要反应物齐备，该反应就会自动排队。</td></tr>
+<tr><td><span id="BAG">&#160;</span><a href="#BAG">BAG</a>（已弃用）</td><td></td><td>反应物修正剂</td><td>反应物必须是袋子。意在与 <a href="../pages/Box.html">BOX</a> 物品类型一起使用，以防箱子、首饰盒和其它容器被误用。自 0.50.01 版起弃用，改用 <a href="../pages/Bag.html">BAG</a>:NONE <a href="Item_token.html" title="Item token">物品代码</a>。</td></tr>
+<tr><td><span id="BUILDING">&#160;</span><a href="#BUILDING">BUILDING</a></td><td><ul><li><a href="#building_name">建筑名称（Building name）</a></li>
+<li><a href="#building_key">建筑内反应快捷键（In-building reaction hotkey）</a></li></ul></td><td></td><td>设定进行该反应的建筑，以及在游戏中访问该建筑菜单后排队该反应所用的按钮。</td></tr>
+<tr><td><span id="BUILDMAT">&#160;</span><a href="#BUILDMAT">BUILDMAT</a></td><td></td><td>反应物修正剂</td><td>反应物可用于建造结构（石块、木材、砖块、金属条）。</td></tr>
+<tr><td><span id="CAN_USE_ARTIFACT">&#160;</span><a href="#CAN_USE_ARTIFACT">CAN_USE_ARTIFACT</a></td><td></td><td>反应物修正剂</td><td>反应物可以是神器。与此一起使用 [PRESERVE_REAGENT] 是强烈建议的。</td></tr>
+<tr><td><span id="CAN_USE_HOSPITAL_RESERVED">&#160;</span><a href="#CAN_USE_HOSPITAL_RESERVED">CAN_USE_HOSPITAL_RESERVED</a></td><td></td><td>反应物修正剂</td><td>允许该反应物是<a href="Healthcare.html" class="mw-redirect" title="Healthcare">医院</a>保留使用的物品。</td></tr>
+<tr><td><span id="CAN_USE_LOCATION_RESERVED">&#160;</span><a href="#CAN_USE_LOCATION_RESERVED">CAN_USE_LOCATION_RESERVED</a></td><td></td><td>反应物修正剂</td><td>允许该反应物是某个<a href="Location.html" title="Location">地点</a>保留使用的物品。</td></tr>
+<tr><td><span id="CATEGORY">&#160;</span><a href="#CATEGORY">CATEGORY</a></td><td><ul><li>类别 ID（Category ID）</li></ul></td><td></td><td>把反应放入某个类别。类别是反应菜单的自定义子菜单。类别 ID 是该类别的唯一标识符。它只在 raw 中使用，不会出现在游戏中。
+<p>如果你在同一个反应中定义多个类别——例如，你打算把反应嵌套两层，而还没有定义上层类别——反应最终将出现在该反应定义中<i>最后一个</i> CATEGORY 代码所指的类别里。
+</p>
+</td></tr>
+<tr><td><span id="CATEGORY_NAME">&#160;</span><a href="#CATEGORY_NAME">CATEGORY_NAME</a></td><td><ul><li>字符串（String）</li></ul></td><td>类别</td><td>类别在游戏中显示的名称。</td></tr>
+<tr><td><span id="CATEGORY_DESCRIPTION">&#160;</span><a href="#CATEGORY_DESCRIPTION">CATEGORY_DESCRIPTION</a></td><td><ul><li>字符串（String）</li></ul></td><td>类别</td><td>如果存在，当在建筑菜单中高亮该类别时，此字符串会显示在“有用提示”框中。</td></tr>
+<tr><td><span id="CATEGORY_PARENT">&#160;</span><a href="#CATEGORY_PARENT">CATEGORY_PARENT</a></td><td><ul><li>类别 ID（Category ID）</li></ul></td><td>类别</td><td>如果存在，该类别将成为所指类别的子菜单，而不是该反应建筑的子菜单。</td></tr>
+<tr><td><span id="CATEGORY_KEY">&#160;</span><a href="#CATEGORY_KEY">CATEGORY_KEY</a></td><td><ul><li>快捷键（Hotkey）</li></ul></td><td>类别</td><td>如果存在，在经典模式游玩时，可用给定的快捷键从其上级菜单（无论是建筑还是上级类别）选中该类别。</td></tr>
+<tr><td><span id="CONTAINS">&#160;</span><a href="#CONTAINS">CONTAINS</a></td><td><ul><li><a href="#Reagent_name">反应物名称（Reagent name）</a></li></ul></td><td>反应物修正剂</td><td>反应物是一个装着指定反应物的容器。</td></tr>
+<tr><td><span id="CONTAINS_LYE">&#160;</span><a href="#CONTAINS_LYE">CONTAINS_LYE</a>（已弃用）</td><td></td><td>反应物修正剂</td><td>如果反应物是容器，它必须装有 LYE。不再使用——改为为 LYE 本身设一个反应物，并为另一个反应物设 [CONTAINS:lye_reagent]。</td></tr>
+<tr><td><span id="DESCRIPTION">&#160;</span><a href="#DESCRIPTION">DESCRIPTION</a></td><td><ul><li>字符串（String）</li></ul></td><td></td><td>在建筑界面高亮该反应时出现的反应描述。<i>字符串</i>也可替换为对工具中已有 DESCRIPTION 代码的引用（用 USE_TOOL:&lt;tool_id&gt;）或乐器（用 USE_TOOL:&lt;instrument_id&gt;，原文如此）。</td></tr>
+<tr><td><span id="DOES_NOT_ABSORB">&#160;</span><a href="#DOES_NOT_ABSORB">DOES_NOT_ABSORB</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [ABSORPTION:0]。</td></tr>
+<tr><td><span id="DOES_NOT_DETERMINE_PRODUCT_AMOUNT">&#160;</span><a href="#DOES_NOT_DETERMINE_PRODUCT_AMOUNT">DOES_NOT_DETERMINE_PRODUCT_AMOUNT</a></td><td></td><td>反应物修正剂</td><td>用大叠输入进行反应可以产出多组产出。设定此标志会使该反应物被忽略于此过程——例如，反应“1 株植物 + 1 个木桶 -&gt; 5 份酒（装进木桶）”，对木桶使用此代码后，该反应可以按“5 株植物 + 1 个木桶 -&gt; 25 份酒”进行，而不是“5 株植物 + 5 个木桶 -&gt; 25 份酒”。</td></tr>
+<tr><td><span id="EMPTY">&#160;</span><a href="#EMPTY">EMPTY</a></td><td></td><td>反应物修正剂</td><td>如果反应物是容器，它必须为空。</td></tr>
+<tr><td><span id="FIRE_BUILD_SAFE">&#160;</span><a href="#FIRE_BUILD_SAFE">FIRE_BUILD_SAFE</a></td><td></td><td>反应物修正剂</td><td>反应物必须被视为<a href="Fire-safe.html" title="Fire-safe">耐火</a>的（稳定<a href="Temperature.html" title="Temperature">温度</a>低于 11000&#160;°U）——即不是木材，也不是煤。</td></tr>
+<tr><td><span id="FORCE_EDGE">&#160;</span><a href="#FORCE_EDGE">FORCE_EDGE</a></td><td></td><td>产品修正剂</td><td>产品被赋予锋利的刃口。用于打制石器。</td></tr>
+<tr><td><span id="FOOD_STORAGE_CONTAINER">&#160;</span><a href="#FOOD_STORAGE_CONTAINER">FOOD_STORAGE_CONTAINER</a></td><td></td><td>反应物修正剂</td><td>反应物必须是木桶，或任何带有 [TOOL_USE:FOOD_STORAGE] 且不吸收的工具。</td></tr>
+<tr><td><span id="GROWN_NOT_CRAFTED">&#160;</span><a href="#GROWN_NOT_CRAFTED">GROWN_NOT_CRAFTED</a></td><td></td><td>反应物修正剂</td><td>反应物必须是生长（GROWN）的木制品，如精灵商队带来的“生长木盾”。</td></tr>
+<tr><td><span id="FUEL">&#160;</span><a href="#FUEL">FUEL</a></td><td></td><td></td><td>要求该反应要么消耗一单位煤或木炭，要么在岩浆作坊中进行。</td></tr>
+<tr><td><span id="GLASS_MATERIAL">&#160;</span><a href="#GLASS_MATERIAL">GLASS_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质带有 [IS_GLASS]。</td></tr>
+<tr><td><span id="HAS_EDGE">&#160;</span><a href="#HAS_EDGE">HAS_EDGE</a></td><td></td><td>反应物修正剂</td><td>反应物必须被磨锋利（用于雕刻）。</td></tr>
+<tr><td><span id="HAS_ITEM_REACTION_PRODUCT">&#160;</span><a href="#HAS_ITEM_REACTION_PRODUCT">HAS_ITEM_REACTION_PRODUCT</a></td><td><ul><li>PRODUCT_ID（自定义）</li></ul></td><td>反应物修正剂</td><td>与 HAS_MATERIAL_REACTION_PRODUCT 类似，但要求反应物的材质带有匹配的 ITEM_REACTION_PRODUCT 条目。</td></tr>
+<tr><td><span id="HAS_MATERIAL_REACTION_PRODUCT">&#160;</span><a href="#HAS_MATERIAL_REACTION_PRODUCT">HAS_MATERIAL_REACTION_PRODUCT</a></td><td><ul><li>PRODUCT_ID（自定义）</li></ul></td><td>反应物修正剂</td><td>与 REACTION_CLASS 类似，但要求反应物的材质带有匹配的 <a href="Material_definition_token.html" title="Material definition token">MATERIAL_REACTION_PRODUCT</a> 条目。用于把一种材质类别转化为另一种的反应，如皮肤-&gt;皮革、脂肪-&gt;牛脂。</td></tr>
+<tr><td><span id="HAS_TOOL_USE">&#160;</span><a href="#HAS_TOOL_USE">HAS_TOOL_USE</a></td><td><ul><li><a href="Tool_token.html#TOOL_USE" title="Tool token">TOOL_USE 值</a></li></ul></td><td>反应物修正剂</td><td>反应物必须是带有特定 TOOL_USE 值的<a href="Tool.html" title="Tool">工具</a>。反应物的物品类型必须是 TOOL:NONE，这样才有意义。</td></tr>
+<tr><td><span id="HAS_WRITING_IMPROVEMENT">&#160;</span><a href="#HAS_WRITING_IMPROVEMENT">HAS_WRITING_IMPROVEMENT</a></td><td></td><td>反应物修正剂</td><td>反应物必须包含文字。</td></tr>
+<tr><td><span id="IMPROVEMENT">&#160;</span><a href="#IMPROVEMENT">IMPROVEMENT</a></td><td><ul><li>概率（Probability）</li>
+<li><a href="#Reagent_name">反应物名称（Reagent name）</a></li>
+<li>改进类型（Improvement type）</li>
+<li>材质代码（<a href="../pages/Material_token.html">Material Token</a>）</li></ul></td><td></td><td>对命名的反应物施加改进。只有当该反应物带有 [PRESERVE_REAGENT] 时才有意义。改进类型包括 BANDS、COVERED、GLAZED、PAGES、RINGS_HANGING 和 SPIKES。</td></tr>
+<tr><td><span id="IS_CRAFTED_ARTIFACT">&#160;</span><a href="#IS_CRAFTED_ARTIFACT">IS_CRAFTED_ARTIFACT</a><sup>[待核实]</sup></td><td></td><td>反应物修正剂</td><td>反应物物品必须是神器。</td></tr>
+<tr><td><span id="IS_DIVINE_MATERIAL">&#160;</span><a href="#IS_DIVINE_MATERIAL">IS_DIVINE_MATERIAL</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须带有 [DIVINE] 代码。</td></tr>
+<tr><td><span id="MAGMA_BUILD_SAFE">&#160;</span><a href="#MAGMA_BUILD_SAFE">MAGMA_BUILD_SAFE</a></td><td></td><td>反应物修正剂</td><td>目前已损坏——反应物必须被视为<a href="Magma-safe.html" title="Magma-safe">耐岩浆</a>的（稳定<a href="Temperature.html" title="Temperature">温度</a>低于 12000&#160;°U）。</td></tr>
+<tr><td><span id="MAX_MULTIPLIER">&#160;</span><a href="#MAX_MULTIPLIER">MAX_MULTIPLIER</a></td><td><ul><li>整数（Integer）</li></ul></td><td></td><td>设定使用成叠反应物时，该反应允许运行的最大次数。这可以用来确保该反应不会重复进行，直到整叠被耗尽。</td></tr>
+<tr><td><span id="METAL_ORE">&#160;</span><a href="#METAL_ORE">METAL_ORE</a></td><td><ul><li>无机材质（Inorganic material）</li></ul></td><td>反应物修正剂</td><td>反应物材质必须是指定金属的矿石。</td></tr>
+<tr><td><span id="MIN_DIMENSION">&#160;</span><a href="#MIN_DIMENSION">MIN_DIMENSION</a></td><td><ul><li>整数（Integer）</li></ul></td><td>反应物修正剂</td><td>要求反应物的尺寸至少为<i>整数</i>。只对 BAR、POWDER_MISC、LIQUID_MISC、DRINK、THREAD、CLOTH 和 GLOB 物品有效。</td></tr>
+<tr><td><span id="NAME">&#160;</span><a href="#NAME">NAME</a></td><td><ul><li><a href="#name">名称（Name）</a></li></ul></td><td></td><td>定义该反应在游戏中使用的名称。</td></tr>
+<tr><td><span id="NO_EDGE_ALLOWED">&#160;</span><a href="#NO_EDGE_ALLOWED">NO_EDGE_ALLOWED</a></td><td></td><td>反应物修正剂</td><td>反应物不能有刃口，所以必须是钝器。用打制法生产的尖石和大多数武器/弹药类型不能使用此代码。</td></tr>
+<tr><td><span id="NOT_ARTIFACT">&#160;</span><a href="#NOT_ARTIFACT">NOT_ARTIFACT</a><sup>[待核实]</sup></td><td></td><td>反应物修正剂</td><td>反应物物品不能是神器。</td></tr>
+<tr><td><span id="NOT_CONTAIN_BARREL_ITEM">&#160;</span><a href="#NOT_CONTAIN_BARREL_ITEM">NOT_CONTAIN_BARREL_ITEM</a></td><td></td><td>反应物修正剂</td><td>如果反应物是木桶，它不能装有必须存放在木桶中的物品。木桶物品似乎是碱液和牛奶。酒精似乎包括在 [EMPTY] 之内。凡是把物品放入木桶的反应大概应该两个标签都有。</td></tr>
+<tr><td><span id="NOT_ENGRAVED">&#160;</span><a href="#NOT_ENGRAVED">NOT_ENGRAVED</a></td><td></td><td>反应物修正剂</td><td>反应物尚未被雕刻，即一块空白的纪念石板。</td></tr>
+<tr><td><span id="NOT_IMPROVED">&#160;</span><a href="#NOT_IMPROVED">NOT_IMPROVED</a></td><td></td><td>反应物修正剂</td><td>反应物尚未被装饰。</td></tr>
+<tr><td><span id="NOT_PRESSED">&#160;</span><a href="#NOT_PRESSED">NOT_PRESSED</a></td><td></td><td>反应物修正剂</td><td>反应物不能处于 SOLID_PRESSED 状态。</td></tr>
+<tr><td><span id="NOT_WEB">&#160;</span><a href="#NOT_WEB">NOT_WEB</a></td><td></td><td>反应物修正剂</td><td>反应物必须是“被收集的”——与 THREAD:NONE 一起使用以排除蜘蛛网。</td></tr>
+<tr><td><span id="ON_GROUND">&#160;</span><a href="#ON_GROUND">ON_GROUND</a></td><td></td><td>反应物修正剂</td><td>反应物必须在地面上。从储存区抓取。不从储存区的箱子里抓取，也不从库存（工作坊、马车）抓取。如果反应在作坊中，会造成物品的无限收集，因为反应物被带到作坊时已不在地面上。冒险模式中未测试；可能对冒险模式反应更有用。</td></tr>
+<tr><td><span id="POTASHABLE">&#160;</span><a href="#POTASHABLE">POTASHABLE</a>（已弃用）</td><td></td><td>反应物修正剂</td><td>[CONTAINS_LYE] 的别名。</td></tr>
+<tr><td><span id="PRESERVE_REAGENT">&#160;</span><a href="#PRESERVE_REAGENT">PRESERVE_REAGENT</a></td><td></td><td>反应物修正剂</td><td>反应物不会被销毁（这是正常效果），在反应完成时保留。通常用于容器。</td></tr>
+<tr><td><span id="PRODUCT">&#160;</span><a href="#PRODUCT">PRODUCT</a></td><td><ul><li>成功概率 (%)</li>
+<li>数量（Quantity）</li>
+<li>物品代码：子类型（<a href="../pages/Item_token.html">Item token</a>:subtype）</li>
+<li>材质代码：子类型（Material token:subtype）</li></ul></td><td></td><td>定义从该反应中产出的东西。GET_MATERIAL_FROM_REAGENT 和 GET_ITEM_DATA_FROM_REAGENT 可用来把材质和/或物品的选择推迟到给定反应物的材质中相应的标签——前者代替材质代码，后者代替物品与材质两个代码。挂钩工作原理的详情见上文。</td></tr>
+<tr><td><span id="PRODUCT_DIMENSION">&#160;</span><a href="#PRODUCT_DIMENSION">PRODUCT_DIMENSION</a></td><td><ul><li>尺寸（<a href="../pages/Size.html">Size</a>）</li></ul></td><td>产品修正剂</td><td>为使用尺寸的物品指定产品的数量。对 BAR、DRINK、GLOB、LIQUID_MISC 和 POWDER_MISC 类型的物品，一件的尺寸为 150；一件 CLOTH 或 SHEET 的尺寸为 10000；一件 THREAD 的尺寸为 15000。对其它任何物品类型无影响。请注意：这不是产品的实际<a href="Storage.html" title="Storage">储存</a>体积，后者由物品代码硬编码。</td></tr>
+<tr><td><span id="PRODUCT_PASTE">&#160;</span><a href="#PRODUCT_PASTE">PRODUCT_PASTE</a></td><td></td><td>产品修正剂</td><td>产品以 SOLID_PASTE 状态创建。</td></tr>
+<tr><td><span id="PRODUCT_PRESSED">&#160;</span><a href="#PRODUCT_PRESSED">PRODUCT_PRESSED</a></td><td></td><td>产品修正剂</td><td>产品以 SOLID_PRESSED 状态创建。</td></tr>
+<tr><td><span id="PRODUCT_TO_CONTAINER">&#160;</span><a href="#PRODUCT_TO_CONTAINER">PRODUCT_TO_CONTAINER</a></td><td><ul><li><a href="#Reagent_name">反应物名称（Reagent name）</a></li></ul></td><td>产品修正剂</td><td>把产品放入容器；反应物名称必须是带有 [PRESERVE_REAGENT] 代码且物品类型为容器的某个反应物的名称。</td></tr>
+<tr><td><span id="PRODUCT_TOKEN">&#160;</span><a href="#PRODUCT_TOKEN">PRODUCT_TOKEN</a></td><td><ul><li>名称（<a href="../pages/Name.html">Name</a>）</li></ul></td><td>产品修正剂</td><td>允许以给定名称引用该产品，以便像反应物名称那样，作为参数向下传递给其它代码。</td></tr>
+<tr><td><span id="REACTION">&#160;</span><a href="#REACTION">REACTION</a></td><td><ul><li>标识符（Identifier）</li></ul></td><td></td><td>定义一个新的反应。</td></tr>
+<tr><td><span id="REACTION_CLASS">&#160;</span><a href="#REACTION_CLASS">REACTION_CLASS</a></td><td><ul><li>CLASS_ID（自定义）</li></ul></td><td>反应物修正剂</td><td>要求反应物的材质带有匹配的 <a href="Material_definition_token.html" title="Material definition token">REACTION_CLASS</a> 条目。用于接受多种材质、但输入材质不决定产出材质的反应，如 FLUX（用于制作生铁和钢）和 <a href="../pages/Gypsum.html">GYPSUM</a>（用于生产石膏粉）。</td></tr>
+<tr><td><span id="REAGENT">&#160;</span><a href="#REAGENT">REAGENT</a></td><td><ul><li><a href="#Reagent_name">反应物名称（Reagent name）</a></li>
+<li><a href="#quantity">数量（Quantity）</a></li>
+<li><a href="Item_token.html" title="Item token">物品代码（Item token）</a></li>
+<li><a href="Material_token.html" title="Material token">材质代码（Material token）</a></li></ul></td><td></td><td>指定某个反应物为反应的输入。</td></tr>
+<tr><td><span id="SKILL">&#160;</span><a href="#SKILL">SKILL</a></td><td><ul><li><a href="Skill_token.html" title="Skill token">技能代码（Skill token）</a></li></ul></td><td></td><td>该反应所用的技能。</td></tr>
+<tr><td><span id="SKILL_IP">&#160;</span><a href="#SKILL_IP">SKILL_IP</a></td><td><ul><li>整数（Integer）</li></ul></td><td>技能修正剂</td><td>每生产一件产品给予的技能量。默认 30。</td></tr>
+<tr><td><span id="SKILL_ROLL_RANGE">&#160;</span><a href="#SKILL_ROLL_RANGE">SKILL_ROLL_RANGE</a></td><td><ul><li>范围（Range）</li>
+<li>倍率（Multiplier）</li></ul></td><td>技能修正剂</td><td>决定<a href="Skill.html" title="Skill">技能</a>等级如何影响反应产品的<a href="Quality.html" class="mw-redirect" title="Quality">品质</a>。技能掷骰为 random(range) + random((技能等级 * 倍率)/2 + 1) + random((技能等级 * 倍率)/2 + 1)。random(x) 返回 0 到 x-1 之间的数，所以范围总是 1 或更大。默认值是 11。默认倍率是 5。技能掷骰越高结果越好。</td></tr>
+<tr><td><span id="TRANSFER_ARTIFACT_STATUS">&#160;</span><a href="#TRANSFER_ARTIFACT_STATUS">TRANSFER_ARTIFACT_STATUS</a></td><td></td><td>产品修正剂</td><td>把神器状态从反应物转移到产品。</td></tr>
+<tr><td><span id="UNROTTEN">&#160;</span><a href="#UNROTTEN">UNROTTEN</a></td><td></td><td>反应物修正剂</td><td>反应物不能是腐烂的，主要针对有机材质。</td></tr>
+<tr><td><span id="USE_BODY_COMPONENT">&#160;</span><a href="#USE_BODY_COMPONENT">USE_BODY_COMPONENT</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须来自生物身体。</td></tr>
+<tr><td><span id="WEB_ONLY">&#160;</span><a href="#WEB_ONLY">WEB_ONLY</a></td><td></td><td>反应物修正剂</td><td>反应物必须是“未经扰动的”——与 THREAD:NONE 一起使用以收集蜘蛛网。</td></tr>
+<tr><td><span id="WORTHLESS_STONE_ONLY">&#160;</span><a href="#WORTHLESS_STONE_ONLY">WORTHLESS_STONE_ONLY</a></td><td></td><td>反应物修正剂</td><td>反应物不是由经济石头制成的。</td></tr>
+<tr><td><span id="WOVEN_ITEM">&#160;</span><a href="#WOVEN_ITEM">WOVEN_ITEM</a></td><td></td><td>反应物修正剂</td><td>反应物材质必须是织物材质，如植物布、丝绸、纱线。这<i>排除</i> CLOTH 或 THREAD 物品。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Examples">示例</span></h2>
+<dl><dd><i>主条目：<a href="Reaction_Examples.html" title="Reaction examples">Reaction examples</a></i></dd></dl>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+
+
+
+

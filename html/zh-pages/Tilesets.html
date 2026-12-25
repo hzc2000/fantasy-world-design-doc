@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tilesets - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Tilesets" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Tilesets.html">英文原页</a></nav>
+<h1>Tilesets<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 320324（2026-09-26T07:22:58Z）· <a href="https://dwarffortresswiki.org/index.php/Tilesets" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（4 节）</summary><ul><li style="margin-left:16px"><a href="#Overview">概述</a></li><li style="margin-left:16px"><a href="#Installation_and_creation_of_custom_tilesets">自定义瓦片集的安装与创建</a></li><li style="margin-left:32px"><a href="#Installation">安装</a></li><li style="margin-left:32px"><a href="#Creating_a_custom_tileset">创建自定义瓦片集</a></li><li style="margin-left:32px"><a href="#Generating_a_custom_tileset_from_a_font_in_Linux">在 Linux 中从字体生成自定义瓦片集</a></li><li style="margin-left:32px"><a href="#How_colors_other_than_white_and_magenta_work">白色与品红之外的颜色如何工作</a></li><li style="margin-left:16px"><a href="#What_tiles_are_used_for_what">瓦片的用途</a></li><li style="margin-left:32px"><a href="#Row_01_.28000-015.29">第 01 行（000-015）</a></li><li style="margin-left:32px"><a href="#Row_02_.28016-031.29">第 02 行（016-031）</a></li><li style="margin-left:32px"><a href="#Row_03_.28032-047.29">第 03 行（032-047）</a></li><li style="margin-left:32px"><a href="#Row_04_.28048-063.29">第 04 行（048-063）</a></li><li style="margin-left:32px"><a href="#Row_05_.28064-079.29">第 05 行（064-079）</a></li><li style="margin-left:32px"><a href="#Row_06_.28080-095.29">第 06 行（080-095）</a></li><li style="margin-left:32px"><a href="#Row_07_.28096-111.29">第 07 行（096-111）</a></li><li style="margin-left:32px"><a href="#Row_08_.28112-127.29">第 08 行（112-127）</a></li><li style="margin-left:32px"><a href="#Row_09_.28128-143.29">第 09 行（128-143）</a></li><li style="margin-left:32px"><a href="#Row_10_.28144-159.29">第 10 行（144-159）</a></li><li style="margin-left:32px"><a href="#Row_11_.28160-175.29">第 11 行（160-175）</a></li><li style="margin-left:32px"><a href="#Row_12_.28176-191.29">第 12 行（176-191）</a></li><li style="margin-left:32px"><a href="#Row_13_.28192-207.29">第 13 行（192-207）</a></li><li style="margin-left:32px"><a href="#Row_14_.28208-223.29">第 14 行（208-223）</a></li><li style="margin-left:32px"><a href="#Row_15_.28224-239.29">第 15 行（224-239）</a></li><li style="margin-left:32px"><a href="#Row_16_.28240-255.29">第 16 行（240-255）</a></li><li style="margin-left:16px"><a href="#Detailed_use_list_by_type">按类型详细用途清单</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Tilesets">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p>（DF 图形概述见 Graphics。）（默认 ASCII 字符图表见 Character table。）（用户制作的生物瓦片集见 Tileset repository。）（Graphic sets 信息见 Graphic set。）（瓦片集如何着色见 Color。）</p>
+<p>Tilesets（瓦片集）是游戏在 "Use Classic ASCII Glyphs"（使用经典 ASCII 字形）设为 "Yes" 时用来 display its graphics（显示其图形）的 images（图像）；each tile is used to show text and represent things（每个瓦片用于显示文本并表示事物）。用户出于多种原因创建 custom tilesets（自定义瓦片集），包括 increased visibility（提高可见性）、aesthetics（美观），或 small size（小尺寸）。Tilesets 有 two flavors（两种风味）： "character sets"（字符集）（或 simply "tilesets"），与 "graphics sets"（图形集）。This article is only about tilesets.（本篇文章只讲瓦片集。）</p>
+<h2 id="Overview">概述</h2>
+<p>A character set (or 'tileset') is an image in BMP or PNG format that contains the 256 different tiles (numbered 0-255), corresponding to the IBM Code Page 437 (sometimes called Extended ASCII), which are used to display all graphics.（一个字符集（或“瓦片集”）是一张 BMP 或 PNG 格式的图像，包含编号 0-255 的 256 种不同瓦片，对应 IBM Code Page 437（有时称 Extended ASCII），它们被用于 display all graphics（显示所有图形）。）The tiles are always arranged in a 16×16 grid, but its dimensions can be varied.（瓦片始终排列为 16×16 网格，但其尺寸可变。）You can have both square and non-square tiles, with 16x16 pixels being the most common size.（你可以有方形与非方形瓦片，16x16 pixels（像素）是最常见尺寸。）(If "Use Classic ASCII Glyphs" is set to "No", the tileset must be 128×192 pixels (tiles 8×12 pixels) in order to render the customs tiles properly. See Graphic set)（（若 "Use Classic ASCII Glyphs" 设为 "No"，则瓦片集必须是 128×192 pixels（瓦片 8×12 pixels）才能 properly render the customs tiles（正确渲染自定义瓦片）。见 Graphic set））</p>
+<p>UI scaling will only work if the tileset is 128×192px (8×12px tiles).（UI scaling（界面缩放）仅当瓦片集为 128×192px（8×12px 瓦片）时才有效。）</p>
+<p>As the tileset is limited to only 256 tiles, some objects share the same tile. Below is a detailed list.（由于瓦片集只有 256 个瓦片，一些物体共用同一瓦片。以下为详细清单。）</p>
+<p>In previous versions of Dwarf Fortress (v0.47 and below), some of the tiles could be changed in the raws and init files, and creatures could have separate graphics (see DF2014:Graphic set, this functionality has been removed in v0.50 (and above) with separate graphics being controlled by mods with "Use Classic ASCII Glyphs" set to "No".（在矮人要塞先前版本中（v0.47 及以下），一些瓦片可在 raws 与 init files（原始文件与初始化文件）中更改，且生物可有 separate graphics（单独图形）（见 DF2014:Graphic set，此功能已在 v0.50（及更高版本）移除，此时 separate graphics 由 mods 控制，前提是 "Use Classic ASCII Glyphs" 设为 "No"。）</p>
+<h2 id="Installation_and_creation_of_custom_tilesets">自定义瓦片集的安装与创建</h2>
+<h3 id="Installation">安装</h3>
+<p>Tileset repository is a list of user-made standard tilesets, and provides installation instructions.（Tileset repository 是一份用户制作的标准瓦片集清单，并提供安装说明。）</p>
+<h3 id="Creating_a_custom_tileset">创建自定义瓦片集</h3>
+<p>Scaling occurs automatically based on the size of the tiles and the window.（缩放按瓦片与窗口尺寸自动发生。）The desired grid, interface scaling and percentage settings only work properly when using 8x12 tiles, though other sizes can be used in some circumstances.（期望的 grid（网格）、interface scaling（界面缩放）与 percentage settings（百分比设置）仅在使用 8x12 瓦片时才 properly work（正常工作），尽管在某些情形下其它尺寸也可用。）</p>
+<p>When creating a custom tileset, it's often easiest to start with an existing one, and edit it to your liking.（创建自定义瓦片集时，往往最简单的是从一个现有的开始编辑。）Tilesets generally fall into two categories: rectangular tilesets and square tilesets.（瓦片集一般分为两类：rectangular tilesets（矩形瓦片集）与 square tilesets（方形瓦片集）。）Rectangular tilesets have tiles that are taller than they are wide.（矩形瓦片集的瓦片 taller than they are wide（高大于宽）。）The text in these tilesets is generally easier to read, but the map appears squished horizontally.（这类瓦片集中的文本一般更容易阅读，但地图在水平方向显得 squished（被压扁）。）Square tilesets usually provide more attractive graphics, but are slightly less readable.（方形瓦片集通常提供更有吸引力的图形，但可读性略差。）</p>
+<p>In ASCII mode, many tiles are used by the game in multiple ways, and this can make customizing a tileset difficult.（在 ASCII mode 中，许多瓦片被游戏以多种方式使用，这使自定义瓦片集变得困难。）The same character is used for chairs and the north end of one-tile-wide vertical bridges.（同一字符用于 chairs（椅子）与一格宽纵向桥梁的 north end（北端）。）Ashes and broken arrows look the same, and many game entities (such as levers, floodgates, bags, and bins) share characters that are also used in Dwarven names or other text in the interface.（Ashes（灰烬）与 broken arrows（断箭）看起来一样，许多游戏实体（如 levers（拉杆）、floodgates（水闸）、bags（袋子）与 bins（箱子））共用字符，这些字符也用于 Dwarven names（矮人名字）或界面中的其它文本。）</p>
+<h3 id="Generating_a_custom_tileset_from_a_font_in_Linux">在 Linux 中从字体生成自定义瓦片集</h3>
+<p>In Linux, it is possible to create tileset from a .ttf font programmatically in the terminal.（在 Linux 中，可以在终端中以编程方式从 .ttf 字体创建瓦片集。）The following command will open a terminal window with your desired font, rendered appropriately for Dwarf Fortress, and screenshots it. It requires xterm, the screenshot utility xwd, and a text file containing the code page 437 characters in the appropriate order.（下条命令将打开一个终端窗口，以适合矮人要塞的方式渲染你想要的字体，并对其 screenshot（截图）。它需要 xterm、截图工具 xwd，以及一个按适当顺序包含 code page 437 字符的文本文件。）</p>
+<pre>xterm -fa "FONTFAMILY:pixelsize:SIZE:antialias=false" -bg magenta -geometry 16x16 -e "setterm -cursor off && printf '%s' "$(<PATH/TO/CODE437.txt)" && sleep 0.1 && xwd -id $WINDOWID | xwdtopnm | pnmtopng > "FONTFAMILY-SIZE.png""</pre>
+<p>This will generate an image in your current directory, so it might be a good idea to cd into your /data/art directory beforehand.（这将在当前目录生成一张图像，所以最好 beforehand 先 cd 进入你的 /data/art 目录。）</p>
+<p>This works much better for bitmap fonts, in their native size. For a list of such fonts on your system and their sizes, you can run（这对 bitmap fonts（位图字体）在其原生尺寸下效果更好得多。系统上这类字体及其尺寸的清单，你可运行）</p>
+<pre>fc-list :scalable=false:spacing=mono family pixelsize</pre>
+<h3 id="How_colors_other_than_white_and_magenta_work">白色与品红之外的颜色如何工作</h3>
+<p>When the game draws a tile, it will select a foreground color, a background color, and a tile based on the item being drawn. The background color will be used in place of magenta (Hex code #FF00FF or RGB 255 0 255). All other colors in the tile will be treated as a mask against the foreground color. Pure white (#FFFFFF) will always show the foreground color, while light grey (#CCCCCC) will be a slightly darker version of the foreground color, and dark grey (#888888) will be a dark version of the foreground color. Black (#000000) will always be black. It is impossible to use different shades of the background color.（当游戏绘制一个瓦片时，它会按被绘制的物品选择一个 foreground color（前景色）、一个 background color（背景色）与一个瓦片。背景色将替代 magenta（品红色）（十六进制码 #FF00FF 或 RGB 255 0 255）。瓦片中的所有其它颜色都将被视为 against the foreground color（对照前景色）的 mask（掩码）。纯白色（#FFFFFF）总是显示前景色，浅 grey（#CCCCCC）将是前景色的略深版本，dark grey（#888888）将是前景色的深色版本。黑色（#000000）总是黑色。不可能使用背景色的不同 shades（色调）。）</p>
+<p>Alpha values are supported in png fonts (since v0.43.04), allowing for better transparency, and partial transparency, enabling anti-aliased tilesets and other interesting tricks.（PNG 字体支持 alpha values（透明度值）（自 v0.43.04），允许更好的 transparency（透明）与 partial transparency（半透明），从而实现 anti-aliased tilesets（抗锯齿瓦片集）及其它有趣技巧。）</p>
+<p>In general, just remember these rules:（一般来说，记住这些规则：）</p>
+<ul><li>Bright magenta (#FF00FF) is the background.（亮品红（#FF00FF）是背景。）</li><li>Bright white (#FFFFFF) is the foreground.（亮白色（#FFFFFF）是前景。）</li><li>Darker shades of white and grey (#C0C0C0, #808080, etc) will display darker shades of the foreground color. It is possible to use any shade of grey, including ones like #333333 and #C2C2C2.（白色与灰色的 darker shades（#C0C0C0、#808080 等）将显示前景色的 darker shades（更深色调）。可以使用 any shade of grey（任何灰色调），包括 #333333 与 #C2C2C2 之类的。）</li><li>Black (#000000) will always be black.（黑色（#000000）总是黑色。）</li><li>It's probably best to avoid color in normal tilesets.（普通瓦片集中最好避免使用颜色。）</li></ul>
+<p>For an example, the game is drawing an exposed turquoise cluster with color bright blue (#0000FF). While loading the tile image, it encounters the color light grey (#CCCCCC). The color used in its place will be:（举个例子，游戏正在绘制一个 exposed turquoise cluster（外露的绿松石簇），其颜色为 bright blue（亮蓝，#0000FF）。在加载瓦片图像时，它遇到了 light grey（浅灰，#CCCCCC）。替代它的颜色将是：）</p>
+<table class="wt"><tr><th>颜色分量（Color component）</th><th>前景色（Foreground color）</th><th>瓦片颜色掩码（Color mask from tile）</th><th>十六进制计算（Calculation in hex）</th><th>十进制计算（Calculation in decimal）</th></tr><tr><td>Red（红）</td><td># 00 00FF</td><td># CC CCCC</td><td>00₁₆ * CC₁₆ / 100₁₆ = 00₁₆</td><td>0 * 204 / 256 = 0</td></tr><tr><td>Green（绿）</td><td>#00 00 FF</td><td>#CC CC CC</td><td>00₁₆ * CC₁₆ / 100₁₆ = 00₁₆</td><td>0 * 204 / 256 = 0</td></tr><tr><td>Blue（蓝）</td><td>#0000 FF</td><td>#CCCC CC</td><td>FF₁₆ * CC₁₆ / 100₁₆ = CB₁₆</td><td>255 * 204 / 256 = 203</td></tr><tr><td>Final Color（最终颜色）</td><td></td><td></td><td># 00 00 CB</td><td>0 0 203</td></tr></table>
+<p>Color masks with unequal amounts of R, G and B are calculated in the same fashion. The game is now drawing a speardwarf with color brown (#C0C000). It encounters the color cyan while loading the tile (#008080). The color used instead of cyan will be:（R、G、B 量不等的 color masks（颜色掩码）以相同方式计算。游戏现在正在绘制一个 color brown（棕色，#C0C000）的 speardwarf（持矛矮人）。加载瓦片时它遇到了 cyan（青色，#008080）。替代 cyan 的颜色将是：）</p>
+<table class="wt"><tr><th>颜色分量（Color component）</th><th>前景色（Foreground color）</th><th>瓦片颜色掩码（Color mask from tile）</th><th>十六进制计算（Calculation in hex）</th><th>十进制计算（Calculation in decimal）</th></tr><tr><td>Red（红）</td><td># C0 C000</td><td># 00 8080</td><td>C0₁₆ * 00₁₆ / 100₁₆ = 00₁₆</td><td>192 * 0 / 256 = 0</td></tr><tr><td>Green（绿）</td><td>#C0 C0 00</td><td>#00 80 80</td><td>C0₁₆ * 80₁₆ / 100₁₆ = 60₁₆</td><td>192 * 128 / 256 = 96</td></tr><tr><td>Blue（蓝）</td><td>#C0C0 00</td><td>#0080 80</td><td>00₁₆ * 80₁₆ / 100₁₆ = 00₁₆</td><td>0 * 128 / 256 = 0</td></tr><tr><td>Final Color（最终颜色）</td><td></td><td></td><td># 00 60 00</td><td>0 96 0</td></tr></table>
+<p>As illustrated by this example, colors in the tileset can result in colors that aren't in the foreground color or the tile graphic. In this case, a brown foreground color with a cyan pixel color in the tileset results in a final color of green.（如该例所示，瓦片集中的颜色可产生既不在前景色也不在瓦片图形中的颜色。在此例中，棕色前景色加上瓦片集中的青色像素，最终颜色为绿色。）</p>
+<p>Theoretically, the way the game handles color masks could be used to display different graphics for items that use the same tile (but whose respective colors use different color component channels). For example, if a bright red object and a bright blue object use the same tile, the tile can use bright red for all pixels that only the red object uses, bright blue for all pixels only the blue object uses, and bright magenta (but NOT #FF00FF, it would have to be #FE00FE or something similar) for all pixels both objects use. In this fashion the two objects that share a tile would look completely different. In practice however, this is probably impossible because so many objects share the same tile, the chances of the potential foreground colors sharing a red, green, or blue color component are too great.（理论上，游戏处理 color masks 的方式可用来为使用同一瓦片（但其各自颜色使用不同 color component channels（颜色分量通道））的物品显示不同的图形。例如，若一个 bright red object（亮红物体）与一个 bright blue object（亮蓝物体）使用同一瓦片，则该瓦片可对 only the red object uses（仅红色物体使用）的所有 pixels（像素）用 bright red，对 only the blue object uses（仅蓝色物体使用）的所有像素用 bright blue，对 both objects use（两物体都用）的所有像素用 bright magenta（但 NOT #FF00FF，它必须为 #FE00FE 或类似色）。以此方式，两个共用瓦片的物体看起来会 completely different（完全不同）。但在实践中这大概不可能，因为太多物体共用同一瓦片，potential foreground colors（潜在前景色）共用一个 red、green 或 blue color component（红、绿或蓝分量）的几率太大了。）</p>
+<h2 id="What_tiles_are_used_for_what">瓦片的用途</h2>
+<p>Items marked with * can have their tile changed in the raw data files. [This list need validating for v0.50]（带 * 标记的物品可在 raw data files（原始数据文件）中更改其瓦片。[This list need validating for v0.50]（此清单需针对 v0.50 验证））</p>
+<p>Items marked with # can have their tile replaced by a graphic set image, in addition to having their tile changed in the raw data.（带 # 标记的物品除可在原始数据中更改瓦片外，其瓦片还可被 graphic set 图像替代。）</p>
+<p>Items marked with $ can be changed in the d_init.txt file.（带 $ 标记的物品可在 d_init.txt 文件中更改。）</p>
+<p>Items marked with ¢ use dual colors.（带 ¢ 标记的物品使用 dual colors（双色）。）</p>
+<p>Items marked with ÷ use inverted tile.（带 ÷ 标记的物品使用 inverted tile（反转瓦片）。）</p>
+<p>For a graphical table, go to the Character Table.（图形表格见 Character Table。）</p>
+<h4 id="Row_01_.28000-015.29">第 01 行（000-015）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>000</td><td><code> </code></td><td>Used for background tiles in the intro CMV and background tiles of interface screens.（用于 intro CMV 与 interface screens（界面屏幕）背景瓦片。）</td></tr>
+<tr><td>001</td><td><code>☺</code></td><td>Civilian dwarves #（平民矮人 #）、various status indicators（各种状态指示符）</td></tr>
+<tr><td>002</td><td><code>☻</code></td><td>Military dwarves #（军事矮人 #）</td></tr>
+<tr><td>003</td><td><code>♥</code></td><td>Dimple cups *（Dimple cups *）</td></tr>
+<tr><td>004</td><td><code>♦</code></td><td>Cut gems, large gems（切割宝石、大宝石）</td></tr>
+<tr><td>005</td><td><code>♣</code></td><td>Quarry bush leaves*, blossoms*, various forest trees *（采石场灌木叶*、花*、各种 forest trees *）</td></tr>
+<tr><td>006</td><td><code>♠</code></td><td>Broadleaf forest, various forest trees *, various leaf items*, Plump helmets *（阔叶林、各种 forest trees *、各种 leaf items*、Plump helmets（plump helmet）*）</td></tr>
+<tr><td>007</td><td><code>•</code></td><td>Mined-out stone *, solid workshop tile for several workshops like the magma smelter, filled nest box building, river sources on world map, caves on world map, lairs on world map, moon on travel map, flower buds*（采空的石头 *、several workshops（如 magma smelter）的 solid workshop tile、filled nest box building、world map 上的 river sources、caves、lairs、travel map 上的 moon、flower buds*）</td></tr>
+<tr><td>008</td><td><code>◘</code></td><td>Solid workshop tile for several other workshops like the magma forge, tanner's shop, catapult cup, nest box tool*, empty nest box building, codices, dice（several other workshops（如 magma forge、tanner's shop）的 solid workshop tile、catapult cup、nest box tool*、empty nest box building、codices、dice）</td></tr>
+<tr><td>009</td><td><code>○</code></td><td>Well, vermin colony, millstone, quern, vertical axle, fortress walls on travel map, sun behind clouds on travel map, castles on world map, monasteries on world map, creeping eye out of view (adventure mode)*, staring eyeball *, bubble bulb *（Well（水井）、vermin colony（害兽群落）、millstone（石磨）、quern（手磨）、vertical axle（竖直轮轴）、travel map 上的 fortress walls、travel map 上 clouds 后的 sun、world map 上的 castles、monasteries、creeping eye out of view（冒险模式）*、staring eyeball（注视眼球）*、bubble bulb（气泡菇）*）</td></tr>
+<tr><td>010</td><td><code>◙</code></td><td>trunk interior $、forts on world map（树干内部 $、world map 上的要塞）</td></tr>
+<tr><td>011</td><td><code>♂</code></td><td>Male sign, bags, various cephalopods #（男性符号、bags（袋子）、various cephalopods（各种头足类）#）</td></tr>
+<tr><td>012</td><td><code>♀</code></td><td>Female sign, amulet（女性符号、amulet（护身符））</td></tr>
+<tr><td>013</td><td><code>♪</code></td><td>Ladles *, dancers dancing（Ladles（长柄勺）*、跳舞的舞者）</td></tr>
+<tr><td>014</td><td><code>♫</code></td><td>Armor stands, playing instruments（Armor stands（盔甲架）、演奏乐器）</td></tr>
+<tr><td>015</td><td><code>☼</code></td><td>Masterpiece quality tags, unmined gem cluster*, Rough gems and Raw glass, unmined bituminous coal *, mined bituminous coal *, currency symbol, spider webs, pond turtle *, sun, gear assemblies, paralyzed indicator, fireballs, bandit camps on travel map, towns on world map, night creature senses, artifact gem doors ¢（Masterpiece quality tags（大师品质标签）、unmined gem cluster*、Rough gems 与 Raw glass、unmined bituminous coal *、mined bituminous coal *、currency symbol（货币符号）、spider webs（蛛网）、pond turtle（池龟）*、sun（太阳）、gear assemblies（齿轮组）、paralyzed indicator（麻痹指示）、fireballs（火球）、travel map 上的 bandit camps、world map 上的 towns、night creature senses（夜生物感知）、artifact gem doors ¢（神器宝石门 ¢））</td></tr></table>
+<h4 id="Row_02_.28016-031.29">第 02 行（016-031）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>016</td><td><code>►</code></td><td>Head of Ballista arrow facing east, manta ray #（向东的 Ballista arrow 箭头、manta ray（蝠鲼）#）</td></tr>
+<tr><td>017</td><td><code>◄</code></td><td>Head of Ballista arrow facing west（向西的 Ballista arrow 箭头）</td></tr>
+<tr><td>018</td><td><code>↕</code></td><td></td></tr>
+<tr><td>019</td><td><code>‼</code></td><td>Cages ¢, on-fire tags, vertical bars（Cages ¢、着火标签、vertical bars（竖栏））</td></tr>
+<tr><td>020</td><td><code>¶</code></td><td>Mugs, drinking in-progress, largest forest retreats, cumulonimbus clouds on travel map, Highwood forests*（Mugs（马克杯）、drinking in-progress（饮酒中）、largest forest retreats、travel map 上的 cumulonimbus clouds、Highwood forests*）</td></tr>
+<tr><td>021</td><td><code>§</code></td><td>Restraints, whip vine *（Restraints（束缚具）、whip vine（鞭藤）*）</td></tr>
+<tr><td>022</td><td><code>▬</code></td><td>Logs, hive tool*, hive building（Logs（原木）、hive tool*、hive building）</td></tr>
+<tr><td>023</td><td><code>↨</code></td><td>Cedar forest*（Cedar forest（雪松林）*）</td></tr>
+<tr><td>024</td><td><code>↑</code></td><td>Interface text (bridge direction), conifer forests, various forest trees *（界面文本（桥梁方向）、conifer forests（针叶林）、various forest trees *）</td></tr>
+<tr><td>025</td><td><code>↓</code></td><td>Interface text (bridge direction), Various status indicators（界面文本（桥梁方向）、various status indicators）</td></tr>
+<tr><td>026</td><td><code>→</code></td><td>Interface text (bridge direction)（界面文本（桥梁方向））</td></tr>
+<tr><td>027</td><td><code>←</code></td><td>Interface text (bridge direction)（界面文本（桥梁方向））</td></tr>
+<tr><td>028</td><td><code>∟</code></td><td></td></tr>
+<tr><td>029</td><td><code>↔</code></td><td>Interface text (military patrol button)（界面文本（军事巡逻按钮））</td></tr>
+<tr><td>030</td><td><code>▲</code></td><td>Head of Ballista arrow facing north, ramp, track ramp up $, mountain on world map（向北的 Ballista arrow 箭头、ramp（斜坡）、track ramp up $、world map 上的 mountain）</td></tr>
+<tr><td>031</td><td><code>▼</code></td><td>Head of Ballista arrow facing south, ramp on level below, trackramp on level below $（向南的 Ballista arrow 箭头、level below 的 ramp、level below 的 trackramp $）</td></tr></table>
+<h4 id="Row_03_.28032-047.29">第 03 行（032-047）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>032</td><td><code> </code></td><td>Spaces in text messages, Unexplored underground, black background on the title screen and interface menu（文本消息中的空格、Unexplored underground（未探索地下）、标题屏幕与界面菜单上的黑底）</td></tr>
+<tr><td>033</td><td><code>!</code></td><td>Text, various status icons, sound indicator in sneaking mode, tracks (footprints) in sneaking mode（Text（文本）、various status icons、sneaking mode 中的 sound indicator、sneaking mode 中的 tracks (footprints)（足迹））</td></tr>
+<tr><td>034</td><td><code>"</code></td><td>Text, shrub *, various status icons, quotation marks, Carpenter's workshop tile, kobold out of view*, goblin out of view*, blizzard man out of view*, tracks (bent vegetation) in sneaking mode, various stones *, savanna, swamp, shrubland, marsh（Text、shrub *、various status icons、quotation marks（引号）、Carpenter's workshop tile、kobold out of view*、goblin out of view*、blizzard man out of view*、sneaking mode 中的 tracks (bent vegetation)（弯折植被足迹）、various stones *、savanna、swamp、shrubland、marsh）</td></tr>
+<tr><td>035</td><td><code>#</code></td><td>Text, floor grates, various stones *, smoothed branches in elven forest retreats, labyrinths on travel map, towns on world map（Text、floor grates（地板格栅）、various stones *、elven forest retreats 中的 smoothed branches、travel map 上的 labyrinths、world map 上的 towns）</td></tr>
+<tr><td>036</td><td><code>$</code></td><td>Coins（硬币）</td></tr>
+<tr><td>037</td><td><code>%</code></td><td>Prepared meal, unexplored underground, screw pump in action, footprints in sneaking mode, various fruits*, various buds*, various stones *, Bismuthinite *, Floating guts #（Prepared meal（预制餐）、unexplored underground、screw pump in action（螺旋泵工作中）、sneaking mode 中的 footprints、various fruits*、various buds*、various stones *、Bismuthinite（辉铋矿）*、Floating guts（漂浮内脏）#）</td></tr>
+<tr><td>038</td><td><code>&</code></td><td>Demons #（恶魔 #）</td></tr>
+<tr><td>039</td><td><code>'</code></td><td>Text, rough floors, unexplored underground, various stones, one eyed creatures with GLOWTILE " (kobold, goblins, and blizzard in vanilla), various grasses *（Text、rough floors（粗地板）、unexplored underground、various stones、带 GLOWTILE " 的 one eyed creatures（独眼生物）（原版中的 kobold、goblins 与 blizzard man）、various grasses *）</td></tr>
+<tr><td>040</td><td><code>(</code></td><td>Text, foreign object opening tag, tile in bowyer's workshop, waning moon on travel map（Text、foreign object opening tag（外来物起始标签）、bowyer's workshop 中的瓦片、travel map 上的 waning moon）</td></tr>
+<tr><td>041</td><td><code>)</code></td><td>Text, foreign object closing tag, waxing moon on travel map（Text、foreign object closing tag（外来物结束标签）、travel map 上的 waxing moon）</td></tr>
+<tr><td>042</td><td><code>*</code></td><td>Interface text, superior quality tags, Unmined ore *, glowing pits, key reference, working gear assembly, gem floodgate, various stones *, chestnut fruit*, other fruits and flowers*, moving armies on quick travel map, towns on world map（界面文本、superior quality tags、Unmined ore *、glowing pits（发光坑）、key reference（键位参考）、working gear assembly、gem floodgate、various stones *、chestnut fruit*、other fruits and flowers*、quick travel map 上 moving armies、world map 上的 towns）</td></tr>
+<tr><td>043</td><td><code>+</code></td><td>Text, finely-crafted quality tags, Smooth/constructed floors, block/bar bridge or road, Bauxite *, injury indicator, towns on world map, mining designation（Text、finely-crafted quality tags、Smooth/constructed floors（磨平/建造地板）、block/bar bridge or road、 Bauxite（铝土矿）*、injury indicator、world map 上的 towns、mining designation（采矿指定））</td></tr>
+<tr><td>044</td><td><code>,</code></td><td>Text, rough floors, Claystone *, unexplored underground, various grasses *（Text、rough floors、Claystone（泥岩）*、unexplored underground、various grasses *）</td></tr>
+<tr><td>045</td><td><code>-</code></td><td>Text, well-crafted quality tags, Scepters, keyboard reference, various stones *, overlapping creatures animation（Text、well-crafted quality tags、Scepters（权杖）、keyboard reference、various stones *、overlapping creatures animation（重叠生物动画））</td></tr>
+<tr><td>046</td><td><code>.</code></td><td>Text, rough floors, various stones *, unexplored underground, various grasses *（Text、rough floors、various stones *、unexplored underground、various grasses *）</td></tr>
+<tr><td>047</td><td><code>/</code></td><td>Text, weapons, bolts, Ballista tile, Pestle, overlapping creatures animation, stone axe v0.43.01, active windmill blade（Text、weapons（武器）、bolts（弩箭）、Ballista tile、Pestle（研杵）、overlapping creatures animation、stone axe v0.43.01、active windmill blade（转动中的风车叶片））</td></tr></table>
+<h4 id="Row_04_.28048-063.29">第 04 行（048-063）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>048</td><td><code>0</code></td><td>Text, coffins, tombs on world map（Text、coffins（棺材）、world map 上的 tombs）</td></tr>
+<tr><td>049</td><td><code>1</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（Text、designation priorities、adventure mode conversation targets、在 d_init.txt 中 SHOW_FLOW_AMOUNTS 为 YES 时的 fluids）</td></tr>
+<tr><td>050</td><td><code>2</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（同 049）</td></tr>
+<tr><td>051</td><td><code>3</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（同 049）</td></tr>
+<tr><td>052</td><td><code>4</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（同 049）</td></tr>
+<tr><td>053</td><td><code>5</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（同 049）</td></tr>
+<tr><td>054</td><td><code>6</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（同 049）</td></tr>
+<tr><td>055</td><td><code>7</code></td><td>Text, designation priorities, adventurer mode conversation targets, fluids if SHOW_FLOW_AMOUNTS is YES in d_init.txt（同 049）</td></tr>
+<tr><td>056</td><td><code>8</code></td><td>Text, Fortress gates on travel map（Text、travel map 上的 Fortress gates）</td></tr>
+<tr><td>057</td><td><code>9</code></td><td>Text（文本）</td></tr>
+<tr><td>058</td><td><code>:</code></td><td>Interface text, strawberry *, prickle berry *, fisher berry *, sun berry *, snowstorms, underground shrubs*（界面文本、strawberry（草莓）*、prickle berry（刺果）*、fisher berry（渔果）*、sun berry（日果）*、snowstorms（暴风雪）、underground shrubs*）</td></tr>
+<tr><td>059</td><td><code>;</code></td><td>Interface text (command menu Movies key), Mason's workshop, Kitchen, Selenite *, twigs $（界面文本（命令菜单 Movies 键）、Mason's workshop、Kitchen、Selenite（透石膏）*、twigs $）</td></tr>
+<tr><td>060</td><td><code>&lt;</code></td><td>Interface text (trading screen "Less than 1 unit weight"), brackets around squad names, Stairs up, west move indicator (adventure mode)（界面文本（贸易屏幕 "Less than 1 unit weight"）、squad 名周围的 brackets、Stairs up（上楼梯）、west move indicator（冒险模式西移指示符））</td></tr>
+<tr><td>061</td><td><code>=</code></td><td>Empty Stockpiles, hamlets on world map, various stones *, middle-left tile of Furnaces, up-right tile of Carpenter's workshop（Empty Stockpiles（空堆放区）、world map 上的 hamlets、various stones *、Furnaces 的 middle-left tile、Carpenter's workshop 的 up-right tile）</td></tr>
+<tr><td>062</td><td><code>&gt;</code></td><td>Brackets around squad names, Stairs down, east move indicator (adventure mode)（squad 名周围的 brackets、Stairs down（下楼梯）、east move indicator（冒险模式东移指示符））</td></tr>
+<tr><td>063</td><td><code>?</code></td><td>Text, various status icons（Text、various status icons）</td></tr></table>
+<h4 id="Row_05_.28064-079.29">第 05 行（064-079）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>064</td><td><code>@</code></td><td>berserk dwarf #、adventurer #、dwarven merchants #、dwarven caravan guards #、dwarven diplomat #（狂暴矮人 #、冒险者 #、矮人商人 #、矮人商队护卫 #、矮人外交官 #）、adventurer's location on map（地图上的冒险者位置）</td></tr>
+<tr><td>065</td><td><code>A</code></td><td>Text, various creatures #, Tile in Farm Workshop（Text、various creatures #、Farm Workshop 中的瓦片）</td></tr>
+<tr><td>066</td><td><code>B</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>067</td><td><code>C</code></td><td>Text, various creatures #, construction designations（Text、各种生物 #、建筑指定）</td></tr>
+<tr><td>068</td><td><code>D</code></td><td>Text, various creatures #, Depot Access Display（Text、各种生物 #、Depot Access Display）</td></tr>
+<tr><td>069</td><td><code>E</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>070</td><td><code>F</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>071</td><td><code>G</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>072</td><td><code>H</code></td><td>Text, various creatures #, high traffic designation（Text、各种生物 #、high traffic designation（高流量指定））</td></tr>
+<tr><td>073</td><td><code>I</code></td><td>Text, various creatures #, support, Necromancer's tower on world map（Text、各种生物 #、support（支撑）、world map 上的 Necromancer's tower）</td></tr>
+<tr><td>074</td><td><code>J</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>075</td><td><code>K</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>076</td><td><code>L</code></td><td>Text, various creatures #, low traffic designation（Text、各种生物 #、low traffic designation（低流量指定））</td></tr>
+<tr><td>077</td><td><code>M</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>078</td><td><code>N</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>079</td><td><code>O</code></td><td>Text, various creatures #, trade depot post, glass portal, Tile in Farm Workshop, column $, wall construction, full moon on travel map and dwarf mode, trunk $, staring eyeball *, bubble bulb *, windmill hub（Text、各种生物 #、trade depot post（贸易站立柱）、glass portal（玻璃门户）、Farm Workshop 中的瓦片、column $（柱子 $）、wall construction（墙壁建筑）、travel map 与 dwarf mode 上的 full moon、trunk $、staring eyeball *、bubble bulb *、windmill hub（风车轮毂））</td></tr></table>
+<h4 id="Row_06_.28080-095.29">第 06 行（080-095）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>080</td><td><code>P</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>081</td><td><code>Q</code></td><td>Text（文本）</td></tr>
+<tr><td>082</td><td><code>R</code></td><td>Text, various creatures #, restricted traffic designation（Text、各种生物 #、restricted traffic designation（限制通行指定））</td></tr>
+<tr><td>083</td><td><code>S</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>084</td><td><code>T</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>085</td><td><code>U</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>086</td><td><code>V</code></td><td>Text, Badlands on map（Text、地图上的 Badlands）</td></tr>
+<tr><td>087</td><td><code>W</code></td><td>Text, various creatures #, Depot Access Display（Text、各种生物 #、Depot Access Display）</td></tr>
+<tr><td>088</td><td><code>X</code></td><td>Text, wear tags, keyboard cursor, Bin ¢, floodgate ¢, shop post, building footprint, Depot Access Display, up/down stairs, Tile in Ashery, Archery target, various status indicators（Text、wear tags（磨损标签）、keyboard cursor（键盘光标）、Bin ¢、floodgate ¢、shop post（商店立柱）、building footprint（建筑占地）、Depot Access Display、up/down stairs（上下楼梯）、Ashery 中的瓦片、Archery target（靶场靶）、various status indicators）</td></tr>
+<tr><td>089</td><td><code>Y</code></td><td>Text, Yak #, Yeti #（Text、Yak（牦牛）#、Yeti（雪人）#）</td></tr>
+<tr><td>090</td><td><code>Z</code></td><td>Text, Sleep indicator（Text、Sleep indicator（睡眠指示））</td></tr>
+<tr><td>091</td><td><code>[</code></td><td>Text, Floor tile in workshops, Clothing, armor, item stack opening tag, moon on travel map, tracks (bootprints) in sneaking mode（Text、workshops 中的 Floor tile、Clothing（衣物）、armor（护甲）、item stack opening tag、travel map 上的 moon、sneaking mode 中的 tracks (bootprints)）</td></tr>
+<tr><td>092</td><td><code>\</code></td><td>Overlapping creatures animation, Ballista tile, helves * v0.43.01, active windmill blade（Overlapping creatures animation、Ballista tile、helves（柄）* v0.43.01、active windmill blade）</td></tr>
+<tr><td>093</td><td><code>]</code></td><td>Text, Floor tile in workshops and furnaces, item stack closing tag（Text、workshops 与 furnaces 中的 Floor tile、item stack closing tag）</td></tr>
+<tr><td>094</td><td><code>^</code></td><td>Trap, Alabaster *, Aluminum *, Volcano on world map, north move indicator (adventure mode), Mechanic Workshop center-south tile (in light cyan)（Trap（陷阱）、Alabaster（雪花石膏）*、Aluminum（铝）*、world map 上的 Volcano、north move indicator（冒险模式北移指示符）、Mechanic Workshop center-south tile（浅青色显示时））</td></tr>
+<tr><td>095</td><td><code>_</code></td><td>Text, Channel designation（Text、Channel designation（挖掘水道指定））</td></tr></table>
+<h4 id="Row_07_.28096-111.29">第 07 行（096-111）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>096</td><td><code>`</code></td><td>Rough floors, unexplored underground*, various stones *, various grasses *（Rough floors（粗地板）、unexplored underground*、various stones *、various grasses *）</td></tr>
+<tr><td>097</td><td><code>a</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>098</td><td><code>b</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>099</td><td><code>c</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>100</td><td><code>d</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>101</td><td><code>e</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>102</td><td><code>f</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>103</td><td><code>g</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>104</td><td><code>h</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>105</td><td><code>i</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>106</td><td><code>j</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>107</td><td><code>k</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>108</td><td><code>l</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>109</td><td><code>m</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>110</td><td><code>n</code></td><td>Text, various creatures #, Hills on map（Text、各种生物 #、地图上的 Hills）</td></tr>
+<tr><td>111</td><td><code>o</code></td><td>Text, various creatures #, Graphite *, well construction, bridge construction, millstone in action, vertical axle in action, floor tile in magma furnaces, staring eyeball *, bubble bulb *, winter melon *, watermelon *（Text、各种生物 #、Graphite（石墨）*、well construction（水井建筑）、bridge construction（桥梁建筑）、工作中 millstone、工作中 vertical axle、magma furnaces 中的 floor tile、staring eyeball *、bubble bulb *、winter melon（冬瓜）*、watermelon（西瓜）*）</td></tr></table>
+<h4 id="Row_08_.28112-127.29">第 08 行（112-127）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>112</td><td><code>p</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>113</td><td><code>q</code></td><td>Text（文本）</td></tr>
+<tr><td>114</td><td><code>r</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>115</td><td><code>s</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>116</td><td><code>t</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>117</td><td><code>u</code></td><td>Text（文本）</td></tr>
+<tr><td>118</td><td><code>v</code></td><td>Text, various creatures #, various stones *, south move indicator (adventure mode)（Text、各种生物 #、various stones *、south move indicator（冒险模式南移指示符））</td></tr>
+<tr><td>119</td><td><code>w</code></td><td>Text, various creatures #（Text、各种生物 #）</td></tr>
+<tr><td>120</td><td><code>x</code></td><td>Text, wear tags, Saltpeter *（Text、wear tags、Saltpeter（硝石）*）</td></tr>
+<tr><td>121</td><td><code>y</code></td><td>Text（文本）</td></tr>
+<tr><td>122</td><td><code>z</code></td><td>Text（文本）</td></tr>
+<tr><td>123</td><td><code>{</code></td><td>Forbidden opening tag, tile in jeweler's workshop, vermin, purring maggot #（Forbidden opening tag（禁止起始标签）、jeweler's workshop 中的瓦片、vermin（害兽）、purring maggot（呼噜蛆）#）</td></tr>
+<tr><td>124</td><td><code>|</code></td><td>Talc *, pipe sections, overlapping creatures animation（Talc（滑石）*、pipe sections（管道段）、overlapping creatures animation）</td></tr>
+<tr><td>125</td><td><code>}</code></td><td>Forbidden closing tag, vermin, purring maggot alternate*（Forbidden closing tag（禁止结束标签）、vermin、purring maggot alternate（呼噜蛆替代瓦片）*）</td></tr>
+<tr><td>126</td><td><code>~</code></td><td>Unfinished rough stone road, flowing water, dirt road, farm plot under construction, sand, furrowed soil, blood smear, guts, Various creatures #, Magnetite *（Unfinished rough stone road（未完成的粗石路）、flowing water（流水）、dirt road（土路）、farm plot under construction（建设中的农田）、sand（砂）、furrowed soil（犁沟土壤）、blood smear（血迹）、guts（内脏）、Various creatures #、Magnetite（磁铁矿）*）</td></tr>
+<tr><td>127</td><td><code>⌂</code></td><td>Animal trap, low mountains on world map, part of mechanic's workshop, trunk $（Animal trap（捕兽陷阱）、world map 上的 low mountains、mechanic's workshop 的一部分、trunk $）</td></tr></table>
+<h4 id="Row_09_.28128-143.29">第 09 行（128-143）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>128</td><td><code>Ç</code></td><td>Text, Mechanisms（Text、Mechanisms（机关））</td></tr>
+<tr><td>129</td><td><code>ü</code></td><td>Text（文本）</td></tr>
+<tr><td>130</td><td><code>é</code></td><td>Text（文本）</td></tr>
+<tr><td>131</td><td><code>â</code></td><td>Text（文本）</td></tr>
+<tr><td>132</td><td><code>ä</code></td><td>Text, Angels（Text、Angels（天使））</td></tr>
+<tr><td>133</td><td><code>à</code></td><td>Text（文本）</td></tr>
+<tr><td>134</td><td><code>å</code></td><td>Text（文本）</td></tr>
+<tr><td>135</td><td><code>ç</code></td><td>Text, Totems（Text、Totems（图腾））</td></tr>
+<tr><td>136</td><td><code>ê</code></td><td>Text（文本）</td></tr>
+<tr><td>137</td><td><code>ë</code></td><td>Text, military elves（Text、军事精灵）</td></tr>
+<tr><td>138</td><td><code>è</code></td><td>Text（文本）</td></tr>
+<tr><td>139</td><td><code>ï</code></td><td>Text, Pedestal *（Text、Pedestal（基座）*）</td></tr>
+<tr><td>140</td><td><code>î</code></td><td>Text, Elven forest retreat（Text、埃尔夫森林隐所）</td></tr>
+<tr><td>141</td><td><code>ì</code></td><td>Text（文本）</td></tr>
+<tr><td>142</td><td><code>Ä</code></td><td>Text, Angels（Text、Angels）</td></tr>
+<tr><td>143</td><td><code>Å</code></td><td>Text, Figurines, shrines on travel map（Text、Figurines（小雕像）、travel map 上的 shrines）</td></tr></table>
+<h4 id="Row_10_.28144-159.29">第 10 行（144-159）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>144</td><td><code>É</code></td><td>Text, altars（Text、altars（祭坛））</td></tr>
+<tr><td>145</td><td><code>æ</code></td><td>Toys, hamlets on world map（Toys（玩具）、world map 上的 hamlets）</td></tr>
+<tr><td>146</td><td><code>Æ</code></td><td>Chests, quivers, backpacks, hamlets on world map（Chests（箱子）、quivers（箭袋）、backpacks（背包）、world map 上的 hamlets）</td></tr>
+<tr><td>147</td><td><code>ô</code></td><td>Text, Cauldrons *（Text、Cauldrons（大锅）*）</td></tr>
+<tr><td>148</td><td><code>ö</code></td><td>Text, Rings（Text、Rings（戒指））</td></tr>
+<tr><td>149</td><td><code>ò</code></td><td>Text, Unactivated levers, Various creatures #（Text、Unactivated levers（未激活拉杆）、Various creatures #）</td></tr>
+<tr><td>150</td><td><code>û</code></td><td>Text, Buckets（Text、Buckets（水桶））</td></tr>
+<tr><td>151</td><td><code>ù</code></td><td>Text（文本）</td></tr>
+<tr><td>152</td><td><code>ÿ</code></td><td>Text, Valley herb *（Text、Valley herb（谷地草本）*）</td></tr>
+<tr><td>153</td><td><code>Ö</code></td><td>Bracelets, wheelbarrows *（Bracelets（手镯）、wheelbarrows（手推车）*）</td></tr>
+<tr><td>154</td><td><code>Ü</code></td><td>Military humans（军事人类）</td></tr>
+<tr><td>155</td><td><code>¢</code></td><td>Hatch covers ¢, musical instrument pieces v0.42.01（Hatch covers（舱口盖）¢、musical instrument pieces v0.42.01）</td></tr>
+<tr><td>156</td><td><code>£</code></td><td>Various stones *, most unmined ores *（Various stones *、most unmined ores（大多数未开采矿石）*）</td></tr>
+<tr><td>157</td><td><code>¥</code></td><td>Cave lobster *（洞穴龙虾 *）</td></tr>
+<tr><td>158</td><td><code>₧</code></td><td>Stepladder *, largest forest retreat ruins（Stepladder（梯子）*、largest forest retreat ruins（最大森林隐所遗迹））</td></tr>
+<tr><td>159</td><td><code>ƒ</code></td><td>Rope reed *, splints, arrow bamboo *, golden bamboo *, hedge bamboo *（Rope reed（绳芦）*、splints（夹板）、arrow bamboo（箭竹）*、golden bamboo（黄金竹）*、hedge bamboo（篱笆竹）*）</td></tr></table>
+<h4 id="Row_11_.28160-175.29">第 11 行（160-175）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>160</td><td><code>á</code></td><td>Text（文本）</td></tr>
+<tr><td>161</td><td><code>í</code></td><td>Text（文本）</td></tr>
+<tr><td>162</td><td><code>ó</code></td><td>Text, Activated levers（Text、Activated levers（已激活拉杆））</td></tr>
+<tr><td>163</td><td><code>ú</code></td><td>Text（文本）</td></tr>
+<tr><td>164</td><td><code>ñ</code></td><td>Text, Bogeyman（Text、Bogeyman（恶魔人））</td></tr>
+<tr><td>165</td><td><code>Ñ</code></td><td>Night creatures（夜行生物）</td></tr>
+<tr><td>166</td><td><code>ª</code></td><td>dark pit ruins（深坑遗迹）</td></tr>
+<tr><td>167</td><td><code>º</code></td><td>Cloth, dark pit（Cloth（布料）、dark pit（深坑））</td></tr>
+<tr><td>168</td><td><code>¿</code></td><td>Musical Instruments（乐器）</td></tr>
+<tr><td>169</td><td><code>⌐</code></td><td>Withered plants *, wormy tendril *（枯萎植物 *、wormy tendril（蠕虫须）*）</td></tr>
+<tr><td>170</td><td><code>¬</code></td><td>wormy tendril *（蠕虫须 *）</td></tr>
+<tr><td>171</td><td><code>½</code></td><td></td></tr>
+<tr><td>172</td><td><code>¼</code></td><td>Roc nests, roots $, branches $（Roc nests（巨鸟巢）、roots $（树根 $）、branches $（树枝 $））</td></tr>
+<tr><td>173</td><td><code>¡</code></td><td>Flask, waterskin, Pouch（Flask（烧瓶）、waterskin（水囊）、Pouch（小袋））</td></tr>
+<tr><td>174</td><td><code>«</code></td><td>Tail of Ballista arrow facing west, item with decoration tags（向西的 Ballista arrow 尾、带 decoration tags（装饰标签）的物品）</td></tr>
+<tr><td>175</td><td><code>»</code></td><td>Tail of Ballista arrow facing east, item with decoration tags（向东的 Ballista arrow 尾、带 decoration tags 的物品）</td></tr></table>
+<h4 id="Row_12_.28176-191.29">第 12 行（176-191）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>176</td><td><code>░</code></td><td>Partially dug rock, various flows (miasma, cave-in dust, steam, smoke, etc.), Fishery, fog on travel map, Semi-molten Rock, various stones *, various soils *, Workshop wall tiles (craftdwarf's, bowyer's, mason's, mechanic's, jeweler's, clothier's, kitchen, and leather works), fallen leaves, vermin swarm（Partially dug rock（部分挖掘的岩石）、various flows（miasma（瘴气）、cave-in dust（塌方尘）、steam（蒸汽）、smoke（烟）等）、Fishery（渔场）、travel map 上的 fog、Semi-molten Rock（半熔岩石）、various stones *、various soils *、Workshop wall tiles（craftdwarf's、bowyer's、mason's、mechanic's、jeweler's、clothier's、kitchen 与 leather works）、fallen leaves（落叶）、vermin swarm（害兽群））</td></tr>
+<tr><td>177</td><td><code>▒</code></td><td>Partially dug rock, various flows (miasma, cave-in dust, steam, smoke, etc.), side tiles for catapult, window, fog on travel map, various stones *, various kinds of soil *, fallen leaves, vermin swarm（Partially dug rock、various flows（miasma、cave-in dust、steam、smoke 等）、catapult 的 side tiles、window（窗）、travel map 上的 fog、various stones *、various kinds of soil *、fallen leaves、vermin swarm）</td></tr>
+<tr><td>178</td><td><code>▓</code></td><td>Partially dug rock, various flows (miasma, cave-in dust, steam, smoke, etc.), floor tile for ice, tanner's shop, butcher's shop, Wagon body, fog on travel map, various kinds of stones *, various kinds of soil *, sky $, fallen leaves（Partially dug rock、various flows（miasma、cave-in dust、steam、smoke 等）、ice 的 floor tile、tanner's shop、butcher's shop、Wagon body（马车车身）、travel map 上的 fog、various kinds of stones *、various kinds of soil *、sky $（天空 $）、fallen leaves）</td></tr>
+<tr><td>179</td><td><code>│</code></td><td>Overworld rivers, well chain/rope, bolts in flight, rotating horizontal axles, branches $, active EW water wheel, active windmill blade, upright weapon trap（Overworld rivers（地表河流）、well chain/rope（水井链/绳）、bolts in flight（飞行中的弩箭）、rotating horizontal axles（旋转的水平轮轴）、branches $、active EW water wheel（工作中东西向水车）、active windmill blade、upright weapon trap（竖立武器陷阱））</td></tr>
+<tr><td>180</td><td><code>┤</code></td><td>Overworld rivers, top-right tile for Loom, branches $, Glumprong forests*（Overworld rivers、Loom 的 top-right tile、branches $、Glumprong forests*）</td></tr>
+<tr><td>181</td><td><code>╡</code></td><td>Blood thorn trees*, bridges, catapult tile, tracks $（Blood thorn trees（血刺树）*、bridges（桥梁）、catapult tile、tracks $）</td></tr>
+<tr><td>182</td><td><code>╢</code></td><td>Branches $, east roller（Branches $、east roller（东向滚轮））</td></tr>
+<tr><td>183</td><td><code>╖</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>184</td><td><code>╕</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>185</td><td><code>╣</code></td><td>Smooth/constructed walls, tracks $, trunk $（Smooth/constructed walls（磨平/建造墙壁）、tracks $、trunk $）</td></tr>
+<tr><td>186</td><td><code>║</code></td><td>Smooth/constructed walls, bridges, wooden doors ¢, center catapult tile, center Ballista tile, axles, tracks $, fortress walls on travel map, trunk $, NS water wheel, windmill blade（Smooth/constructed walls、bridges、wooden doors ¢、center catapult tile、center Ballista tile、axles（轮轴）、tracks $、travel map 上的 fortress walls、trunk $、NS water wheel（南北向水车）、windmill blade（风车叶片））</td></tr>
+<tr><td>187</td><td><code>╗</code></td><td>Smooth/constructed walls, bridges, tracks $, trunk $（Smooth/constructed walls、bridges、tracks $、trunk $）</td></tr>
+<tr><td>188</td><td><code>╝</code></td><td>Smooth/constructed walls, bridges, tracks $, trunk $（Smooth/constructed walls、bridges、tracks $、trunk $）</td></tr>
+<tr><td>189</td><td><code>╜</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>190</td><td><code>╛</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>191</td><td><code>┐</code></td><td>Overworld rivers, branches $, northeast move indicator (adventure mode)（Overworld rivers、branches $、northeast move indicator（冒险模式东北移指示符））</td></tr></table>
+<h4 id="Row_13_.28192-207.29">第 13 行（192-207）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>192</td><td><code>└</code></td><td>Overworld rivers/Roads, branches $, southwest move indicator (adventure mode)（Overworld rivers/Roads、branches $、southwest move indicator（冒险模式西南移指示符））</td></tr>
+<tr><td>193</td><td><code>┴</code></td><td>Overworld rivers/Roads, branches $（Overworld rivers/Roads、branches $）</td></tr>
+<tr><td>194</td><td><code>┬</code></td><td>Overworld rivers/Roads, crutches, branches $（Overworld rivers/Roads、crutches（拐杖）、branches $）</td></tr>
+<tr><td>195</td><td><code>├</code></td><td>Overworld rivers/Roads, top-left tile for Loom, branches $（Overworld rivers/Roads、Loom 的 top-left tile、branches $）</td></tr>
+<tr><td>196</td><td><code>─</code></td><td>Overworld rivers/Roads, bolts in flight, rotating axles, branches $, active NS water wheel, active windmill blade（Overworld rivers/Roads、bolts in flight、rotating axles、branches $、active NS water wheel、active windmill blade）</td></tr>
+<tr><td>197</td><td><code>┼</code></td><td>Doors ¢, overworld rivers/Roads, floor engraving in progress, branches $（Doors ¢、overworld rivers/Roads、floor engraving in progress（进行中的地板雕刻）、branches $）</td></tr>
+<tr><td>198</td><td><code>╞</code></td><td>Bridges, trees in winter, (un)dead trees*, Saguaro *, catapult tile, tracks $, branches $（Bridges、trees in winter（冬季树木）、(un)dead trees*、Saguaro（巨人柱）*、catapult tile、tracks $、branches $）</td></tr>
+<tr><td>199</td><td><code>╟</code></td><td>branches $, west roller（branches $、west roller（西向滚轮））</td></tr>
+<tr><td>200</td><td><code>╚</code></td><td>Smooth/constructed walls, bridges, tracks $, fortress walls on travel map, trunk $（Smooth/constructed walls、bridges、tracks $、travel map 上的 fortress walls、trunk $）</td></tr>
+<tr><td>201</td><td><code>╔</code></td><td>Smooth/constructed walls, bridges, tracks $, fortress walls on travel map, trunk $（Smooth/constructed walls、bridges、tracks $、travel map 上的 fortress walls、trunk $）</td></tr>
+<tr><td>202</td><td><code>╩</code></td><td>Smooth/constructed walls, tracks $, trunk $（Smooth/constructed walls、tracks $、trunk $）</td></tr>
+<tr><td>203</td><td><code>╦</code></td><td>Smooth/constructed walls, tracks $, fortress walls on travel map, trunk $（Smooth/constructed walls、tracks $、travel map 上的 fortress walls、trunk $）</td></tr>
+<tr><td>204</td><td><code>╠</code></td><td>Smooth/constructed walls, tracks $, trunk $（Smooth/constructed walls、tracks $、trunk $）</td></tr>
+<tr><td>205</td><td><code>═</code></td><td>Smooth/constructed walls, bridges, planted crops, center catapult tile, center Ballista tile, axles, tracks $, fortress walls on travel map, trunk $, EW water wheel, windmill blade（Smooth/constructed walls、bridges、planted crops（已种植作物）、center catapult tile、center Ballista tile、axles、tracks $、travel map 上的 fortress walls、trunk $、EW water wheel（东西向水车）、windmill blade）</td></tr>
+<tr><td>206</td><td><code>╬</code></td><td>Smooth/constructed walls, bridges, fortifications, (flashing) wall engraving/fortifying in progress, tracks $, trunk $（Smooth/constructed walls、bridges、fortifications（箭垛）、(flashing) wall engraving/fortifying in progress（进行中（闪烁）的墙壁雕刻/加固）、tracks $、trunk $）</td></tr>
+<tr><td>207</td><td><code>╧</code></td><td>Tail of Ballista arrow facing north, screw press building, branches $, south roller（向北的 Ballista arrow 尾、screw press building（螺旋压榨机建筑）、branches $、south roller（南向滚轮））</td></tr></table>
+<h4 id="Row_14_.28208-223.29">第 14 行（208-223）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>208</td><td><code>╨</code></td><td>Bridges, catapult tile, tracks $（Bridges、catapult tile、tracks $）</td></tr>
+<tr><td>209</td><td><code>╤</code></td><td>Table, tail of Ballista arrow facing south, branches $, north roller（Table（桌子）、向南的 Ballista arrow 尾、branches $、north roller（北向滚轮））</td></tr>
+<tr><td>210</td><td><code>╥</code></td><td>Chairs, bridges, catapult tile, farmer's workshop bottom-middle tile, tracks $（Chairs（椅子）、bridges、catapult tile、farmer's workshop bottom-middle tile、tracks $）</td></tr>
+<tr><td>211</td><td><code>╙</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>212</td><td><code>╘</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>213</td><td><code>╒</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>214</td><td><code>╓</code></td><td>Ends of smooth walls（磨平墙壁的端头）</td></tr>
+<tr><td>215</td><td><code>╫</code></td><td>Wooden floodgates, bone floodgates, wall grates（Wooden floodgates（木水闸）、bone floodgates（骨水闸）、wall grates（墙格栅））</td></tr>
+<tr><td>216</td><td><code>╪</code></td><td>Door designation（门指定）</td></tr>
+<tr><td>217</td><td><code>┘</code></td><td>Overworld rivers, branches $, southeast move indicator (adventure mode)（Overworld rivers、branches $、southeast move indicator（冒险模式东南移指示符））</td></tr>
+<tr><td>218</td><td><code>┌</code></td><td>Overworld rivers, branches $, northwest move indicator (adventure mode)（Overworld rivers、branches $、northwest move indicator（冒险模式西北移指示符））</td></tr>
+<tr><td>219</td><td><code>█</code></td><td>Interface window border, trade depot tile, ice wall and dig-designated tiles, Mist（界面窗口边框、trade depot tile、ice wall 与 dig-designated tiles、Mist（雾））</td></tr>
+<tr><td>220</td><td><code>▄</code></td><td>Ballista tile, Siege engine parts（Ballista tile、Siege engine parts（攻城器械部件））</td></tr>
+<tr><td>221</td><td><code>▌</code></td><td>Ballista tile（Ballista 瓦片）</td></tr>
+<tr><td>222</td><td><code>▐</code></td><td>Ballista tile（Ballista 瓦片）</td></tr>
+<tr><td>223</td><td><code>▀</code></td><td>Ballista tile（Ballista 瓦片）</td></tr></table>
+<h4 id="Row_15_.28224-239.29">第 15 行（224-239）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>224</td><td><code>α</code></td><td>Various fish #, top-center fishery tile, meat, altocumulus clouds on travel map（Various fish #、fishery 的 top-center tile、meat（肉）、travel map 上的 altocumulus clouds（高积云））</td></tr>
+<tr><td>225</td><td><code>ß</code></td><td>Leather, cumulus clouds on travel map（Leather（皮革）、travel map 上的 cumulus clouds（积云））</td></tr>
+<tr><td>226</td><td><code>Γ</code></td><td>Weight symbol, various forest trees, tropical forests（Weight symbol（重量符号）、various forest trees、tropical forests（热带森林））</td></tr>
+<tr><td>227</td><td><code>π</code></td><td>Cabinet, Display cases ÷ *, dark fortresses（Cabinet（柜子）、Display cases ÷ *（展柜 ÷ *）、dark fortresses（黑暗要塞））</td></tr>
+<tr><td>228</td><td><code>Σ</code></td><td>Trap component（陷阱部件）</td></tr>
+<tr><td>229</td><td><code>σ</code></td><td>Anvil, metalsmith's and magma forge bottom-middle tile, jugs *（Anvil（砧）、metalsmith's 与 magma forge 的 bottom-middle tile、jugs（壶）*）</td></tr>
+<tr><td>230</td><td><code>µ</code></td><td>Crown, ruins on world map, shop signs (adventure mode)（Crown（王冠）、world map 上的 ruins、shop signs（冒险模式商店招牌））</td></tr>
+<tr><td>231</td><td><code>τ</code></td><td>Tree sapling*, pig tail *, cave wheat *, Longland grass *, rat weed *, hide root *, muck root *, blade weed *, sliver barb *, shrubland, arrow bamboo *, golden bamboo *, hedge bamboo *（Tree sapling（树苗）*、pig tail（猪尾草）*、cave wheat（洞穴小麦）*、Longland grass（长地草）*、rat weed（鼠草）*、hide root（皮根）*、muck root（泥根）*、blade weed（刃草）*、sliver barb（银刺）*、shrubland、arrow bamboo *、golden bamboo *、hedge bamboo *）</td></tr>
+<tr><td>232</td><td><code>Φ</code></td><td>Sweet pod *, bloated tuber *, kobold bulb *, traction benches, (Large) pots *（Sweet pod（甜荚）*、bloated tuber（肿块茎）*、kobold bulb（狗头人球茎）*、traction benches（牵引台）、(Large) pots（大罐）*）</td></tr>
+<tr><td>233</td><td><code>Θ</code></td><td>Beds, Puddingstone *（Beds（床）、Puddingstone（布丁石）*）</td></tr>
+<tr><td>234</td><td><code>Ω</code></td><td>Statues, dwarven cities on map, sea nettle jellyfish *（Statues（雕像）、地图上的 dwarven cities、sea nettle jellyfish（海荨麻水母）*）</td></tr>
+<tr><td>235</td><td><code>δ</code></td><td>Earrings, kennel tile（Earrings（耳环）、kennel tile（犬舍瓦片））</td></tr>
+<tr><td>236</td><td><code>∞</code></td><td>Boulder, dry brook, middle-right butcher's shop tile, various stones *, sea foam, images of clouds, fortress gates on travel map, honeycomb *, scrolls * v0.42.01（Boulder（巨石）、dry brook（干溪）、butcher's shop 的 middle-right tile、various stones *、sea foam（海沫）、images of clouds（云的图像）、travel map 上的 fortress gates、honeycomb（蜂巢）*、scrolls（卷轴）* v0.42.01）</td></tr>
+<tr><td>237</td><td><code>φ</code></td><td>Thread, loom bottom left tile, farmer's workshop bottom right tile（Thread（线/绳）、loom bottom left tile、farmer's workshop bottom right tile）</td></tr>
+<tr><td>238</td><td><code>ε</code></td><td>Bowyer's workshop middle-right tile（Bowyer's workshop 的 middle-right tile）</td></tr>
+<tr><td>239</td><td><code>∩</code></td><td>Hills on world map, slab building（world map 上的 Hills、slab building（石碑建筑））</td></tr></table>
+<h4 id="Row_16_.28240-255.29">第 16 行（240-255）</h4>
+<table class="wt"><tr><th>编号</th><th>瓦片</th><th>用途</th></tr>
+<tr><td>240</td><td><code>≡</code></td><td>Bars, exceptional quality tags, activity zones, metal doors ¢, floor bars, track stops, cirrus clouds on travel map, hamlets on world map, quire * v0.42.01, bookcase * ÷ v0.42.01（Bars（锭）、exceptional quality tags、activity zones（活动区）、metal doors ¢、floor bars（地板栏杆）、track stops（轨道挡块）、travel map 上的 cirrus clouds、world map 上的 hamlets、quire（纸帖）* v0.42.01、bookcase（书架）* ÷ v0.42.01）</td></tr>
+<tr><td>241</td><td><code>±</code></td><td>Unfinished road（未完成的道路）</td></tr>
+<tr><td>242</td><td><code>≥</code></td><td>Debris (spent ammo, ballista bolts, and catapult stones), ashes, wormy tendril *（Debris（碎片：用过的弹药、ballista bolts 与 catapult stones）、ashes（灰烬）、wormy tendril *）</td></tr>
+<tr><td>243</td><td><code>≤</code></td><td>Debris (spent ammo, ballista bolts, and catapult stones), ashes, wormy tendril *（同 242）</td></tr>
+<tr><td>244</td><td><code>⌠</code></td><td>swamps on world map, Willow forest/swamp*（world map 上的 swamps、Willow forest/swamp*）</td></tr>
+<tr><td>245</td><td><code>⌡</code></td><td>sheets v0.42.01（床单 v0.42.01）</td></tr>
+<tr><td>246</td><td><code>÷</code></td><td>Barrel ¢, screw pump, upper left tile of still, center tile of ashery, upper left tile of kitchen, scroll rollers * v0.42.01, book binding * v0.42.01（Barrel ¢、screw pump（螺旋泵）、still 的 upper left tile、ashery 的 center tile、kitchen 的 upper left tile、scroll rollers（卷轴棒）* v0.42.01、book binding（装订）* v0.42.01）</td></tr>
+<tr><td>247</td><td><code>≈</code></td><td>Rough stone road or bridge, water, magma, snow, glob (fat/tallow), farm plot, furrowed soil, vomit, blood pools, sea foam, sand, various stones *（Rough stone road or bridge（粗石路或桥）、water（水）、magma（岩浆）、snow（雪）、glob (fat/tallow)（球状物（脂肪/牛油））、farm plot（农田）、furrowed soil（犁沟土壤）、vomit（呕吐物）、blood pools（血泊）、sea foam、sand（砂）、various stones *）</td></tr>
+<tr><td>248</td><td><code>°</code></td><td>Sea foam, eggs, staring eyeball *, bubble bulb *, Bowl, Mortar, dark pits on world map（Sea foam、eggs（蛋）、staring eyeball *、bubble bulb *、Bowl（碗）、Mortar（研钵）、world map 上的 dark pits）</td></tr>
+<tr><td>249</td><td><code>∙</code></td><td>Vermin *, Boulders at lower elevation, trees at lower elevation, tundra on world map, move indicator frame 2 (adventure mode)（Vermin *、lower elevation 的 Boulders、lower elevation 的 trees、world map 上的 tundra、move indicator frame 2（冒险模式移动指示帧 2））</td></tr>
+<tr><td>250</td><td><code>·</code></td><td>Seeds, micro-vermin, open space, terrain at lower elevation, plants at lower elevation, tundra on world map, move indicator frame 1 (adventure mode)（Seeds（种子）、micro-vermin（微型害兽）、open space（空地）、lower elevation 的 terrain、lower elevation 的 plants、world map 上的 tundra、move indicator frame 1（冒险模式移动指示帧 1））</td></tr>
+<tr><td>251</td><td><code>√</code></td><td>Weapon racks, badlands in main map, check mark (selecting production materials, confirmed items on manager window)（Weapon racks（武器架）、main map 上的 badlands、check mark（选生产材料/经理窗口确认项时的勾））</td></tr>
+<tr><td>252</td><td><code>ⁿ</code></td><td>Savanna, marsh, grassland, badlands（Savanna、marsh、grassland、badlands）</td></tr>
+<tr><td>253</td><td><code>²</code></td><td>Body parts, vermin remains（Body parts（身体部位）、vermin remains（害兽遗骸））</td></tr>
+<tr><td>254</td><td><code>■</code></td><td>Blocks, minecarts * ÷, vaults on world map, human houses/shops on travel map, progress bars, move indicator frame 3 (adventure mode)（Blocks（砌块）、minecarts * ÷、world map 上的 vaults、travel map 上 human houses/shops、progress bars（进度条）、move indicator frame 3（冒险模式移动指示帧 3））</td></tr>
+<tr><td>255</td><td><code>|</code></td><td></td></tr></table>
+<h2 id="Detailed_use_list_by_type">按类型详细用途清单</h2>
+<p>The tile used by each entity is defined in each entity's vanilla object files. These can be overridden by using a mod. (See Modding) Changing the vanilla files is not recommended.（每个实体使用的瓦片在其 vanilla object files（原版对象文件）中定义。可用 mod 覆盖。（见 Modding。）不建议更改 vanilla files。）</p>
+<h3 id="Creatures">生物</h3>
+<h4 id="Main_creature_tiles">主要生物瓦片</h4>
+<p>This is a list of tiles used by creatures.（以下是生物使用的瓦片清单。生物名保留英文并附中文。）
+001 <code>☺</code> Civilian dwarves（平民矮人）；
+011 <code>♂</code> Cuttlefish（乌贼）、Nautilus（鹦鹉螺）、Squid（鱿鱼）；
+015 <code>☼</code> Pond turtle（池龟）；
+016 <code>►</code> manta ray（蝠鲼）；
+037 <code>%</code> Floating guts（漂浮内脏）；
+042 <code>*</code> Creepy crawler（爬行者）；
+064 <code>@</code> Non-citizen dwarf in Fortress Mode（要塞模式非公民矮人）、Adventurer in Adventure Mode（冒险模式冒险者）；
+065 <code>A</code> Alligator（短吻鳄）、Alligator man（短吻鳄人）、Anaconda（水蟒）、Anaconda man（水蟒人）、Giant aardvark（巨型土豚）、Giant adder（巨型蝰蛇）、Giant albatross（巨型信天翁）、Giant alligator（巨型短吻鳄）、Giant anaconda（巨型水蟒）、Giant anole（巨型蜥蜴）、Giant armadillo（巨型犰狳）、Giant axolotl（巨型美西螈）、Giant aye-aye（巨型指猴）；
+066 <code>B</code> Beak dog（喙犬）、Black bear（黑熊）、Black bear man（黑熊人）、Blind cave bear（盲洞熊）、Giant badger（巨型獾）、Giant barn owl（巨型仓鸮）、Giant bat（巨型蝙蝠）、Giant beaver（巨型河狸）、Giant beetle（巨型甲虫）、Giant black bear（巨型黑熊）、Giant bluejay（巨型冠蓝鸦）、Giant bobcat（巨型短尾猫）、Giant bushtit（巨型山雀）、Giant buzzard（巨型鹫）、Giant grizzly bear（巨型灰熊）、Giant honey badger（巨型蜜獾）、Giant monarch butterfly（巨型帝王蝶）、Giant polar bear（巨型北极熊）、Giant sloth bear（巨型唇熊）、Giant wild boar（巨型野猪）、Grizzly bear（灰熊）、Grizzly bear man（灰熊人）、Polar bear（北极熊）、Polar bear man（北极熊人）、Sloth bear（唇熊）、Sloth bear man（唇熊人）、Wild boar（野猪）、Wild boar man（野猪人）；
+067 <code>C</code> Bronze colossus（青铜巨像）、Cave crocodile（洞穴鳄）、Centaur（半人马）、Chimera（奇美拉）、Coelacanth（腔棘鱼）、Cow（牛）、Cyclops（独眼巨人）、Giant capuchin（巨型卷尾猴）、Giant capybara（巨型水豚）、Giant cardinal（巨型红衣主教鸟）、Giant cassowary（巨型食火鸡）、Giant cave swallow（巨型洞燕）、Giant chameleon（巨型变色龙）、Giant cheetah（巨型猎豹）、Giant chinchilla（巨型龙猫）、Giant chipmunk（巨型花栗鼠）、Giant coati（巨型浣熊猴）、Giant cockatiel（巨型玄凤鹦鹉）、Giant cougar（巨型美洲狮）、Giant coyote（巨型郊狼）、Giant crab（巨型螃蟹）、Giant crow（巨型乌鸦）、Giant cuttlefish（巨型乌贼）、Giant horseshoe crab（巨型鲎）、Giant one-humped camel（巨型单峰骆驼）、Giant saltwater crocodile（巨型咸水鳄）、Giant two-humped camel（巨型双峰骆驼）、Magma crab（岩浆蟹）、One-humped camel（单峰骆驼）、One-humped camel man（单峰骆驼人）、Saltwater crocodile（咸水鳄）、Saltwater crocodile man（咸水鳄人）、Two-humped camel（双峰骆驼）、Two-humped camel man（双峰骆驼人）、Voracious cave crawler（嗜食洞穴爬行者）；
+068 <code>D</code> Cave dragon（洞穴龙）、Deer（鹿）、Donkey（驴）、Dragon（龙）、Draltha（德拉尔萨）、Giant deer（巨型鹿）、Giant dingo（巨型澳洲野犬）、Giant dragonfly（巨型蜻蜓）；
+069 <code>E</code> Elephant（象）、Elephant man（象人）、Elk（麋鹿）、Elk bird（麋鹿鸟）、Elk man（麋鹿人）、Emu（鸸鹋）、Emu man（鸸鹋人）、Ettin（双头巨人）、Giant eagle（巨型鹰）、Giant echidna（巨型针鼹）、Giant elephant（巨型象）、Giant elk（巨型麋鹿）、Giant emu（巨型鸸鹋）；
+070 <code>F</code> Giant firefly（巨型萤火虫）、Giant fly（巨型苍蝇）、Giant fox（巨型狐狸）、Giant green tree frog（巨型绿树蛙）；
+071 <code>G</code> Giant（巨人）、Giant gazelle（巨型瞪羚）、Giant gila monster（巨型吉拉毒蜥）、Giant giraffe（巨型长颈鹿）、Giant grackle（巨型拟八哥）、Giant grasshopper（巨型蚱蜢）、Giant groundhog（巨型旱獭）、Giant grouper（巨型石斑鱼）、Giant leopard gecko（巨型豹纹守宫）、Giant mountain goat（巨型山羊）、Giraffe（长颈鹿）、Giraffe man（长颈鹿人）、Gorilla（大猩猩）、Green devourer（绿吞噬者）、Griffon（狮鹫）；
+072 <code>H</code> Giant hamster（巨型仓鼠）、Giant hare（巨型野兔）、Giant harp seal（巨型竖琴海豹）、Giant hedgehog（巨型刺猬）、Giant hippo（巨型河马）、Giant hornbill（巨型犀鸟）、Giant hyena（巨型鬣狗）、Harp seal（竖琴海豹）、Hippo（河马）、Hippo man（河马人）、Horse（马）、Hydra（九头蛇）；
+073 <code>I</code> Giant ibex（巨型北山羊）、Giant iguana（巨型鬣蜥）、Giant impala（巨型黑斑羚）；
+074 <code>J</code> Giant jackal（巨型豺）、Giant jaguar（巨型美洲豹）、Giant jumping spider（巨型跳蛛）、Jabberer（叽叽喳喳者）、Jaguar（美洲豹）、Jaguar man（美洲豹人）；
+075 <code>K</code> Giant kakapo（巨型鸮鹦鹉）、Giant kangaroo（巨型袋鼠）、Giant kea（巨型啸鹰鹦鹉）、Giant kestrel（巨型红隼）、Giant king cobra（巨型眼镜王蛇）、Giant kingsnake（巨型王蛇）、Giant kiwi（巨型几维鸟）、Giant koala（巨型树袋熊）、Kangaroo（袋鼠）、Kangaroo man（袋鼠人）；
+076 <code>L</code> Giant gray langur（巨型灰叶猴）、Giant leech（巨型水蛭）、Giant leopard（巨型豹）、Giant leopard seal（巨型豹海豹）、Giant lion（巨型狮子）、Giant lion tamarin（巨型狮面狨）、Giant lizard（巨型蜥蜴）、Giant loon（巨型潜鸟）、Giant lorikeet（巨型吸蜜鹦鹉）、Giant louse（巨型虱子）、Giant lynx（巨型猞猁）、Giant masked lovebird（巨型面罩情侣鹦鹉）、Giant peach-faced lovebird（巨型桃脸情侣鹦鹉）、Leopard seal（豹海豹）、Leopard seal man（豹海豹人）、Lion（狮子）、Lion man（狮人）、Llama（羊驼）；
+077 <code>M</code> Amethyst man（紫水晶人）、Blizzard man（暴风雪人）、Blood man（血人）、Fire man（火人）、Gabbro man（辉长岩人）、Giant hoary marmot（巨型旱獭）、Giant magpie（巨型喜鹊）、Giant mandrill（巨型山魈）、Giant mantis（巨型螳螂）、Giant mink（巨型水貂）、Giant mongoose（巨型猫鼬）、Giant monitor lizard（巨型巨蜥）、Giant moose（巨型驼鹿）、Giant mosquito（巨型蚊子）、Giant moth（巨型蛾子）、Giant muskox（巨型麝牛）、Giant rhesus macaque（巨型猕猴）、Giant spider monkey（巨型蜘蛛猴）、Iron man（铁人）、Magma man（岩浆人）、Merperson（人鱼）、Minotaur（牛头怪）、Molemarian（鼹鼠人）、Monitor lizard（巨蜥）、Moose（驼鹿）、Moose man（驼鹿人）、Mud man（泥人）、Mule（骡子）、Muskox（麝牛）、Muskox man（麝牛人）、Sea monster（海怪）；
+078 <code>N</code> Giant narwhal（巨型独角鲸）、Giant nautilus（巨型鹦鹉螺）、Narwhal（独角鲸）、Narwhal man（独角鲸人）、Nightwing（夜翼）；
+079 <code>O</code> Blind cave ogre（盲洞食人魔）、Giant great horned owl（巨型雕鸮）、Giant ocelot（巨型虎猫）、Giant octopus（巨型章鱼）、Giant olm（巨型洞螈）、Giant opossum（巨型负鼠）、Giant orca（巨型虎鲸）、Giant oriole（巨型黄鹂）、Giant osprey（巨型鱼鹰）、Giant ostrich（巨型鸵鸟）、Giant otter（巨型水獭）、Giant snowy owl（巨型雪鸮）、Ogre（食人魔）、Orangutan（猩猩）、Orca（虎鲸）、Orca man（虎鲸人）、Ostrich（鸵鸟）、Ostrich man（鸵鸟人）；
+080 <code>P</code> Giant grey parrot（巨型灰鹦鹉）、Giant pangolin（巨型穿山甲）、Giant parakeet（巨型小鹦鹉）、Giant penguin（巨型企鹅）、Giant peregrine falcon（巨型游隼）、Giant platypus（巨型鸭嘴兽）、Giant porcupine（巨型豪猪）、Giant puffin（巨型海鹦）、Giant red panda（巨型小熊猫）、Gigantic panda（巨大熊猫）、Panda（熊猫）、Panda man（熊猫人）；
+082 <code>R</code> Giant raccoon（巨型浣熊）、Giant rat（巨型老鼠）、Giant raven（巨型渡鸦）、Giant red-winged blackbird（巨型红翅黑鹂）、Giant rhinoceros（巨型犀牛）、Giant roach（巨型蟑螂）、Reacher（伸手者）、Reindeer（驯鹿）、Rhinoceros（犀牛）、Rhinoceros man（犀牛人）、Roc（巨鸟）、Rutherer（鲁瑟雷）；
+083 <code>S</code> Basking shark（姥鲨）、Blue shark（大青鲨）、Bull shark（公牛鲨）、Elephant seal（象海豹）、Elephant seal man（象海豹人）、Giant bark scorpion（巨型树皮蝎）、Giant black mamba（巨型黑曼巴）、Giant brown recluse spider（巨型棕隐士蛛）、Giant bushmaster（巨型矛头蝮）、Giant cave spider（巨型洞蛛）、Giant copperhead snake（巨型铜头蛇）、Giant elephant seal（巨型象海豹）、Giant flying squirrel（巨型鼯鼠）、Giant gray squirrel（巨型灰松鼠）、Giant moon snail（巨型月螺）、Giant python（巨型蟒蛇）、Giant rattlesnake（巨型响尾蛇）、Giant red squirrel（巨型红松鼠）、Giant skink（巨型石龙子）、Giant skunk（巨型臭鼬）、Giant sloth（巨型树懒）、Giant slug（巨型蛞蝓）、Giant snail（巨型蜗牛）、Giant sparrow（巨型麻雀）、Giant sponge（巨型海绵）、Giant stoat（巨型白鼬）、Giant swan（巨型天鹅）、Giant white stork（巨型白鹳）、Gigantic squid（巨大鱿鱼）、Great white shark（大白鲨）、Hammerhead shark（锤头鲨）、Longfin mako shark（长鳍灰鲭鲨）、Nurse shark（护士鲨）、Python（蟒蛇）、Python man（蟒蛇人）、Sasquatch（野人）、Sea serpent（海蛇）、Shortfin mako shark（短鳍灰鲭鲨）、Spotted wobbegong（斑纹须鲨）、Tiger shark（虎鲨）；
+084 <code>T</code> Alligator snapping turtle（拟鳄龟）、Giant cave toad（巨型洞蛙）、Giant desert tortoise（巨型沙漠陆龟）、Giant pond turtle（巨型池龟）、Giant snapping turtle（巨型鳄龟）、Giant tapir（巨型貘）、Giant thrips（巨型蓟马）、Giant tick（巨型蜱虫）、Giant tiger（巨型虎）、Giant toad（巨型蟾蜍）、Giant tortoise（巨型陆龟）、Giant tortoise man（巨型陆龟人）、Gigantic tortoise（巨大陆龟）、Tapir（貘）、Tapir man（貘人）、Tiger（虎）、Tiger man（虎人）、Troll（巨魔）；
+085 <code>U</code> Human（人类）、Unicorn（独角兽）；
+086 <code>V</code> Giant vulture（巨型兀鹫）；
+087 <code>W</code> Giant earthworm（巨型蚯蚓）、Giant sperm whale（巨型抹香鲸）、Giant walrus（巨型海象）、Giant warthog（巨型疣猪）、Giant weasel（巨型黄鼠狼）、Giant wolf（巨型狼）、Giant wolverine（巨型狼獾）、Giant wombat（巨型袋熊）、Giant wren（巨型鹪鹩）、Sperm whale（抹香鲸）、Sperm whale man（抹香鲸人）、Wagon（马车）、Walrus（海象）、Walrus man（海象人）、Warthog（疣猪）、Warthog man（疣猪人）、Water buffalo（水牛）、Whale shark（鲸鲨）；
+089 <code>Y</code> Yak（牦牛）、Yeti（雪人）；
+097 <code>a</code> Aardvark（土豚）、Aardvark man（土豚人）、Adder（蝰蛇）、Adder man（蝰蛇人）、Albatross（信天翁）、Albatross man（信天翁人）、Alpaca（羊驼）、Amphibian man（两栖人）、Anole man（鬣蜥人）、Antman（蚁人）、Armadillo（犰狳）、Armadillo man（犰狳人）、Axolotl man（美西螈人）、Aye-aye（指猴）、Aye-aye man（指猴人）；
+098 <code>b</code> Badger（獾）、Badger man（獾人）、Barn owl（仓鸮）、Barn owl man（仓鸮人）、Bat man（蝙蝠人）、Beaver（河狸）、Beaver man（河狸人）、Beetle man（甲虫人）、Bluejay man（冠蓝鸦人）、Bobcat（短尾猫）、Bobcat man（短尾猫人）、Bonobo（倭黑猩猩）、Bugbat（虫蝠）、Bushtit man（山雀人）、Buzzard（鹫）、Buzzard man（鹫人）、Foul blendec（污秽混合体）、Great barracuda（大梭鱼）、Honey badger（蜜獾）、Honey badger man（蜜獾人）、Monarch butterfly man（帝王蝶人）；
+099 <code>c</code> Capuchin（卷尾猴）、Capuchin man（卷尾猴人）、Capybara（水豚）、Capybara man（水豚人）、Cardinal man（红衣主教鸟人）、Cassowary（食火鸡）、Cassowary man（食火鸡人）、Cat（猫）、Cavy（豚鼠）、Chameleon man（变色龙人）、Cheetah（猎豹）、Cheetah man（猎豹人）、Chicken（鸡）、Chimpanzee（黑猩猩）、Chinchilla（龙猫）、Chinchilla man（龙猫人）、Chipmunk man（花栗鼠人）、Coati（浣熊猴）、Coati man（浣熊猴人）、Cockatiel man（玄凤鹦鹉人）、Cougar（美洲狮）、Cougar man（美洲狮人）、Coyote（郊狼）、Coyote man（郊狼人）、Crab（螃蟹）、Crab man（螃蟹人）、Crow man（乌鸦人）、Crundle（克伦德尔）、Cuttlefish man（乌贼人）、Horseshoe crab（鲎）、Horseshoe crab man（鲎人）；
+100 <code>d</code> Damselfly man（豆娘人）、Deer man（鹿人）、Dingo（澳洲野犬）、Dingo man（澳洲野犬人）、Dog（狗）、Dragonfly man（蜻蜓人）、Drunian（德鲁尼安）、Duck（鸭子）；
+101 <code>e</code> Creeping eye（爬行眼）、Eagle（鹰）、Eagle man（鹰人）、Echidna（针鼹）、Echidna man（针鼹人）、Elf（精灵）；
+102 <code>f</code> Cave fish man（洞鱼人）、Cave floater（洞穴漂浮者）、Firefly man（萤火虫人）、Fly man（苍蝇人）、Fox（狐狸）、Fox man（狐狸人）、Green tree frog man（绿树蛙人）；
+103 <code>g</code> Bilou（比卢）、Black-crested gibbon（黑冠长臂猿）、Black-handed gibbon（黑掌长臂猿）、Dark gnome（黑暗地精）、Gazelle（瞪羚）、Gazelle man（瞪羚人）、Gila monster（吉拉毒蜥）、Gila monster man（吉拉毒蜥人）、Goat（山羊）、Goblin（哥布林）、Goose（鹅）、Gorlak（戈拉克）、Grackle man（拟八哥人）、Grasshopper man（蚱蜢人）、Gray gibbon（灰长臂猿）、Gremlin（小妖精）、Grimeling（格林人）、Groundhog（旱獭）、Groundhog man（旱獭人）、Guineafowl（珍珠鸡）、Leopard gecko man（豹纹守宫人）、Longnose gar（长鼻雀鳝）、Mountain gnome（山地地精）、Mountain goat（山羊）、Mountain goat man（山羊人）、Pileated gibbon（白眉长臂猿）、Silvery gibbon（银长臂猿）、White-browed gibbon（白眉长臂猿）、White-handed gibbon（白掌长臂猿）；
+104 <code>h</code> Hamster man（仓鼠人）、Hare（野兔）、Hare man（野兔人）、Harp seal man（竖琴海豹人）、Harpy（鹰身女妖）、Hedgehog man（刺猬人）、Hornbill（犀鸟）、Hornbill man（犀鸟人）、Hungry head（饿头）、Hyena（鬣狗）、Hyena man（鬣狗人）；
+105 <code>i</code> Fire imp（火小鬼）、Ibex（北山羊）、Ibex man（北山羊人）、Iguana（鬣蜥）、Iguana man（鬣蜥人）、Impala（黑斑羚）、Impala man（黑斑羚人）；
+106 <code>j</code> Jackal（豺）、Jackal man（豺人）、Jumping spider man（跳蛛人）；
+107 <code>k</code> Kakapo（鸮鹦鹉）、Kakapo man（鸮鹦鹉人）、Kea（啸鹰鹦鹉）、Kea man（啸鹰鹦鹉人）、Kestrel（红隼）、Kestrel man（红隼人）、King cobra（眼镜王蛇）、King cobra man（眼镜王蛇人）、Kingsnake（王蛇）、Kingsnake man（王蛇人）、Kiwi（几维鸟）、Kiwi man（几维鸟人）、Koala（树袋熊）、Koala man（树袋熊人）、Kobold（狗头人）；
+108 <code>l</code> Gray langur（灰叶猴）、Gray langur man（灰叶猴人）、Leech man（水蛭人）、Leopard（豹）、Leopard man（豹人）、Lion tamarin man（狮面狨人）、Lizard man（蜥蜴人）、Loon（潜鸟）、Loon man（潜鸟人）、Lorikeet man（吸蜜鹦鹉人）、Louse man（虱子人）、Lynx（猞猁）、Lynx man（猞猁人）、Masked lovebird man（面罩情侣鹦鹉人）、Peach-faced lovebird man（桃脸情侣鹦鹉人）；
+109 <code>m</code> Giant mole（巨型鼹鼠）、Hoary marmot（旱獭）、Hoary marmot man（旱獭人）、Magpie man（喜鹊人）、Mandrill（山魈）、Mandrill man（山魈人）、Manera（马奈拉）、Mantis man（螳螂人）、Mink（水貂）、Mink man（水貂人）、Mongoose（猫鼬）、Mongoose man（猫鼬人）、Mosquito man（蚊人）、Moth man（蛾人）、Mussel（贻贝）、Plump helmet man（plump helmet 人）、Rhesus macaque（猕猴）、Rhesus macaque man（猕猴人）、Spider monkey（蜘蛛猴）、Spider monkey man（蜘蛛猴人）；
+110 <code>n</code> Naked mole dog（裸鼹犬）、Nautilus man（鹦鹉螺人）；
+111 <code>o</code> Cave blob（洞穴.blob）、Flesh ball（肉球）、Great horned owl（雕鸮）、Great horned owl man（雕鸮人）、Ocelot（虎猫）、Ocelot man（虎猫人）、Octopus（章鱼）、Octopus man（章鱼人）、Olm man（洞螈人）、Opossum（负鼠）、Opossum man（负鼠人）、Oriole man（黄鹂人）、Osprey（鱼鹰）、Osprey man（鱼鹰人）、Otter man（水獭人）、Oyster（牡蛎）、River otter（河獭）、Sea otter（海獭）、Snowy owl（雪鸮）、Snowy owl man（雪鸮人）；
+112 <code>p</code> Blue peafowl（蓝孔雀）、Emperor penguin（皇帝企鹅）、Grey parrot（灰鹦鹉）、Grey parrot man（灰鹦鹉人）、Little penguin（小企鹅）、Pangolin（穿山甲）、Pangolin man（穿山甲人）、Parakeet man（小鹦鹉人）、Penguin（企鹅）、Penguin man（企鹅人）、Peregrine falcon（游隼）、Peregrine falcon man（游隼人）、Pig（猪）、Platypus（鸭嘴兽）、Platypus man（鸭嘴兽人）、Pond grabber（池塘抓手）、Porcupine（豪猪）、Porcupine man（豪猪人）、Puffin（海鹦）、Puffin man（海鹦人）、Red panda（小熊猫）、Red panda man（小熊猫人）；
+114 <code>r</code> Large rat（大鼠）、Rabbit（兔子）、Raccoon（浣熊）、Raccoon man（浣熊人）、Rat man（鼠人）、Raven（渡鸦）、Raven man（渡鸦人）、Red-winged blackbird man（红翅黑鹂人）、Reptile man（爬行人）、Roach man（蟑螂人）、Rodent man（啮齿人）；
+115 <code>s</code> Angelshark（天使鲨）、Bark scorpion man（树皮蝎人）、Black mamba（黑曼巴）、Black mamba man（黑曼巴人）、Blacktip reef shark（黑鳍礁鲨）、Brown recluse spider man（棕隐士蛛人）、Bushmaster（矛头蝮）、Bushmaster man（矛头蝮人）、Cave swallow man（洞燕人）、Copperhead snake（铜头蛇）、Copperhead snake man（铜头蛇人）、Flying squirrel man（鼯鼠人）、Frill shark（皱褶鲨）、Gray squirrel man（灰松鼠人）、Helmet snake（头盔蛇）、Moon snail man（月螺人）、Rattlesnake（响尾蛇）、Rattlesnake man（响尾蛇人）、Red squirrel man（红松鼠人）、Satyr（萨提尔）、Serpent man（蛇人）、Sheep（羊）、Siamang（合趾猿）、Skink man（石龙子人）、Skunk（臭鼬）、Skunk man（臭鼬人）、Sloth（树懒）、Sloth man（树懒人）、Slug man（蛞蝓人）、Snail man（蜗牛人）、Sparrow man（麻雀人）、Spiny dogfish（棘鲛）、Sponge（海绵）、Sponge man（海绵人）、Squid man（鱿鱼人）、Stoat（白鼬）、Stoat man（白鼬人）、Strangler（绞杀者）、Swan（天鹅）、Swan man（天鹅人）、White stork（白鹳）、White stork man（白鹳人）、Whitetip reef shark（白鳍礁鲨）；
+116 <code>t</code> Common snapping turtle（普通鳄龟）、Desert tortoise（沙漠陆龟）、Desert tortoise man（沙漠陆龟人）、Pond turtle man（池龟人）、Snapping turtle man（鳄龟人）、Thrips man（蓟马人）、Tick man（蜱虫人）、Toad man（蟾蜍人）、Troglodyte（穴居者）、Turkey（火鸡）；
+118 <code>v</code> Vulture（兀鹫）、Vulture man（兀鹫人）；
+119 <code>w</code> Ice wolf（冰狼）、Weasel（黄鼠狼）、Weasel man（黄鼠狼人）、Wolf（狼）、Wolf man（狼人）、Wolverine（狼獾）、Wolverine man（狼獾人）、Wombat（袋熊）、Wombat man（袋熊人）、Worm man（蠕虫人）、Wren man（鹪鹩人）；
+123 <code>{</code> Purring maggot（呼噜蛆）；
+126 <code>~</code> Brook lamprey（溪七鳃鳗）、Conger eel（康吉鳗）、Hagfish（盲鳗）、Knuckle worm（指节虫）、Leech（水蛭）、Sea lamprey（海七鳃鳗）、Slug（蛞蝓）、Worm（蠕虫）；
+149 <code>ò</code> Bat ray（蝠鲼）、Common skate（普通鳐）、Stingray（刺鳐）、Thornback ray（刺背鳐）；
+157 <code>¥</code> Cave lobster（洞穴龙虾）；
+224 <code>α</code> Anchovy（鳀鱼）、Banded knifefish（条纹刀鱼）、Black bullhead（黑牛头鲶）、Bluefin tuna（蓝鳍金枪鱼）、Bluefish（蓝鱼）、Brown bullhead（棕牛头鲶）、Carp（鲤鱼）、Cave fish（洞鱼）、Char（红点鲑）、Clown loach（克氏小丑鳅）、Clownfish（小丑鱼）、Cod（鳕鱼）、Flounder（鲽鱼）、Glasseye（玻璃眼）、Guppy（孔雀鱼）、Hake（无须鳕）、Halibut（大比目鱼）、Herring（鲱鱼）、Lungfish（肺鱼）、Mackerel（鲭鱼）、Marlin（旗鱼）、Milkfish（虱目鱼）、Ocean sunfish（翻车鱼）、Opah（月鱼）、Perch（鲈鱼）、Pike（狗鱼）、Rainbow trout（虹鳟）、Sailfin molly（帆鳍花鳉）、Salmon（鲑鱼）、Seahorse（海马）、Shad（鲥鱼）、Sole（鳎鱼）、Spotted ratfish（斑点鼠鱼）、Steelhead trout（硬头鳟）、Sturgeon（鲟鱼）、Swordfish（剑鱼）、Tigerfish（虎鱼）、White-spotted puffer（白斑河豚）、Yellow bullhead（黄牛头鲶）；
+234 <code>Ω</code> Sea nettle jellyfish（海荨麻水母）。</p>
+<h4 id="Vermin">害兽</h4>
+<p>These creatures are classified as "vermin" and cannot have their tiles changed.（这些生物被分类为 "vermin"（害兽），其瓦片 cannot be changed（不能更改）。）</p>
+<p>249 <code>∙</code> Anole（鬣蜥）、Ant（蚂蚁）、Axolotl（美西螈）、Bark scorpion（树皮蝎）、Bat（蝙蝠）、Blue jay（冠蓝鸦）、Brown recluse spider（棕隐士蛛）、Bushtit（山雀）、Cap hopper（堆跳虫）、Cardinal（红衣主教鸟）、Cave spider（洞蛛）、Cave swallow（洞燕）、Chameleon（变色龙）、Chipmunk（花栗鼠）、Cockatiel（玄凤鹦鹉）、Crow（乌鸦）、Damselfly（豆娘）、Demon rat（恶魔鼠）、Dragonfly（蜻蜓）、Fairy（仙子）、Fire snake（火蛇）、Firefly（萤火虫）、Fluffy wambler（蓬松溜溜）、Flying squirrel（鼯鼠）、Fox squirrel（狐松鼠）、Giant damselfly（巨型豆娘）、Grackle（拟八哥）、Gray squirrel（灰松鼠）、Green tree frog（绿树蛙）、Hamster（仓鼠）、Hedgehog（刺猬）、Large roach（大蟑螂）、Leopard gecko（豹纹守宫）、Lion tamarin（狮面狨）、Lizard（蜥蜴）、Lorikeet（吸蜜鹦鹉）、Magpie（喜鹊）、Masked lovebird（面罩情侣鹦鹉）、Moghopper（穴跳者）、Moon snail（月螺）、Olm（洞螈）、Oriole（黄鹂）、Parakeet（小鹦鹉）、Peach-faced lovebird（桃脸情侣鹦鹉）、Phantom spider（幻影蛛）、Rat（鼠）、Red squirrel（红松鼠）、Red-winged blackbird（红翅黑鹂）、Skink（石龙子）、Snail（蜗牛）、Sparrow（麻雀）、Toad（蟾蜍）、Two-legged rhino lizard（双足犀蜥）、Wren（鹪鹩）。</p>
+<p>250 <code>·</code> Acorn fly（橡子蝇）、Beetle（甲虫）、Blood gnat（血蠓）、Bumblebee（大黄蜂）、Fly（苍蝇）、Grasshopper（蚱蜢）、Honey bee（蜜蜂）、Jumping spider（跳蛛）、Louse（虱子）、Mantis（螳螂）、Mosquito（蚊子）、Pixie（小仙子）、Termite（白蚁）、Thrips（蓟马）、Tick（蜱虫）。</p>
+<table class="wt"><tr><th>瓦片（Tile）</th><th>用途（Usage）</th><th>更改性质（Change Properties）</th></tr>
+<tr><td>002 <code>☻</code></td><td>Military dwarves（军事矮人）</td><td>can be removed, reassigned, or overridden by graphics（可被移除、重新指定，或被图形覆盖）</td></tr>
+<tr><td>009 <code>○</code></td><td>creeping eye（爬行眼） glowing eye（发光眼）</td><td>can be reassigned（可重新指定）</td></tr>
+<tr><td>034 <code>"</code></td><td>kobold（狗头人）、goblin（哥布林）与 blizzard man（暴风雪人） glowing eyes（发光眼）</td><td>cannot be removed or reassigned without changing behavior（不改行为则不可移除或重新指定）</td></tr>
+<tr><td>039 <code>'</code></td><td>one eyed creatures with GLOWTILE " (kobold, goblins, and blizzard men)（带 GLOWTILE " 的独眼生物（kobold、goblins 与 blizzard men））</td><td>tile cannot be changed（瓦片不可更改）</td></tr>
+<tr><td>125 <code>}</code></td><td>purring maggot alternate（呼噜蛆替代）</td><td>can be removed or reassigned（可移除或重新指定）</td></tr>
+<tr><td>137 <code>ë</code></td><td>military elves（军事精灵）</td><td>can be removed, reassigned, or overridden by graphics（可被移除、重新指定，或被图形覆盖）</td></tr>
+<tr><td>154 <code>Ü</code></td><td>Military Humans（军事人类）</td><td>can be removed, reassigned, or overridden by graphics（可被移除、重新指定，或被图形覆盖）</td></tr></table>
+<h4 id="Additional_Tiles_Used_by_Creatures">生物使用的额外瓦片</h4>
+<p>Some creature specify secondary tiles. They are listed here.（有些生物指定了 secondary tiles（次级瓦片）。它们列在这里。）</p>
+<p>This table needs updating to v0.50 object file specifics.（此表需更新到 v0.50 对象文件细节。）</p>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>035 <code>#</code></td><td>smoothed branches in elven forest retreats（精灵森林隐所中的磨平树枝）</td></tr>
+<tr><td>037 <code>%</code></td><td>various fruits, various buds（various fruits（各种果实）、various buds（各种花苞））</td></tr>
+<tr><td>042 <code>*</code></td><td>chestnut fruit, catkins（chestnut fruit（栗子果）、catkins（柔荑花序））</td></tr>
+<tr><td>059 <code>;</code></td><td>twigs（细枝）</td></tr>
+<tr><td>127 <code>⌂</code></td><td>trunk cap（树干顶帽）</td></tr>
+<tr><td>172 <code>¼</code></td><td>roots, branches with leaves（roots（树根）、branches with leaves（带叶树枝））</td></tr>
+<tr><td>231 <code>τ</code></td><td>Tree sapling（Tree sapling（树苗））</td></tr></table>
+<h3 id="Plants">植物</h3>
+<h4 id="Trees_on_map">地图上的树木</h4>
+<p>005 <code>♣</code> Acacia（金合欢）、Alder（桤木）、Apple（苹果）、Apricot（杏）、Birch（桦）、Cherry（樱桃）、Feather tree（羽冠树）、Mangrove（红树）、Maple（枫）、Peach（桃）、Pear（梨）、Tea（茶）、Sand pear（沙梨）、Plum（李）。</p>
+<p>006 <code>♠</code> Almond（杏仁）、Hazel（榛）、Oak（橡）、Mahogany（桃花心）、Chestnut（栗）、Ash（梣）、Kumquat（金桔）、Custard-apple（番荔枝）、Orange（橙）、Desert lime（沙漠青柠）、Finger lime（手指青柠）、Round lime（圆青柠）、Walnut（胡桃）、Pomelo（柚）、Citron（香橼）、Olive（橄榄）、Macadamia（澳洲坚果）、Coffee（咖啡）、Bayberry（杨梅）、Bitter orange（酸橙）、Lime（青柠）、Lychee（荔枝）、Pecan（山核桃）、Persimmon（柿）。</p>
+<p>020 <code>¶</code> Highwood（高木）；023 <code>↨</code> Cedar（雪松）；024 <code>↑</code> Pine（松）、Ginkgo（银杏）、Larch（落叶松）；180 <code>┤</code> Glumprong（忧齿）；181 <code>╡</code> Blood thorn（血刺）；198 <code>╞</code> Saguaro（巨人柱）；226 <code>Γ</code> abaca（马尼拉麻）、candlenut（石栗）、mango tree（芒果树）、rubber tree（橡胶树）、cacao tree（可可树）、Coconut palm（椰棕）、kapok（木棉）、Avocado（牛油果）、Banana（香蕉）、Carambola（杨桃）、Cashew（腰果）、Date palm（枣椰）、Durian（榴莲）、Guava（番石榴）、Papaya（木瓜）、Paradise nut（天堂果）、Pomegranate（石榴）、Rambutan（红毛丹）；244 <code>⌠</code> Willow（柳）。</p>
+<h4 id="Trees_in_game">游戏中的树木</h4>
+<table class="wt"><tr><th>部位</th><th>瓦片</th></tr><tr><td>trunk（树干）</td><td>010 <code>◙</code>、079 <code>O</code>、185 <code>╣</code>、186 <code>║</code>、187 <code>╗</code>、188 <code>╝</code>、200 <code>╚</code>、201 <code>╔</code>、202 <code>╩</code>、203 <code>╦</code>、204 <code>╠</code>、205 <code>═</code>、206 <code>╬</code></td></tr><tr><td>branches（树枝）</td><td>179 <code>│</code>、180 <code>┤</code>、182 <code>╢</code>、191 <code>┐</code>、192 <code>└</code>、193 <code>┴</code>、194 <code>┬</code>、195 <code>├</code>、196 <code>─</code>、197 <code>┼</code>、198 <code>╞</code>、199 <code>╟</code>、207 <code>╧</code>、209 <code>╤</code>、217 <code>┘</code>、218 <code>┌</code></td></tr></table>
+<h4 id="Crops">作物</h4>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>003 <code>♥</code></td><td>Dimple cups（Dimple cups（酒杯花））</td></tr>
+<tr><td>005 <code>♣</code></td><td>Quarry bushes（采石场灌木）</td></tr>
+<tr><td>006 <code>♠</code></td><td>Plump helmets（plump helmet）</td></tr>
+<tr><td>058 <code>:</code></td><td>strawberry（草莓）、prickle berry（刺果）、fisher berry（渔果）、sun berry（日果）</td></tr>
+<tr><td>152 <code>ÿ</code></td><td>Valley herb（谷地草本）</td></tr>
+<tr><td>159 <code>ƒ</code></td><td>Rope reed（绳芦）</td></tr>
+<tr><td>231 <code>τ</code></td><td>pig tail（猪尾草）、cave wheat（洞穴小麦）、Longland grass（长地草）、rat weed（鼠草）、hide root（皮根）、muck root（泥根）、blade weed（刃草）、sliver barb（银刺）</td></tr>
+<tr><td>232 <code>Φ</code></td><td>Sweet pod（甜荚）、bloated tuber（肿块茎）、kobold bulb（狗头人球茎）</td></tr></table>
+<h4 id="Garden_plants">菜园植物</h4>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>005 <code>♣</code></td><td>blossoms（花）</td></tr>
+<tr><td>006 <code>♠</code></td><td>leaves（叶）</td></tr>
+<tr><td>037 <code>%</code></td><td>all kinds of berries（all kinds of berries（所有浆果））</td></tr>
+<tr><td>058 <code>:</code></td><td>all kinds of berries（同上）</td></tr>
+<tr><td>111 <code>o</code></td><td>winter melon（冬瓜）、watermelon（西瓜）</td></tr></table>
+<h4 id="Grasses">草类</h4>
+<p>Most grasses have 4 tiles that are alternatively used.（Most grasses（大多数草）有 4 个 tiles（瓦片）交替使用。）</p>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>005 <code>♣</code></td><td>flowers on baby toes succulent, cloudberry, cottongrass, marsh thistle, meadowsweet, mountain avens, pebble plant, and rush（baby toes succulent、cloudberry、cottongrass、marsh thistle、meadowsweet、mountain avens、pebble plant 与 rush 上的 flowers（花））</td></tr>
+<tr><td>009 <code>○</code></td><td>staring eyeball（注视眼球）、bubble bulb（气泡菇）</td></tr>
+<tr><td>039 <code>'</code></td><td>all other grasses（all other grasses（所有其它草））</td></tr>
+<tr><td>044 <code>,</code></td><td>all other grasses（同上）</td></tr>
+<tr><td>046 <code>.</code></td><td>all other grasses（同上）</td></tr>
+<tr><td>079 <code>O</code></td><td>bubble bulb、staring eyeball</td></tr>
+<tr><td>096 <code>`</code></td><td>all other grasses（同上）</td></tr>
+<tr><td>111 <code>o</code></td><td>bubble bulb、staring eyeball</td></tr>
+<tr><td>159 <code>ƒ</code></td><td>arrow bamboo（箭竹）、golden bamboo（黄金竹）、hedge bamboo（篱笆竹）</td></tr>
+<tr><td>169 <code>⌐</code></td><td>wormy tendril（蠕虫须）</td></tr>
+<tr><td>170 <code>¬</code></td><td>wormy tendril（同上）</td></tr>
+<tr><td>231 <code>τ</code></td><td>arrow bamboo、golden bamboo、hedge bamboo</td></tr>
+<tr><td>242 <code>≥</code></td><td>wormy tendril（同上）</td></tr>
+<tr><td>243 <code>≤</code></td><td>wormy tendril（同上）</td></tr>
+<tr><td>248 <code>°</code></td><td>staring eyeball、bubble bulb</td></tr></table>
+<h3 id="Unmined_inorganic_material">未开采无机材料</h3>
+<h4 id="Stones">石头</h4>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>015 <code>☼</code></td><td>Bituminous coal（烟煤）</td></tr>
+<tr><td>034 <code>"</code></td><td>Calcite（方解石）、Hornblende（角闪石）</td></tr>
+<tr><td>035 <code>#</code></td><td>Sandstone（砂岩）、Rock salt（岩盐）、Basalt（玄武岩）、Gypsum（石膏）</td></tr>
+<tr><td>037 <code>%</code></td><td>Siltstone（粉砂岩）、Slate（板岩）、Brimstone（硫磺）、Kimberlite（金伯利岩）、Bismuthinite（辉铋矿）、Realgar（雄黄）、Stibnite（辉锑矿）、Marcasite（白铁矿）、Olivine（橄榄石）、Orthoclase（正长石）、Microcline（微斜长石）、Petrified wood（石化木）、Brimstone（硫磺）、Pyrolusite（软锰矿）</td></tr>
+<tr><td>039 <code>'</code></td><td>Claystone（泥岩）、Rhyolite（流纹岩）、Periclase（方镁石）</td></tr>
+<tr><td>042 <code>*</code></td><td>Lignite（褐煤）、Pitchblende（沥青铀矿）</td></tr>
+<tr><td>043 <code>+</code></td><td>Bauxite（铝土矿）</td></tr>
+<tr><td>045 <code>-</code></td><td>Cryolite（冰晶石）、Orpiment（雄黄）、Satinspar（缎面石膏）、Phyllite（千枚岩）、Quartzite（石英岩）</td></tr>
+<tr><td>046 <code>.</code></td><td>Dacite（英安岩）、Ilmenite（钛铁矿）、Shale（页岩）</td></tr>
+<tr><td>059 <code>;</code></td><td>Selenite（透石膏）</td></tr>
+<tr><td>061 <code>=</code></td><td>Chert（燧石）、Gneiss（片麻岩）、Sylvite（钾盐）、Chromite（铬铁矿）、Kaolinite（高岭石）</td></tr>
+<tr><td>094 <code>^</code></td><td>Alabaster（雪花石膏）</td></tr>
+<tr><td>096 <code>`</code></td><td>Dolomite（白云石）、Schist（片岩）、Alunite（明矾石）、Rutile（金红石）、Borax（硼砂）</td></tr>
+<tr><td>111 <code>o</code></td><td>Graphite（石墨）</td></tr>
+<tr><td>118 <code>v</code></td><td>Anhydrite（硬石膏）、Mica（云母）</td></tr>
+<tr><td>120 <code>x</code></td><td>Saltpeter（硝石）</td></tr>
+<tr><td>124 <code>|</code></td><td>Talc（滑石）</td></tr>
+<tr><td>156 <code>£</code></td><td>Cinnabar（辰砂）、Cobaltite（钴砷矿）</td></tr>
+<tr><td>176 <code>░</code></td><td>Jet（煤精）、Chalk（白垩）、Diorite（闪长岩）</td></tr>
+<tr><td>177 <code>▒</code></td><td>Gabbro（辉长岩）、Obsidian（黑曜石）</td></tr>
+<tr><td>178 <code>▓</code></td><td>Marble（大理石）、Limestone（石灰岩）、Granite（花岗岩）</td></tr>
+<tr><td>233 <code>Θ</code></td><td>Puddingstone（布丁石）</td></tr>
+<tr><td>236 <code>∞</code></td><td>Andesite（安山岩）、Conglomerate（砾岩）</td></tr>
+<tr><td>247 <code>≈</code></td><td>Mudstone（泥岩）、Serpentine（蛇纹石）</td></tr></table>
+<h4 id="Ores">矿石</h4>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>037 <code>%</code></td><td>Bismuthinite（辉铋矿）</td></tr>
+<tr><td>094 <code>^</code></td><td>Native aluminum（天然铝）</td></tr>
+<tr><td>126 <code>~</code></td><td>Magnetite（磁铁矿）</td></tr>
+<tr><td>156 <code>£</code></td><td>Adamantine（精金）、Cassiterite（锡石）、Galena（方铅矿）、Garnierite（硅镁镍矿）、Hematite（赤铁矿）、Horn silver（角银矿）、Limonite（褐铁矿）、Malachite（孔雀石）、Native copper（天然铜）、Native gold（天然金）、Native platinum（天然铂）、Native silver（天然银）、Sphalerite（闪锌矿）、Tetrahedrite（黝铜矿）</td></tr></table>
+<h4 id="Gems">宝石</h4>
+<p>015 <code>☼</code> is used by all gems（所有宝石都用 015 ☼）。</p>
+<h4 id="Soil">土壤</h4>
+<table class="wt"><tr><th>瓦片</th><th>用途</th></tr>
+<tr><td>176 <code>░</code></td><td>Loam（壤土）、Peat（泥炭）、Sandy clay loam（砂粘壤土）、Sandy loam（砂壤土）、Silty clay loam（粉粘壤土）、Pelagic clay（海相粘土）、Red sand（红砂）、Sand (tan)（砂（茶色））</td></tr>
+<tr><td>177 <code>▒</code></td><td>Loamy sand（壤砂）、Silt loam（粉壤土）、Siliceous ooze（硅质软泥）、Calcareous ooze（钙质软泥）、Clay loam（粘壤土）、Sandy clay（砂粘土）</td></tr>
+<tr><td>178 <code>▓</code></td><td>Silt（粉砂）、Black sand（黑砂）、White sand（白砂）、Yellow sand（黄砂）、Clay（粘土）、Silty clay（粉粘土）、Fire clay（耐火粘土）</td></tr></table>
+<h3 id="Characters_used_in_text_and_interface">文本与界面中使用的字符</h3>
+<p>Changes to these may make text look strange or be difficult to understand; see also Tileset Repository.（更改这些可能使文本看起来奇怪或难以理解；另见 Tileset Repository。）</p>
+<p><code>"</code> <code>!</code> <code>_</code> <code>+</code> <code>,</code> <code>-</code> <code>.</code> <code>0</code> <code>1</code> <code>2</code> <code>3</code> <code>4</code> <code>5</code> <code>6</code> <code>7</code> <code>8</code> <code>9</code> <code>/</code></p>
+<p><code>A</code> <code>B</code> <code>C</code> <code>D</code> <code>E</code> <code>F</code> <code>G</code> <code>H</code> <code>I</code> <code>J</code> <code>K</code> <code>L</code> <code>M</code> <code>N</code> <code>O</code> <code>P</code> <code>Q</code> <code>R</code> <code>S</code> <code>T</code> <code>U</code> <code>V</code> <code>W</code> <code>X</code> <code>Y</code> <code>Z</code></p>
+<p><code>a</code> <code>b</code> <code>c</code> <code>d</code> <code>e</code> <code>f</code> <code>g</code> <code>h</code> <code>i</code> <code>j</code> <code>k</code> <code>l</code> <code>m</code> <code>n</code> <code>o</code> <code>p</code> <code>q</code> <code>r</code> <code>s</code> <code>t</code> <code>u</code> <code>v</code> <code>w</code> <code>x</code> <code>y</code> <code>z</code></p>
+<p>32 (Space（空格）); 219<code>█</code>; 254<code>■</code>; <code>↑</code> <code>↓</code> <code>→</code> <code>←</code> (Bridge direction indicators（桥梁方向指示符）); <code>♂</code> <code>♀</code> <code>☼</code> <code>Γ</code> <code>√</code>;</p>
+<p>Quality（品质）: <code>-</code> <code>+</code> <code>≡</code> <code>*</code> <code>☼</code> <code>«</code> <code>»</code></p>
+<p>Brackets（括号）: <code>(</code> <code>)</code> <code>&lt;</code> <code>&gt;</code> <code>{</code> <code>}</code> <code>[</code> <code>]</code></p>
+<h4 id="Alphabets">字母表</h4>
+<p>Accented characters are used for names.（Accented characters（带音符字符）用于名字。）</p>
+<p>Dwarven（矮人语）: aáàâäåbcdeéèêëfghiíìîïklmnoóòôörstuúùûvz</p>
+<p>Elven（精灵语）: abcçdeéèfghiíìklmnoóòpqrstuúùvwyz</p>
+<p>Human（人类语）: aábcdefghijklmnñopqrstuvwxyz</p>
+<p>Goblin（哥布林语）: aâäåbdeêëghklmnoôöprstuûxz</p>
+<p>In total, the accented characters used are: áàâäåçéèêëíìîïñóòôöúùûÿ（总共使用的带音符字符为：áàâäåçéèêëíìîïñóòôöúùûÿ）</p>
+<h3 id="No_known_use">无已知用途</h3>
+<p>These are ideal for using to change tiles in a mod.（这些 ideal for using to change tiles in a mod（很适合在 mod 中用于更改瓦片）。）</p>
+<p><code>↕</code> <code>∟</code> <code>↔</code> <code>½</code> 255</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

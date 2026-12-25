@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flow - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Flow" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Flow.html">英文原页</a></nav>
+<h1>Flow<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML · 修订 303441（2024-09-09T15:21:33Z）· <a href="https://dwarffortresswiki.org/index.php/Flow" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（8 节）</summary><ul><li style="margin-left:16px"><a href="#Basic_Fluid_Motion">基本流体运动</a></li><li style="margin-left:16px"><a href="#Fluids_under_pressure.2C_aka_Teleportation">压力下的流体，亦即传送</a></li><li style="margin-left:16px"><a href="#Fluid_Displacement_by_Cave-in.2C_aka_Pistons">塌方造成的流体置换，亦即活塞</a></li><li style="margin-left:16px"><a href="#Natural_Flow">自然流动</a></li><li style="margin-left:16px"><a href="#Fluid_Depth">流体深度</a></li><li style="margin-left:16px"><a href="#Obstructions">障碍物</a></li><li style="margin-left:16px"><a href="#Evaporation">蒸发</a></li><li style="margin-left:16px"><a href="#Bugs">漏洞</a></li></ul></details>
+<main>
+<p><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">xTATTEREDx</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">+FINE+</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">*SUPERIOR*</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">≡EXCEPTIONAL≡</a> · <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality">☼MASTERWORK☼</a></p>
+<p><b>v53.17</b> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Flow">v0.47.05</a> 本篇文章介绍 DF 的当前版本。注意，某些内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V">更多信息</a> · <a href="https://dwarffortresswiki.org/index.php/Template:Av">V</a></p>
+<p><b><a href="Material.html">Material</a> properties（材料属性）</b> 已定义的（Defined）：<a href="Item_value.html#Material_multipliers">Value</a> • <a href="Color.html#Material_By_Color">Color</a> • <a href="Density.html">Density</a> • <a href="Strain_at_yield.html">Strain at yield</a> • <a href="Temperature.html#Material_values">Temperature values</a><br>派生的（Derived）：<a href="Magma-safe.html">Magma safety</a> • <a href="Fire-safe.html">Fire safety</a><br>流体（Fluids）：<a href="Depth.html">Depth</a> • <a href="Flow.html">Flow</a> • <a href="Pressure.html">Pressure</a></p>
+<p><span class="img-ph">🖼 Flow demo anim.gif</span> <a href="../pages/Water.html">Water</a> filling a channeled out hole.（水填满一处开凿出的洞。）</p>
+<p>术语 flow（流动）可指代《矮人要塞》中的 several completely different things（几件完全不同的事）：如 <a href="Miasma.html">miasma</a>（瘴气）和 <a href="../pages/Smoke.html">smoke</a>（烟雾），以及 <a href="Water.html">water</a> 和 <a href="../pages/Magma_flow.html">magma 移动的机制。本页描述后者。Flow</a> 是一种用于模拟流体运动的游戏机制。目前《矮人要塞》中存在的两种流体是 water（水）和 <a href="Magma.html">magma</a>（岩浆）。可通过寻找在 <code>≈</code> 和 <code>~</code> 格之间闪烁的格子，来识别正在流动的流体。若开启 SHOW_FLOW_AMOUNTS（显示流体量），你会改为看到 1 到 7 的 <a href="../pages/Fluid.html">fluid</a> <a href="../pages/Depth.html">depth</a> <a href="../pages/Indicator.html">indicator</a>（流体深度指示），便难以分辨游戏是否认为该格正在流动。当流体处于运动状态时，通常存在 flow，但也有一些例外，会让事情变得复杂。注意：在当前版本中，flow 似乎不会出现在 magma 中。Magma 遵循相同的 fluid motion 与 flow 规则，它只是没有 flow 意义上能驱动 <a href="../pages/Water_wheel.html">water wheel</a>（水车）（或在 magma 情形下 magma wheel）的那种流动。</p>
+<h2 id="Basic_Fluid_Motion">基本流体运动</h2>
+<p>Water 和 magma 都以大致相同的方式移动，遵循相当简单的规则集。Magma 与 water 运动的唯一区别在于 magma 在 <a href="../pages/Pressure.html">pressure</a>（压力）方面的行为不同。</p>
+<p>Fluids 大多按人们预期的方式移动：它们会尽可能直落下去，否则会向两侧扩散。Fluids 可在同一 <a href="../pages/Z-level.html">z-level</a> 上斜向流动，但绝不会同时 sideways and down（横向且向下）移动。在 basic fluid motion（基本流体运动）下，流体永不回升，但若涉及 pressure，看起来可能会如此。</p>
+<p>下面是 fluids 如何移动到相邻格子的一个简要示例。而且，当 <a href="../pages/Water_flow.html">water 移动到相邻格子时，两格都会产生 flow</a>。这种 flow 会持续短时间，然后 revert 为 non-flowing water（不再流动的水）。Falling water（下落的水）不会产生 flow，所以只有第 3 个示例会产生 flow（两格都产生）。</p>
+<pre>                       Before (side view)
+                       ▒7▒       ▒7▒       ▒
+                       ▒ ▒       ▒2▒       ▒7
+                       ▒▒▒       ▒▒▒       ▒▒▒▒▒</pre>
+<pre>                       After (side view)
+                       ▒ ▒       ▒2▒       ▒
+                       ▒7▒       ▒7▒       ▒43
+                       ▒▒▒       ▒▒▒       ▒▒▒▒▒</pre>
+<ol><li>Fluids move down（流体向下移动）</li><li>Fluids spread out to the sides（流体向两侧扩散）</li></ol>
+<p>然而，没有考虑 pressure，这些规则就是不完整的。</p>
+<h2 id="Fluids_under_pressure.2C_aka_Teleportation">压力下的流体，亦即传送</h2>
+<p>Magma 没有 natural pressure（天然压力），按 basic fluid motion 的规则流动。然而，water 可在落在满满的 7/7 water 上面时靠压力移动。此外，pumps（泵）对 water 和 magma 都创造 pressure，从 <a href="../pages/Stream.html">stream</a> 或 <a href="../pages/River.html">river</a> 进入地图的 <a href="../pages/Water_pressure.html">water 也遵循 pressure</a>。</p>
+<p>在压力下移动的流体不只是移动到相邻格子，它们还会穿过其他满格流体追踪一条路径，去往更远的格子。在压力下移动的流体能有效地 teleport（传送）穿过已填满流体的其他格子。传送时，流体不产生任何 flow，也不会推动周围的物体。</p>
+<p>当一种流体尝试靠压力移动时，它会尝试穿过满满的 7/7 流体向下、横向追踪一条路径（但不斜向）。这样一来，它类似于 basic flow，不同之处在于 pressure 奏效得更快；源头的流体被传送到末尾的 <a href="../pages/Open_space.html">open space</a>（空地），而不是要等源头的空地通过正常流动才打开。这就是为什么例如 channels 中的 diagonal squeezes（斜向挤压）会使水流变慢（它们阻挡了 pressure，迫使它只能向两侧扩散），也是为什么地图上的 <a href="../pages/Rivers.html">rivers</a> 和 streams 通常满是 7/7 water，直到接近地图边缘、basic fluid motion 的规则把 water 从地图排走、而 pressure 把新 water 从源头一路传送到末端之时。</p>
+<p>更有甚者，与 basic flow 不同，pressure 追踪的路径甚至可以向上走——但绝不会高于它一路上遇到的第一个 7/7 格子的 z-level。所以看起来可能像 pressure 'pushes fluids up'（压力在把流体往上推），但实际上它只是把流体传送到相等或更低的层级。</p>
+<p>因此结果是，流体的 pressure <a href="../pages/Movement.html">movement</a>（尤其是 water）很常见，且不产生多少 flow。然而 rivers 和 streams 似乎仍有某种能驱动 water wheels 的 flow，被称为 natural flow（自然流动）。</p>
+<h2 id="Fluid_Displacement_by_Cave-in.2C_aka_Pistons">塌方造成的流体置换，亦即活塞</h2>
+<p>（另见 <a href="Magma_piston.html">magma piston</a> 岩浆活塞）</p>
+<p>有一种方法可把流体推到高于其起始层级，但这可能被视为 flow <a href="../pages/Mechanics.html">mechanics</a> 中的 <a href="../pages/Bug.html">bug</a>，若据其能做到 considered <a href="../pages/Exploits.html">exploits</a>（被认为是漏洞利用）的事，很可能会在后续版本被改变。</p>
+<p>Any material（任意材料）的天然墙壁若落到 water 或 magma 上，会把每一格 displacement fluid（被置换的流体）teleport 到其正上方的 open space，在墙本身正上方留出 1 个额外的 open space 格：</p>
+<pre> Start              Step 1             Step 2
+ ▒ ▒ ▒              ▒ ▒ ▒              ▒ ▒ ▒
+ ▒ I ▒   Collapse   ▒   ▒    Fluid     ▒   ▒
+ ▒ ▒ ▒ -----------> ▒ 7 ▒ -----------> ▒   ▒
+ ▒   ▒   Support    ▒   ▒   Spreads    ▒232▒
+ ▒▒7▒▒              ▒▒▒▒▒              ▒▒▒▒▒
+ ▒▒▒▒▒              ▒▒▒▒▒              ▒▒▒▒▒</pre>
+<p>在 u-bend（U 形弯）示例中进行此操作时，把流体推到原流体层级以上的效果很容易看出来，尽管它破坏了 regular fluid <a href="../pages/Physics.html">physics</a>（常规流体物理定律）的规律：</p>
+<pre>  Start               Step 1               Step 2
+ ▒ ▒ ▒ ▒              ▒ ▒ ▒ ▒              ▒ ▒ ▒ ▒
+ ▒ I ▒ ▒              ▒   ▒ ▒              ▒   ▒ ▒
+ ▒ ▒ ▒ ▒              ▒   ▒ ▒              ▒   ▒ ▒
+ ▒ ▒ ▒ ▒              ▒ 7 ▒ ▒              ▒   ▒ ▒
+ ▒   ▒ ▒   Collapse   ▒ 7 ▒ ▒    Fluid     ▒   ▒ ▒
+ ▒   ▒ ▒ -----------> ▒   ▒ ▒ -----------> ▒545▒ ▒
+ ▒▒7▒▒7▒   Support    ▒▒▒▒▒7▒   Spreads    ▒▒▒▒▒7▒
+ ▒▒7777▒              ▒▒▒777▒              ▒▒▒777▒
+ ▒▒▒▒▒▒▒              ▒▒▒▒▒▒▒              ▒▒▒▒▒▒▒</pre>
+<p>这是 magma piston 所利用的基本原理；若你想 anticipating a future fix（预料将来修复）或只是想模拟 regular physics fluid behaviour（常规物理流体行为），你可以这样做：</p>
+<pre> z-level   Start                  Step 1                 Step 2
+   z+0   ▒ ▒   ▒ ▒              ▒ ▒   ▒ ▒              ▒ ▒   ▒ ▒
+   z-1   ▒ |   ▒ ▒              ▒     ▒ ▒              ▒     ▒ ▒
+   z-2   ▒ ▒ ▒ ▒ ▒              ▒ 7 7 ▒ ▒              ▒     ▒ ▒
+   z-3   ▒ ▒ ▒ ▒ ▒   Collapse   ▒ 7 7 ▒ ▒    Fluid     ▒     ▒ ▒
+   z-4   ▒     ▒?▒ -----------> ▒     ▒?▒ -----------> ▒55455▒?▒
+   z-5   ▒▒777▒▒7▒   Support    ▒▒▒7▒▒▒7▒   Spreads    ▒▒▒7▒▒▒7▒
+   z-6   ▒▒777777▒              ▒▒▒7▒777▒              ▒▒▒7▒777▒
+   z-7   ▒▒▒▒▒▒▒▒▒              ▒▒▒▒▒▒▒▒▒              ▒▒▒▒▒▒▒▒▒
+       z-3 Top View           z-5 Top View           z-3 Top View (Step 1) z-4 Top View (Step 2)
+         ▒▒▒▒▒▒▒                ▒▒▒▒▒▒▒                ▒▒▒▒▒▒▒                 ▒▒▒▒▒▒▒
+         ▒     ▒                ▒▒▒▒▒▒▒                ▒     ▒                 ▒44544▒
+  Axis   ▒ ▒▒▒ ▒▒▒              ▒▒777▒▒▒▒              ▒ 777 ▒▒▒               ▒45554▒▒▒   Axis
+ --------▒ ▒ ▒ ▒ ▒--------------▒▒777▒▒7▒--------------▒ 7 7 ▒?▒---------------▒55455▒?▒
+  Cut    ▒ ▒▒▒ ▒▒▒              ▒▒777▒▒▒▒              ▒ 777 ▒▒▒               ▒45554▒▒▒    Cut
+         ▒     ▒                ▒▒▒▒▒▒▒                ▒     ▒                 ▒44544▒
+         ▒▒▒▒▒▒▒                ▒▒▒▒▒▒▒                ▒▒▒▒▒▒▒                 ▒▒▒▒▒▒▒</pre>
+<p>这个示例涉及把一面巨大的（最小尺寸 3x3x1）donut/cylinder/<a href="../pages/Tube.html">tube</a>（甜甜圈／圆柱／管道形状）的天然墙壁 dropped onto the fluid <a href="../pages/Pool.html">pool</a>（掉到流体池上），假设它会以相同的方式 teleport 一圈 donut/cylinder/tube 的流体（<a href="../pages/Step.html">step</a> 1 第 1 步），但在它 spreads（扩散）之后（step 2 第 2 步）看起来流体实际上穿过了甜甜圈中间的 opening（开口），就像真实流体应有的行为；当然一个例外是它不会像应有的那样被推穿正确的 tube（管道），你大概想把标有问号 "?" 的格子 close up（封起来），这样它就能给人真实流体力学的印象。</p>
+<h2 id="Natural_Flow">自然流动</h2>
+<p>许多水源如 rivers 和 brooks 都被 natural flow（自然流动）持续流动着。这与其它 flow effects 不同，在于它始终被算作 flowing water（流动的水）。哪怕水流入完全的 <a href="../pages/Dead.html">dead</a> end <a href="Channel.html">channel</a>（死胡同沟渠）或用 <a href="../pages/Floodgate.html">floodgate</a>（水闸）挡住，这种情形依然成立。任何连接到天然流动源头的 channels，只要保持在同一 z-level，很快都会变成 naturally flowing water（自然流动的水）。Diagonal steps（斜向台阶）对 natural flow 没有影响，尽管它们可用于改变 pressure。</p>
+<p>试图把 natural flow 向不同 z-level 上下移动，结果可能 unpredictable（难以预料）。从地表 rivers 和 brooks 泵水总会产生 naturally flowing water（自然流动的水）。Water falling to a lower z-level（落到更低层级的水）几乎永远不会变成 naturally flowing。Draining water into <a href="../pages/Aquifers.html">aquifers</a>（含水层）很可能创造 natural flow，哪怕水是从一个 channel 泵到另一个 channel。Draining water off the map edges horizontally through <a href="../pages/Caverns.html">caverns</a> or <a href="../pages/Fortifications.html">fortifications</a>（水平地通过洞穴或工事把水排到地图边缘）是唯一能在地下创造 natural flow 的方法。</p>
+<p>Naturally flowing water（自然流动的水），取决于其环境，会沿特定方向流动——当 SHOW_FLOW_AMOUNTS 被禁用时，直接流进一堵墙的 water 会闪白，而其他 water 保持蓝色。这一 flow direction（流动方向）值得注意，因为它影响 water wheels 的运作：直接向北或向南流动的 water 不会驱动 east/west-aligned 的水车（朝东／西对齐的水车），反之亦然。然而，斜向流动的水对一切都适用。</p>
+<h2 id="Fluid_Depth">流体深度</h2>
+<p>主条目：<a href="../pages/Water_depth.html">Water depth</a>（水深）</p>
+<p>Fluids 可有从 1 到 7 任意深度。要查看一格流体的深度，可用 k 查看，深度会在右侧文本中 <a href="../pages/Reveal.html">reveal</a>（显现）。或者启用 SHOW_FLOW_AMOUNTS，它会随时用数值表示替换 ≈ 和 ~ 格。启用 SHOW_FLOW_AMOUNTS 有一个缺点，就是再也看不出一个格子是否正在流动。</p>
+<h2 id="Obstructions">障碍物</h2>
+<p>Water 可被大多数 solid tiles（坚固格子）挡住。这些包括 <a href="../pages/Walls.html">walls</a> 和 <a href="../pages/Buildings.html">buildings</a>，以及 closed floodgates（关着的水闸）、<a href="../pages/Doors.html">doors</a>（门）和 hatches（舱口盖）。例外是 vertical <a href="../pages/Grates.html">grates</a>（垂直格栅）、<a href="../pages/Vertical_bars.html">vertical bars</a>（垂直栏杆）和 fortifications（工事），它们会让流体畅通无阻。</p>
+<h2 id="Evaporation">蒸发</h2>
+<p>在 1/7 深度停留足够久的流体会 <a href="../pages/Evaporate.html">evaporate</a>（蒸发）。Evaporated fluids（已蒸发的流体）会直接从游戏中移除。在 <a href="../pages/Hot.html">hot</a> 或 scorching environments（炎热或酷热环境）中，murky pools（浑浊池塘）可在更深的深度蒸发。</p>
+<h2 id="Bugs">漏洞</h2>
+<ul><li>Flowing water（流动的水）似乎会导致 contaminants（污染物）multiply（倍增）。<a href="Bug.html">Bug</a>：296</li></ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

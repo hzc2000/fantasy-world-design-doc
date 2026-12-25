@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Object testing arena - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Object_testing_arena" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Object_testing_arena.html">英文原页</a></nav>
+<h1>Object testing arena<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 321203（2026-10-08T19:20:57Z）· <a href="https://dwarffortresswiki.org/index.php/Object_testing_arena" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce <a href="../pages/Migrant.html">migrant</a> <a href="../pages/Icon.html">icon</a>.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文迁移自 <a href="https://dwarffortresswiki.org/index.php/DF2014:Object_testing_arena" title="DF2014:Object testing arena">DF2014:Object testing arena</a>，对当前版本 DF（v53.17）可能不准确。更多信息参见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">本页</a>。</span></td></tr></tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #1e90ff; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Object_testing_arena" title="DF2014:Object testing arena"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="padding:0.2em; border:1px solid #9df; border-radius: 2px; -webkit-border-radius: 2px; -moz-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; background:#cce4ff; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<dl><dd><div class="noprint relarticle mainarticle"><i>不要与<a href="Megaproject.html#Colosseum" title="Megaproject">要塞模式中建造的竞技场</a>混淆。</i></div></dd></dl>
+<div class="thumb tright"><div class="thumbinner" style="width:272px;"><span class="img-ph">🖼 Testing_arena_v50_preview.png</span>  <div class="thumbcaption">经典竞技场的布局，与先前版本中的竞技场相似。</div></div></div><p><b>物品测试竞技场（object testing <a href="../pages/Arena.html">arena</a>）</b>是一个特殊游戏模式，可通过主菜单进入，玩家可以在生成<a href="Creature.html" title="Creature">生物</a>、操纵物体和特性（例如<a href="Weather.html" title="Weather">天气</a>和<a href="Temperature.html" title="Temperature">温度</a>）之间切换。它是一个极其有用的地方，可用于测试<a href="Modding.html" title="Modding">模组</a>化的<a href="Raws.html" class="mw-redirect" title="Raws">raws</a>，或确定哪些技能应该针对哪些敌人训练……或者你也可以生成 50 名身着<a href="Steel.html" title="Steel">钢</a>甲的<a href="Dwarf.html" title="Dwarf">矮人</a>，让他们去打一些未武装的<a href="Elf.html" title="Elf">精灵</a>，享受战斗日志的乐趣，图个热闹。在该模式中可以保存游戏，以便从上次的会话继续测试。
+</p><p>在本游戏版本中，共有三种竞技场可选：small <a href="Arena.html">arena</a>、<a href="../pages/Forest.html">forest</a> 和 <a href="../pages/Classic.html">classic</a> arena，最后一个是旧版本 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中的同一竞技场。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Spawning_creatures"><span class="tocnumber">1</span> <span class="toctext">生成生物</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Inventory_and_skills"><span class="tocnumber">1.1</span> <span class="toctext">物品栏与技能</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Conditions"><span class="tocnumber">1.2</span> <span class="toctext">状况</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Teams"><span class="tocnumber">1.3</span> <span class="toctext">队伍</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Nature_of_conflict"><span class="tocnumber">1.4</span> <span class="toctext">冲突性质</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-6"><a href="#Spawning_liquids_and_trees"><span class="tocnumber">2</span> <span class="toctext">生成液体与树木</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Fighting_in_the_Arena_yourself"><span class="tocnumber">3</span> <span class="toctext">亲自在竞技场内战斗</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Controlling_the_environment"><span class="tocnumber">4</span> <span class="toctext">控制环境</span></a>
+<ul>
+<li class="toclevel-2 tocsection-9"><a href="#Weather"><span class="tocnumber">4.1</span> <span class="toctext">天气</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Temperature_.26_Time"><span class="tocnumber">4.2</span> <span class="toctext">温度与时间</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-11"><a href="#Modifying_the_Arena_layout"><span class="tocnumber">5</span> <span class="toctext">修改竞技场布局</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Trivia"><span class="tocnumber">6</span> <span class="toctext">杂项知识</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Spawning_creatures">生成生物</span></h2>
+<div class="thumb tright"><div class="thumbinner" style="width:174px;"><span class="img-ph">🖼 Many_creatures_v50_preview.png</span>  <div class="thumbcaption">许多生物挤在一片区域里。</div></div></div><p>生物名单可以用 <kbd>k</kbd> 键查看——按 <kbd>c</kbd> 创建生物，选择生物种类、技能和装备，然后按 <kbd>enter</kbd>。按 <kbd>Esc</kbd>（或你给“leave screen”绑定的任何键）取消，不创建该生物。你不能删除生物，不过你可以按 <kbd>w</kbd> 然后按 <kbd>l</kbd>（在 <kbd>k</kbd> 菜单里）建造一面石墙，立即杀死该格子上的任何东西。带有 <a href="Creature_Token.html#ARENA_RESTRICTED" title="Creature token">[ARENA_RESTRICTED]</a> 或 <a href="Creature_Token.html#DOES_NOT_EXIST" title="Creature token">[DOES_NOT_EXIST]</a> 标记的生物无法在物品测试竞技场生成，除非把上述标签从其 <a href="../pages/RAW.html">raw</a> 文件中移除。注意，一些没有战斗能力的生物（例如<a href="Vermin.html" title="Vermin">害虫</a>）无论是否带有上述标记都无法生成。此外，许多程序生成的生物，如<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a>或<a href="Titan.html" title="Titan">泰坦</a>，也无法生成。
+</p><h3><span class="mw-headline" id="Inventory_and_skills">物品栏与技能</span></h3>
+<p>在生物放置菜单中，你可以给生物添加技能，例如 <a href="../pages/Fighter.html">fighter</a> 技能，或武器、弹药和盔甲。无法使用所配武器的生物在取消暂停时会把武器丢下，但矮人之类的生物只要至少在其关联技能上有 <a href="../pages/Dabbling.html">dabbling</a> 等级，就很乐意使用武器。你也可以在选中某件物品时，用 <kbd>+</kbd> 或 <kbd>-</kbd> 键精确设定想要的数量，这是让生物持有多于一件弹药的唯一方法，因为竞技场没有生成箭袋或背包的选项。
+</p>
+<h3><span class="mw-headline" id="Conditions">状况</span></h3>
+<p>在创建菜单中按 <kbd>u</kbd>，一个生物可以带上来自某个<a href="Interaction_token.html" title="Interaction token">互动</a>的独特状况来创建。在原版游戏中，可用的效果包括<a href="Necromancer.html" title="Necromancer">死灵法师</a>、<a href="Animated_dead.html" title="Animated dead">行尸</a>、不同等级的<a href="Dungeon_guardian.html" title="Dungeon guardian">地牢守卫</a>、<a href="Mummy.html" title="Mummy">被惊扰的亡者</a>、<a href="Mummy.html" title="Mummy">被诅咒者</a>、<a href="Werebeast.html" title="Werebeast">狼人</a>和<a href="Vampire.html" title="Vampire">吸血鬼</a>的互动，包括任何定义了竞技场名称的模组化互动。
+</p>
+<h3><span class="mw-headline" id="Teams">队伍</span></h3>
+<p>你可以通过在创建菜单中按 <kbd>s</kbd> 和 <kbd>d</kbd> 将生物“组队”，创建菜单显示在左上方。队伍共有 9999 支（而不是先前版本的 99 支），此外还有 “Independent”，这是默认选项，作用是让每个生物为自己而战。
+</p><p>这样，你就可以创建对抗野兽或敌人的模拟战斗——例如，二十名 <a href="../pages/Swordsman.html">swordsman</a> 对二十名 <a href="../pages/Maceman.html">maceman</a>——并从 <a href="Gamelog.txt.html" title="Gamelog.txt">gamelog.txt</a> 中分析战斗。（被标记为 Independent 的<a href="Necromancer.html" title="Necromancer">死灵法师</a>和<a href="Mummy.html" title="Mummy">被惊扰的亡者</a>，<b>不会</b>与其唤起的<a href="Animated_dead.html" title="Animated dead">僵尸</a>保持和平。这不是缺陷，因为竞技场中的独立性会覆盖一切其他规则。）
+</p>
+<h3><span class="mw-headline" id="Nature_of_conflict">冲突性质</span></h3>
+<p>主界面上可以用 <kbd>shift+C</kbd> 和 <kbd>c</kbd> 键控制生物或联盟之间的<a href="Level_of_conflict.html" title="Level of conflict">冲突等级</a>。可用设置自最致命到最不致命依次为：
+</p>
+<ul><li><span style="color: #E811FF; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><a href="../pages/No_quarter.html">No Quarter</a></span></li>
+<li><span style="color: #FF7111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Lethal</span></li>
+<li><span style="color: #FFE111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Non-lethal</span></li>
+<li><span style="color: #12FECF; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Brawl</span></li>
+<li><span style="color: #FFFFFF; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><a href="../pages/Training.html">Training</a></span></li>
+<li><span style="color: #13FD65; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Horseplay</span></li>
+<li><span style="color: #C0C0C0; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Encounter</span></li></ul>
+<p>通过点击屏幕右侧的选项，也可以开关<a href="https://dwarffortresswiki.org/index.php/Morale" class="new" title="Morale (page does not exist)">士气（Morale）</a>。
+</p>
+<h2><span class="mw-headline" id="Spawning_liquids_and_trees">生成液体与树木</span></h2>
+<p>从查看/创建菜单（按 <kbd>k</kbd>）中，按 <kbd>l</kbd> 生成 7/7 单位的熔岩，或按 <kbd>w</kbd> 在当前选中的格子上生成 7/7 的水。如果你先在同一格放水、再放熔岩，它们会立即形成 “Rough-hewn <a href="../pages/Rock.html">Rock</a> <a href="../pages/Wall.html">Wall</a>”（粗凿石墙）（即在你取消暂停之前），不会溢出。不过，先放熔岩再放水，则会让格子注满烫热的水，并随取消暂停立即变成蒸汽。也可以在半空中生成石墙，通常会引发一次<a href="Cave-in.html" title="Cave-in">塌方</a>。你可以在已有墙的格子里放流体；结果是一个同时有墙和你所放流体 7/7 单位（水或熔岩）的格子。这一组合除了该区域仍被视为水无法通过之处外，其行为与没有墙的普通水完全相同。
+</p><p>多格<a href="Tree.html" title="Tree">树木</a>也可以在查看/创建菜单中获得，位于 <a href="Tree.html">tree</a> 项下（按 <kbd>t</kbd>）。使用右边的子菜单，你可以选择树木的种类并设定其年龄。按 <kbd>enter</kbd> 会用当前设置在光标处生成一棵树。树可以放在任何地方，甚至岩石砖地板上或半空中（后者同样会引发塌方，好笑的是还会把中间的岩石砖地板替换成沙子）。竞技场生成的树木没有树根，也无法被砍伐，不过可以通过生成熔岩烧掉，从而杀死树木。
+</p>
+<h2><span class="mw-headline" id="Fighting_in_the_Arena_yourself">亲自在竞技场内战斗</span></h2>
+<p>查看（<kbd>k</kbd>）任意生物，然后按 <kbd>a</kbd> 以该生物的身份游玩，或按 <kbd>ctrl+a</kbd> 退出回到主模式。
+</p>
+<ul><li>这里的操作与<a href="Adventurer_mode.html" title="Adventurer mode">冒险模式</a>完全相同，只不过试图对一具<a href="Corpse.html" title="Corpse">尸体</a>使用 <kbd>a</kbd> 时，结果是尸体被<a href="Butcher.html" title="Butcher">屠宰</a>。</li></ul>
+<h2><span class="mw-headline" id="Controlling_the_environment">控制环境</span></h2>
+<p>竞技场的环境可以在游戏中按 <kbd>w</kbd> 修改。从这个界面，你可以调整天气（<a href="../pages/Weather.html">Weather</a>）、温度（<a href="../pages/Temperature.html">Temperature</a>）和时间（<a href="../pages/Time.html">Time</a>）。你也可以按 <kbd>s</kbd> 让每个地图格都盖上雪，按 <kbd>m</kbd> 让一切变得泥泞，按 <kbd>x</kbd> 移除所有泥浆和积雪。
+</p>
+<h3><span class="mw-headline" id="Weather">天气</span></h3>
+<p>这一节有 4 个选项，每项都可以设为多种设置：
+</p>
+<ul><li>Cumulus（积云）
+<ul><li>无积云</li>
+<li>零星积云</li>
+<li>许多积云（雨）</li>
+<li>Cumulonimbus（积雨云）（雨）</li></ul></li>
+<li>Cirrus（卷云）（切换开关）</li>
+<li>Stratus（层云）
+<ul><li>无层云</li>
+<li>Altostratus（高层云）</li>
+<li>Stratus（层云）（雨）</li>
+<li>Nimbostratus（雨层云）（雨）</li></ul></li>
+<li>Fog（雾）
+<ul><li>无雾</li>
+<li>薄雾</li>
+<li>雾</li>
+<li>浓雾</li></ul></li></ul>
+<p>正如预期，标有“（雨）”的选项会让它开始下雨。
+</p>
+<h3><span id="Temperature_&amp;_Time"></span><span class="mw-headline" id="Temperature_.26_Time">温度与时间</span></h3>
+<p>竞技场的温度和时间可以设为以下 13 项设置之一，每项分别是：
+</p>
+<ul><li>龙焰 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="22222.2&#160;°C (40032&#160;°F)">50000&#160;°U</span><sup>    </sup></li>
+<li>岩浆 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="1111.1&#160;°C (2032&#160;°F)">12000&#160;°U</span><sup>    </sup></li>
+<li>火焰 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="555.6&#160;°C (1032&#160;°F)">11000&#160;°U</span><sup>    </sup></li>
+<li>灼热 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="44.4&#160;°C (112&#160;°F)">10080&#160;°U</span><sup>    </sup></li>
+<li>炎热 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="38.9&#160;°C (102&#160;°F)">10070&#160;°U</span><sup>    </sup></li>
+<li>温暖 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="27.8&#160;°C (82&#160;°F)">10050&#160;°U</span><sup>    </sup></li>
+<li>凉爽 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="19.4&#160;°C (67&#160;°F)">10035&#160;°U</span><sup>    </sup></li>
+<li>寒冷 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="11.1&#160;°C (52&#160;°F)">10020&#160;°U</span><sup>    </sup></li>
+<li>地下的 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="8.3&#160;°C (47&#160;°F)">10015&#160;°U</span><sup>    </sup></li>
+<li>冰冻 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="-0.6&#160;°C (31&#160;°F)">9999&#160;°U</span><sup>    </sup></li>
+<li>冰点以下 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="-17.8&#160;°C (0&#160;°F)">9968&#160;°U</span><sup>    </sup></li>
+<li>致命寒冷 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="-83.3&#160;°C (-118&#160;°F)">9850&#160;°U</span><sup>    </sup></li>
+<li>绝对零度 - <span style="border-bottom: 1px #0000CC dotted;cursor:help;" title="-273.3&#160;°C (-460&#160;°F)">9508&#160;°U</span><sup>  <span style="color:#69f;border-bottom: 1px #69f dotted;cursor:help;" title="Below absolute zero"><b>!</b></span>  </sup></li></ul>
+<hr />
+<ul><li>黎明（5:30am）</li>
+<li>清晨（8:00am）</li>
+<li>上午晚些时候（10:30am）</li>
+<li>正午（1:00pm）</li>
+<li>下午早些时候（2:00pm）</li>
+<li>下午晚些时候（3:30pm）</li>
+<li>傍晚早些时候（5:00pm）</li>
+<li>傍晚（6:30pm）</li>
+<li>黄昏（8:30pm）</li>
+<li>夜晚（10:00pm）</li>
+<li>午夜（12:00am）</li>
+<li>深夜（2:00am）</li>
+<li>凌晨（4:00am）</li></ul>
+<h2><span class="mw-headline" id="Modifying_the_Arena_layout">修改竞技场布局</span></h2>
+<div style="float:right; min-width:12em;"><table style="width:100%; background-color:#f3f3f3; border: 1px solid #cccccc">
+<tbody><tr><th><a href="https://dwarffortresswiki.org/index.php/Category:Files" title="Category:Files">文件</a></th></tr>
+<tr><td style="padding-left:0px;">
+<p><span class="img-ph">🖼 Folder.svg</span> prefs
+</p>
+</td></tr>
+<tr><td style="padding-left:8px;">
+<p><span class="img-ph">🖼 Text-x-generic.svg</span> <a href="../pages/Arena.txt.html">arena.txt</a>
+</p>
+</td></tr>
+</tbody></table></div>
+<p>默认竞技场区域的布局储存在 <code>data/init/arena.txt</code> 中，也可以把你自己的文件手动放到 <code>prefs/arena.txt</code><small><sup>v52.02</sup></small> 来修改；<code>prefs</code> <a href="Game_folders_and_files.html" title="Game folders and files">文件夹</a>的位置取决于<a href="Settings.html#Portable_mode" title="Settings">便携模式设置</a>（那里也有一个 <code>data</code> 文件夹，但 <code>data/init/arena.txt</code> 总是位于游戏安装文件夹中）。修改这些文件不会改变竞技场的尺寸；它们只能改变初始格子和流体。 <code>data/init/</code> 和 <code>prefs/</code> 中的文件在 Dwarf <a href="../pages/Fortress.html">Fortress</a> 启动时都会被读取，按该顺序读取，并采用最后读取到的选项值。
+</p><p>竞技场由 9 个<a href="Z-level.html" title="Z-level">Z 层</a>（包括 <a href="../pages/Z.html">Z</a>=0，从 Z=-4 到 Z=4）组成，每层 144 x 144 格；每个格子的内容用一个单独的字符指定：
+</p>
+<table class="wikitable pre-table">
+
+<tbody><tr bgcolor="#ddd">
+<th>字符
+</th>
+<th>描述
+</th></tr>
+<tr>
+<td><pre>#</pre>
+</td>
+<td><a href="Open_space.html" title="Open space">空格</a> <sup>[1]</sup>
+</td></tr>
+<tr>
+<td><pre>C</pre>
+</td>
+<td><a href="Chasm.html" title="Chasm">裂隙</a>
+</td></tr>
+<tr>
+<td><pre>.</pre>
+</td>
+<td><a href="Block.html" title="Block">砖块</a><a href="Floor.html" title="Floor">地板</a>
+</td></tr>
+<tr>
+<td><pre>P</pre>
+</td>
+<td><a href="Block.html" title="Block">砖块</a><a href="Wall.html" title="Wall">柱/墙</a>
+</td></tr>
+<tr>
+<td><pre>R</pre>
+</td>
+<td><a href="Block.html" title="Block">砖块</a><a href="Ramp.html" title="Ramp">斜坡</a>
+</td></tr>
+<tr>
+<td><pre>F</pre>
+</td>
+<td><a href="Block.html" title="Block">砖块</a><a href="Fortification.html" title="Fortification">防御墙</a>
+</td></tr>
+<tr>
+<td><pre>+</pre>
+</td>
+<td><a href="Water.html" title="Water">水源</a> <sup>[1] [2]</sup>
+</td></tr>
+<tr>
+<td><pre>W</pre>
+</td>
+<td>7/7 <a href="Water.html" title="Water">水</a> <sup>[1]</sup>
+</td></tr>
+<tr>
+<td><pre>w</pre>
+</td>
+<td>7/7 <a href="Water.html" title="Water">水</a> + 向上<a href="Ramp.html" title="Ramp">斜坡</a>
+</td></tr>
+<tr>
+<td><pre>L</pre>
+</td>
+<td>7/7 <a href="Magma.html" title="Magma">岩浆/熔岩</a> <sup>[1]</sup>
+</td></tr>
+<tr>
+<td><pre>l</pre>
+</td>
+<td>7/7 <a href="Magma.html" title="Magma">岩浆/熔岩</a> + 向上<a href="Ramp.html" title="Ramp">斜坡</a>
+</td></tr>
+<tr>
+<td><pre>g</pre>
+</td>
+<td><a href="Grass.html" title="Grass">草</a> <sup>[3]</sup>
+</td></tr>
+<tr>
+<td><pre>T</pre>
+</td>
+<td><a href="Tree.html" title="Tree">树</a> <sup>[3]</sup>
+</td></tr>
+<tr>
+<td><pre>~</pre>
+</td>
+<td><a href="Sand.html" title="Sand">沙</a> <sup>[3]</sup>
+</td></tr>
+<tr>
+<td><pre>,</pre>
+</td>
+<td><a href="Soil.html" title="Soil">土壤</a> <sup>[3]</sup>
+</td></tr></tbody></table>
+<p><small>
+</small></p><small><ol><li>除非在下方的 Z 层上建造了柱/墙，这类格子将没有地板。</li>
+<li>似乎只有放在地图边缘时才有效；否则行为与大写 <code>W</code> 完全相同。</li>
+<li>只会存在一种类型，但你每次进入竞技场时都会随机选取。</li></ol></small><small></small><p><small></small>
+</p>
+<h2><span class="mw-headline" id="Trivia">杂项知识</span></h2>
+<ul><li>由于测试竞技场中“队伍”的处理方式，当死灵法师和木乃伊复活附近已死和分离的身体部位时，可能出现奇怪的行为。例如，一名死灵法师复活了一名已死矮人的身体部位，以帮助自己战斗，但由于这名矮人属于“independent”队伍（或只是与死灵法师不同的另一个队伍），这些身体部位最终会转而攻击唤起它们的死灵法师。于是这名死灵法师可能最终杀掉它复活的东西，然后不断复活它刚杀掉的东西再与之战斗，如此在无尽循环中反复发生——一切都源于竞技场处理队伍/阵营的方式与死灵法师为自助而唤醒亡灵的天然 AI 之间的冲突。</li></ul>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lua script examples - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Lua_script_examples" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Lua_script_examples.html">英文原页</a></nav>
+<h1>Lua script examples<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 324402（2026-11-01T19:14:23Z）· <a href="https://dwarffortresswiki.org/index.php/Lua_script_examples" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（15 节）</summary><ul><li style="margin-left:0px"><a href="#Helper_functions">1 辅助函数</a></li><li style="margin-left:16px"><a href="#Search_by_reaction_class">1.1 按反应类搜索</a></li><li style="margin-left:0px"><a href="#Languages">2 语言</a></li><li style="margin-left:16px"><a href="#Identity_language">2.1 Identity 语言</a></li><li style="margin-left:16px"><a href="#Kobold_language">2.2 狗头人语言</a></li><li style="margin-left:0px"><a href="#Generators">3 生成器</a></li><li style="margin-left:16px"><a href="#Non-random_generated_material">3.1 非随机生成的材料</a></li><li style="margin-left:16px"><a href="#Random_generation">3.2 随机生成</a></li><li style="margin-left:16px"><a href="#New_divine_metals">3.3 新神金属</a></li><li style="margin-left:16px"><a href="#Remove_default_functions">3.4 移除默认函数</a></li><li style="margin-left:16px"><a href="#Basic_generated_creature">3.5 基础生成的生物</a></li><li style="margin-left:16px"><a href="#Making_your_own_rcp">3.6 制作你自己的 rcp</a></li><li style="margin-left:16px"><a href="#Werebugs">3.7 狂虫</a></li><li style="margin-left:16px"><a href="#New_forgotten_beasts">3.8 新遗忘兽</a></li><li style="margin-left:16px"><a href="#Tweaking_creatures">3.9 调整生物</a></li><li style="margin-left:16px"><a href="#Adamantine_alloys">3.10 精金合金</a></li></ul></details>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Lua_script_examples">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。（原页导航框 <a href="Modding.html">Modding</a>：<a href="../pages/Tokens.html">Tokens</a>（<a href="../pages/Audio.html">Audio</a> · <a href="Biome.html">Biome</a> · <a href="../pages/Graphics.html">Graphics</a> 等）、中间定义 <a href="../pages/Materials.html">Materials</a>/<a href="../pages/Raws.html">Raws</a>、<a href="Lua_functions.html">Lua functions</a> 等，专名保留英文。）</p>
+<p>原版生成片段见 Category:<a href="../pages/Lua.html">Lua</a> script pages（Lua 脚本页分类），全部原版脚本见 <code>data/vanilla/vanilla_procedural/scripts/</code>。</p>
+<h2 id="Helper_functions">1 辅助函数（Helper functions）</h2>
+<h3 id="Search_by_reaction_class">1.1 按反应类搜索（Search by <a href="Reaction.html">reaction</a> class）</h3>
+<p>此脚本返回具有给定 <code>[REACTION_CLASS]</code> 的所有无机材料表。mat 表还有 <code>reaction_product_class</code>，它包括 <code>[MATERIAL_REACTION_PRODUCT]</code> 和 <code>[ITEM_REACTION_PRODUCT]</code> 两种 ID。</p>
+<pre>function get_all_by_reaction_class(rc)
+    local valid={}
+    for i,inorg in ipairs(world.inorganic.inorganic) do
+        for _,class in inorg.mat.reaction_class do
+            if class==rc then
+                valid[#valid+1]=inorg
+            end
+        end
+    end
+    return valid
+end</pre>
+<h2 id="Languages">2 语言（<a href="../pages/Languages.html">Languages</a>）</h2>
+<h3 id="Identity_language">2.1 Identity 语言（Identity <a href="Language.html">language</a>）</h3>
+<p>它生成一种名为 GEN_IDENTITY 的语言，像这样：“Abbey abbeyabbeys the abbey of abbeys”——也就是说，它就是你偶尔会见到的“English”（英语）语言。它存在于 vanilla_procedural 中，默认可用于 <code>[TRANSLATION]</code>。</p>
+<pre>languages.GEN_IDENTITY=function()
+    -- 仅演示生成此类语言的绝对最基本的方法
+    -- 也方便你直接 mod 物品使用 GEN_IDENTITY
+    local tbl={}
+    local unempty = function(str1, str2) 
+        return str1=="''" and str2 or str1
+    end
+    for k,v in ipairs(world.language.word) do
+        local str="''"
+        str=unempty(str,v.NOUN_SING)
+        str=unempty(str,v.ADJ)
+        str=unempty(str,v.VERB_FIRST_PRES)
+        str=unempty(str,string.lower(v.token))
+        tbl[v.token]=str
+    end
+    return tbl
+end</pre>
+<h3 id="Kobold_language">2.2 狗头人语言（<a href="Kobold_language.html">Kobold language</a>）</h3>
+<p>它用 <code>[UTTERANCES]</code>（发声）生成一种语言。这本质上是基于狗头人语言的正统翻译。注意，硬编码的 <code>utterance()</code> 函数独立于已有词汇生成单词，所以你可能会得到重复词。</p>
+<pre>languages.GEN_KOBOLD=function()
+    local tbl={}
+    for k,v in ipairs(world.language.word) do
+        tbl[v.token]=utterance()
+    end
+    return tbl
+end</pre>
+<h2 id="Generators">3 生成器（Generators）</h2>
+<h3 id="Non-random_generated_material">3.1 非随机生成的材料（Non-random generated <a href="Material.html">material</a>）</h3>
+<p>这是一个通过 do_once 表注册的对象的例子。其中没有随机元素，它与（除 <code>[GENERATED]</code> 之外）通过材料定义令牌定义、并通过 <code>raws.register_inorganics()</code> 函数注册的对象等同。它还会把自身打印到 lualog，以作调试。</p>
+<pre>do_once.cobalt = function()
+	local lines = {}
+	
+	-- 基本无机物定义
+	lines[#lines+1] = "[INORGANIC:COBALT]"
+	-- 加 [GENERATED] 以便正确保存
+	add_generated_info(lines)
+	lines[#lines+1] = "[USE_MATERIAL_TEMPLATE:METAL_TEMPLATE]"
+	lines[#lines+1] = "[STATE_NAME_ADJ:ALL_SOLID:cobalt]"
+	lines[#lines+1] = "[STATE_NAME_ADJ:LIQUID:liquid cobalt]"
+	lines[#lines+1] = "[STATE_NAME_ADJ:GAS:boiling cobalt]"
+	lines[#lines+1] = "[STATE_COLOR:ALL_SOLID:COBALT]"
+	lines[#lines+1] = "[SPECIAL]"
+	
+	raws.register_inorganics(lines)
+
+	-- 在 lualog 中显示
+	print_table(lines)
+end</pre>
+<h3 id="Random_generation">3.2 随机生成（Random generation）</h3>
+<p>以下是各种 DF 专有随机化手段的用例：</p>
+<pre>do_once.chromatic_metal = function()
+	local lines = {}
+	local reaction_lines = {}
+	
+	local color_tokens = {
+			"AMETHYST",
+			"AQUAMARINE",
+			"CARDINAL",
+			"COBALT",
+			"EMERALD",
+			"JADE",
+			"MOSS_GREEN",
+			"PEARL",
+			"SAFFRON",
+			"TURQUOISE",
+			"WHITE",
+	}
+	
+	-- 为每个颜色令牌造一种金属
+	for k,v in pairs(color_tokens) do
+		-- 以 ID 令牌、[GENERATED] 与模板开始定义
+		lines[#lines+1] = "[INORGANIC:CHROMATICMETAL"..v.."]"
+		add_generated_info(lines)
+		lines[#lines+1] = "[USE_MATERIAL_TEMPLATE:METAL_TEMPLATE]"
+
+		-- 在世界表中查该金属的颜色
+		-- 用 string.lower(v) 会得到 "moss_green"
+		local metalname = world.descriptor.color[v].name
+		lines[#lines+1] = "[STATE_NAME_ADJ:ALL_SOLID:"..metalname.."]"
+		lines[#lines+1] = "[STATE_NAME_ADJ:LIQUID:liquid "..metalname.."]"
+		lines[#lines+1] = "[STATE_NAME_ADJ:GAS:boiling "..metalname.."]"
+		
+		-- 外观
+		lines[#lines+1] = "[STATE_COLOR:ALL_SOLID:"..v.."]"
+		lines[#lines+1] = "[SPECIAL]"
+		
+		-- 创建对应的反应
+		reaction_lines[#reaction_lines+1] = "[REACTION:CHROMATICMETAL"..v.."]"
+		add_generated_info(reaction_lines)
+		reaction_lines[#reaction_lines+1] = "[NAME:create "..metalname.." bars]"
+		reaction_lines[#reaction_lines+1] = "[ADVENTURE_MODE_ENABLED]"
+		-- 确保与无机物 ID 一致
+		reaction_lines[#reaction_lines+1] = "[PRODUCT:100:1:BAR:NONE:INORGANIC:CHROMATICMETAL"..v.."]"
+		reaction_lines[#reaction_lines+1] = "[PRODUCT_DIMENSION:150]"
+	end
+	raws.register_inorganics(lines)
+	raws.register_reactions(reaction_lines)
+end</pre>
+<pre>do_once.kobold_metal = function()
+	local lines = {}
+	local reaction_lines = {}
+	
+	local color_tokens = {
+		"AMETHYST",
+		"AQUAMARINE",
+		"CARDINAL",
+		"COBALT",
+		"EMERALD",
+		"JADE",
+		"MOSS_GREEN",
+		"PEARL",
+		"SAFFRON",
+		"TURQUOISE",
+		"WHITE",
+	}
+	
+	-- trandom() 表示为 (1dN)-1，因为它用从 0 开始的 C++ 数学
+	local max_loops = trandom(10)+1
+
+	-- 造 1-10 种金属
+	for i = 1,max_loops do
+		-- 以 ID 令牌、[GENERATED] 与模板开始定义
+		lines[#lines+1] = "[INORGANIC:KOBOLDMETAL"..i.."]"
+		add_generated_info(lines)
+		lines[#lines+1] = "[USE_MATERIAL_TEMPLATE:METAL_TEMPLATE]"
+
+		-- 这是狗头人命名函数
+		local metalname = utterance().."ite"
+		lines[#lines+1] = "[STATE_NAME_ADJ:ALL_SOLID:"..metalname.."]"
+		lines[#lines+1] = "[STATE_NAME_ADJ:LIQUID:liquid "..metalname.."]"
+		lines[#lines+1] = "[STATE_NAME_ADJ:GAS:boiling "..metalname.."]"
+		-- no_replace 从表中移除该值
+		-- 我们不需要回退，因为值的数量比金属还多
+		lines[#lines+1] = "[STATE_COLOR:ALL_SOLID:"..pick_random_no_replace(color_tokens).."]"
+		lines[#lines+1] = "[SPECIAL]"
+		
+		-- 创建对应的反应
+		reaction_lines[#reaction_lines+1] = "[REACTION:KOBOLDMETAL"..i.."]"
+		add_generated_info(reaction_lines)
+		reaction_lines[#reaction_lines+1] = "[NAME:create "..metalname.." bars]"
+		reaction_lines[#reaction_lines+1] = "[ADVENTURE_MODE_ENABLED]"
+		-- 确保与无机物 ID 一致
+		reaction_lines[#reaction_lines+1] = "[PRODUCT:100:1:BAR:NONE:INORGANIC:KOBOLDMETAL"..i.."]"
+		reaction_lines[#reaction_lines+1] = "[PRODUCT_DIMENSION:150]"
+	end
+	raws.register_inorganics(lines)
+	raws.register_reactions(reaction_lines)
+end</pre>
+<h3 id="New_divine_metals">3.3 新神金属（New divine <a href="../pages/Metals.html">metals</a>）</h3>
+<pre>metal_by_sphere.CHILDREN={
+    name="laughing metal",
+    col="7:0:1",
+    color="WHITE"
+}</pre>
+<p>原版程序生成对象用的许多表都是全局的，因此可被 <a href="../pages/Mod.html">mod</a> 添加或覆盖。例如，可以相当容易地为神金属（<a href="../pages/Divine_metal.html">divine metal</a>）添加新金属说明：</p>
+<pre>materials.divine.metal.kobold = function(sphere)
+	if not foo then
+		log(#metal_by_sphere)
+		log(#world.spheres)
+		foo = true
+	end
+	local lines = {}
+	--生成函数处理 ID、注册、generated 信息
+	lines[#lines+1] = "[USE_MATERIAL_TEMPLATE:METAL_TEMPLATE]"
+	--add_generated_info(lines)
+	local metalname = utterance().."ite"
+	lines[#lines+1] = "[STATE_NAME_ADJ:ALL_SOLID:"..metalname.."]"
+	lines[#lines+1] = "[STATE_NAME_ADJ:LIQUID:liquid "..metalname.."]"
+	lines[#lines+1] = "[STATE_NAME_ADJ:GAS:boiling "..metalname.."]"
+	
+	local color_tokens = {
+		"AMETHYST",
+		"AQUAMARINE",
+		"CARDINAL",
+		"COBALT",
+		"EMERALD",
+		"JADE",
+		"MOSS_GREEN",
+		"PEARL",
+		"SAFFRON",
+		"TURQUOISE",
+		"WHITE",
+	}
+	--允许颜色重复
+	lines[#lines+1] = "[STATE_COLOR:ALL_SOLID:"..pick_random(color_tokens).."]"
+	
+	--加一组令牌
+	lines=split_to_lines(lines,[[
+    [MATERIAL_VALUE:200]
+	[SPEC_HEAT:7500]
+	[MELTING_POINT:NONE]
+	[BOILING_POINT:NONE]
+	[ITEMS_WEAPON][ITEMS_WEAPON_RANGED][ITEMS_AMMO][ITEMS_DIGGER][ITEMS_ARMOR][ITEMS_ANVIL]
+	[ITEMS_HARD]
+	[ITEMS_METAL]
+	[ITEMS_BARRED]
+	[ITEMS_SCALED]
+	[SOLID_DENSITY:1000]
+	[LIQUID_DENSITY:1000]
+	[MOLAR_MASS:20000]
+	[IMPACT_YIELD:1000000]
+	[IMPACT_FRACTURE:2000000]
+	[IMPACT_STRAIN_AT_YIELD:0]
+	[COMPRESSIVE_YIELD:1000000]
+	[COMPRESSIVE_FRACTURE:2000000]
+	[COMPRESSIVE_STRAIN_AT_YIELD:0]
+	[TENSILE_YIELD:1000000]
+	[TENSILE_FRACTURE:2000000]
+	[TENSILE_STRAIN_AT_YIELD:0]
+	[TORSION_YIELD:1000000]
+	[TORSION_FRACTURE:2000000]
+	[TORSION_STRAIN_AT_YIELD:0]
+	[SHEAR_YIELD:1000000]
+	[SHEAR_FRACTURE:2000000]
+	[SHEAR_STRAIN_AT_YIELD:0]
+	[BENDING_YIELD:1000000]
+	[BENDING_FRACTURE:2000000]
+	[BENDING_STRAIN_AT_YIELD:0]
+	[MAX_EDGE:12000]
+	]])
+	--把这送去注册
+	return {raws=lines,weight=1}
+end</pre>
+<h3 id="Remove_default_functions">3.4 移除默认函数（<a href="../pages/Remove.html">Remove</a> default functions）</h3>
+<p>就像可以添加新函数和表条目一样，默认条目也可以被覆盖，使它们无法生成。这段片段移除了默认的遗忘兽（<a href="../pages/Forgotten_Beasts.html">forgotten beasts</a>）。默认函数存放的表列表见 Lua functions#Generation Tables。</p>
+<pre>creatures.fb.default=nil</pre>
+<h3 id="Basic_generated_creature">3.5 基础生成的生物（Basic generated <a href="Creature.html">creature</a>）</h3>
+<p>这本质上是最可能的简单生物。它没有额外选项（除与 <a href="../pages/Animals.html">animals</a>（动物）和 creation（创造）的关联外），每个世界都会从这个函数生成一个物种。它没有 <a href="../pages/Biome_Tokens.html">biome tokens</a> 之类的东西，所以只能在竞技场（<a href="../pages/Arena.html">arena</a>）中生成，但依然可用。</p>
+<p>示例输出会是：“A quadruped composed of flame. It has two narrow tails and it has a regal bearing.”（一只由火焰构成的四足生物。它有两条窄尾，仪表堂堂。）</p>
+<pre>do_once.basic_creature = function()
+	local lines = {}
+	local tok="BASIC_PROCEDURAL_CREATURE"
+	lines[#lines+1]="[CREATURE:"..tok.."]"
+	add_generated_info(lines)
+	
+	local options={
+		token=tok,
+		spheres={
+			ANIMALS=true,
+			CREATION=true
+		}
+	}
+	lines=split_to_lines(lines,[[
+		[NAME:procedural creature:procedural creatures:procedural]
+		[CASTE_NAME:procedural creature:procedural creatures:procedural]
+	]])
+	--按选项加一些常用令牌
+	add_regular_tokens(lines,options)
+	
+	--处理 sphere 选项：由 options.spheres 填 [SPHERE] 令牌等
+	populate_sphere_info(lines,options)
+	
+	--选择一个以之为基础的生物资料（creature profile）
+	local rcp=get_random_creature_profile(options)
+	--设定 [BODY_SIZE] 与一些相关令牌
+	add_body_size(lines,rcp.min_size,options)
+	--加生物资料的图块
+	lines[#lines+1]="[CREATURE_TILE:"..tile_string(rcp.tile).."]"
+	
+	--决定调整、身体、外观、描述……的那个大函数
+	build_procgen_creature(rcp,lines,options)
+	
+	raws.register_creatures(lines)
+end</pre>
+<h3 id="Making_your_own_rcp">3.6 制作你自己的 <a href="../pages/Rcp.html">rcp</a>（Making your own rcp）</h3>
+<p>你不必局限于原版随机生物变种列表。Mod 可以添加新的随机生物资料、材料等，能无缝整合进生物生成方式。</p>
+<p>此脚本基于一只 eurypterid（板足鲎，一种大型水生节肢动物）生成一只生物。它有在函数本身内设定的唯一 rcp。</p>
+<pre>do_once.local_rcp = function()
+	local lines = {}
+	local tok="LOCAL_RCP"
+	lines[#lines+1]="[CREATURE:"..tok.."]"
+	add_generated_info(lines)
+	
+	local options={
+		token=tok,
+		spheres={
+			ANIMALS=true,
+			WATER=true
+		}
+	}
+	add_regular_tokens(lines,options)
+	populate_sphere_info(lines,options)
+	--生境
+	lines[#lines+1]="[BIOME:ANY_OCEAN]"
+	lines[#lines+1]="[LARGE_ROAMING]"
+	lines[#lines+1]="[AQUATIC][UNDERSWIM]"
+	
+	--定义一个本地生物资料
+	local rcp={
+		name_string="eurypterid",
+		tile="'E'",
+		body_base="SCORPION",
+		c_class="CHITIN_EXO",
+		must_have_pincers=true,
+		must_have_tail=true,
+		min_size=70000,
+		weight=200,
+	}
+	local name_str = rcp.name_string..":"..rcp.name_string.."s:"..rcp.name_string.."]"
+	lines[#lines+1] = "[NAME:"..name_str
+	lines[#lines+1] = "[CASTE_NAME:"..name_str
+	
+	add_body_size(lines,rcp.min_size,options)
+	lines[#lines+1]="[CREATURE_TILE:"..tile_string(rcp.tile).."]"
+	build_procgen_creature(rcp,lines,options)
+	
+	raws.register_creatures(lines)
+end</pre>
+<h3 id="Adamantine_alloys">3.10 精金合金（<a href="Adamantine.html">Adamantine</a> alloys）</h3>
+<p>你可以添加任意生成的对象，尽管目前还没办法为它们做设置。这允许一些真正wild的东西；这是一个有趣例子：每种非特殊金属的精金-金属合金，给你它们性质的平均值。</p>
+<pre>preprocess.adamantine_alloys=function()
+    if not random_object_parameters.main_world_randoms then return end
+    local l=get_debug_logger(2)
+    local lines={}
+    local reaction_lines={}
+    local reaction_names={}
+    local adamantine=world.inorganic.inorganic.ADAMANTINE
+    if not adamantine then return end
+    local adamantine_color=world.descriptor.color[world.descriptor.color_pattern[adamantine.material.color_pattern.SOLID].color[1]]
+    local adamantine_modulus = 2500000  --有点任意，略低于理论上限
+    l("Starting")
+    local done_category=false
+    for k,v in ipairs(world.inorganic.inorganic) do
+        if not v.flags.SPECIAL and v.material.flags.IS_METAL then
+            l(v.token)
+            local token="GEN_ADAMANTINE_"..v.token
+            lines[#lines+1]="[INORGANIC:"..token.."]"
+            add_generated_info(lines)
+            lines[#lines+1]="[USE_MATERIAL_TEMPLATE:METAL_TEMPLATE]"
+            for kk,vv in pairs(v.material.adj) do
+                lines[#lines+1]="[STATE_ADJ:"..kk..":adamantine "..vv.."]" --"adamantine molten steel"? 没关系
+            end
+            for kk,vv in pairs(v.material.name) do
+                lines[#lines+1]="[STATE_NAME:"..kk..":adamantine "..vv.."]"
+            end
+            l(2)
+            local mat_values={}
+            -- 求使该材料最差属性最接近（但不低于）2000000 的比例
+            local worst=math.min(v.material.yield.IMPACT,v.material.fracture.SHEAR)
+            local wafers=1
+            local bars=1
+            if worst < 2000000 then
+                local ratio = (2000000-3*worst)/1000000
+                local best_diff=1
+                for i=1,10 do
+                    local wafer_amt=i*ratio
+                    if wafer_amt>1 and wafer_amt<20 and math.ceil(wafer_amt)-wafer_amt<best_diff then
+                        best_diff=math.ceil(wafer_amt)-wafer_amt
+                        wafers=math.ceil(wafer_amt)
+                        bars=i
+                    end
+                end
+            end
+            local avg_denom=1/(bars*3+wafers) -- 乘法比除法稍快，反正最后要四舍五入
+            local solid_cl=nil
+            for kk,vv in pairs(v.material.color_pattern) do
+                -- 该耍傻了
+                local this_color=world.descriptor.color[world.descriptor.color_pattern[vv].color[1]]
+                local wanted_color={
+                    r=(this_color.r*bars*3+adamantine_color.r*wafers)*avg_denom,
+                    g=(this_color.g*bars*3+adamantine_color.g*wafers)*avg_denom,
+                    b=(this_color.b*bars*3+adamantine_color.b*wafers)*avg_denom,
+                }
+                local best_total_diff=1000000000
+                local best_clp=nil
+                for _,clp in ipairs(world.descriptor.color_pattern) do
+                    if clp.pattern=="MONOTONE" then
+                        local cl=world.descriptor.color[clp.color[1]]
+                        local diff=math.abs(wanted_color.r-cl.r)+math.abs(wanted_color.b-cl.b)+math.abs(wanted_color.g-cl.g)
+                        if diff<best_total_diff then
+                            best_clp=clp
+                            best_total_diff=diff
+                        end
+                    end
+                end
+                lines[#lines+1]="[STATE_COLOR:"..kk..":"..best_clp.token.."]"
+                if kk=="SOLID" then solid_cl=world.descriptor.color[best_clp.color[1]] end
+            end
+            local color_str=solid_cl.col_f..":0:"..solid_cl.col_br
+            l(color_str)
+            lines[#lines+1]="[DISPLAY_COLOR:"..color_str.."]"
+            lines[#lines+1]="[BUILD_COLOR:"..color_str.."]"
+            lines[#lines+1]="[ITEMS_METAL][ITEMS_HARD][ITEMS_SCALED][ITEMS_BARRED]"
+            lines[#lines+1]="[SPECIAL]"
+            if v.material.flags.ITEMS_DIGGER then
+                lines[#lines+1]="[ITEMS_DIGGER]"
+            end
+            local function new_value(str)
+                mat_values[str]=mat_values[str] or math.floor((adamantine.material[str]*wafers+v.material[str]*bars*3)*avg_denom+0.5)
+                l(str,mat_values[str])
+                return mat_values[str]
+            end
+            local function new_value_nested(str1,str2)
+                mat_values[str1..str2]=mat_values[str1..str2] or math.floor((adamantine.material[str1][str2]*wafers+v.material[str1][str2]*bars*3)/(bars*3+wafers)+0.5)
+                l(str1..str2,mat_values[str1..str2])
+                return mat_values[str1..str2]
+            end
+            if new_value_nested("fracture","SHEAR")>170000 or new_value_nested("yield","IMPACT")>245000 then
+                lines[#lines+1]="[ITEMS_WEAPON][ITEMS_AMMO]"
+                if new_value("solid_density")<10000 then
+                    lines[#lines+1]="[ITEMS_WEAPON_RANGED][ITEMS_ARMOR]"
+                end
+            end
+            lines[#lines+1]="[MATERIAL_VALUE:"..new_value("base_value").."]"
+            lines[#lines+1]="[SPEC_HEAT:"..new_value("temp_spec_heat").."]"
+            lines[#lines+1]="[MELTING_POINT:"..new_value("temp_melting_point").."]"
+            lines[#lines+1]="[BOILING_POINT:"..new_value("temp_boiling_point").."]"
+            lines[#lines+1]="[SOLID_DENSITY:"..new_value("solid_density").."]"
+            lines[#lines+1]="[LIQUID_DENSITY:"..new_value("liquid_density").."]"
+            lines[#lines+1]="[MOLAR_MASS:"..new_value("molar_mass").."]" -- 我觉得这个实际上不对
+            for _,thing in ipairs({"yield","fracture"}) do
+                for force,_ in pairs(v.material[thing]) do
+                    lines[#lines+1]="["..string.upper(force).."_"..string.upper(thing)..":"..new_value_nested(thing,force).."]"
+                end
+            end
+            for _,force in ipairs("IMPACT","COMPRESSIVE","TENSILE","TORSION","SHEAR","BENDING") do
+                local modulus = v.yield[force] / v.elasticity[force]
+                local average_modulus = (adamantine_modulus*wafers + modulus*bars*3)*avg_denom
+                local strain_at_yield = math.floor(new_value_nested("yield",force) / average_modulus + 0.5) -- 通常为零，但有时能是 1 或 2
+                lines[#lines+1]="["..string.upper(force).."_YIELD:"..new_value_nested("yield",force).."]"
+                lines[#lines+1]="["..string.upper(force).."_FRACTURE:"..new_value_nested("fracture",force).."]"
+                lines[#lines+1]="["..string.upper(force).."_STRAIN_AT_YIELD:"..strain_at_yield.."]"
+            end
+            lines[#lines+1]="[MAX_EDGE:"..new_value("max_edge").."]"
+            local reaction_token=token.."_MAKING"
+            reaction_lines[#reaction_lines+1]="[REACTION:"..reaction_token.."]"
+            add_generated_info(reaction_lines)
+            reaction_lines[#reaction_lines+1]="[NAME:make adamantine "..v.material.name.SOLID.." (use bars)]"
+            reaction_lines[#reaction_lines+1]="[BUILDING:SMELTER:NONE]"
+            reaction_lines[#reaction_lines+1]="[REAGENT:A:"..tostring(150*wafers)..":BAR:NO_SUBTYPE:METAL:ADAMANTINE]"
+            reaction_lines[#reaction_lines+1]="[REAGENT:B:"..tostring(150*bars)..":BAR:NO_SUBTYPE:METAL:"..v.token.."]"
+            reaction_lines[#reaction_lines+1]="[PRODUCT:100:"..tostring(bars+wafers)..":BAR:NO_SUBTYPE:METAL:"..token.."][PRODUCT_DIMENSION:150]"
+            reaction_lines[#reaction_lines+1]="[FORTRESS_MODE_ENABLED]"
+            reaction_lines[#reaction_lines+1]="[CATEGORY:ADAMANTINE_ALLOYS]"
+            if not done_category then
+                done_category=true
+                reaction_lines[#reaction_lines+1]="[CATEGORY_NAME:Adamantine alloys]"
+                reaction_lines[#reaction_lines+1]="[CATEGORY_DESCRIPTION:Debase adamantine with other metals to get extremely strong alloys.]"
+                reaction_lines[#reaction_lines+1]="[CATEGORY_KEY:CUSTOM_SHIFT_A]"
+            end
+            reaction_lines[#reaction_lines+1]="[FUEL]"
+            reaction_lines[#reaction_lines+1]="[SKILL:SMELT]"
+        end
+    end
+    local entity_lines={}
+    raws.register_inorganics(lines)
+    -- 原版现在不用（因缺乐器），但你 CAN 这样做
+    raws.register_reactions(reaction_lines)
+end</pre>
+<h3 id="New_forgotten_beasts">3.8 新遗忘兽（New forgotten beasts）</h3>
+<p>你可以添加新的遗忘兽类型（更恰当地说，<code>[FEATURE_BEAST]</code>）。它们在填充洞穴独特怪物时作为替代出现。有若干选项可与共享生成函数互动。</p>
+<p>Unbidden spirits（无召唤之灵）只出现在干燥洞穴层，像“spirit”恶魔一样，是由气体或尘埃构成的、具恶意的漂浮存在。</p>
+<pre>creatures.fb.unbidden=function(layer_type,tok)
+    if layer_type==0 then return nil end -- 仅陆地
+    local tbl={}
+    local options={
+        strong_attack_tweak=true,
+        always_make_uniform=true,
+        always_insubstantial=true,
+        intangible_flier=true,
+        spheres={CAVERNS=true},
+        is_evil=true,
+        sickness_name="beast sickness",
+        token=tok
+    }
+    tbl=split_to_lines(tbl,[[
+    [FEATURE_BEAST]
+    [ATTACK_TRIGGER:0:0:2]
+    [NAME:unbidden spirit:unbidden spirit:unbidden spirit]
+    [CASTE_NAME:unbidden spirit:unbidden spirit:unbidden spirit]
+    [NO_GENDER]
+    [CARNIVORE]
+    [DIFFICULTY:10]
+    [NATURAL_SKILL:WRESTLING:6]
+    [NATURAL_SKILL:BITE:6]
+    [NATURAL_SKILL:GRASP_STRIKE:6]
+    [NATURAL_SKILL:STANCE_STRIKE:6]
+    [NATURAL_SKILL:MELEE_COMBAT:6]
+    [NATURAL_SKILL:DODGING:6]
+    [NATURAL_SKILL:SITUATIONAL_AWARENESS:6]
+    [LARGE_PREDATOR]
+    ]])
+    add_regular_tokens(tbl,options)
+    tbl[#tbl+1]=layer_type==0 and "[BIOME:SUBTERRANEAN_WATER]" or "[BIOME:SUBTERRANEAN_CHASM]"
+    if layer_type==0 then options.spheres.WATER=true end
+    options.spheres[pick_random(evil_spheres)]=true
+    options.do_water=layer_type==0
+    populate_sphere_info(tbl,options)
+    local rcp=get_random_creature_profile(options)
+    add_body_size(tbl,math.max(10000000,rcp.min_size),options)
+    tbl[#tbl+1]="[CREATURE_TILE:"..tile_string(rcp.tile).."]"
+    build_procgen_creature(rcp,tbl,options)
+    -- Weight 是浮点数；所有原版对象 weight 为 1
+    return {creature=tbl,weight=0.5}
+end</pre>
+<pre>fb_elements = {
+	{
+		name="fire",
+		rcm="FLAME",
+		spheres={ FIRE=true },
+		options={ fire_immune=true }
+	},
+	{
+		name="earth",
+		rcm="ANY_MINERAL",
+		rcp_options={ always_flightless=true },
+		spheres={
+			EARTH=true,
+			MINERALS=true
+		}
+	},
+	{
+		name="air",
+		rcm="STEAM",
+		spheres={
+			WIND=true,
+			SKY=true
+		},
+		options={
+			always_insubstantial=true,
+			intangible_flier=true
+		}
+	}
+}
+
+creatures.fb.elemental=function(layer_type,tok)
+	local lines={}
+	local options={
+		strong_attack_tweak=true,
+		always_make_uniform=true, --因 sphere_rcm 而无关紧要
+		spheres={},
+		sickness_name="dyskrasia",
+		token=tok
+	}
+	lines=split_to_lines(lines,[[
+		[FEATURE_BEAST]
+		[ATTACK_TRIGGER:0:0:2]
+		[NO_GENDER]
+		[NO_EAT][NO_DRINK]
+		[DIFFICULTY:10]
+		[NATURAL_SKILL:WRESTLING:6]
+		[NATURAL_SKILL:BITE:6]
+		[NATURAL_SKILL:GRASP_STRIKE:6]
+		[NATURAL_SKILL:STANCE_STRIKE:6]
+		[NATURAL_SKILL:MELEE_COMBAT:6]
+		[NATURAL_SKILL:DODGING:6]
+		[NATURAL_SKILL:SITUATIONAL_AWARENESS:6]
+		[LARGE_PREDATOR]
+	]])
+	-- 在水层造水元素精灵，否则用另一类型
+	local water_elemental = {
+		name="water",
+		rcm="WATER",
+		spheres={WATER=true},
+		options={do_water=true}
+	}
+	local my_element = layer_type==1 and pick_random(fb_elements) or water_elemental
+	
+	-- 从所选元素赋属性
+	map_merge(options.spheres,my_element.spheres)
+	if my_element.options then map_merge(options,my_element.options) end
+	
+	add_regular_tokens(lines,options)
+	lines[#lines+1]=layer_type==0 and "[BIOME:SUBTERRANEAN_WATER]" or "[BIOME:SUBTERRANEAN_CHASM]"
+	populate_sphere_info(lines,options)
+	
+	-- 设定自定义材料
+	options.sphere_rcm=my_element.rcm
+	-- 建身体
+	local rcp=get_random_creature_profile(options)
+	-- 给 RCP 设定更多选项
+	if my_element.rcp_options then map_merge(rcp.options,my_element.rcp_options) end
+	add_body_size(lines,math.max(10000000,rcp.min_size),options)
+	lines[#lines+1]="[CREATURE_TILE:'E']"
+	build_procgen_creature(rcp,lines,options)
+	
+	-- 生成名称
+	local element_name = my_element.name or "glitchstuff"
+	local name_str = element_name.." elemental:"..element_name.." elemental:"..element_name.."-elemental]"
+	lines[#lines+1]="[GO_TO_START]"
+	lines[#lines+1]="[NAME:"..name_str
+	lines[#lines+1]="[CASTE_NAME:"..name_str
+	
+	return {raws=lines,weight=1.5}
+end</pre>
+<p>最重要的特征是把 <code>options.sphere_rcm</code> 设为 <code>random_creature_materials</code> 中的一个键，这样火元素精灵就由“FLAME”构成，大地元素精灵由“ANY_MINERAL”构成。</p>
+<h3 id="Tweaking_creatures">3.9 调整生物（Tweaking creatures）</h3>
+<p>常见 Lua 特性允许通过镜像原函数再覆盖它来扩展函数，有点像 SELECT 标签。此函数扩展 <code>add_regular_tokens()</code>，给所有生成的生物加上 <code>[GENERAL_MATERIAL_FORCE_MULTIPLIER]</code>。</p>
+<pre>old_add_regular_tokens=add_regular_tokens
+function add_regular_tokens(lines,options)
+    old_add_regular_tokens(lines,options)
+    lines[#lines+1]="[GENERAL_MATERIAL_FORCE_MULTIPLIER:1:2]"
+end</pre>
+<pre>-- 把所有大型生物都变成 powers（强者）
+btc1_tweaks.titan_worship=function(lines,options,add_to_body,add_to_body_unique,add_tweak_candidate)
+	if options.body_size>=500000 then -- 描述为 "very large"，图形尺寸门槛
+		options.can_learn=true -- 为 flavor text（风味文本）
+		lines[#lines+1]="[INTELLIGENT]"
+		lines[#lines+1]="[SUPERNATURAL]" -- 按其所据 spheres 知道秘密
+		lines[#lines+1]="[POWER]" -- 冒充神祇
+		lines[#lines+1]="[SPREAD_EVIL_SPHERES_IF_RULER]"
+	end
+end</pre>
+<p>此脚本为其 body base 函数赋予了合适的蹼足。它也与水生随机生物相关联，所以它有可能生成为一种水生遗忘兽物种。其它存放在表中的特征变种（如材料、攻击或描述）也可以这样添加。</p>
+<pre>random_creature_types.EURYPTERID={
+		name_string="eurypterid",
+		tile="'E'",
+		body_base="SCORPION_FLIPPERS",
+		c_class="CHITIN_EXO",
+		must_have_pincers=true,
+		must_have_tail=true,
+		min_size=70000,
+		weight=200,
+}
+
+body_base_fun.SCORPION_FLIPPERS=function(rcp,options)
+		options.pcg_layering_base="BEAST_SCORPION"
+		options.walk_var="STANDARD_WALKING_GAITS"
+		options.walk_speed=900
+		return {"RCP_CEPHALOTHORAX","RCP_ABDOMEN","RCP_FIRST_SIMPLE_LEGS","RCP_SECOND_SIMPLE_LEGS","RCP_THIRD_SIMPLE_LEGS","RCP_PINCERS","RCP_FRONT_FLIPPER"}
+end
+
+water_based_random_creature.EURYPTERID=true</pre>
+<h3 id="Werebugs">3.7 狂虫（Werebugs）</h3>
+<p>你可以写一个自定义函数，决定某生物可用的 rcp 有哪些。以下是节肢动物版兽化者（werebeast）的脚本。</p>
+<p>除此之外，该函数应与原版兽化者同样工作，以同样方式生成关联的主要诅咒，并变得“扭曲成类人形态”（twisted into humanoid form）（代价是失去额外肢体）。</p>
+<pre>local arthropod_rcp = {
+	"ARACHNID_MITE",
+	"ARACHNID_SCORPION",
+	"ARACHNID_SPIDER",
+	"ARACHNID_TARANTULA",
+	"ARACHNID_TICK",
+	"CRUSTACEAN_CRAB",
+	"CRUSTACEAN_LOBSTER",
+	"CRUSTACEAN_SHRIMP",
+	"INSECT_ANT",
+	"INSECT_ANTLION",
+	"INSECT_APHID",
+	"INSECT_BEE",
+	"INSECT_BUTTERFLY",
+	"INSECT_CADDISFLY",
+	"INSECT_CATERPILLAR",
+	"INSECT_CICADA",
+	"INSECT_COCKROACH",
+	"INSECT_CRICKET",
+	"INSECT_DAMSELFLY",
+	"INSECT_DARKLING_BEETLE",
+	"INSECT_DRAGONFLY",
+	"INSECT_EARWIG",
+	"INSECT_FIREFLY",
+	"INSECT_FLEA",
+	"INSECT_FLY",
+	"INSECT_GRASSHOPPER",
+	"INSECT_HORNET",
+	"INSECT_LACEWING",
+	"INSECT_LADYBUG",
+	"INSECT_LOUSE",
+	"INSECT_MAGGOT",
+	"INSECT_MANTIS",
+	"INSECT_MAYFLY",
+	"INSECT_MOSQUITO",
+	"INSECT_MOTH",
+	"INSECT_SILVERFISH",
+	"INSECT_SCARAB_BEETLE",
+	"INSECT_SCORPIONFLY",
+	"INSECT_SNAKEFLY",
+	"INSECT_STONEFLY",
+	"INSECT_TERMITE",
+	"INSECT_THRIPS",
+	"INSECT_WASP",
+	"INSECT_WEEVIL",
+	"NEMATODE",
+	"LEECH",
+}</pre>
+<pre>local is_bloodsucking_by_key = {
+	ARACHNID_MITE=true,
+	ARACHNID_TICK=true,
+	INSECT_EARWIG=true,--有些是寄生性的
+	INSECT_FLEA=true,
+	INSECT_LOUSE=true,
+	INSECT_MAGGOT=true,
+	INSECT_THRIPS=true,--没有吸血报告，但确实咬人
+	NEMATODE=true,
+}</pre>
+<pre>creatures.night_creature.werebeast.werebug=function(tok)
+	local lines={}
+	local options={
+		spheres={
+			CHAOS=true,
+			ANIMALS=true,
+			NIGHT=true,
+			MOON=true
+		},
+		always_glowing_eyes=true,
+		use_werebeast_pcg=true, --若狂虫精灵图不知怎的存在则使用它们
+		animal_coloring_allowed=true,
+		no_tweak=true,
+		material_weakness=true,
+		humanoidable_only=true,
+		prioritize_bite=true,
+		force_ichor=true,
+		token=tok
+	}
+	options.night_creature_agile_pref=true
+	night_creature_universals(lines,options)
+	lines[#lines+1]="[NIGHT_CREATURE_HUNTER]"
+	lines[#lines+1]="[CAN_LEARN]"
+	lines[#lines+1]="[CAN_SPEAK]"
+	lines[#lines+1]="[NO_GENDER]"
+	lines[#lines+1]="[BONECARN]"
+	lines[#lines+1]="[CRAZED]"
+	if options.night_creature_strength_pref then
+		lines[#lines+1]="[PHYS_ATT_RANGE:STRENGTH:1000:1250:1500:2000:2250:2500:3000]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:AGILITY:450:550:700:750:800:850:900]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:TOUGHNESS:850:900:950:1000:1050:1100:1150]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:ENDURANCE:850:900:950:1000:1050:1100:1150]"
+		options.special_walk_speed=1000
+	elseif options.night_creature_agile_pref then
+		lines[#lines+1]="[PHYS_ATT_RANGE:STRENGTH:450:550:700:750:800:850:900]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:AGILITY:1000:1250:1500:2000:2250:2500:3000]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:TOUGHNESS:850:900:950:1000:1050:1100:1150]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:ENDURANCE:850:900:950:1000:1050:1100:1150]"
+		options.special_walk_speed=800;
+	elseif options.night_creature_strength_agile_pref then
+		lines[#lines+1]="[PHYS_ATT_RANGE:STRENGTH:1000:1150:1250:1500:2000:2250:2500]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:AGILITY:1000:1150:1250:1500:2000:2250:2500]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:TOUGHNESS:850:900:950:1000:1050:1100:1150]"
+		lines[#lines+1]="[PHYS_ATT_RANGE:ENDURANCE:850:900:950:1000:1050:1100:1150]"
+		options.special_walk_speed=850;
+	end
+	lines[#lines+1]="[PHYS_ATT_RANGE:RECUPERATION:450:1050:1150:1250:1350:1550:2250]"
+	lines[#lines+1]="[PHYS_ATT_RANGE:DISEASE_RESISTANCE:700:1300:1400:1500:1600:1800:2500]"
+	lines[#lines+1]="[MENT_ATT_RANGE:ANALYTICAL_ABILITY:1250:1500:1750:2000:2500:3000:5000]"
+	lines[#lines+1]="[MENT_ATT_RANGE:FOCUS:1250:1500:1750:2000:2500:3000:5000]"
+	lines[#lines+1]="[MENT_ATT_RANGE:WILLPOWER:1250:1500:1750:2000:2500:3000:5000]"
+	lines[#lines+1]="[MENT_ATT_RANGE:PATIENCE:0:333:666:1000:2333:3666:5000]"
+	lines[#lines+1]="[MENT_ATT_RANGE:MEMORY:1250:1500:1750:2000:2500:3000:5000]"
+	lines[#lines+1]="[MENT_ATT_RANGE:LINGUISTIC_ABILITY:450:1050:1150:1250:1350:1550:2250]"
+	lines[#lines+1]="[MENT_ATT_RANGE:MUSICALITY:0:333:666:1000:2333:3666:5000]"
+	lines[#lines+1]="[MENT_ATT_RANGE:SOCIAL_AWARENESS:700:1300:1400:1500:1600:1800:2500]"
+	lines[#lines+1]="[PERSONALITY:BASHFUL:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:STRESS_VULNERABILITY:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:FRIENDLINESS:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:DISDAIN_ADVICE:100:100:100]"
+	lines[#lines+1]="[PERSONALITY:CHEER_PROPENSITY:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:GRATITUDE:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:TRUST:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:ALTRUISM:0:0:0]"
+	lines[#lines+1]="[PERSONALITY:CRUELTY:100:100:100]"
+	add_regular_tokens(lines,options)
+	populate_sphere_info(lines,options)
+	lines[#lines+1]="[NATURAL_SKILL:WRESTLING:6]"
+	lines[#lines+1]="[NATURAL_SKILL:BITE:6]"
+	lines[#lines+1]="[NATURAL_SKILL:GRASP_STRIKE:6]"
+	lines[#lines+1]="[NATURAL_SKILL:STANCE_STRIKE:6]"
+	lines[#lines+1]="[NATURAL_SKILL:MELEE_COMBAT:6]"
+	lines[#lines+1]="[NATURAL_SKILL:DODGING:6]"
+	lines[#lines+1]="[NATURAL_SKILL:SITUATIONAL_AWARENESS:6]"
+	lines[#lines+1]="[NATURAL_SKILL:SNEAK:20]"
+	lines[#lines+1]="[DIFFICULTY:3]"
+	lines[#lines+1]="[LAIR:SIMPLE_BURROW:50]"
+	-- 随机挑一种虫子 rcp，与哺乳/爬行类标准兽化者不重叠
+	finalize_random_creature_types() -- 在它上面掷骰前运行是好做法
+	local rcp_key = pick_random_no_replace(arthropod_rcp) or "INSECT_MANTIS"
+	local rcp=random_creature_types[rcp_key]
+	local custom_desc_str = "it is crazed for blood and flesh"
+	-- 若它们吸血，也让它们成为吸血鬼
+	if rcp.must_suck_blood_through_proboscis or rcp.must_suck_blood_through_mouth or is_bloodsucking_by_key[rcp_key] then
+		lines[#lines+1]="[BLOODSUCKER]"
+		custom_desc_str = "it is crazed for warm blood"
+	end
+	-- 这种过程理应完全泛化
+	-- 适用于任何你想为之配专属关联互动的生物
+	-- 例如，你可以有一个 blessing（祝福），允许以某种方式
+	-- uncrazed transformation（不疯狂的转变）成某种专属生成的
+	-- 东西——至少，希望它对此足够稳健
+	local choice=generate_from_list(werebeast_origin_interactions,tok,rcp.name_string,options)
+	map_merge(options,choice.options)
+	local werebeast_choice_raws=choice.interaction or choice.raws
+	raws.register_interactions(werebeast_choice_raws)
+	add_body_size(lines,math.max(rcp.min_size,80000+trandom(11)*1000),options)
+	lines[#lines+1]="[CREATURE_TILE:165]" --Ñ
+	options.forced_color={
+		f=6,
+		b=0,
+		br=1
+	}
+	options.custom_desc_func=function(options)
+		return custom_desc_str
+	end
+	build_procgen_creature(rcp,lines,options)
+	lines[#lines+1]="[GO_TO_START]"
+	-- 去掉末尾第二第三个词，如 " beetle" 等
+	local short_name = rcp.name_string:gsub("%s(%w+)$","")
+	local name_str="were"..short_name..":were"..short_name.."s:were"..short_name.."]"
+	lines[#lines+1]="[NAME:"..name_str
+	lines[#lines+1]="[CASTE_NAME:"..name_str
+	return {raws=lines,weight=1}
+end</pre>
+</main>
+</body></html>

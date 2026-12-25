@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emotion - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Emotion" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Emotion.html">英文原页</a></nav>
+<h1>Emotion<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 316387（2026-06-27T20:42:42Z）· <a href="https://dwarffortresswiki.org/index.php/Emotion" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Emotion" title="DF2014:Emotion"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<table class="metadata plainlinks ambox ambox-notice" style="border-left: 10px solid #0f0;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_research_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文或本节因近期变化可能需要更新。</span></td></tr></tbody></table>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:452px;"><span class="img-ph">🖼 Emotions_preview2.png</span></div></div></div>
+<p>某些情形会唤起广泛情绪，正负皆有，影响生物的压力水平（<a href="Stress.html">stress</a> levels）。情绪反应可由当下体验、或重温长期记忆产生，受生物的特质（traits）、价值观（<a href="../pages/Values.html">values</a>）与需求（<a href="../pages/Needs.html">needs</a>）影响，对同一情形反应各异。生物近期体验的情绪（连同其情形配对列出）列在想法界面（<a href="../pages/Thoughts.html">thoughts</a> screen）中。</p>
+<p>不同想法可有不同“强度（strengths）”，表示该情绪对生物压力水平的影响（负数减压，正数增压），随时间流逝与人格而定。此想法强度再除以表中给出的 ‘Divider’（除数）数字。想法强度大致以颜色编码：正面想法为蓝或绿，强烈负面想法为红或黄。棕色想法是轻至中度负面，紫色和灰色基本中性。低强度情绪在压力极端时不再起效；具体说，除数 2 或 -2 者不能把单位放进最快乐或最不快乐桶，除数 4、-4、8、-8 者不能把单位放进次快乐或次不快乐桶。</p>
+<p>注意正面想法数值是负数，因它们减压。数值越接近 1 或 -1，对压力影响越强。</p>
+<p>矮人感受情绪的许多例子如下：</p>
+<div class="center"><div class="thumb tnone"><div class="thumbinner" style="width:452px;"><span class="img-ph">🖼 Emotions_v50_preview.png</span></div></div></div>
+<p>综合症（<a href="../pages/Syndromes.html">Syndromes</a>）可用 <code>CE_FEEL_EMOTION</code> 标签使生物感受特定情绪。</p>
+<p>当生物压力水平足够高时，某些负面情绪可能造成额外效果。这些情绪会在生物的一般状态界面显示一字符串。</p>
+<p>代码中总共定义了 170 种情绪，但目前仅 130 种已实现：</p>
+<table class="wikitable sortable">
+<tbody><tr><th>ID</th><th>情绪</th><th>除数</th><th>附加文本 / 高压时效果</th></tr>
+<tr><td>-1</td><td>Anything（任意）</td><td>0</td><td></td></tr>
+<tr><td>0</td><td>Acceptance（接纳）</td><td>-8</td><td></td></tr>
+<tr><td>1</td><td>Adoration（崇拜）</td><td>-1</td><td></td></tr>
+<tr><td>2</td><td>Affection（喜爱）</td><td>-2</td><td></td></tr>
+<tr><td>3</td><td><a href="../pages/Agitation.html">Agitation</a>（焦躁）</td><td>4</td><td></td></tr>
+<tr><td>4</td><td>Aggravation（恼怒）</td><td>4</td><td></td></tr>
+<tr><td>5</td><td>Agony（剧痛）</td><td>1</td><td>“Writhing in agony!”（痛苦地扭动！）</td></tr>
+<tr><td>6</td><td>Alarm（警觉）</td><td>4</td><td></td></tr>
+<tr><td>7</td><td>Alienation（疏离）</td><td>8</td><td></td></tr>
+<tr><td>8</td><td>Amazement（惊叹）</td><td>0</td><td></td></tr>
+<tr><td>9</td><td>Ambivalence（矛盾）</td><td>0</td><td></td></tr>
+<tr><td>10</td><td>Amusement（愉悦）</td><td>-4</td><td></td></tr>
+<tr><td>11</td><td>Anger（愤怒）</td><td>2</td><td></td></tr>
+<tr><td>12</td><td>Angst（焦虑苦闷）</td><td>1</td><td>“In existential crisis!”（存在主义危机！）生物躺地沉思人生意义，不移动。</td></tr>
+<tr><td>13</td><td>Anguish（痛苦）</td><td>1</td><td>“Anguished!”（痛苦！）生物躺地哭泣，不移动。</td></tr>
+<tr><td>14</td><td>Annoyance（烦恼）</td><td>8</td><td></td></tr>
+<tr><td>16</td><td>Anxiety（焦虑）</td><td>4</td><td></td></tr>
+<tr><td>17</td><td>Apathy（冷漠）</td><td>0</td><td></td></tr>
+<tr><td>19</td><td>Arousal（唤起）</td><td>-8</td><td></td></tr>
+<tr><td>20</td><td>Astonishment（震惊）</td><td>0</td><td></td></tr>
+<tr><td>22</td><td>Aversion（厌恶）</td><td>4</td><td></td></tr>
+<tr><td>23</td><td>Awe（敬畏）</td><td>0</td><td></td></tr>
+<tr><td>24</td><td>Bitterness（苦涩）</td><td>2</td><td></td></tr>
+<tr><td>25</td><td>Bliss（极乐）</td><td>-1</td><td></td></tr>
+<tr><td>26</td><td>Boredom（无聊）</td><td>8</td><td></td></tr>
+<tr><td>27</td><td>Caring（关怀）</td><td>-2</td><td></td></tr>
+<tr><td>29</td><td>Confusion（困惑）</td><td>8</td><td></td></tr>
+<tr><td>30</td><td>Contempt（轻蔑）</td><td>4</td><td></td></tr>
+<tr><td>31</td><td>Contentment（满足）</td><td>-8</td><td></td></tr>
+</tbody></table>
+<tr><td>34</td><td>Defeat（战败）</td><td>2</td><td></td></tr>
+<tr><td>35</td><td>Dejection（沮丧）</td><td>4</td><td></td></tr>
+<tr><td>36</td><td>Delight（喜悦）</td><td>-1</td><td></td></tr>
+<tr><td>39</td><td>Despair（绝望）</td><td>1</td><td></td></tr>
+<tr><td>40</td><td>Disappointment（失望）</td><td>8</td><td></td></tr>
+<tr><td>41</td><td>Disgust（厌恶）</td><td>4</td><td></td></tr>
+<tr><td>42</td><td>Disillusionment（幻灭）</td><td>8</td><td></td></tr>
+<tr><td>43</td><td>Dislike（不喜欢）</td><td>8</td><td></td></tr>
+<tr><td>44</td><td>Dismay（惊愕）</td><td>2</td><td></td></tr>
+<tr><td>45</td><td>Displeasure（不快）</td><td>8</td><td></td></tr>
+<tr><td>46</td><td>Distress（悲痛）</td><td>2</td><td></td></tr>
+<tr><td>47</td><td>Doubt（怀疑）</td><td>8</td><td></td></tr>
+<tr><td>49</td><td>Eagerness（渴望）</td><td>-4</td><td></td></tr>
+<tr><td>51</td><td>Elation（得意）</td><td>-2</td><td></td></tr>
+<tr><td>52</td><td>Embarrassment（尴尬）</td><td>8</td><td></td></tr>
+<tr><td>53</td><td><a href="../pages/Empathy.html">Empathy</a>（共情）</td><td>-2</td><td></td></tr>
+<tr><td>54</td><td>Emptiness（空虚）</td><td>4</td><td></td></tr>
+<tr><td>55</td><td>Enjoyment（享受）</td><td>-8</td><td></td></tr>
+<tr><td>57</td><td>Enthusiasm（热情）</td><td>-8</td><td></td></tr>
+<tr><td>59</td><td>Euphoria（狂喜）</td><td>-1</td><td></td></tr>
+<tr><td>60</td><td>Exasperation（恼火）</td><td>8</td><td></td></tr>
+<tr><td>61</td><td>Excitement（兴奋）</td><td>-2</td><td></td></tr>
+<tr><td>62</td><td>Exhilaration（振奋）</td><td>-2</td><td></td></tr>
+<tr><td>63</td><td>Expectancy（期待）</td><td>-8</td><td></td></tr>
+<tr><td>64</td><td>Fear（恐惧）</td><td>1</td><td>“Experiencing mortal fear!”（经历致命恐惧！）</td></tr>
+<tr><td>65</td><td>Ferocity（凶猛）</td><td>2</td><td></td></tr>
+<tr><td>66</td><td>Fondness（钟爱）</td><td>-8</td><td></td></tr>
+<tr><td>67</td><td>Freedom（自由）</td><td>-4</td><td></td></tr>
+<tr><td>68</td><td>Fright（惊吓）</td><td>2</td><td></td></tr>
+<tr><td>69</td><td>Frustration（挫败）</td><td>8</td><td></td></tr>
+<tr><td>71</td><td>Gaiety（快活）</td><td>-2</td><td></td></tr>
+<tr><td>73</td><td>Glee（欢欣）</td><td>-2</td><td></td></tr>
+<tr><td>74</td><td>Gloom（阴郁）</td><td>4</td><td></td></tr>
+<tr><td>75</td><td>Glumness（愁闷）</td><td>8</td><td></td></tr>
+<tr><td>76</td><td>Gratitude（感激）</td><td>-4</td><td></td></tr>
+<tr><td>78</td><td>Grief（悲伤）</td><td>2</td><td></td></tr>
+<tr><td>79</td><td>Grim Satisfaction（严峻满足）</td><td>0</td><td></td></tr>
+<tr><td>80</td><td>Grouchiness（暴躁）</td><td>8</td><td></td></tr>
+<tr><td>81</td><td>Grumpiness（脾气坏）</td><td>8</td><td></td></tr>
+<tr><td>82</td><td>Guilt（内疚）</td><td>4</td><td></td></tr>
+<tr><td>83</td><td><a href="../pages/Happiness.html">Happiness</a>（幸福）</td><td>-2</td><td></td></tr>
+<tr><td>84</td><td>Hatred（仇恨）</td><td>2</td><td></td></tr>
+<tr><td>86</td><td>Hope（希望）</td><td>-2</td><td></td></tr>
+<tr><td>87</td><td>Hopelessness（绝望）</td><td>2</td><td></td></tr>
+<tr><td>88</td><td>Horror（恐怖）</td><td>1</td><td>“Overwhelmed by horror!”（被恐怖淹没！）</td></tr>
+<tr><td>90</td><td>Humiliation（羞辱）</td><td>4</td><td></td></tr>
+<tr><td>95</td><td>Insult（侮辱）</td><td>4</td><td></td></tr>
+<tr><td>96</td><td>Interest（兴趣）</td><td>-8</td><td></td></tr>
+<tr><td>97</td><td>Irritation（烦躁）</td><td>8</td><td></td></tr>
+<tr><td>98</td><td>Isolation（孤立）</td><td>4</td><td></td></tr>
+<tr><td>100</td><td>Jolliness（开朗）</td><td>-4</td><td></td></tr>
+<tr><td>101</td><td>Joviality（快活）</td><td>-2</td><td></td></tr>
+<tr><td>102</td><td>Joy（喜悦）</td><td>-1</td><td></td></tr>
+<tr><td>103</td><td>Jubilation（狂欢）</td><td>-1</td><td></td></tr>
+<tr><td>104</td><td>Loathing（憎恶）</td><td>2</td><td></td></tr>
+<tr><td>105</td><td>Loneliness（孤独）</td><td>4</td><td></td></tr>
+<tr><td>107</td><td>Love（爱）</td><td>-1</td><td></td></tr>
+<tr><td>109</td><td>Lust（欲望）</td><td>-8</td><td></td></tr>
+<tr><td>111</td><td>Misery（痛苦）</td><td>1</td><td>“Wallowing in misery!”（沉溺痛苦！）生物躺地哭泣不移动。</td></tr>
+<tr><td>112</td><td>Mortification（羞愧）</td><td>2</td><td></td></tr>
+<tr><td>114</td><td>Nervousness（紧张）</td><td>8</td><td></td></tr>
+<tr><td>115</td><td>Nostalgia（怀旧）</td><td>-8</td><td></td></tr>
+<tr><td>116</td><td>Optimism（乐观）</td><td>-4</td><td></td></tr>
+<tr><td>117</td><td>Outrage（愤慨）</td><td>2</td><td></td></tr>
+<tr><td>118</td><td>Panic（恐慌）</td><td>1</td><td></td></tr>
+<tr><td>119</td><td><a href="../pages/Patience.html">Patience</a>（耐心）</td><td>-8</td><td></td></tr>
+<tr><td>120</td><td>Passion（激情）</td><td>-2</td><td></td></tr>
+<tr><td>121</td><td>Pessimism（悲观）</td><td>8</td><td></td></tr>
+<tr><td>123</td><td>Pleasure（愉悦）</td><td>-4</td><td></td></tr>
+<tr><td>124</td><td>Pride（自豪）</td><td>-4</td><td></td></tr>
+<tr><td>125</td><td>Rage（狂怒）</td><td>1</td><td>“<a href="../pages/Enraged.html">Enraged</a> at all enemies!”（对一切敌人狂怒！）造成 Enraged。</td></tr>
+<tr><td>126</td><td>Rapture（狂喜）</td><td>-1</td><td></td></tr>
+<tr><td>127</td><td>Rejection（被拒）</td><td>4</td><td></td></tr>
+<tr><td>128</td><td>Relief（宽慰）</td><td>-2</td><td></td></tr>
+<tr><td>129</td><td>Regret（遗憾）</td><td>8</td><td></td></tr>
+<tr><td>130</td><td>Remorse（悔恨）</td><td>4</td><td></td></tr>
+<tr><td>131</td><td>Repentance（悔过）</td><td>-2</td><td></td></tr>
+<tr><td>132</td><td>Resentment（怨恨）</td><td>8</td><td></td></tr>
+<tr><td>134</td><td>Righteous Indignation（义愤）</td><td>8</td><td></td></tr>
+<tr><td>135</td><td>Sadness（悲伤）</td><td>4</td><td></td></tr>
+<tr><td>136</td><td>Satisfaction（满足）</td><td>-8</td><td></td></tr>
+<tr><td>138</td><td>Self Pity（自怜）</td><td>8</td><td></td></tr>
+<tr><td>140</td><td>Servile（卑躬）</td><td>0</td><td></td></tr>
+<tr><td>141</td><td>Shaken（震撼）</td><td>1</td><td>“Shaken to the core!”（震撼至核心！）</td></tr>
+<tr><td>142</td><td>Shame（羞耻）</td><td>4</td><td></td></tr>
+<tr><td>143</td><td>Shock（震惊）</td><td>1</td><td>“In emotional shock!”（情感震惊！）</td></tr>
+<tr><td>148</td><td>Suspicion（怀疑）</td><td>8</td><td></td></tr>
+<tr><td>149</td><td>Sympathy（同情）</td><td>-8</td><td></td></tr>
+<tr><td>150</td><td>Tenderness（温柔）</td><td>-2</td><td></td></tr>
+<tr><td>152</td><td>Terror（恐惧）</td><td>1</td><td>“Overcome by terror!”（被恐惧压倒！）生物逃离敌人。战斗高压默认行为。</td></tr>
+<tr><td>153</td><td>Thrill（刺激）</td><td>-2</td><td></td></tr>
+<tr><td>155</td><td>Triumph（凯旋）</td><td>-2</td><td></td></tr>
+<tr><td>156</td><td>Uneasiness（不安）</td><td>8</td><td></td></tr>
+<tr><td>157</td><td>Unhappiness（不快）</td><td>4</td><td></td></tr>
+<tr><td>158</td><td>Vengefulness（复仇心）</td><td>4</td><td></td></tr>
+<tr><td>160</td><td>Wonder（惊奇）</td><td>-8</td><td></td></tr>
+<tr><td>161</td><td>Worry（忧虑）</td><td>8</td><td></td></tr>
+<tr><td>162</td><td>Wrath（震怒）</td><td>1</td><td></td></tr>
+<tr><td>163</td><td>Zeal（热情）</td><td>-4</td><td></td></tr>
+<tr><td>167</td><td>Restless（坐立不安）</td><td>8</td><td></td></tr>
+<tr><td>168</td><td>Admiration（钦佩）</td><td>-8</td><td></td></tr>
+</tbody></table>
+<p>注：源表 ID 稀疏（130 已实现 / 170 定义），上表按源已实现 ID 逐行收录（-1 至 168，含空缺编号源未实现）。</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

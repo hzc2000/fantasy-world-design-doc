@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecart logic - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Minecart_logic" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Minecart_logic.html">英文原页</a></nav>
+<h1>Minecart logic<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML · 修订 310261（2025-07-12T23:45:07Z）· <a href="https://dwarffortresswiki.org/index.php/Minecart_logic" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output"><table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_migrant_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文由 <a href="https://dwarffortresswiki.org/index.php/DF2014:Minecart_logic" title="DF2014:Minecart logic">DF2014:Minecart logic</a> 迁移而来，对当前 DF 版本（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。</span></td></tr></tbody></table>
+<table class="vertical-navbox nowraplinks" cellspacing="5" cellpadding="0" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><th style="padding:0.2em 0.4em 0.2em;font-size:145%;"><a href="Computing.html" title="Computing">计算（Computing）</a></th></tr>
+<tr><th style="padding:0.1em;">逻辑（<a href="../pages/Logic.html">Logic</a>）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px;"><a href="Animal_logic.html" title="Animal logic">Animal</a> · <a href="Creature_logic.html" title="Creature logic">Creature</a> · <a href="Fluid_logic.html" title="Fluid logic">Fluid</a> · <a href="Mechanical_Logic.html" title="Mechanical logic">Mechanical</a> · <a href="Minecart_logic.html" title="Minecart logic">Minecart</a></td></tr>
+<tr><th style="padding:0.1em;">部件（Components）</th></tr>
+<tr><td style="padding:0 0.1em 0.4em;font-size: 12px;"><a href="Adder_(Computing).html" title="Adder (Computing)">Adder</a> · <a href="Memory_(computing).html" title="Memory (computing)">Memory</a> · <a href="Repeater.html" title="Repeater">Repeater</a></td></tr></tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Minecart_logic" title="DF2014:Minecart logic"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍的是 DF 当前版本。<br />请注意，有些内容可能仍需要更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="text-decoration:none; color:#ff0000">!!UNKNOWN!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<div class="thumb tright"><div class="thumbinner" style="width:272px;"><span class="img-ph">🖼 7x191.PNG</span></div></div>
+<p>矿车加入 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i>，为雄心勃勃的要塞管理者打开了新的、令人兴奋的逻辑与计算可能。基于矿车的逻辑门和存储单元易于建造、反应迅速，甚至无需动力、水或生物就能建造。你的医生将得到的训练只是用矿车计算的众多理由之一！</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1"><a href="#Techniques_and_Circuits"><span class="toctext">技术与电路</span></a><ul>
+<li class="toclevel-2"><a href="#Key"><span class="toctext">图例</span></a></li>
+<li class="toclevel-2"><a href="#Power_to_signal"><span class="toctext">动力转信号</span></a></li>
+<li class="toclevel-2"><a href="#Newton.27s_Cradle_Memory"><span class="toctext">牛顿摇篮存储器</span></a></li>
+<li class="toclevel-2"><a href="#Continuous_roller_OR"><span class="toctext">连续滚筒 OR</span></a></li>
+<li class="toclevel-2"><a href="#Roller_switched_AND"><span class="toctext">滚筒切换 AND</span></a></li>
+<li class="toclevel-2"><a href="#Resetting_bridge-derailment_AND"><span class="toctext">复位桥脱轨 AND</span></a></li>
+<li class="toclevel-2"><a href="#MPL_NOT"><span class="toctext">MPL NOT</span></a></li>
+<li class="toclevel-2"><a href="#Other_techniques_and_gates"><span class="toctext">其他技术与逻辑门</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#Integration_with_other_disciplines"><span class="toctext">与其他学科结合</span></a><ul>
+<li class="toclevel-2"><a href="#Mechanical_logic"><span class="toctext">机械逻辑</span></a></li>
+<li class="toclevel-2"><a href="#Creature_logic"><span class="toctext">生物逻辑</span></a></li>
+<li class="toclevel-2"><a href="#Fluid_logic"><span class="toctext">流体逻辑</span></a></li></ul></li>
+<li class="toclevel-1"><a href="#See_also"><span class="toctext">参见</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Techniques_and_Circuits">技术与电路</span></h2>
+<p>矿车接收输入、计算、交付输出的技术有许许多多。本文不求技术与电路的完整清单；感兴趣的读者应自行进一步调查。下面例子兼选展示了多种技术与常见逻辑门。</p>
+<h3><span class="mw-headline" id="Key">图例</span></h3>
+<p>恰当绘制矿车逻辑装置图可能很困难；每个 <a href="../pages/Z.html">z</a> 层每个方格最多需要显示四个切片（<a href="../pages/Track.html">track</a> 轨道、<a href="../pages/Ramp.html">ramp</a> 斜坡、<a href="Furniture.html">furniture</a> 家具、<a href="Minecart.html">minecart</a> 矿车），它们可彼此叠放。为简化，斜坡显示在家具层，某些切片必要时可省略。较低切片的部件在较高切片未被新部件改变时也显示在较高层，以给读者方位感。墙 O 通常只在电路运行必需处显示，且只画成柱序列以免与轨道混淆。未雕刻地板 , 有时其他部件需要，但当然可按需磨平。轨道方向以 ║ ═ ╗ ╝ ╚ ╔ ╩ 布局，以带 ╨ ╥ ╡ ╞ 的方格收尾。矿车 ■ 被滚筒向东 ╟ 西 ╢ 北 ╧ 或南 ╤ 加速，被轨道挡块 ≡ 减速。滚筒经齿轮组控制，接合 ☼ 或脱开 ☼，通常连到足够动力 P。压力板 ^ 提供输出，有时还调制电路本身。上 ▲ 下 ▼ 斜坡可能是穿层或改变矿车速度所必需的；在某些视图中它们可能有顶或覆以空格 。舱口盖 ¢ 与可伸缩桥 ╬ 常用来控制矿车路径。必要时，每电路说明中有澄清。</p>
+<h3><span class="mw-headline" id="Power_to_signal">动力转信号</span></h3>
+<pre>  O       O
+  ╥,      ╤☼
+  ║       ^P
+  ╨,      ╧☼
+  O       O
+track furniture</pre>
+<p>在这个最简单的设计中，当齿轮组 ☼ 有动力 P 时，输出板发送开信号。动力丢失时，矿车停到南或北滚筒格上，输出板发送关信号。</p>
+<p>此装置非常通用。留作读者练习：替代建造可导致边沿检测或中继器设计。</p>
+<h3><span class="mw-headline" id="Newton.27s_Cradle_Memory">牛顿摇篮存储器</span></h3>
+<p>TinyPirate 的牛顿摇篮存储单元既因其小占地著称，也因展示了矿车的一条重要原理。当北齿轮组 ☼ 被短暂接合，北滚筒 ╤ 通电，把北矿车 ■ 弹向南矿车 ■。南矿车随后离开输出板 ^，停到南（未通电）滚筒上。当南齿轮组被短暂接合，情形反转：南矿车停到输出板上，把北矿车撞到北（未通电）滚筒上——回到其初始状态。压力板是短暂接合齿轮组的实用手段。若预期冒险模式使用，宜把滚筒延伸到空轨道上方，因为冒险模式中压力板接合时间不够长、不足以推动两辆车，导致设置不正。</p>
+<pre>  O       O        O
+  ╥,      ╤☼P      ■☼P
+  ║       ║        ║
+  ║       ^        ■
+  ╨,      ╧☼P      ╧☼P
+  O       O        O
+track furniture minecart</pre>
+<h3><span class="mw-headline" id="Continuous_roller_OR">连续滚筒 OR</span></h3>
+<p>Veylon 的滚筒 OR 用一辆逆时针行走的矿车、经单格滚筒传动力原理，连续评估两个操作数。任一输入 ☼ 接合，动力 P 传到最南的 S-&gt;N 滚筒 ╧。尽管矿车留下对角速度，墙可防止脱轨。两输入都未接合时，矿车继续经 T 形路口向东，错过输出板 ^。</p>
+<pre> ╔═╗═╗   ╔═╗═╗
+ ║ ║O║   ║ ^O║
+ ║ ║O║   ╤☼╧O║
+ ║ ║O║  P╤☼╧O║
+ ╚═╩═╝   ╚═╧═╝
+track   furniture</pre>
+<h3><span class="mw-headline" id="Roller_switched_AND">滚筒切换 AND</span></h3>
+<p>Larix 的滚筒切换 AND 利用滚筒行为，避开麻烦的对角速度。它可能令人困惑，无论是滚筒方向反直觉，还是滚筒对信号的响应方式。当矿车遇到任一已激活的（即最后收到信号为 off（关））S-&gt;N 滚筒 ╧ 时，其速度完全重写并反向，把它送上替代的（顺时针）路径。若两个滚筒都未激活（即两者最后收到的都是 on（开）），轨道弯甩将被忽略，矿车直接向南行走，越过输出板 ^。</p>
+<pre>   ║       ║
+   ╔╗     P╧╗
+   ║║      ║║
+   ╔╗     P╧╗
+   ║║      ^║
+   ╚╗      ╚╗
+track   furniture</pre>
+<h3><span class="mw-headline" id="Resetting_bridge-derailment_AND">复位桥脱轨 AND</span></h3>
+<pre> O.═.  O▼═▼   O¢═▼
+      
+
+      
+track  ramp  furniture
+z+1
+     O     O      O
+ O╔O╗  O▲O▲   O▲O▲
+  ╚═╚O  ╚═▲O   ╬^▲O
+  ╚═╝   ╚═╝    ╚═╝
+track  ramp  furniture
+z+0</pre>
+<p>门东面的墙用于防止矿车脱轨。</p>
+<p>当黄色舱口盖 ¢ 与绿色可伸缩桥 ╬ 都打开时，本电路中的矿车做持续回路，反复触发输出板 ^。任一关闭时，输出板永不激活。桥关闭时，矿车脱轨到南侧路径、避开输出板。舱口关闭时，矿车无法落入西北斜坡，于是停在上层西北方格上，直到舱口打开。</p>
+<p>使用这样的门有许多顾虑。桥在矿车下方变状态时矿车可被甩飞（若发生，矿车似乎以随机方向获得速度，可能使其脱轨、减速甚至停住），可惜舱口盖在平轨道上不能提供相同的脱轨效果。此外，因为矿车从不恰在同一时刻评估两个操作数，此门可能在两操作数实际上都不是真的（即最后收到 on 信号）同时输出（尽管通常不是大麻烦，因为矿车踩上舱口与桥之间的延迟约 8 步）。</p>
+<p>这不总是问题，但此行为为 AND 门所共有。矛盾的是，一种解法是经一个额外的 AND 门调节你的输入；本设计展示如何做到。当大量此类电路建成、且它们所有舱口都连到单个拉杆上时，快速拨动（开与关）那拉杆可保证你的所有电路同时触发——即，让你的所有输入为下一计算同时变状态。矿车随后回到舱口顶部的原位，准备下一次拨动你的时钟拉杆。</p>
+<p>同样值得注意的是中部东侧的 impulse ramp（冲量斜坡），让矿车保持足够速度完成此电路。这类冲量斜坡可用于制作无动力门。然而，其行为反直觉，应仅以极其谨慎使用。</p>
+<h3><span class="mw-headline" id="MPL_NOT">MPL NOT</span></h3>
+<pre> 
+O,       O,
+track    ramp
+z+2
+   ╔═╗      ╔═╗      ╔═╗
+O══..╝   O▲═▼▼╝   O▲^▼¢╝
+track    ramp   furniture
+z+1
+ 
+OOO══O   OOO▲▲O
+track    ramp
+z+0</pre>
+<p>Larix 的无动力逻辑门，通过使用成对冲量斜坡与控制的不仅是路径、还有运动方向的舱口，避免了困扰许多矿车设计的可靠性和延迟问题。当输入舱口 ¢ 打开时，行走于图中电路的矿车会落入逆时针路径，无论其初始速度方向如何。但舱口关闭时，矿车不能逆时针走，而是被加速到顺时针方向、落到输出板 ^ 上。它随后会在最东与最西斜坡之间振荡，直至舱口打开，届时恢复逆时针运动。</p>
+<p>高速矿车使用斜坡可能需要像 z+2 所示那样的天花板。天花板确切性质（地板、墙）不重要。图中有些墙对设计并非必需，是画出来帮助读者定向的。</p>
+<h3><span class="mw-headline" id="Other_techniques_and_gates">其他技术与逻辑门</span></h3>
+<p>任何逻辑门都可用所示的组合做出。例如 NAND 是 NOT AND；XOR 是 OR AND (NOT AND)。时钟与边沿检测有建议且已证设计存在（若非本页）。但上面的例子是因其展示的不同技术而选的。感兴趣的读者应进一步研究，或设计自己的门。</p>
+<p>门可用于阻挡矿车在电路中行走，或防止脱轨，尽管为可靠性，须注意门不能在矿车运动中变状态，否则可能卡在矿车顶上。防洪闸不会以这种方式卡住，尽管它们引入一些延迟。不同重量的矿车配合只在某一种重量时触发的压力板，可用于某些设计；Bloodbeard 的 fantastically tiny（极其袖珍）载重调整存储单元是好例。滚筒可垂直于轨道使用，使车脱轨并赋予对角速度。可切换轨道挡块可阻止或允许脱轨。可能性远未穷尽——那还是假定你只对实用技术感兴趣时。</p>
+<h2><span class="mw-headline" id="Integration_with_other_disciplines">与其他学科结合</span></h2>
+<p>矿车逻辑没有理由孤立使用。与其他逻辑学科结合，能让你在每种擅长处用它、在薄弱处避开它。</p>
+<h3><span class="mw-headline" id="Mechanical_logic">机械逻辑</span></h3>
+<p>这是最明显的选项。机械逻辑有难以置信的速度潜力，却需要某种介质来产生有用信号或制造延迟（从而制造中继器），且很难用齿轮组作存储单元。矿车逻辑恰恰擅长这些任务。基于矿车的动力转信号与存储小而快。基于矿车的延迟可精确调准。矿车逻辑的优越性使水对这些用途过时。</p>
+<h3><span class="mw-headline" id="Creature_logic">生物逻辑</span></h3>
+<p>矿车逻辑、尤其是 Larix 的无动力 MPL 逻辑，已取代生物逻辑成为最后手段之逻辑（无动力与流体时）或首选之逻辑（在设好动力或取得流体前就要计算时）。不过，对 borg logic（博格逻辑）爱好者，与矿车结合描绘出有趣的可能性。很难想象比带 “<a href="../pages/Push.html">push</a> always after x days”（x 天后总是推）条件的矿车更简单的时钟了，且被引导的矿车对矮人路径提供前所未有的控制。</p>
+<h3><span class="mw-headline" id="Fluid_logic">流体逻辑</span></h3>
+<p>矿车逻辑的表现在流体逻辑之上已足够优越、大多取代了它。但自动流体输送问题可能最好用一些流体逻辑技术解决，也可能给想用矿车流体容量计算的人一些蠢矮人把戏启示。</p>
+<h2><span class="mw-headline" id="See_also">参见</span></h2>
+<ul><li>BloodBeard 的 Minecart <a href="../pages/Dwarfputing.html">Dwarfputing</a> Ideas 帖子。</li>
+<li>TinyPirate 的 Minecart Logic 101 教学视频。</li>
+<li>基于舱口切换矿车的无动力逻辑。按此设计学说构建的逻辑门。</li></ul>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

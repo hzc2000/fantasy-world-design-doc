@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faction - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Faction" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Faction.html">英文原页</a></nav>
+<h1>Faction<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 321774（2026-10-16T01:15:46Z）· <a href="https://dwarffortresswiki.org/index.php/Faction" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Faction" title="DF2014:Faction"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><b>Factions（派系）</b>决定<a href="Creature.html" title="Creature">生物</a>彼此在场时的反应方式——世界充满对你不幸矮人的危险，几乎一切都在试图杀死他们；幸运的是，这些危险彼此之间也大多怀敌意。这种对立派系之间的对抗在要塞模式和<a href="Adventurer_mode.html" title="Adventurer mode">冒险者模式</a>中都会发生；明智的玩家会确保它们相互削弱、而不是联合起来对付你的要塞或冒险者。
+</p><p>在<a href="Object_testing_arena.html" title="Object testing arena">物体测试竞技场</a>中，每个创建出来的生物都可归属一个派系（游戏内称 “side”）。生物对其派系内的其他生物友善，对任何其他生物都怀敌意。总共有 9999 个派系，还有一个对所有其他生物都怀敌意的 “independent”（独立）选项。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Faction_relative_hostility"><span class="tocnumber">1</span> <span class="toctext">派系相对敌对关系</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Entities_and_civilizations"><span class="tocnumber">2</span> <span class="toctext">实体与文明</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Undead_and_night_creatures"><span class="tocnumber">3</span> <span class="toctext">亡灵与夜生物</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Levels_of_conflict"><span class="tocnumber">4</span> <span class="toctext">冲突等级</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Bandits_and_criminals"><span class="tocnumber">5</span> <span class="toctext">匪徒与罪犯</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Insurrections"><span class="tocnumber">6</span> <span class="toctext">叛乱</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Intelligent_wildlife"><span class="tocnumber">7</span> <span class="toctext">有智慧的野生生物</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Tamed_enemies"><span class="tocnumber">8</span> <span class="toctext">已驯服的敌人</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Miscellaneous"><span class="tocnumber">9</span> <span class="toctext">其他</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Loyalty_cascade"><span class="tocnumber">10</span> <span class="toctext">忠诚连锁</span></a>
+<ul>
+<li class="toclevel-2 tocsection-11"><a href="#Attacking_merchants_from_your_mountainhome"><span class="tocnumber">10.1</span> <span class="toctext">攻击你山之家的商人</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Attempting_to_tame_enemy_mounts"><span class="tocnumber">10.2</span> <span class="toctext">试图驯服敌人坐骑</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Attacking_a_werebeast_in_dwarven_form"><span class="tocnumber">10.3</span> <span class="toctext">攻击矮人形态的兽人化者</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Attacking_a_berserk_citizen_or_werebeast_in_wereform"><span class="tocnumber">10.4</span> <span class="toctext">攻击狂暴公民或兽形态的兽人化者</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#How_to_deal_with_loyalty_cascades"><span class="tocnumber">10.5</span> <span class="toctext">如何处理忠诚连锁</span></a>
+<ul>
+<li class="toclevel-3 tocsection-16"><a href="#DFHack"><span class="tocnumber">10.5.1</span> <span class="toctext">DFHack</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Faction_relative_hostility">派系相对敌对关系</span></h2>
+<p>下表显示不同派系相遇时的行为：
+</p>
+<table class="wikitable">
+<tbody><tr bgcolor="#dddddd"><td></td><td><b><a href="Dwarf.html" title="Dwarf">Dwarves</a></b></td><td><b><a href="Elf.html" title="Elf">Elves</a></b></td><td><b><a href="Human.html" title="Human">Humans</a></b></td><td><b><a href="Goblin.html" title="Goblin">Goblins</a></b></td><td><b><a href="Kobold.html" title="Kobold">Kobolds</a></b></td><td><b><a href="Necromancer.html" title="Necromancer">Necromancers</a></b></td><td><b><a href="Undead.html" title="Undead">Undead</a></b></td><td><b><a href="Surroundings.html" title="Surroundings">Wildlife</a></b></td><td><b><a href="Animal_people.html" class="mw-redirect" title="Animal people">Cave civs</a></b><sup>2</sup></td><td><b><a href="Semi-megabeast.html" title="Semi-megabeast">(Semi-)</a><a href="Megabeast.html" title="Megabeast">Megabeasts</a></b></td><td><b><a href="Demon.html" title="Demon">HFS</a></b></td><td><b><a href="Werebeast.html" title="Werebeast">Werebeasts</a></b><sup>3</sup></td></tr>
+<tr><td><b><a href="../pages/Dwarves.html">Dwarves</a></b></td><td style="background-color:#cfc">友善</td><td style="background-color:#cfc">友善<sup>1</sup></td><td style="background-color:#cfc">友善<sup>1</sup></td><td style="background-color:#fcc">敌对<sup>1</sup></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Elves.html">Elves</a></b></td><td style="background-color:#cfc">友善<sup>1</sup></td><td style="background-color:#cfc">友善</td><td style="background-color:#cfc">友善<sup>1</sup></td><td style="background-color:#fcc">敌对<sup>1</sup></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Humans.html">Humans</a></b></td><td style="background-color:#cfc">友善<sup>1</sup></td><td style="background-color:#cfc">友善<sup>1</sup></td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对<sup>1</sup></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对<sup>4</sup></td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Goblins.html">Goblins</a></b></td><td style="background-color:#fcc">敌对<sup>1</sup></td><td style="background-color:#fcc">敌对<sup>1</sup></td><td style="background-color:#fcc">敌对<sup>1</sup></td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对<sup>4</sup></td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Kobolds.html">Kobolds</a></b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b>Necromancers</b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Undead.html">Undead</a></b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b>Wildlife</b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td>变化<sup>5</sup></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Cave.html">Cave</a> civs</b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b>(Semi-)<a href="../pages/Megabeasts.html">Megabeasts</a></b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/HFS.html">HFS</a></b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#cfc">友善</td><td style="background-color:#fcc">敌对</td></tr>
+<tr><td><b><a href="../pages/Werebeasts.html">Werebeasts</a></b></td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td style="background-color:#fcc">敌对</td><td>变化<sup>3</sup></td></tr></tbody></table>
+<p><sup>1</sup><small>高级文明受<a href="Diplomat.html" title="Diplomat">外交</a>机制约束，可能例行根据<a href="World_generation.html" title="World generation">世界生成</a>与各文明<a href="Ethics.html" class="mw-redirect" title="Ethics">伦理</a>开战或缔结和平条约。一方面，对精灵或人类的战争并不罕见；另一方面，哥布林几乎总是对其他所有人怀敌意。</small>
+</p><p><sup>2</sup><small>洞穴文明总是对冒险者怀敌意，通常对你的矮人也怀敌意。它们面对<a href="Megabeast.html" title="Megabeast">巨兽</a>时常会变得友善。请注意，此行为不适用于大多数<a href="Animal_people.html" class="mw-redirect" title="Animal people">兽人</a>，它们单纯被当作野生动物看待。</small>
+</p><p><sup>3</sup><small><a href="Werebeast.html" title="Werebeast">兽人化者</a>在满月时会从正常形态所属的文明切换到一个特殊的、取决于物种的派系。不同物种的兽人化者彼此怀敌意。</small>
+</p><p><sup>4</sup><small><a href="HFS.html" class="mw-redirect" title="HFS">HFS</a> 居住者常控制一个哥布林文明，有时通过冒充其神灵成为人类文明统治者。其他 HFS 居住者通常怀敌意。</small>
+</p><p><sup>5</sup><small><code><a href="Creature_Token.html#LARGE_PREDATOR" title="Creature token">[LARGE_PREDATOR]</a></code> 生物会攻击远小于自身的任何东西。大多数其他情况下，野生动物会从非 <code><a href="Creature_Token.html#BENIGN" title="Creature token">[BENIGN]</a></code> 的野生动物身边逃开。两个 <code><a href="Creature_Token.html#BENIGN" title="Creature token">[BENIGN]</a></code> 野生动物会彼此无视。</small>
+</p>
+<h2><span class="mw-headline" id="Entities_and_civilizations">实体与文明</span></h2>
+<p><i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中可创建四种实体‘派系’，尽管原版只用其中三种。这些派系由<a href="Entity_token.html#BABYSNATCHER" title="Entity token">Entity token#BABYSNATCHER</a> 或 <a href="Entity_token.html#ITEM_THIEF" title="Entity token">Entity token#ITEM_THIEF</a> 标记的有无决定，所以四派系可称为 Civilized（文明的，无上述标记）、<a href="../pages/Baby.html">Baby</a><a href="Snatcher.html" class="mw-redirect" title="Snatcher">snatchers</a>（偷婴者）、<a href="../pages/Item.html">Item</a> <a href="Thief.html" title="Thief">Thieves</a>（偷物贼）和 Babysnatching Item <a href="../pages/Thieves.html">Thieves</a>（偷婴偷物贼，原版 DF 中不存在）。同派系成员在要塞模式中与你<a href="Trade.html" class="mw-redirect" title="Trade">贸易</a>，其他所有派系成员可能<a href="Invader.html" title="Invader">入侵</a>你。这与处于<a href="War.html" title="War">战争</a>状态的文明不同——后者由<a href="Ethics.html" class="mw-redirect" title="Ethics">伦理</a>对立决定。（一个对立派系文明若<i>还</i>与你处于战争状态，只会更猛地围攻你。）
+</p><p>一般而言，<a href="Civilization.html" title="Civilization">文明</a>关系会覆盖生物起初可能有的任何忠诚。因此：
+</p>
+<ul><li>被征服并以其他方式并入的外来文明人口将永远忠于该文明，在要塞和冒险模式中皆然，<i>除</i><a href="Insurrection.html" title="Insurrection">叛乱</a>之外无例外。</li></ul>
+<ul><li>被哥布林劫掳并养育的外来生物将忠于其哥布林文明、并对非哥布林文明（包括你的要塞）怀敌意。这也包括它们的后代——这意味着某些哥布林文明可能被<i>掏空</i>哥布林，却仍向你的要塞派出围攻（由人类、矮人、精灵等组成）和伏击。</li></ul>
+<ul><li>更有趣的是，外国生物因某种原因在文明中担任<a href="Noble.html" title="Noble">贵族</a>职位时（如冒充神灵控制人类文明的恶魔、统治哥布林文明的恶魔立法者、或死灵术士国王），对你的矮人或冒险者的行为将同该文明任何其他成员一样。因此会出现荒谬可能：恶魔以<a href="Diplomat.html" title="Diplomat">外交官</a>身份造访你的要塞（或加入你的冒险），友善的死灵术士可能在你塞无意间大肆破坏，每逢能时便复活尸体。</li></ul>
+<p>一些警告：没有交流能力的<a href="Sapient.html" title="Sapient">智慧</a>生物将永远怀敌意，哪怕技术上被视为同一派系。它们还会进行无休止的战争，因为它们没有缔结条约的能力。这包括没有 CAN_SPEAK（或 INTELLIGENT，即功能上 CAN_LEARN 与 CAN_SPEAK 合并）的生物。带 <a href="../pages/Utterances.html">UTTERANCES</a> 的生物不能与其它文明交流，但若它们同时带 UTTERANCES 和 CAN_SPEAK，便能交流。例如：<a href="Kobold.html" title="Kobold">狗头人</a>除发出<a href="Creature_Token.html#UTTERANCES" title="Creature token">utterances（吼叫声）</a>外无法说话，因而与所有其他人交战——请注意，若冒险模式中狗头人可用时你以狗头人开局，你将无法与任何人说话，其他狗头人也会一见面就攻击你，因为他们也无法与你交谈。
+</p><p>带 [KILL_NEUTRAL:REQUIRED] <a href="Ethics.html" class="mw-redirect" title="Ethics">伦理</a>的文明（原版 DF 中的<a href="Goblin.html" title="Goblin">哥布林</a>）将对外国文明成员怀敌意。若你在冒险模式遇到哥布林，他们通常会要求你 “identify yourself”（表明身份）。一个常见应对法，若你不属于他们的文明（你通常不是），是假冒<a href="Name.html" title="Name">身份</a>，让他们以为你是自己人（记住，由于征服、掳走等，多族裔文明是常态，来自另一物种不会被怀疑）。
+</p>
+<h2><span class="mw-headline" id="Undead_and_night_creatures"><a href="Undead.html" title="Undead">亡灵</a>与<a href="Night_creature.html" title="Night creature">夜生物</a></span></h2>
+<p>亡灵与夜生物的忠诚取决于他们有没有<a href="Soul.html" title="Soul">灵魂</a>。有灵魂的生物，哪怕是亡灵，也会保留被‘变形’时已有的忠诚联系，可能有所改变或有自己的更邪恶议程。例如，死灵术士、夜巨魔、木乃伊等会脱离文明、形成有自己一套忠诚关系的独立实体。这意味着它们能彼此冲突（例如围攻你塞时相遇）。另一方面，无灵魂亡灵（僵尸与奴仆）对一切活物怀敌意（夜生物如<a href="Vampires.html" class="mw-redirect" title="Vampires">吸血鬼</a>，哪怕他们确实会死，也被视为 <code><a href="Creature_Token.html#NOT_LIVING" title="Creature token">[NOT_LIVING]</a></code>），原因是它们的 <code><a href="Creature_Token.html#OPPOSED_TO_LIFE" title="Creature token">[OPPOSED_TO_LIFE]</a></code> 标记覆盖一切其他关系。
+</p><p>吸血鬼尽管嗜血成性连环杀戮，仍会忠于其母文明，包括你的要塞。要塞模式中，你可利用他们对亡灵的中立，命令他们在面对围攻时杀死灵术士；吸血鬼能亦会畅通无阻地寻路向死灵术士、通常把他们打死。你也可命令吸血鬼逐个杀僵尸，因为他们除非被攻击不会有反应。冒险模式中，他们未暴露身份时行为同任何文明成员。偶尔，他们会伴随崇拜者，他们已围绕其“不朽崇拜”形成单独团体；若你直面吸血鬼，他们会转而反对你。
+</p><p><a href="Werebeasts.html" class="mw-redirect" title="Werebeasts">兽人化者</a>是一个显著例外：尽管名义上是夜生物，他们不算亡灵。兽人化者彼此（及所有其他人）怀敌意，除非属于同一种兽人-物种（兽人化婴儿通常对所有人中立）。
+</p><p><a href="Intelligent_undead.html" title="Intelligent undead">智慧亡灵</a>是被死灵术士复活以作副手的生物。它们保留灵魂、不反对生命，但其忠诚在世界生成中会转到死灵术士名下。要塞模式中，被你文明死灵术士复活的智慧亡灵，若死时是公民则被视为公民；若死时是入侵者则可能怀敌意（或只是‘友善’地无所事事地晃悠）。被你的冒险者复活的智慧亡灵将保留其忠诚联系，所以若你正是最初杀死他们的人，他们会记住这点并一见面就攻击你。应对法是先以普通亡灵复活他们、销毁其灵魂，杀掉他们，再以智慧亡灵复活——其灵魂将是空白纸、无既存冲突忠诚。
+</p><p>冒险模式中，若你学会生死秘密或自己成为夜生物，所有僵尸都会对你中立，让你趁机迅速收拾其柔软又无武装的主人。你复活的亡灵会像同伴一样跟随你；不过，若你有意攻击他们中任何一个，他们<b>全部</b>会转中立。一般而言，夜生物之间似乎存在全球团结，若你的母实体与他们任何一个无过节，成为夜生物便可让你与各种死灵术士或<a href="Mummy.html" title="Mummy">木乃伊</a>闲聊、从他们处接任务，并带他们作同伴。
+</p><p>偶尔，某些生物（要么是噩梦阵营的恶魔、要么是从噩梦阵营死亡神祇处以某种方式得到秘密的死灵术士）会在攻击你的要塞时召唤<a href="Bogeymen.html" class="mw-redirect" title="Bogeymen">夜魔</a>与<a href="Nightmare.html" title="Nightmare">噩梦生物</a>。它们通常友善。
+</p>
+<h2><span class="mw-headline" id="Levels_of_conflict">冲突等级</span></h2>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Level_of_conflict.html" title="Level of conflict">Level of conflict</a></i></div></dd></dl>
+<p>冒险模式中，所有怀敌意的非智慧生物默认都是 <a href="../pages/No_quarter.html">No Quarter</a>（不留活路）（因为它们不理解投降的概念），但能说话的智慧生物（即同时带 [CAN_LEARN] 与 [CAN_SPEAK]、或 [INTELLIGENT] 的生物）可被劝出 Lethal（致命）战斗，无论是向他们投降、还是让他们屈服。一个显著例外是带 [KILL_NEUTRAL:REQUIRED] 或 [KILL_ENEMY:REQUIRED] <a href="Ethics.html" class="mw-redirect" title="Ethics">伦理</a>的文明生物，它们对中立者、敌人分别永远是 No-Quarter。非致命及以下类型的战斗（常发生在<a href="Tavern.html" title="Tavern">酒馆</a>、或因价值观不同等恩怨的口角结果）也可轻松降温。这让与其他怀敌意智慧生物的冲突容易管理得多。
+</p><p>要塞模式中，入侵者与你的矮人彼此 No Quarter（唯一例外是精灵或人类外交官提出和平条约）。若非矮人喝酒超过其肝脏所能处理，你的酒馆也可能发生斗殴，但不会升级到全面战争，尽管它们有时会造成致命伤。
+</p>
+<h2><span class="mw-headline" id="Bandits_and_criminals">匪徒与<a href="Criminal.html" title="Criminal">罪犯</a></span></h2>
+<p><a href="Bandits.html" class="mw-redirect" title="Bandits">Bandits（匪徒）</a>是由团体组成的实体，在乡野<a href="Camp.html" title="Camp">营地</a>中骚扰<a href="Town.html" title="Town">城镇</a>（包括你的要塞），对文明成员怀敌意。若你不想让他们对你的冒险者怀敌意，你应以与任何现有实体无联系的 <a href="https://dwarffortresswiki.org/index.php/Outsider" class="new" title="Outsider (page does not exist)">outsider（局外人）</a> 身份开局，或假冒其中一人身份。匪徒可能在要塞模式对你发起（小规模）围攻，冒险模式中常被给作任务目标。不过，由于他们实际上拥有地点（营地，领主是 <a href="Boss.html" title="Boss">boss</a>），这意味着你可以尝试让与他们之间的任何<a href="Level_of_conflict.html" title="Level of conflict">冲突等级</a>降温，与首领交谈，以<a href="Hearthperson.html" title="Hearthperson">副官（lieutenant）</a>身份加入他们，并从他们处接任务，从而有效转移你的忠诚。
+</p><p><a href="Criminal.html#Criminal_Organization" title="Criminal">罪犯组织</a>则栖居于城镇的地牢中，尽管它们参与各种<a href="Intrigue.html" title="Intrigue">阴谋</a>，但名义上不对任何人怀敌意（除偶尔的侮辱或吐口水）。其成员与镇上现有团体有关联，作为<a href="Quest.html" title="Quest">任务</a>一部分杀死他们中一些人，可能不被市民接受。
+</p>
+<h2><span class="mw-headline" id="Insurrections">叛乱</span></h2>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Insurrection.html" title="Insurrection">Insurrection</a></i></div></dd></dl>
+<p>若干文明可能对同一地点提出主张。当一文明所属地点被另一文明占领时，该地点居民有机会反抗，把其当前母文明当作敌人（而把其前文明当作友军）。这种忠诚转变常转化为冒险模式中从无到有爆发的许多打斗。
+</p>
+<h2><span class="mw-headline" id="Intelligent_wildlife">有智慧的野生生物</span></h2>
+<p>随机出现的非文明智慧生物（gorlaks、<a href="../pages/Gremlins.html">gremlins</a>、兽人）在要塞模式中怀敌意（如野生动物那样）。冒险模式中，其行为取决于其阵营——邪恶阵营的如 <a href="Troll.html" title="Troll">巨魔</a> 或 <a href="Ogre.html" title="Ogre">食人魔</a>会攻击你，而中立与善良阵营的如兽人或 gorlaks 可与你开启对话。（一个显著例外是洞穴中<i>文明化的</i>兽人，与先前版本不同，它们对冒险者怀敌意。）不过若它们不是文明一部分，可谈的也没多少。<a href="Gremlin.html" title="Gremlin">Gremlins</a> 特殊，因为它们在要塞模式可被驯服，这意味着它们能成为宠物公民，进而触发各种怪事。
+</p><p>良性野生动物在能逃离冲突时一般会逃，严格说并不怀敌意，但被逼到角落<i>会</i>拼死一战。
+</p>
+<h2><span class="mw-headline" id="Tamed_enemies">已驯服的敌人</span></h2>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Animal_trainer.html" title="Animal trainer">Animal trainer</a></i></div></dd></dl>
+<p>要塞模式中，<i>任何</i>被标为你文明敌人的生物<i>都会</i>对你的要塞怀敌意，无论如何。生物成为你文明敌人的方式是：杀死你文明一名成员（例如你的一个矮人，但连宠物也算），或最初便属于敌方文明或其它怀敌意实体。实际中，这意味着以下生物将永远怀敌意，<i>尽管</i>它们可驯服：
+</p>
+<ul><li><a href="Megabeast.html" title="Megabeast">巨兽</a>（<a href="Roc.html" title="Roc">roc</a>、<a href="Hydra.html" title="Hydra">九头蛇</a>、<a href="Dragon.html" title="Dragon">龙</a>是可驯服的巨兽）</li>
+<li><a href="Siege.html" title="Siege">围攻</a>中带入的敌方<a href="Mount.html" title="Mount">坐骑</a></li>
+<li>杀死你一名矮人或宠物的野生生物。它们最常因此获得一个<a href="Name.html" title="Name">名字</a>。</li></ul>
+<p>你可关起并试图<a href="Animal_Training.html" class="mw-redirect" title="Animal training">训练</a>这些生物、提升其训练等级，果不其然，这会给你的训练师带来经验，并提升文明层面关于动物的知识。但你<i>永不</i>应把它们放进要塞内释放，因为它们会把你的矮人当午餐、并在过程中触发忠诚连锁。具体病例见下文。
+</p><p>有趣的是，此类生物的后代<i>不</i>算你文明的敌人。这意味着你可尝试让同种敌人、或敌人与一个推测更容易对付的野生对应物繁殖。实际中，这导致极令人不安的情形：母亲在分娩后便大屠杀其后代，或后代一出生便压倒母亲请注意，此事永不发生在产蛋物种——敌人不会用你的<a href="Nest_box.html" title="Nest box">巢箱</a>（且若它们是<a href="Building_destroyer.html" title="Building destroyer">建筑破坏者</a>，会直接拆掉），前提是你给它们提供了巢箱。</p>
+<h2><span class="mw-headline" id="Miscellaneous">其他</span></h2>
+<p><a href="Megabeast.html" title="Megabeast">巨兽</a>与<a href="Semi-megabeast.html" title="Semi-megabeast">半巨兽</a>彼此中立，但会试图杀死找到的一切其他东西——无论在<a href="World_generation.html" title="World generation">世界生成</a>、<a href="Adventurer_mode.html" title="Adventurer mode">冒险者模式</a>还是<a href="Fortress_mode.html" class="mw-redirect" title="Fortress mode">要塞模式</a>中。<a href="Forgotten_beast.html" title="Forgotten beast">遗忘兽</a>与<a href="Titan.html" title="Titan">巨像</a>对一切人怀敌意，包括其他遗忘兽与巨像。
+</p><p><a href="Insanity.html" title="Insanity">狂暴（Berserk）</a>矮人对一切人怀敌意，包括彼此。<a href="Visitors.html" class="mw-redirect" title="Visitors">访客</a>在其母文明与你交战时站在母文明一方。未从<a href="Underworld.html" title="Underworld">冥界</a>逃出的<a href="Demon.html" title="Demon">恶魔</a>对一切非恶魔怀敌意，<a href="Angel.html" title="Angel">天使</a>对一切非天使怀敌意。这显然不适用于你的冒险者束缚服役的恶魔，也不适用于统治（人类或哥布林）文明的恶魔。
+</p><p>若恶魔因某种原因被授予贵族头衔，他们将对来自同派系的生物转中立。若被授予<a href="Religion.html" title="Religion">宗教</a>头衔，他们将屠杀信仰不同宗教的一切人。授予贵族头衔可把通常怀敌意的生物如<a href="Night_troll.html" title="Night troll">夜巨魔</a>、甚至<a href="Bogeymen.html" class="mw-redirect" title="Bogeymen">夜魔</a>，变成对该头衔所关联的母文明友善。
+</p>
+<h2><span class="mw-headline" id="Loyalty_cascade">忠诚连锁</span></h2>
+<table class="wikitable floatright" style="text-align:center;">
+<tbody><tr>
+<td>其它<a href="Language.html" title="Language">语言</a>中的 “Faction” <span class="img-ph">🖼 Story tell <a href="../pages/Indicator.html">indicator</a>.png</span>
+<table style="text-align:left;">
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">Dwarven</a></b>:
+</th>
+<td>uzlir
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">Elven</a></b>:
+</th>
+<td>anoni
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">Goblin</a></b>:
+</th>
+<td>osmrur
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">Human</a></b>:
+</th>
+<td>ozo
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<p>忠诚连锁是实体成员互相攻击的结果。冲突会升级成全面内战（因而 <a href="../pages/Toady_One.html">Toady One</a> 称之为 “<a href="../pages/Civil_war.html">civil war</a> <a href="../pages/Bug.html">bug</a>”，内战 <a href="Bug.html">bug</a>），且不会解决，直至游戏取消你塞内所有致命战斗。忠诚连锁在要塞和冒险模式中都可触发。
+</p>
+<h3><span class="mw-headline" id="Attacking_merchants_from_your_mountainhome">攻击你山之家的<a href="Trade.html" class="mw-redirect" title="Trade">商人</a></span></h3>
+<p>若你命令你的军队杀死自己文明的商人，忠诚处理方式的奇怪结果会让攻击了商人的你军成员成为你文明的敌人，但仍是你塞政府成员（此派系矮人以下称 <i>separatists，分裂派</i>）。作为敌人，他们攻击你的其他矮人（<i>citizens，公民</i>），但作为要塞成员，他们仍服从命令。允许公民民兵矮人攻击分裂派，会让他们得到与分裂派相反的忠诚（即忠于文明，而非要塞），或称 <i>loyalists，忠诚派</i>，他们<b>不</b>服从命令。随后，若分裂派或忠诚派杀死一名公民，他们成为文明<b>和</b>要塞的敌人，使他们成为 <i>Renegades，叛逆者</i>，本质上是公民的完全敌人。
+</p>
+<h3><span class="mw-headline" id="Attempting_to_tame_enemy_mounts">试图驯服敌人<a href="Mount.html" title="Mount">坐骑</a></span></h3>
+<p>若你用<a href="Cage.html" title="Cage">笼子</a><a href="Trap.html" title="Trap">陷阱</a>对付哥布林围攻，你很可能捕获各种物种的<a href="Giant_Bat.html" title="Giant bat">几头</a><a href="Mount.html" title="Mount">坐骑</a>。你可把它们指派给你的<a href="Animal_trainer.html" title="Animal trainer">动物训练师</a>并试图驯服它们，从而获得关于每个特定物种的几个事实；但在任何情况下都不应把它们从笼中放出，因为它们永远被视为你文明的敌人，一旦自由便会大肆破坏。不仅如此，它们一攻击你的公民便会触发类似的忠诚连锁，导致你的要塞通过无休止的内战而覆灭——例如，大量 <a href="../pages/Jabberer.html">jabberer</a> 的啃食。最佳行动是反复在笼中重新训练这些坐骑，从而便利日后驯服它们的<b>野生</b>对应物。
+</p>
+<h3><span class="mw-headline" id="Attacking_a_werebeast_in_dwarven_form">攻击矮人形态的<a href="Werebeast.html" title="Werebeast">兽人化者</a></span></h3>
+<p>若你的一个矮人变成<a href="Werebeast.html" title="Werebeast">兽人化者</a>，而你派军队在其变形时杀死他，若他们未能做到（并让矮人恢复正常），可能引起忠诚连锁。
+</p>
+<h3><span class="mw-headline" id="Attacking_a_berserk_citizen_or_werebeast_in_wereform">攻击狂暴公民或兽形态的兽人化者</span></h3>
+<p>矮人军队已不再可靠地能终结狂暴（<a href="Insane.html" class="mw-redirect" title="Insane">berserk</a>）公民或变成野兽者的暴行。抵抗此类威胁被视为袭击公民，会导致<i>你塞的保卫者</i>失去忠诚、被当作叛徒猎杀。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=7107">7107</a></sup></span> 似乎在 0.42 部分修复<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Faction" class="new" title="Talk:Faction (page does not exist)"><span title="此标记附近页面内容可能不准确或不实">Verify</span></a>&#93;</sup>。
+</p>
+<h3><span class="mw-headline" id="How_to_deal_with_loyalty_cascades">如何处理忠诚连锁</span></h3>
+<p>为防止连锁蔓延，命令最初的分裂派远离要塞，让他们自相残杀。若结果是叛逆者，可放其他矮人杀死他们（把他们驻扎在附近）。若结果是分裂派/忠诚派，则你须某种方式把他们分开。来自这些不同“派系”的矮人只要相遇便会取消工作，彼此逃开。这很可能导致大量工作中断公告，如 <i><a href="../pages/Urist.html">Urist</a> McDwarf cancels <a href="../pages/Eat.html">Eat</a>: Interrupted by <a href="Farmer.html">Farmer</a>（Urist McDwarf 取消进食：被 Farmer 打断）</i>
+</p><p><b>注意：</b>驯养动物因一处 bug 无限忠诚于文明与要塞，所以它们可用来杀死分裂派/忠诚派而无后果。
+</p><p>截至 0.50，忠诚连锁应会自行定期结束<a rel="nofollow" class="external autonumber" href="http://www.bay12games.com/dwarves/#2022-03-20">[1]</a>；把你的矮人彼此分开，直至战斗停止。
+</p>
+<table class="metadata plainlinks ambox ambox-notice" style="border-left: 10px solid #50b076;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px; margin: 0 40px 0 20px;"><a href="https://dwarffortresswiki.org/index.php/File:Mod_icon.png" class="image"><span class="img-ph">🖼 Mod</span></a></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本页包含 <b><a href="https://dwarffortresswiki.org/index.php/Category:Mods" title="Category:Mods">mods（模组）</a></b>。其内容不属于正式发布的原版 DF。改动游戏文件有时会造成意料之外的结果，应始终谨慎小心地进行。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table>
+<h4><span class="mw-headline" id="DFHack"><a href="../pages/DFHack.html">DFHack</a></span></h4>
+<p>对使用 <a href="https://dwarffortresswiki.org/index.php/Utility:DFHack" title="Utility:DFHack">DFHack</a> 的人，命令 <span style="color: white; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background:black">fix/loyaltycascade</span> 可用于立即终结大多数忠诚连锁。
+</p>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #a7efef;;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_entities" title="Template:V50 entities"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_entities" class="new" title="Template talk:V50 entities (page does not exist)"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_entities"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="https://dwarffortresswiki.org/index.php/Category:Entities" title="Category:Entities">实体导航</a></div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #a7efef;;&#32;;">团体</th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Civilization.html" title="Civilization">Civilization</a> · <a href="Site.html" title="Site">Site government</a> · <a href="Religion.html" title="Religion">Religion</a> · <a href="Army.html" title="Army">Army</a> · <a href="Mercenary.html" title="Mercenary">Mercenary order</a> · <a href="Criminal.html" title="Criminal">Criminals</a> · <a href="Performer.html" title="Performer">Performance troupe</a> · <a href="Company.html" class="mw-redirect" title="Company">Merchant company</a> · <a href="Guild.html" title="Guild">Guild</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #a7efef;;&#32;;">法律</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Citizenship.html" title="Citizenship">Citizenship</a> · <a href="Ethic.html" title="Ethic">Ethics</a> · <a href="Insurrection.html" title="Insurrection">Insurrection</a> · <a href="Noble.html" title="Noble">Nobles</a> · <a href="Slavery.html" title="Slavery">Slavery</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #a7efef;;&#32;;"><a href="Diplomacy.html" title="Diplomacy">外交</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Alliance.html" title="Alliance">Alliance</a> · <a href="Claim.html" title="Claim">Claims</a> · <a class="mw-selflink selflink">Factions</a> · <a href="War.html" title="War">War</a></div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

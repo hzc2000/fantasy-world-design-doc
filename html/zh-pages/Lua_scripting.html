@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lua scripting - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Lua_scripting" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Lua_scripting.html">英文原页</a></nav>
+<h1>Lua scripting<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 318010（2026-07-17T20:12:50Z）· <a href="https://dwarffortresswiki.org/index.php/Lua_scripting" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info） <span class="img-ph">🖼 Lua-Logo.svg</span></p>
+<p><b><a href="Modding.html">Modding</a>（模组）导航·<a href="../pages/Tokens.html">Tokens</a>（标记）</b>：<a href="../pages/Audio.html">Audio</a> · <a href="Biome.html">Biome</a> · <a href="../pages/Graphics.html">Graphics</a> · <a href="../pages/Tile.html">Tile</a> page · <a href="../pages/Interaction.html">Interaction</a> · <a href="../pages/Mod.html">Mod</a> info · <a href="Plant.html">Plant</a> · <a href="../pages/Speech.html">Speech</a> · <a href="../pages/Sphere.html">Sphere</a> · <a href="Syndrome.html">Syndrome</a> · <a href="../pages/World.html">World</a>。<b><a href="../pages/Body_Tokens.html">Body tokens</a>（身体标记）</b>：<a href="../pages/Body.html">Body</a> · Body detail plan · <a href="../pages/Bodygloss.html">Bodygloss</a> · Tissue。<b><a href="../pages/Creature_Tokens.html">Creature tokens</a>（生物标记）</b>：<a href="Creature.html">Creature</a> · Creature <a href="../pages/Mannerism.html">mannerism</a> · <a href="Personality_facet.html">Personality facet</a> · Creature variation · <a href="../pages/Procedural_graphics_layer.html">Procedural graphics layer</a>。<b>Descriptor tokens（描述标记）</b>：<a href="../pages/Descriptor_color.html">Descriptor color</a> · <a href="Color.html">Color</a> · Descriptor pattern · Descriptor <a href="../pages/Shape.html">shape</a>。<b><a href="../pages/Entity_tokens.html">Entity tokens</a>（实体600标记）</b>：<a href="../pages/Entity.html">Entity</a> · <a href="Ethic.html">Ethic</a> · <a href="Language.html">Language</a> · <a href="../pages/Value.html">Value</a> · Position（<a href="../pages/Variable_positions.html">Variable positions</a>）。<b><a href="../pages/Job.html">Job</a> tokens（工种600标记）</b>：<a href="../pages/Building.html">Building</a> · <a href="Labor.html">Labor</a> · <a href="Reaction.html">Reaction</a> · <a href="Skill.html">Skill</a> · Unit type。<b><a href="../pages/Item_tokens.html">Item tokens</a>（物品标记）</b>：<a href="../pages/Item.html">Item</a> type · Item definition · <a href="../pages/Ammo.html">Ammo</a> · <a href="Armor.html">Armor</a> · <a href="Instrument.html">Instrument</a> · <a href="../pages/Tool.html">Tool</a> · <a href="../pages/Trap_component.html">Trap component</a> · <a href="Weapon.html">Weapon</a>。<b><a href="../pages/Material_tokens.html">Material tokens</a>（材料标记）</b>：<a href="Material.html">Material</a> type · Material definition · Inorganic material definition。<b><a href="../pages/Lua.html">Lua</a></b>：Scripting · Examples · Functions。</p>
+<p>本条目关于 procedural <a href="../pages/RAW.html">raw</a> generation（程序化 raw 生成）。关于 <a href="../pages/Utility.html">Utility</a>:<a href="../pages/DFHack.html">DFHack</a> scripting（工具 DFHack 脚本）的信息见 https://docs.dfhack.org/en/stable/ 。</p>
+<p>Lua scripting（Lua 脚本）是《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》modding system（模组系统）的一项功能。它用于编写 procedurally-generated <a href="../pages/Objects.html">objects</a>（程序生成对象）的 definitions（定义），其既定目标是“supporting future magical endeavors（支持未来的魔法事业）。”[1]</p>
+<p>它在 51.06 版作为实验性功能加入[2]，并纳入 52.01 发行版。[3] [4]</p>
+<p>Inorganic <a href="../pages/Materials.html">materials</a>（无机材料）、<a href="../pages/Languages.html">languages</a>（语言）、<a href="../pages/Creatures.html">creatures</a>（生物）、interactions（交互）、<a href="../pages/Items.html">items</a>（物品，目前不含 <a href="../pages/Instruments.html">instruments</a> 乐器）、<a href="../pages/Reactions.html">reactions</a>（反应）、<a href="../pages/Entities.html">entities</a>（实体）与 <a href="../pages/Plants.html">plants</a>（植物）都可使用此系统。</p>
+<p>Scripts（脚本）从模组的 scripts/<a href="../pages/Init.html">init</a>.lua 文件加载，并可 require() 其他文件。</p>
+<h2><span class="mw-headline" id="Videos">视频（Videos）</span></h2>
+<p><a href="Announcement.html">Announcement</a> video（发布视频）：More powerful <a href="../pages/Mods.html">mods</a> coming to <a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a> via Lua（《Dwarf Fortress》经 Lua 实现更强大的模组即将到来）<br><a href="../pages/Tutorials.html">Tutorials</a>（教程）：Generating <a href="../pages/Raws.html">raws</a> with Lua（用 Lua 生成 raws）、Random creatures with Lua（用 Lua 生成随机生物）</p>
+<h2><span class="mw-headline" id="Structure">结构（<a href="../pages/Structure.html">Structure</a>）</span></h2>
+<p>As of right now（目前），Lua scripting 仅限于 procedural objects（程序化对象）的生成。此通过运行 generate() 函数完成，它是一个在 data/init/generators.lua 中加载的 global function（全局函数）。它按此顺序运行 unit tests（单元测试）、preprocess（预处理）、do_once（或 do_once_early）、materials（材料）、items（物品）、languages（语言）、creatures（生物）、interactions（交互）、entities（实体）与 postprocessing（后处理）。</p>
+<p>When random objects are <a href="../pages/First.html">first</a> generated（随机对象首次生成时），游戏填充两个全局表：world 与 random_object_parameters。</p>
+<p>world contains info <a href="../pages/About.html">about</a> the world currently being generated (or, in the future, played in)（world 包含当前正在生成（或将来游玩）的世界信息）。它包含 <a href="../pages/Worldgen.html">worldgen</a> <a href="../pages/Parameters.html">parameters</a>（世界生成参数）、raw object definitions（raw 对象定义）与几个其他字段。</p>
+<p>random_object_parameters contains what the game expects to be generated in the current generation call.（random_object_parameters 包含游戏预期在当前生成调用中生成什么。）</p>
+<p>You can print the contents of these tables to the <a href="../pages/Log.html">log</a> to see what data is available. The Runtime Dataminer mod includes a script to read these tables.（你可以把这些表的内容打印到日志看有什么数据可用。Runtime Dataminer 模组包含一个读取这些表的脚本。）</p>
+<p>DFHack also has a <a href="../pages/Version.html">version</a> of df.world, though these tables are not necessarily equivalent. Headers and paths may differ, even when referencing the same data.（DFHack 也有一个 df.world 版本，不过这些表未必等价。即使引用同一数据，headers 与 paths 也可能不同。）</p>
+<h3><span class="mw-headline" id="Debugging">调试（Debugging）</span></h3>
+<p>You can set the global debug_level variable to print some debug info. It's a number, but what numbers are there are completely arbitrary. If it's &gt;0, it'll run unit tests; if it's &gt;=0.5, it'll display what <a href="../pages/Step.html">step</a> of generation it's at, at every step. You can use get_debug_logger(x) to return a function that <a href="../pages/Logs.html">logs</a> to lualog.txt if the debug <a href="../pages/Level.html">level</a> is at least x .（你可以设置全局 debug_level 变量来打印一些调试信息。它是一个数字，但具体有哪些数字完全 arbitrary（任意）。若 &gt;0，它会运行 unit tests；若 &gt;=0.5，它会在每一步显示 generation 当前在哪一步。你可用 get_debug_logger(x) 返回一个函数，当 debug level 至少为 x 时向 lualog.txt 记录日志。）</p>
+<p>Unit tests are functions that return a <a href="../pages/Table.html">table</a>, containing <a href="../pages/Good.html">good</a> , which, if truthy, is considered passed, and info , which is a string that contains information on said pass or fail. These unit tests should have no side effects, i.e. they shouldn't muck with global state any. Here's an example unit test shipped with the generators:（Unit tests（单元测试）是返回一个表的函数，包含 good（若 truthy 则视为通过）与 info（包含该 pass 或 fail 信息的字符串）。这些单元测试不应有 side effects（副作用），即不应以任何方式 muck with global state（乱动全局状态）。这是生成器附带的一个单元测试示例：）</p>
+<p><code>unittests.get_random_creature</code></p>
+<pre>get_random_creature = function()
+    local cr = world.creature.get_random_creature()
+    local res = {}
+    res.good = type(cr) == 'table'
+    res.info = res.good and ("Got a random creature: " .. cr.token) or "No random creature could be gotten, even at most permissive!"
+    return res
+end</pre>
+<h3><span class="mw-headline" id="Object_generation">对象生成（Object generation）</span></h3>
+<p>When generate() is called, it uses random_object_parameters to determine what is generated.（generate() 被调用时，它用 random_object_parameters 决定生成什么。）</p>
+<p>Before the world map is generated, random_object_parameters.pre_gen_randoms is true for one generation. Once the map is finalized, random_object_parameters.main_world_randoms is true for one generation when "generating prehistory"; most of the initial randomization takes <a href="../pages/Place.html">place</a> here. Further generation calls, such as for experiments being created, do not set these variables to true.（世界地图生成前，random_object_parameters.pre_gen_randoms 在一次生成中为 true。地图定稿后，random_object_parameters.main_world_randoms 在“generating prehistory（生成史前）”时的一次生成中为 true；大多数初始随机化在这里发生。为 experiments（实验）创建等后续生成调用不会把这些变量设为 true。）</p>
+<p>If you're registering an entirely new procedural object type, you can generate it during these steps. The game includes a number of tables which you can add functions to, the game runs each function in them when generating raws.（若你注册一个全新的 procedural object type（程序化对象类型），你可在这些步骤中生成它。游戏包含数个你可添加函数的表，生成 raws 时游戏运行其中每个函数。）</p>
+<p>do_once only runs in the "main world randoms" generation call and is the safest option for adding new objects.（do_once 只在“main world randoms”生成调用中运行，是添加新对象最安全的选项。）<br>do_once_early runs in the "pre-gen randoms" generation call, and can be used for objects that <a href="../pages/Need.html">need</a> to be placed in the map <a href="../pages/Like.html">like</a> minerals or surface <a href="../pages/Animal.html">animal</a> populations.（do_once_early 在“pre-gen randoms”生成调用中运行，可用于需要 placed in the map（放到地图上）的对象，如 minerals（矿物）或 surface animal populations（地表动物种群）。）<br>preprocess runs before either of the former tables, but is run during every generate() call and you cannot predict when this happens.（preprocess 在上述两者之前运行，但每次 generate() 调用都会运行，你无法预测何时发生。）<br>postprocess runs at the end of each generate() call, after the other steps complete.（postprocess 在每次 generate() 调用末尾运行，其他步骤完成后。）</p>
+<p>You can see examples of registering objects through these steps on the <a href="Lua_script_examples.html">Lua script examples</a> page.（你可在 Lua script examples（Lua 脚本示例）页看到通过这些步骤注册对象的例子。）</p>
+<p>If you want to use preprocess or postprocess to generate raws, you can check if it's the right generation step by reading the aforementioned random_object_parameters . The "<a href="Adamantine.html">adamantine</a> alloys" example includes such a check.（若你想用 preprocess 或 postprocess 生成 raws，你可读取前述 random_object_parameters 检查是否为正确的生成步骤。“adamantine alloys（精金合金）”示例包含这样一个检查。）</p>
+<p>You can also mess around with random_object_parameters in preprocessing. Vanilla <a href="Demon.html">demon</a> types are assigned here, and you can change the proportions as an end user if you want.（你也可在 preprocessing 时 mess around with random_object_parameters（摆弄随机对象参数）。Vanilla demon types（原版恶魔类型）在这里指派，你若想可作 end user（最终用户）改变其 proportions（比例）。）</p>
+<h4><span class="mw-headline" id="Generation_from_list">从列表生成（Generation from list）</span></h4>
+<p>After preprocess and do_once , the game then generates all of the individual objects that the random_object_parameters expects. This is where the vanilla random object types are built, and by adding new functions to the generation tables , it is possible to add alternatives to objects in those categories. For example, a creature generated from creatures.<a href="../pages/Werebeast.html">werebeast</a> will respect the "werebeast <a href="../pages/Count.html">count</a>" <a href="World_generation.html">world generation</a> setting.（preprocess 与 do_once 之后，游戏接着生成 random_object_parameters 预期的全部单个对象。这正是 vanilla random object types（原版随机对象类型）被构建处，通过给 generation tables（生成表）添加新函数，就能为那些类别的对象添加 alternatives（备选）。例如，从 creatures.werebeast 生成的生物会遵守“werebeast count（狼人数量）”世界生成设置。）</p>
+<p>The <a href="../pages/General.html">general</a> procedure for this is that the game calls the generate_from_list() function on a table of functions, which calls every function and picks one of the resulting <a href="../pages/Values.html">values</a> at random depending on their weights.（一般流程是：游戏对一个函数表调用 generate_from_list() 函数，它调用每个函数，并按其 weights（权重）随机挑一个返回值。）</p>
+<p>For example, the interactions.secrets table contains one entry, that for necromancers; it returns a table containing three entries: {raws=tbl,<a href="../pages/Weight.html">weight</a>=1,<a href="../pages/Spheres.html">spheres</a>=spheres} .（例如，interactions.secrets 表包含一个条目，即 necromancers（死灵术士）的那个；它返回一个含三个条目的表：{raws=tbl,weight=1,spheres=spheres}。）<br>raws is the full raw text of the interaction.（raws 是该交互的完整 raw 文本。）<br>weight is the random weight for the interaction, i.e. if you add another function which returns a table containing weight=2 , that will be twice as likely as necromancers.（weight 是该交互的随机权重，即若你再加一个函数返回含 weight=2 的表，它的可能性将是 necromancers 的两倍。）<br>spheres is some extra data the generator might be able to use. It actually doesn't, at this point, but one could override generate_random_interactions() with their own version that takes into <a href="../pages/Account.html">account</a> spheres and, say, tries to evenly distribute generated secrets over available spheres. (This didn't end up in vanilla, primarily out of concerns of bug-like behavior cropping up).（spheres 是生成器可能能用的一些额外数据。实际上目前不用，但有人可 override generate_random_interactions() 为自己考虑 spheres 的版本，比如试图把生成的 secrets evenly distribute（均匀分配）到可用 spheres 上。（它没进 vanilla，主要是怕 bug-like behavior（类 <a href="../pages/Bug.html">bug</a> 行为）冒头）。）</p>
+<h4><span class="mw-headline" id="Languages">语言（Languages）</span></h4>
+<p>Languages are special, though; as can be seen in the <a href="../pages/Divine_language_script.html">Divine language/script</a> or identity language . The languages table just expects to return table containing translations, e.g. tbl["ABBEY"]="abbey" . If you want to procedurally add words or <a href="../pages/Symbols.html">symbols</a> (and yes, these are both doable), you can do so with raws.register_languages() in another function table.（Languages 却很特殊；如 Divine language/script（神圣语言/文字）或 identity language（身份语言）所示。languages 表只需期望返回含 translations（译文）的表，如 tbl["ABBEY"]="abbey"。若你想 procedurally add words or symbols（程序化添加单词或符号）（是的，两者都可做），你可用另一函数表里的 raws.register_languages() 来做。）</p>
+<h2><span class="mw-headline" id="Creatures">生物（Creatures）</span></h2>
+<p>Creatures have a lot more to them than other procedural objects. <a href="../pages/Forgotten_Beasts.html">Forgotten beasts</a> are, in a sense, the simplest of them:（生物比其他程序化对象多得多。Forgotten beasts（遗忘兽）在某种意义上是最简单的：）</p>
+<p><code>creatures.fb.default</code></p>
+<pre>creatures.fb.default = function(layer_type, tok)
+    local tbl = {}
+    local options = {
+        strong_attack_tweak = true,
+        spheres = {CAVERNS = true},
+        is_evil = true,
+        sickness_name = "beast sickness",
+        token = tok
+    }
+    tbl = split_to_lines(tbl, [[
+[FEATURE_BEAST]
+[ATTACK_TRIGGER:0:0:2]
+[NAME:forgotten beast:forgotten beasts:forgotten beast]
+[CASTE_NAME:forgotten beast:forgotten beasts:forgotten beast]
+[NO_GENDER]
+[CARNIVORE]
+[DIFFICULTY:10]
+[NATURAL_SKILL:WRESTLING:6]
+[NATURAL_SKILL:BITE:6]
+[NATURAL_SKILL:GRASP_STRIKE:6]
+[NATURAL_SKILL:STANCE_STRIKE:6]
+[NATURAL_SKILL:MELEE_COMBAT:6]
+[NATURAL_SKILL:DODGING:6]
+[NATURAL_SKILL:SITUATIONAL_AWARENESS:6]
+[LARGE_PREDATOR]
+]] )
+    add_regular_tokens(tbl, options)
+    tbl[#tbl + 1] = layer_type == 0 and "[BIOME:SUBTERRANEAN_WATER]" or "[BIOME:SUBTERRANEAN_CHASM]"
+    if layer_type == 0 then options.spheres.WATER = true end
+    options.spheres[pick_random(evil_spheres)] = true
+    options.do_water = layer_type == 0
+    populate_sphere_info(tbl, options)
+    local rcp = get_random_creature_profile(options)
+    add_body_size(tbl, math.max(10000000, rcp.min_size), options)
+    tbl[#tbl + 1] = "[CREATURE_TILE:" .. tile_string(rcp.tile) .. "]"
+    build_procgen_creature(rcp, tbl, options)
+    return {creature = tbl, weight = 1}
+end</pre>
+<p>This is a lot of info! First, you build an <a href="../pages/Options.html">options</a> table; it's possible to make a full list of options used in vanilla , but other mods can also use arbitrary options. It then adds all the usual special-to-forgotten-beast tokens, in a big string, followed by calling add_regular_tokens(tbl,options) , which adds some stuff common to all (vanilla) procedural creatures, based on the options given.（信息量很大！首先，你建一个 options 表；可以列全 vanilla 中用到的 options 完整清单，但其他 mods 也可用任意 options。然后它在一个大字符串里添加所有通常的 special-to-forgotten-beast tokens（遗忘兽专属标记），接着调用 add_regular_tokens(tbl,options)，它按给定 options 给所有（vanilla）程序化生物添加一些 common stuff（共同内容）。）</p>
+<p>It sets do_water and the <a href="../pages/Water.html">WATER</a> sphere if the <a href="../pages/Fb.html">FB</a> is in a <a href="Water.html">water</a> <a href="Cavern.html">cavern</a> , an option which whitelists certain random creature profiles, as <a href="../pages/Well.html">well</a> as adding a random <a href="../pages/Evil.html">evil</a> sphere.（若 FB 在水洞穴，它会设 do_water 与 WATER sphere，该选项 whitelist（白名单化） certain random creature profiles（某些随机生物档案），并添加一个随机 evil sphere。）</p>
+<p>populate_sphere_info() is similar to add_regular_tokens() ; it adds all of the spheres in options.spheres to the creature, using the [SPHERE] <a href="Token.html">token</a>, then, if certain options are set, does more.（populate_sphere_info() 类似于 add_regular_tokens()；它用 [SPHERE] token 把 options.spheres 里的全部 spheres 加到生物上，然后若设定了 certain options（某些选项），还会做更多。）</p>
+<p>Then, it gets a <a href="../pages/Random_creature_profile.html">random creature profile</a> using get_random_creature_profile() and the options, uses add_body_size() to set the BODY_SIZE tokens and attendant things that come with it, sets the creature tile, and finally runs the Big Function, build_procgen_creature() , which creates the description, body, tissues, et cetera.（然后，它用 get_random_creature_profile() 与 options 得到一个 random creature <a href="../pages/Profile.html">profile</a>，用 add_body_size() 设定 BODY_SIZE tokens 与随附事物，设定 creature tile，最后运行 Big Function（大函数）build_procgen_creature()，它创建 description、body、tissues 等。）</p>
+<h3><span class="mw-headline" id="Random_Creature_Profiles">随机生物档案（Random Creature Profiles）</span></h3>
+<p>Main article: <a href="Random_creature_profile.html" title="Random creature profile">Random creature profile（随机生物档案）</a></p>
+<p>A random creature profile is a type of "thing" a generated creature can be. For example:（Random creature profile 是生成生物可以成为的“thing（事物）”类型。例如：）</p>
+<p><code>random_creature_types.GENERAL_QUADRUPED</code></p>
+<pre>GENERAL_QUADRUPED = {
+    name_string = "quadruped",
+    tile = 'Q',
+    body_base = "QUADRUPED",
+    c_class = "UNIFORM",
+    cannot_have_get_more_legs = true,
+    min_size = 70000,
+    weight = 1000
+},</pre>
+<p>Of these, only cannot_have_get_more_legs is optional. build_procgen_creature() has direct access to the <a href="../pages/Rcp.html">rcp</a>, as the first argument, and thus extra table entries can be used however you like.（这些之中，只有 cannot_have_get_more_legs 是 optional（可选的）。build_procgen_creature() 以第一参数直接访问 rcp，因此 extra table entries（额外表条目）可任意使用。）</p>
+<p>body_base points to a key in body_base_fun , which is used to set creature options (walking and PCG <a href="../pages/Layering.html">layering</a> are set this way) and returns a list of body tokens . Quadrupeds use a special function to vary the sprite, so here's the body base function for a <a href="../pages/Humanoid.html">humanoid</a>.（body_base 指向 body_base_fun 的一个键，它用于设定 creature options（生物选项）（walking 与 PCG layering 都如此设定）并返回一个 body tokens 列表。Quadrupeds（四足兽）使用一个 special function（特殊函数）来 vary the sprite（改变精灵图），所以这是 humanoid（类人形）的 body base 函数。）</p>
+<p><code>body_base_fun.HUMANOID</code></p>
+<pre>HUMANOID = function(rcp, options)
+    options.pcg_layering_base = "BEAST_HUMANOID"
+    options.walk_var = "STANDARD_BIPED_GAITS"
+    options.walk_speed = 900
+    return {"RCP_UPPER_BODY", "RCP_LOWER_BODY", "RCP_NECK", "RCP_HEAD", "RCP_TWO_PART_ARMS", "RCP_TWO_PART_LEGS"}
+end</pre>
+<p>c_class also refers to another determines the kind of tissue layers the creature has. "FLESHY", "MAMMAL", "CHITIN_EXO", etc imply a biological creature with sinew, <a href="../pages/Blood.html">blood</a>, different organs, <a href="../pages/Nerves.html">nerves</a>, and so on. "<a href="../pages/Uniform.html">UNIFORM</a>" describes a creature made of a single material, the choice influenced by its options. The random_creature_class and random_creature_material tables store the info for these traits.（c_class 也指另一项，决定生物有哪些 tissue layers（组织层）。“FLESHY”“MAMMAL”“CHITIN_EXO”等 implies（意味着）有 sinew（筋腱）、<a href="Blood.html">blood</a>（血）、different organs（不同器官）、nerves（神经）等的 biological creature（生物性生物）。“UNIFORM”描述一个由 single material（单一材料）构成的生物，其选择受其 options 影响。random_creature_class 与 random_creature_material 表存储这些 traits（特征）信息。）</p>
+<p>Organic creatures can be tweaked to alter their surfaces, such as becoming skinless, hairy, or even uniform.（Organic creatures（有机生物）可 tweaked（微调）以改变其 surfaces（表面），如变得 skinless（无皮）、hairy（多毛），甚至 uniform（单一材质）。）</p>
+<h3><span class="mw-headline" id="Tweaks">微调（Tweaks）</span></h3>
+<p>In the broadest sense, a <a href="../pages/Tweak.html">tweak</a> is any deviation from the creature profile. The aforementioned surface changes, new <a href="../pages/Body_parts.html">body parts</a>, and <a href="../pages/Attack.html">attack</a> interactions are all examples of tweaks.（广义上，tweak 是 creature profile（生物档案）的任何 deviation（偏离）。前述 surface changes（表面变化）、new body parts（新身体部位）与 <a href="Attack.html">attack</a> interactions（攻击交互）都是 tweaks 的例子。）</p>
+<p>A number of options change the available tweaks or <a href="../pages/Force.html">force</a> one to happen, for example:（若干 options 会改变可用的 tweaks 或强制发生一个，例如：）<br>options.no_tweak disables random tweaks.（禁用随机微调。）<br>options.strong_attack_tweak allows the creature to always <a href="../pages/Pick.html">pick</a> from the attack_tweaks table; ie: "Beware its webs!"（允许生物始终从 attack_tweaks 表中选择；即：“Beware its webs!（小心它的网！）”）<br>options.humanoidable_only makes the creature "twisted into humanoid form" (if evil), or "a &lt;creature&gt; in humanoid form" (if otherwise).（使生物“twisted into humanoid form”扭曲成人形（若 evil 邪恶），或“a &lt;creature&gt; in humanoid form”以人形之姿的某生物（否则）。）<br>One potential use of btc1_tweaks (see <a href="Lua_functions.html">Lua functions</a>#Creature patching ) is to add custom tweak candidates, pointing to <a href="../pages/Keys.html">keys</a> in tweaks .（btc1_tweaks（见 Lua functions#Creature patching）的一个潜在用途是添加 custom tweak candidates（自定微调候选），指向 tweaks 中的键。）</p>
+<h3><span class="mw-headline" id="Color_pickers">颜色选择器（Color pickers）</span></h3>
+<p>Color picker functions can give more fitting color choices based on the options, instead of the default full spectrum. There are color pickers for certain malevolent spheres , giving them a <a href="../pages/Dark.html">dark</a> appearance. <a href="../pages/Werebeasts.html">Werebeasts</a> use a flag to only have natural brown or black <a href="../pages/Colors.html">colors</a>.（Color picker functions（颜色选择器函数）能按 options 给出更 fitting color choices（贴切的颜色选择），而非默认全光谱。 Certain malevolent spheres（某些恶意领域）有颜色选择器，使它们呈 dark appearance（黑暗外观）。Werebeasts（狼人生物）用一个 flag 只取 natural brown or black colors（天然棕色或黑色）。）</p>
+<p>If the creature matches cond and a given descriptor color matches color , then it is added to the list of candidates. Colors have h,<a href="../pages/%s.html">s</a>,v and r,g,b values ranging from 0-1 (except hue, which ranges 0-360 degrees).（若生物 matching cond（满足 cond），且给定 descriptor color matches color（颜色匹配），则它被加入候选列表。颜色有 h,s,v 与 r,g,b 值，范围 0-1（hue 色相除外，为 0-360 度）。）</p>
+<p><code>color_picker_functions</code></p>
+<pre>color_picker_functions = {
+    death_misery = {
+        cond = function(options)
+            return options.spheres.DEATH or options.spheres.MISERY
+        end,
+        color = function(color)
+            -- 灰到黑/带蓝绿、略带灰且更蓝
+            return (color.v &lt;= 0.75 and color.s &lt;= 0.001) or (color.v == color.b and color.s &lt;= 0.25)
+        end
+    },
+    darkness_night = {
+        cond = function(options)
+            return options.spheres.DARKNESS or options.spheres.NIGHT
+        end,
+        color = function(color)
+            -- 灰到黑或暗蓝
+            return color.v &lt;= 0.4 and (color.s &lt; 0.001 or (color.h &gt; 180 and color.h &lt;= 240))
+        end
+    },
+    werebeast = {
+        cond = function(options)
+            -- 仅狼人生物，原版 vanilla
+            return options.animal_coloring_allowed
+        end,
+        color = function(color)
+            -- 棕色也可（BROWN OKAY TOO）
+            return color.h &gt;= 30 and color.h &lt;= 48 and color.b &lt;= 0.15 and color.v &lt;= 0.75 and color.v &gt; 0
+        end
+    }
+}</pre>
+<p>options.blood_color works like a color picker function. If any colors match its function, then its blood will be colored like one of them. <a href="../pages/Bogeymen.html">Bogeymen</a> and nightmares have a function that gives them magenta blood, for example, but you can create your own blood color functions.（options.blood_color 像颜色选择器函数一样工作。若任何颜色 matching 其函数，其血将被染成其中之一的颜色。例如 Bogeymen 夜魔人与 nightmares 噩梦有给出 magenta blood（品红血）的函数，但你可创建自己的 blood color functions（血色函数）。）</p>
+<p>Creatures with other blood types, such as <a href="../pages/Ichor.html">ichor</a>, are unaffected.（ichor（血浆，异色血液）等其他血型的生物不受影响。）</p>
+<p><code>options.blood_color (Bogeyman)</code></p>
+<pre>blood_color = function(cl)
+    -- 更深的品红色
+    return cl.h &gt;= 260 and cl.h &lt;= 340 and cl.v &lt;= 0.5 and cl.v &gt;= 0.1
+end</pre>
+<p>注：以上 <pre> 代码块中的英文注释已译为中文，代码本身（变量、函数名、数值 token）未译。</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

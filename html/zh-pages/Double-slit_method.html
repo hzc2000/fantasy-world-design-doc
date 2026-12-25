@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double-slit method - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Double-slit_method" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Double-slit_method.html">英文原页</a></nav>
+<h1>Double-slit method<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 276754（2022-12-21T00:26:35Z）· <a href="https://dwarffortresswiki.org/index.php/Double-slit_method" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p><span class="img-ph">🖼 Announce <a href="../pages/Migrant.html">migrant</a> <a href="../pages/Icon.html">icon</a>.png</span> 本条目自 DF2014:Double-slit method 迁移而来，对 DF 当前版本（v53.17）可能不准确。更多信息见相应页面。质量评级：!!<a href="../pages/Unknown.html">UNKNOWN</a>!!（未知）· xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p><span class="img-ph">🖼</span> 同名的双缝（two eponymous slits）已高亮。</p>
+<p>QuantumMenace 开发了一种非常容易的方法来挖穿深度未知的 <a href="Aquifer.html">aquifer</a>（含水层），俗称 double-slit method（双缝法）。其名称源自 2×2 区域两侧开凿出的两条 slits（裂缝）。</p>
+<p>裂缝用于 <a href="../pages/Break.html">break</a> into the aquifer <a href="../pages/Layer.html">layer</a> below（打通到下方含水层），因此其 <a href="../pages/Ramps.html">ramps</a>（斜坡）被水淹（蓝色）。<a href="../pages/Water.html">Water</a> can be pumped from one slit to another slightly faster than the aquifer is <a href="../pages/Flooding.html">flooding</a> it（水可从一条裂缝泵到另一条，速度略快于含水层灌入）。一名矮人操作泵时，另一矮人可经斜坡进入源裂缝，并逐一 <a href="../pages/Seal.html">seal</a> off（封堵）含水层周围的墙壁。</p>
+<h2><span class="mw-headline" id="Draining_an_aquifer">排干含水层（Draining an aquifer）</span></h2>
+<p>在看双缝法本身之前，了解含水层的这些基本事实与如何排干它们是好的。</p>
+<p>记住：Aquifer <a href="../pages/Blocks.html">blocks</a>（含水层岩块）是产水、也吸水的土层。我们可以把含水层排入它自身，无论是 1 个 <a href="../pages/Z-level.html">z-level</a> 高还是多个 z-level。</p>
+<h3><span class="mw-headline" id="Draining_across_multiple_z-levels">跨多个 <a href="../pages/Z.html">z</a> 层级排干（Draining across multiple z-levels）</span></h3>
+<p>QuantumMenace 的双缝法在除最底层含水层之外的所有层都使用这种排干。一旦下方某层含水层被 crack open（打通），它就能吸收上方含水层产生的所有水。</p>
+<p><span class="img-ph">🖼 Aquifer draining.png</span></p>
+<h3><span class="mw-headline" id="Drain_within_one_z-level">在一个 z 层级内排干（Drain within one z-level）</span></h3>
+<p>双缝法将其用于含水层最底层。此时我们把水从一个被含水层灌水的图块泵到上方一层（已 secured 安全）并让它流回另一个图块，在那里被同一含水层再次吸收。注意含水层的目标图块必须被 cracked open（如向下楼梯或沟渠挖掘）才能接收水。</p>
+<p><span class="img-ph">🖼 <a href="../pages/Water_flow.html">Water flow</a> between the two slits.</span></p>
+<h2><span class="mw-headline" id="Tutorial_embark_setup">教程出发设置</span></h2>
+<p>双缝法将以 play-along tutorial（边玩边学教程）形式呈现。首先在你打算穿过含水层后不玩的那次 <a href="Embark.html">embark</a>（出发）上练习。试着在近海某森林茂盛处出发，那里 multi-level <a href="../pages/Aquifers.html">aquifers</a>（多层含水层）几乎 guaranteed（必然出现）。带这套出发配置：<br>1. 一名 <a href="../pages/Proficient.html">Proficient</a> <a href="../pages/Miner.html">Miner</a>（熟练矿工）<br>2. 一名 Proficient <a href="Carpenter.html">Carpenter</a>（熟练木匠，原文两名 Carpenter 记为“2 Proficient Carpenters”）<br>1. 一名 Proficient <a href="../pages/Wood_cutter.html">Wood cutter</a>（熟练伐木工）</p>
+<p>你可以卖掉 <a href="../pages/Anvil.html">anvil</a>（铁砧）、一把 <a href="../pages/Pick.html">pick</a>（镐）和所有 quivers（箭袋）、splints（夹板）与 <a href="../pages/Crutches.html">crutches</a>（拐杖），换 loads of wooden <a href="../pages/Logs.html">logs</a>（大量原木）。这会省你砍树的时间。确保至少留一把 <a href="../pages/Battle_axe.html">battle axe</a>（战斧）和一把 pick 来砍树与采矿。</p>
+<h2><span class="mw-headline" id="Procedure">步骤</span></h2>
+<h3><span class="mw-headline" id="Preparation">准备</span></h3>
+<p>用你的 <a href="Wood.html">wood</a> logs（木原木），建一间 <a href="../pages/Carpenter&#x27;s_Workshop.html">carpenter's workshop</a>（木匠作坊），并 <a href="../pages/Craft.html">craft</a>（制作）建泵所需所有部件，即：<br>• a <a href="../pages/Block.html">block</a>（一块砖）<br>• an <a href="../pages/Enormous_Corkscrew.html">enormous corkscrew</a>（一根巨大开瓶器）<br>• a <a href="../pages/Pipe_Section.html">pipe section</a>（一截管子）</p>
+<p>之后 <a href="../pages/Order.html">order</a> wooden blocks on <a href="../pages/Repeat.html">repeat</a>（反复订木砖）。如果你 embark 的原木用完了，也可指定砍附近几棵树。</p>
+<p>由于下文步骤将涉及 tremendous amount of <a href="../pages/Job.html">job</a> cancellations（大量工作取消）需要 pausing and un-suspending <a href="../pages/Construction.html">construction</a>（暂停与取消暂停建造），在挖掘地点正上方 <a href="../pages/Designate.html">designate</a>（指定）一个 <a href="../pages/Meeting_zone.html">meeting zone</a>（聚会区），以确保 free <a href="../pages/Dwarves.html">dwarves</a>（空闲矮人）稳定且就近供应，每次都能响应。现在也是 enable <a href="../pages/Pump_operating.html">Pump Operating</a>（启用泵操作，位于 Engineering 工程之下）on as many dwarves as possible（尽可能多矮人）的良好时机，以保证持续抽水。</p>
+<h3><span class="mw-headline" id="Find_out_what_you_are_dealing_with">搞清你要对付什么</span></h3>
+<h4><span class="mw-headline" id="Access_the_aquifer">进入含水层</span></h4>
+<p>向下挖一条 2×2 <a href="../pages/Staircase.html">staircase</a>（楼梯）到含水层。</p>
+<p><span class="img-ph">🖼</span> 你最后一个非含水层。 <span class="img-ph">🖼</span> 你第一个含水层。</p>
+<h4><span class="mw-headline" id="Check_whether_there_is_more_than_one_level_of_the_aquifer">检查含水层是否不止一层</span></h4>
+<p><span class="img-ph">🖼</span> 在你的 2×2 楼梯旁挖向下楼梯。 <span class="img-ph">🖼</span> 挖向上/向下楼梯进入下方含水层。用 . One-Step！</p>
+<p>向含水层挖上下楼梯时，暂停游戏并用 . One-Step，来在第一个含水层下方图块被灌水前看清它。</p>
+<p><span class="img-ph">🖼</span> 上下楼梯刚挖好，还没被水淹。 <span class="img-ph">🖼</span> 查看它们下方揭示图块的描述。</p>
+<p>如果写着“Damp X”（X 为石头/土壤名），那是另一含水层，我们继续处理上层含水层。如果是普通石头（不 damp 潮湿），我们将处理最低含水层。</p>
+<h3><span class="mw-headline" id="Dealing_with_the_upper_aquifer_levels">处理上层含水层</span></h3>
+<p>我们想把一层含水层排到更下方另一层。</p>
+<h4><span class="mw-headline" id="Drain_the_upper_aquifer_level_to_the_lower_one">把上层含水层排到下层</span></h4>
+<p>我们需要进入下层含水层并打通它。</p>
+<p><span class="img-ph">🖼</span> 在你的 2×2 楼梯左、右各挖向下楼梯。 <span class="img-ph">🖼</span> 挖上下楼梯进入下方含水层。它们会很快被水淹。</p>
+<p>现在我们把水从一裂缝泵入另一裂缝。<a href="../pages/Pump.html">Pump</a>（泵）只能放在 <a href="../pages/Floor.html">floor</a>（地板）上，不能放在 staircase（楼梯）上。</p>
+<p><span class="img-ph">🖼</span> 在两裂缝之间用两个地板格代替两个上下楼梯。 <span class="img-ph">🖼</span> 在那里建一个 <a href="../pages/Screw_pump.html">screw pump</a>（螺旋泵）（如从西侧抽水）。</p>
+<p>不幸的是，如果泵的 source <a href="../pages/Tile.html">tile</a>（源图块）里有 <a href="../pages/Stairs.html">stairs</a>（楼梯），泵就不能工作。</p>
+<p><span class="img-ph">🖼</span> 从源图块移除向下楼梯（<a href="Channel.html">channel</a> 它、把它挖成沟）。 <span class="img-ph">🖼</span> 开始抽水。</p>
+<p><span class="img-ph">🖼</span> 现在你的矿工能进入先前被淹的楼梯。 <span class="img-ph">🖼</span> 挖两个上下楼梯进入下层含水层。用 . One-Step！</p>
+<p>此处你也应 . One-Step 窥视含水层第二层下方，以便知道下面 further below（更下方）要对付什么。上下楼梯挖好后，拆下泵，转向另一方向并在那里再挖楼梯。（不要忘了在泵 source tile 把向下楼梯 channel 挖掉。）最后你应得到类似这样：</p>
+<p><span class="img-ph">🖼</span> Lowest non-aquifer <a href="../pages/Level.html">level</a>（最低非含水层）（或已 securing 的含水层） <span class="img-ph">🖼</span> <a href="../pages/First.html">First</a> aquifer level（第一含水层）（正被排入下层） <span class="img-ph">🖼</span> Second aquifer level（第二含水层）（接收上方含水层的水） <span class="img-ph">🖼</span> The level below the second aquifer level（第二含水层下方的一层）</p>
+<p>现在你可以停下并拆掉泵了。上层含水层正被排入下层，且无需泵帮助即可进入。</p>
+<h4><span class="mw-headline" id="Secure_the_upper_aquifer_level">封固上层含水层</span></h4>
+<p>现在你可以通过 cautiously walling it off（小心建墙隔断）来封固上层含水层。此处所述程序每含水层约花一个月游戏时间。它涉及建墙来 <a href="Seal.html">seal</a> the aquifer off（封住含水层）。要更快建墙，用 blocks（砖块）建，而非 <a href="../pages/Stone.html">stone</a>（石）或 wood（木）。要 job cancellations 最少，按此处建议顺序建。</p>
+<p><span class="img-ph">🖼</span> <a href="../pages/Dig.html">Dig</a> the aquifer tiles to the north and south of the slits（挖裂缝南北的含水图块）。 <span class="img-ph">🖼</span> Build <a href="../pages/Walls.html">walls</a> there（在那里建墙）。 <span class="img-ph">🖼</span> Dig and build walls here（在此挖并建墙）。 <span class="img-ph">🖼</span> Dig and build walls here（在此挖并建墙）。</p>
+<p>现在含水层的水会开始把你的 miners 与 workers 推来推去，所以当心，一步步来。Expect some job cancellations（预期一些工作取消）。你可用 blocks（如 wood blocks 木砖）而非 normal logs（普通原木）（或 <a href="Stone.html">stone</a> 石头）来最小化它们：</p>
+<p><span class="img-ph">🖼</span> Dig one staircase（挖一条楼梯）。 <span class="img-ph">🖼</span> Dig one <a href="../pages/Wall.html">wall</a>（挖一面墙）。 <span class="img-ph">🖼</span> Build one <a href="Wall.html">wall</a>（建一面墙）。 <span class="img-ph">🖼</span> Proceed until you have this（继续直到得到这个）。</p>
+<p>现在你封固好了一层含水层。如果这一层下方至少还有两层，你可重复 Dealing with the upper aquifer levels（处理上层含水层）一节所述程序。否则，按 Dealing with the lowest aquifer level（处理最底层含水层）一节程序进行。</p>
+<h3><span class="mw-headline" id="Dealing_with_the_lowest_aquifer_level">处理最底层含水层</span></h3>
+<p>如果你是钻穿了上方一层或多层含水层后来到这里，你的起点长这样：</p>
+<p><span class="img-ph">🖼</span> Secured level above the lowest aquifer layer（最低含水层上方已封固的一层）。或你只是 lucky（幸运），只遇到单层含水层。此时起点是这个： <span class="img-ph">🖼</span> Secured level above the lowest aquifer layer（同上图示）。</p>
+<p>无论如何，现在我们必须为从一裂缝向另一裂缝抽出最后一层含水层做好场地准备。</p>
+<h4><span class="mw-headline" id="Preparing_the_grounds">整备场地</span></h4>
+<p>如果你除 probing downstairs（试探向下楼梯）外什么都没有，这一步你很快就完事：</p>
+<p><span class="img-ph">🖼</span> Dig three channels and build <a href="../pages/Floors.html">floors</a> for a pump（挖三条沟并为泵建地板）。 <span class="img-ph">🖼</span> Build a pump pumping from the west（建一台从西侧抽水的泵）。</p>
+<p>一旦有了这个，你可跳过本节其余部分，直达 Walling off the last aquifer level（封住最后一层含水层）。</p>
+<p>但如果你的两裂缝里只有上下楼梯，事情更复杂。Pumps 不能从有楼梯的源图块抽水。而你必须保持两裂缝 both accessible（都可进入）for your dwarves（供你的矮人）。因此：</p>
+<p><span class="img-ph">🖼</span> Replace two of your up/down stairs with floors（用地板替换你的两个上下楼梯）。 <span class="img-ph">🖼</span> Channel out the source tile for the pump（把泵源图块挖成沟）。 <span class="img-ph">🖼</span> Build the pump (here: pumping from the east)（建泵，此处从东抽水）。 <span class="img-ph">🖼</span> Start pumping and build a <a href="../pages/Ramp.html">ramp</a> in the pump's source tile in lowest aquifer level（开始抽水，并在最低含水层的泵源图块建斜坡）。</p>
+<p>Don't dig out both stairs of a slit（不要挖掉裂缝的两个楼梯）。The slit must remain accessible at all times（裂缝必须随时可进入）. Either via a ramp or via stairs（要么斜坡要么楼梯）. Only now when you have built the ramp which will serve your <a href="Dwarf.html">dwarf</a> for accessing the slit（只有现在你建好斜坡供矮人进入裂缝后），you can prepare the next tile of the slit <a href="../pages/Like.html">like</a> this（你可像这样准备裂缝的下一格）：</p>
+<p><span class="img-ph">🖼</span> Channel out the other tile of the slit（把裂缝的另一格挖成沟）。 <span class="img-ph">🖼</span> While pumping, build another ramp there（抽水时在那里建另一斜坡）。</p>
+<p>Now we <a href="../pages/Need.html">need</a> to move the pump onto the other pair of stairs（现在需把泵移到另一对楼梯上），but must be careful to not lose access to this level from above（但务必小心不要从上方失去进入这一层的通道）. We proceed this way（按此进行）：</p>
+<p><span class="img-ph">🖼</span> Deconstruct the pump and the <a href="Floor.html">floor</a>（拆掉泵和地板）。 <span class="img-ph">🖼</span> <a href="../pages/Construct.html">Construct</a> up/down stairs to <a href="../pages/Keep.html">keep</a> this level accessible（建上下楼梯保持这一层可进入）。Make sure they connect to other stairs in the level above（确保它们连到上方一层的其他楼梯）。 <span class="img-ph">🖼</span> Build floor on top of the other pair of stairs（在另一对楼梯上方建地板）。 <span class="img-ph">🖼</span> Build a pump (pumping from the west) and channel out its source tile（建泵，从西抽水，并把其源图块挖成沟）。 <span class="img-ph">🖼</span> Start pumping and build a ramp in the pump's source tile in lowest aquifer level（开始抽水，在最低含水层泵源图块建斜坡）。 <span class="img-ph">🖼</span> This is what your lowest secured level should look like now（这应是你最低已封固一层现在的样子）。</p>
+<p>You can now proceed with Walling off the last aquifer level（现在可继续封住最后一层含水层）。</p>
+<h4><span class="mw-headline" id="Walling_off_the_last_aquifer_level">封住最后一层含水层（Walling off the last aquifer level）</span></h4>
+<p>This part will take you 2–3 <a href="../pages/Months.html">months</a> in-game <a href="../pages/Time.html">time</a>（这部分将花你 2–3 个月游戏时间）. You start this <a href="../pages/Step.html">step</a> with either of these scenarios（你以这两种情形之一开始此步）：</p>
+<p><span class="img-ph">🖼</span> Your lowest <a href="../pages/Dry.html">dry</a> level if you haven't been <a href="../pages/Digging.html">digging</a> through aquifer yet（若尚未钻穿含水层，你最低的干燥层）. <span class="img-ph">🖼</span> Your lowest dry level if you have been digging through aquifer（若已钻穿含水层，你最低的干燥层）.</p>
+<p>They only differ in a down vs. up/down staircase and constructed vs. natural walls or stairs（它们只差在向下楼梯 vs 上下楼梯，以及建造墙 vs 天然墙或楼梯）. The procedure from now is the same for both of them（此后程序两者相同）. Since multi-level aquifers are more <a href="../pages/Fun.html">Fun</a>（因为多层含水层更有乐子 Fun），we will use the latter one for the <a href="../pages/Rest.html">rest</a> of this tutorial（本教程其余部分用后者）.</p>
+<p>As you will be constructing walls in an aquifer layer（因要在含水层建墙），the construction will get suspended very often（建造会很频繁 suspended 暂停）. Yet every time your construction workers get the chance to touch the wall, its construction will proceed a little bit and will be done eventually（但每次你的建筑工人有机会碰到墙，建造都会前进一点，最终会完成）. Just be patient and keep unsuspending the work（耐心点，不停取消暂停工作）.</p>
+<p>Constructing these walls out of blocks rather than usual logs or <a href="../pages/Stones.html">stones</a> speeds it all up considerably（用砖块而非通常原木或石头建这些墙会 considerably 大幅加快一切）.</p>
+<p>Keep an <a href="../pages/Eye.html">eye</a> on your <a href="../pages/Pump_operator.html">pump operator</a> for any <a href="../pages/Status.html">status</a> <a href="../pages/Arrows.html">arrows</a>（留意你的泵操作员有无任何状态箭头）--it's best to temporarily stop pumping and switch operators when none of your dwarves are down in the trench（当没有矮人在沟里时，最好暂时停泵并换操作员）. It's also a <a href="../pages/Good.html">good</a> idea to order and build a couple <a href="../pages/Beds.html">beds</a> so foolish dwarves don't decide to nap in the trench（再订造几张床也不错，免得傻矮人决定在沟里打盹）。</p>
+<p><a href="../pages/Note.html">Note</a> that dwarves cannot construct a wall if they only can access it diagonally（注意矮人若只能对角进入一面墙，就无法建造它）. Hence you will need to build the hardly accessible walls first（因此要先建那些 hardly accessible（很难进入）的墙）. Best you follow this tutorial exactly（最好一字不差地跟教程）.</p>
+<p><span class="img-ph">🖼</span> Start the pump and dig these two walls（启动泵并挖这两面墙）. <span class="img-ph">🖼</span> Build this wall first（先建这面墙）. <span class="img-ph">🖼</span> Then build this wall（再建这面墙）. <span class="img-ph">🖼</span> Build these walls (one by one)（逐一建这些墙）.</p>
+<p>Theoretically（理论上），你可以直接在西南角建一面墙代替楼梯走个 shortcut（捷径）。那时你就能安全地在泵源图块的斜坡处改建上下楼梯。这会给你一个 1×1 的进入通道在含水层下方。你转而能为所有含水层找到一个 sink（汇水处）（如洞穴中一湖），并从下方 <a href="../pages/Pierce.html">pierce</a> through the aquifer（刺穿含水层），跨多个 z-levels 排干它，并钻任意大小与形状的洞。（见链接节关于此的 YouTube 教程视频。）</p>
+<p>However（不过），you are only a few more steps away from a nice 2×2 <a href="../pages/Stairway.html">stairway</a> through the aquifer（但你只差几步就可得到穿过含水层的好 2×2 楼梯）（easily extendable to 4×2，易扩展为 4×2），so you can as <a href="../pages/Well.html">well</a> proceed（所以继续下去也无妨）. It is safer, anyway（反正更安全）：</p>
+<p>Leave the ramp and stairs in the slit（把裂缝里的斜坡和楼梯留着）—you will need them both for access and as a <a href="Water.html">water</a> sink（进入与作汇水处都需要它们）. Deconstruct the pump and rebuild it pumping from the other direction (here: pump from the east)（拆掉泵并重建为从另一方向抽水，此处从东抽水）. You will repeat the procedure mirrored（你将镜像重复程序）：</p>
+<p><span class="img-ph">🖼</span> First build this wall（先建这面墙）. <span class="img-ph">🖼</span> Then build the rest（再建其余）.</p>
+<p>Deconstruct the ramp in the source tile of the pump and build a wall there（拆掉泵源图块的斜坡并在那里建墙）. You will be able to build a wall there right away if you have dug the ramp, rather than constructed it（若斜坡是挖的而非建的，你可立刻在那里建墙）。</p>
+<p><span class="img-ph">🖼</span> Deconstruct the ramp in the pump's source tile if it was constructed rather than dug（若斜坡是建的而非挖的，拆掉泵源图块的斜坡）. <span class="img-ph">🖼</span> Construct a wall there（在那里建一面墙）. <span class="img-ph">🖼</span> Deconstruct the pump and the two floor tiles underneath it（拆掉泵和其下两块地板）. <span class="img-ph">🖼</span> Build an up/down stairs there. Make sure they connect to some stairs above!（在那里建上下楼梯。确保它们连到上方一些楼梯！）</p>
+<p>Now the finale（现在是收尾）. Here we will need to build the pump instead of the two southern up/down staircases（此处需把泵建在两个南部上下楼梯处代替）. You can build the floor over them right away if they are dug, else you will have to deconstruct them first（若它们是挖的，可立刻在上方建地板，否则须先拆掉它们）. </p>
+<p><span class="img-ph">🖼</span> Build a pump next to the south-eastern slit tile to pump from the east（在东南裂缝格旁建泵，从东抽水）. <span class="img-ph">🖼</span> Start pumping and dig these walls（开始抽水并挖这些墙）. <span class="img-ph">🖼</span> Build this wall first（先建这面墙）. <span class="img-ph">🖼</span> Then build this wall（再建这面墙）. <span class="img-ph">🖼</span> Then build this wall（再建这面墙）.</p>
+<p>Don't dig or wall the last piece of aquifer in that corner（不要挖或墙住那角最后一块含水层）. You will now need it as a sink（现在需要它作汇水处）. Deconstruct the pump and turn it over to pump from the west（拆掉泵并翻转至从西抽水）. For the pump to work, you will need to <a href="../pages/Remove.html">remove</a> (channel out) the stairs over the pumps source tile（泵要工作，须移除（挖沟）泵源图块上方的楼梯）.</p>
+<p><span class="img-ph">🖼</span> Channel out the stairs above the pump's source tile（把泵源图块上方楼梯挖成沟）. <span class="img-ph">🖼</span> Pumping from the west, dig these walls（从西抽水，挖这些墙）. <span class="img-ph">🖼</span> Build this wall first（先建这面墙）. <span class="img-ph">🖼</span> Then build three other walls (one by one)（再逐一建另外三面墙）.</p>
+<p>Now deconstruct the pump and the floor underneath it, you won't need it anymore（现在拆掉泵和其下地板，不再需要了）. The only way how to safely dig the last piece of aquifer is diagonally or from above, because aquifers don't leak that way（安全挖最后一块含水层的唯一办法是对角或从上方，因为含水层不会那样泄漏），therefore（因此）：</p>
+<p><span class="img-ph">🖼</span> Construct up/down stairs where the pump was（泵原位置建上下楼梯）. <span class="img-ph">🖼</span> Dig up/down stairs into the last aquifer tile（挖上下楼梯进最后一块含水图块）.</p>
+<p>You are basically done now（现在基本完成了）. The rest of the water will <a href="../pages/Evaporate.html">evaporate</a>（余水会蒸发）。</p>
+<h4><span class="mw-headline" id="Cleaning_up">清理（<a href="../pages/Cleaning.html">Cleaning</a> up）</span></h4>
+<p>Once the last aquifer tile is gone, the 7/7 water on the ramp tile will spread and eventually evaporate（最后一块含水图块消失后，斜坡图块上的 7/7 水会扩散并最终蒸发）. It is safe to deconstruct the inner walls and ramps now（现在拆内墙与斜坡是安全的）.</p>
+<p><span class="img-ph">🖼</span> Deconstruct the inner walls and ramps（拆掉内墙与斜坡）. <span class="img-ph">🖼</span> Build up/down stairs as necessary（按需建上下楼梯）.</p>
+<p>Congratulations to your 4×2 hole through the aquifer（恭喜通穿含水层的 4×2 洞打通）. Be very careful not to <a href="../pages/Mine.html">mine</a> the first non-aquifer layer any wider than your secured staircase dimensions（务必小心不要把第一非含水层挖得比你已封固的楼梯尺寸更宽）. The aquifer above this level would <a href="Flood.html">flood</a> it（这一层上方的含水层会淹它）. Leave at least one layer of stone between your aquifer and the layer where you want some spacy <a href="../pages/Rooms.html">rooms</a>（在你的含水层与想要宽敞房间的那一层之间，至少留一层石头）.</p>
+<h2><span class="mw-headline" id="Variations">变体（Variations）</span></h2>
+<p><a href="../pages/Doors.html">Doors</a> can be built diagonally（门可对角建造），allowing you to dig out and "<a href="../pages/Door.html">door</a> off" difficult-to-reach tiles one at a time（使你能逐一挖出并“以门隔断”难以到达的图块）. Make sure you include a drain at the bottom of the stairway in case a marauding <a href="../pages/Troll.html">troll</a> or tantruming dwarf decides to destroy your <a href="../pages/Dam.html">dam</a> doors（务必在楼梯底部 include（加入）一个 drain（排水），以防 marauding troll 游荡巨魔或 tantruming dwarf 发脾气矮人决定毁掉你的水坝门）.</p>
+<p>It isn't really necessary to move the pump vertically（把泵竖直移动并非真正必要）. Not moving the pump up will simplify logistics at the cost of slower construction on the tiles further from the pump (more job cancellations)（泵不向上移可简化后勤，代价是离泵更远的图块建造更慢（更多工作取消））.</p>
+<p>The double-slit method can easily be extended to a 4x3 footprint（双缝法 easily extended（容易扩展）到 4x3 占地）. By reserving the middle stairs for access（把中间楼梯留作进入通道），you can avoid all deconstruction and reconstruction of floors and stairs（可避免地板与楼梯的一切拆建）. You can also build and operate two pumps simultaneously to increase safety and <a href="../pages/Speed.html">speed</a> up construction on the lowest aquifer level（也可同时建并操作两台泵，提高安全性并加快最底层含水层的建造）. When finished, you can create a 3x3 central <a href="../pages/Stair.html">stair</a> through the aquifer（完成后，可在含水层建 3x3 中央楼梯穿通）.</p>
+<h2><span class="mw-headline" id="Links">链接（Links）</span></h2>
+<p><a href="https://www.youtube.com" rel="nofollow" class="external text">一个讲解此方法的优秀 YouTube 教程</a>，采用后段捷径并从下方处理含水层（a good youtube tutorial covering this method, taking the shortcut later and working the aquifer from below）。<br><a href="https://www.youtube.com" rel="nofollow" class="external text">另一个 YouTube 教程</a>不走捷径、直接从地表处理（Another Youtube tutorial which doesn't take any shortcuts and works directly from the surface）。<br>Quantum 的原论坛帖——QuantumMenace improved Hans Lemurson's pump method（改进了 Hans Lemurson 的泵法）。</p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

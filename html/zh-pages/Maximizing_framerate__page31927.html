@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maximizing framerate - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Maximizing_framerate" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Maximizing_framerate__page31927.html">英文原页</a></nav>
+<h1>Maximizing framerate<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 322485（2026-10-24T01:07:54Z）· <a href="https://dwarffortresswiki.org/index.php/Maximizing_framerate" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Maximizing_framerate" title="DF2014:Maximizing framerate"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<p><span class="img-ph">🖼 Announce <a href="../pages/Migrant.html">migrant</a> <a href="../pages/Icon.html">icon</a>.png</span> <span class="img-ph">🖼 Frames_Per_Second_Meter.png</span> “帧率”（<a href="../pages/Framerate.html">framerate</a>）用来衡量 <a href="Dwarf_Fortress.html">Dwarf Fortress</a> 的游戏运行速度，以“每秒帧数”（<a href="../pages/Frames_per_second.html">frames per second</a>，简称 <a href="../pages/FPS.html">FPS</a>）计量。要在游戏中查看你的 FPS：前往设置 - Game（游戏），把 Show frames-per-second（显示每秒帧数）设为 Yes（是）。然后 FPS 会显示在屏幕底部一行。第一个数字是当前帧率，括号里的数字是当前图形刷新率。
+</p><p>一般来说，游戏需要追踪的东西越多，运行越慢。因此减少处于活动状态的东西数量，能让游戏运行得快。<a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a> 中绝大部分处理时间被单位的回合行动占据，大型要塞中超过 60%，其中与寻路相关的不到 10%，所以防止 FPS 损失的最佳办法是总体减少生成的单位数量。下列表按两类划分改善 FPS 的方法：不根本改变游戏的方式，和会改变游戏的方式。
+</p>
+<h2><span class="mw-headline" id="Increasing_your_framerate">提升你的帧率</span></h2>
+<h3><span class="mw-headline" id="Without_Game_Alterations">无游戏改动类</span></h3>
+<p>要塞设计是建造与布局的具体方法；游戏设置改变多半不真正改变游戏的进行方式。
+</p>
+<h4><span class="mw-headline" id="World_Generation">世界生成</span></h4>
+<ul><li>更大的世界需要更多后台处理来更新。文明越大，世界中发生的事件越多、也越复杂。生成过大的文明人口可能导致永久、不可避免的 FPS 下降。然而，鉴于游戏内容如此丰富，哪怕小世界也会相当有趣，帧率还会高得多——不过你可能想调整一些高级世界生成设置。</li>
+<li>更长的历史需要更多内存和存储空间来存放历史人物与事件。</li>
+<li>减少文明、地点、野兽数量，并设置世界人口上限，可限制用于更新世界其余部分的资源消耗。</li>
+<li>洞窟若被摆弄可能成为 FPS 大户，因为那里会生成大量生物。有时连贸易商队也会试图从地下穿出你的要塞。在高级世界生成参数中调整洞窟层数可减少洞窟层数（默认 3）。但这会限制地下植物和生物的获取，并减少生成的遗忘兽（<a href="../pages/Forgotten_Beasts.html">forgotten beasts</a>）数量。</li>
+<li>同样，你可以在高级世界生成中调整 <a href="../pages/Layer.html">Layer</a> Openness（层开放度）和 Layer <a href="../pages/Passage.html">Passage</a> <a href="../pages/Density.html">Density</a>（层通道密度），使洞窟可寻路的地块更少。一般来说，寻路算法以启发式把距离当作国际象棋王在 3D 中的移动（“Chebyshev distance”切比雪夫距离），这意味着它倾向于先走到正确的 X/Y，然后从那里开始在整个 <a href="../pages/Z.html">Z</a> 层愚蠢地洪泛填充，直到找到上去的路，此时整个过程重复——所以洞窟地块越少越好，要避免开阔区域。<sup>[1]</sup></li>
+<li>用“<a href="../pages/Region.html">REGION</a>”模板（而非“Create New <a href="../pages/World.html">World</a>!（创建新世界！）”所用的“<a href="../pages/Island.html">ISLAND</a>”模板）生成世界，能显著降低洞窟高度，并让它们彼此更靠近，Z 层数更少。这通常还要求在离海洋或山峰不太近的区域出发。</li>
+<li>大量雪和冰突然融化会引起卡顿尖峰。你可以生成没有极点、温度略高的世界，或干脆在不会结冰的地方出发。</li>
+<li>更大的出发地点会极大增加 DF 需要追踪和寻路的地形量。把出发地点从默认 4×4 格减小到 3×3 甚至 2×2，对 FPS 影响巨大。</li>
+<li>请记住，2×2 出发仅为 4×4 出发的 25%。但在 3D 中这仍是正常玩法中许多要塞足够大的区域。</li></ul>
+<h4><span class="mw-headline" id="Fortress_Design">要塞设计</span></h4>
+<ul><li>视线计算哪怕在 v50.05 优化后，也以遥遥领先幅度是游戏最慢的部分。它本质是 O(n^2)，所以真正减少它的唯一方法就是减少单位数量。话虽如此，仍有办法减轻其问题。让你的矮人彼此相隔远些——与某单位在任一方向相距超过 26 个单位的单位，不会被纳入视线计算。</li>
+<li>避免只有一处集会区里挤了几百名矮人。</li>
+<li>在多处打断视线，让你的矮人不要太常问“是敌是友？”</li>
+<li>别用门来打断视线，因为门（数量足够时）会是 FPS 漏斗。改用墙或桥。</li>
+<li>要塞内物品越少，受温度检查的物品越少——物品造成的主要性能问题只有温度检查。显而易见的解法是一开始就别生成那么多物品。别建那么大的农田，别让多个工坊持续排队或永远重复工作。</li>
+<li>用矮人浓缩机（<a href="../pages/Dwarven_atom_smasher.html">Dwarven atom smasher</a>）消除物品，或把它们捐给过路商队带走。</li>
+<li>据称量子储存区（<a href="../pages/Quantum_stockpiles.html">Quantum stockpiles</a>）能改善游戏速度。</li>
+<li>任一堆叠中物品数量对帧率的影响，远不如堆叠总数的影响大，因为这影响搬运、储存、寻路等 CPU 密集任务。Undump Engine 与 Micha 的实验要塞的研究表明，避免传统储存区、且不用木桶和箱柜，是非常省帧率的方案。</li>
+<li>话虽如此，物品总数量确实重要。有品质或装饰的物品比石块更占用内存，数量的影响远大于石块。温度检查、磨损递增等问题会让游戏卡顿，尽管需要远大得多的物品数量（10,000+）才严重到值得注意。</li>
+<li>地图连接的变化会造成短暂卡顿尖峰，因为游戏的连接图需要更新。这在门、吊桥或其它与 <a href="../pages/Repeater.html">repeater</a>（重复器）连接的物体上最明显。与重复器连接的浓缩机，哪怕与要塞其余部分断开，每次升起或落下都会引发卡顿尖峰。若你用浓缩机消除垃圾，让它通过机械极少运作，或手动用拉杆操作。</li>
+<li>把水位变化的区域隔离开。<sup>[1]</sup></li>
+<li>恰当使用交通指定会有帮助。</li>
+<li>活动的植物采集者数量可能严重影响帧率，尤其在劳动菜单启用了“everyone does this”（所有人做这事）且人口非常高时。最好用“only selected do this”（仅选定者做这事），只选一小部分市民干这活，或干脆在采集植物当前不是优先事项时，用“nobody does this”（无人做这事）完全停用。把走廊设为“high”（高）交通、把紧邻它们的死胡同工坊房设为“low”（低）交通，意味着寻路算法会沿走廊更快搜索，在房间里浪费的时间更少。</li>
+<li>尽管寻路不是主要 FPS 漏斗，减少寻路算法需要搜索的区域能让游戏稍微快些。显而易见的解法是别挖出那么多地面。</li>
+<li>一些精心要塞规划与设计可通过更短行程减少寻路。</li>
+<li>要塞横向散开往往意味着每多建一座工坊，走廊就要多走三四格。让工坊在多个楼梯井或坡道上下多层围绕储存区竖向叠建，让四座工坊只多占一格。</li>
+<li>巨型储存区是耗费寻路的大片区域。量子储存可免于挖掘更多空间。话虽如此，你生产的每件物品都更占内存，且会被温度等例行周期考虑。别因为“想让矮人们忙起来”就生产超过实际能用的货物。若你开始缺空间放货物，与其挖更多空间存放，不如干脆停产。</li>
+<li>要塞功能相距甚远时，考虑多个餐厅。一座传奇餐厅并不难做，没理由让岩浆锻造工在喝一口水之前要跨 100 个 z 层到地表再回去。</li>
+<li>拥挤的走廊会迫使“<a href="../pages/Dodging.html">dodging</a>”（躲避），导致更多寻路。想办法分散交通以避免碰撞。别依赖 1 格宽走廊前往矮人常去的区域，并考虑设多条“shortcuts”（捷径），让矮人不必每次都走同一批走廊到同一个中央楼梯。</li>
+<li>据发现，矮人们偏好在需要改变 z 层时走坡道而非楼梯、甚至偏好坡道而非水平移动。用坡道而非楼梯布局要塞能占点优势。</li>
+<li>用升起的桥或墙封闭未用区域会有帮助。</li>
+<li>开放式“quarry <a href="../pages/Pits.html">pits</a>”（采石场）是寻路陷阱。用完后用墙把它与要塞隔开。</li>
+<li>洞窟可能是无关区域寻路的最糟祸首。所以把任何你未占用的部分封闭起来。</li>
+<li>别一次指定大片区域打磨。<a href="../pages/Bug.html">Bug</a> 5986</li>
+<li>被困的矮人，尤其被困的心情矮人，有时造成显著卡顿。这几乎是寻路真正造成 FPS 问题的时候。有个错误使被困在怪心情中的矮人让游戏极度变慢。<a href="Bug.html">Bug</a>：8698 解放他们，无论是摆脱束缚还是生命，让你自己继续。</li>
+<li>缺少足够地板空间的地点会招致频繁寻路。确保你的地点大小与人口匹配。</li>
+<li>每只动物也要做视线检查。驯服动物可放进笼子，那样它们完全免于一切此类检查。或者你也可以屠宰它们。</li>
+<li>多格树木是众所周知的卡顿来源。选只在一两格生长树木的出发地点可改善性能。</li>
+<li>污染物会在地面和矮人/生物身上积累。尤其老要塞，这会影响 FPS。有个错误（Bug：296）使污染物持续倍增，另一个（Bug：3270）使血液永不消失。若污染物在户外，隔离该区域，让雨慢慢冲走。宠物可用围栏/牧场或坑挡在外面。同样，设交通指定为 restricted（限制）并/或策略性指派活动区，可让矮人远离。</li>
+<li>在要塞内增加些让矮人和宠物清洁的手段。仅肥皂和水井就能让矮人自己清洁。确保你也启用了清洁劳动。这些与其它建议的细节见清洁页。</li>
+<li>遭遇 <a href="../pages/HFS.html">HFS</a> 并在封堵缺口后（Bug：1340），FPS 会骤降。要么避免这么做，要么用错误报告中贴出的变通法。</li>
+<li>大规模建造，尤其巨型工程，会随要塞成长造成越来越严重的输入延迟。尽可能禁止材料（尤其石头、砖块、条块），减少游戏计算可用于建造的可用材料列表所需的时间。</li>
+<li>队伍从袭击/任务回来时，可能突然出现巨大卡顿（低至 5 fps）。你可以解散小队，情况应恢复正常。</li>
+<li>派小队出去执行任务时也可能发生同样情况。若队员以某种方式被锁在里面，他们会持续试图找到通往任务地点的路径，游戏可能磨到近乎停滞。</li>
+<li>雕刻在 ASCII 模式下是个问题，在图形模式下没那么严重，因为雕刻图形的查找缓慢。</li>
+<li>尽量减少活植物数量。这不会讨精灵喜欢。</li>
+<li>避免看复杂区域。显示一张地图地块所需工作量依其类型而异：未揭示地块几乎不花什么时间——只需查找要在那里显示的“random glyph”（随机字形）</li>
+<ul><li>树木需要在按列的列表（每 48x48 地块出发区块一个列表）中线性搜索，以确定地块中存在哪些生长物，再在植物本身内查找符号/颜色。这是渲染步骤最慢的部分。</li>
+<li>岩层石地块需要取生物群落编号和层编号，查找岩层材质，再查找无机 <a href="../pages/RAW.html">raw</a> 对象获取符号/颜色</li>
+<li>熔岩石地块需要取生物群落编号，查找区域信息以确定用哪种熔岩石，再如上继续</li>
+<li>特征石地块（如精金）需要查找该地块所在的地图特征以确定其材质，再如上继续</li>
+<li>脉石地块需要在 16x16x1 地图块专属列表中线性查找匹配的矿脉并确定材质，再如上继续</li>
+<li>草地地块需要在同一列表中线性查找以确定存在哪种草，再查找植物 raw 对象获取符号/颜色（还要计入动画）</li>
+<li>灌木与树苗需要搜索另一列表（不 sure 是全局列表还是按列的）以找到目标植物并确定其符号/颜色</li>
+<li>建造地块需要按 X/Y/Z 坐标在另一列表中二进制搜索以确定材质，再查找该材质获取符号/颜色</li>
+<li>在这之上，它还要在另一个列表中线性搜索，以确定是否有雕刻存在（若有，显示哪个地块）</li>
+<li>做完这些后，它还要再线性搜索一次（用与脉石和草地相同的列表），看该地块是否有溅污（如泥、血、呕吐物或树叶），并相应调整符号/颜色</li></ul></ul>
+<h4><span class="mw-headline" id="Game_Settings">游戏设置</span></h4>
+<ul><li><code>G_FPS</code> 是 <a href="../pages/Init.txt.html">init.txt</a> 文件中的设置。它控制 Dwarf Fortress 重绘屏幕的频率，也控制游戏检查键盘或鼠标输入的频率。降低 G_FPS 不会让游戏其余部分变快，因为其中一切运行在独立线程上。</li>
+<li>温度计算给处理器带来显著负载。禁用它能加速，且随时可恢复。</li>
+<li>无温度计算时，黑曜石 <a href="Farming.html">farming</a>（农业把戏）变得不可用；地块永不冷却，矮人拒绝踩黑曜石地板，阻碍搬运矮人通行。Bug：6033 你可以偶尔重新启用温度，让地块温度恢复正常。或者变通：改 <a href="../pages/Raws.html">raws</a> 中黑曜石给它 [MAT_FIXED_TEMP:10000]（如 <a href="../pages/Nether-cap.html">nether-cap</a> 通常那样），防其过热。</li>
+<li>禁用温度计算会让火焰变得怪异，包括能创造火焰的生物（火魔、龙、遗忘兽等）。温度禁用时着火的矮人会一直烧到接触水，尽管不会受伤。温度禁用时暴露于火的地块会完全不可通行，可能封堵地图的重要部分。若遇火或火焰生物，最好重新开启温度，直到处理掉它们。</li>
+<li>多名用户报告禁用温度计算后 FPS 提升 100% 或更多。<sup>[2]</sup></li>
+<li>禁用天气也很可能能加速，但那样雨就不会补满浑浊池、清洗污染物、杀死矮人等。</li>
+<li>每个矮人涉及大量处理，占帧时间的实际大多数。用设置人口上限限制矮人数量。</li>
+<li>入侵者也需要处理。虽然你可以直接杀掉他们摆脱问题，他们的存在本身可能让游戏慢到不可行。入侵者数量可在难度设置中控制。降低入侵者上限可得到敌人量更合理的小型围攻。若还不够，入侵者可被彻底禁用，不过那样你会被锁在乐趣内容之外。</li>
+<li>游戏还要追踪洞窟中发生的事。你可在高级世界生成中禁用洞窟层。无洞窟时，蜿蜒通道中寻路的生物和威胁会少得多。不幸的是，你也会失去地下植物和树木。或者把洞窟层数减到只有一层。</li></ul>
+<h3><span class="mw-headline" id="With_Game_Alterations">带游戏改动类</span></h3>
+<p>本领域所有改动都对游戏本身有某种影响，请自行斟酌。
+</p>
+<h4><span class="mw-headline" id="Game_Settings_2">游戏设置</span></h4>
+<ul><li>若你不介意失去大量乐趣，你也可以禁用岩浆海（<a href="../pages/Magma_sea.html">magma sea</a>）和底层（bottom layer）的生成。</li>
+<li>污染物积累会降低 FPS，且有些 bug。（见 Bug：296 和 Bug：3270。）有时污染物分布广泛或难以触及，用通常清洁法不现实或不可能，或玩家缺乏耐心那样处理。有些人选在 <a href="../pages/DFHack.html">DFHack</a> 工具里用“<a href="../pages/Clean.html">clean</a>”和“spotclean”命令清除污染物。</li></ul>
+<h4><span class="mw-headline" id="Mods_and_Utilities">模组与工具</span></h4>
+<ul><li>不断增长的脱落衣物堆、衣物磨损检查和不快想法检查会影响 FPS。你可以改衣物防磨损。做法是加一个 [ARMORLEVEL:1] <a href="Token.html">token</a>。除可能的 FPS 收益外，它还有其它好处。此修复作为可选“Eternal Fashion module”（永恒时装模块）在 <a href="../pages/Modest_mod.html">Modest Mod</a> 中提供。其它基于 Modest <a href="../pages/Mod.html">Mod</a> 的模组中也可能找到。（在 DFFD 搜“Modest”。）另，<a href="../pages/Masterwork.html">Masterwork</a> Dwarf Fortress 允许制作金属衣物。</li></ul>
+<h2><span class="mw-headline" id="DFHack_commands">DFHack 命令</span></h2>
+<p>DFHack 命令列表，能通过修 bug 和减少物品帮助你的帧率。
+</p><ul><li><b>autodump</b>：批量倾倒或销毁物品很有用。用 <a href="../pages/Help.html">help</a> autodump 查看选项。</li>
+<li><b>cleanowned</b>：没收并倾倒矮人所拥有的垃圾。用 help cleanowned 查看选项。若无替换衣物可能引发不快想法。</li>
+<li><b>clean 与 spotclean</b>：从地块/单位/物品或单一地块去除污染物。Bug：296、Bug：1750、Bug：3270。用 help clean 查看选项。</li>
+<li><b>flows</b>：统计有流动液体的地图块，它们会拖慢游戏。</li>
+<li><b><a href="../pages/Tweak.html">tweak</a> fast-heat</b>：进一步改善温度更新性能。</li>
+<li><b>timestream</b>：改变游戏模拟速度，使其在低 FPS 下“感觉”很快。日历、单位本身或两者可改——所以 timestream -fps 100 -units 而实际 FPS 只有可怜的 20，会让日历走得和单位动得快五倍。这对延长早期微操不那么重要、日复一日功能大多自运行的老要塞的可玩性非常有用。</li>
+<li><b>fastdwarf</b>：让矮人和其它生物移动和工作更快，或让他们瞬移。运行 fastdwarf help 获取更多信息。</li></ul>
+<h2><span class="mw-headline" id="GNU_Linux_Specific">GNU/Linux 专属</span></h2>
+<p>把整个 df_linux 目录放到 tmpfs，用 Anything Sync Daemon，可能依系统改善 FPS。
+</p><p>若你运行任何索引，排除 DF 目录。
+</p><p>安装 mimalloc 或 jemalloc 并在你的 ./df 脚本中预加载以运行 Dwarf Fortress，可能改善帧率：
+</p>
+<pre>#!/bin/sh
+DF_DIR=$(dirname "$0")
+cd "${DF_DIR}"
+LD_PRELOAD="/path/to/libmimalloc.so.2.0" ./libs/Dwarf_Fortress "$@"
+</pre>
+<p>malloc 安装路径可能不同，请查 /usr/lib/、/usr/lib64/、/usr/local/lib/、/usr/local/lib64/ 和 /usr/lib/x86_64-linux-gnu/。.so 文件名也可能不同。
+</p>
+<h3><span class="mw-headline" id="Setting_process_niceness">设置进程优先级（niceness）</span></h3>
+<p>类 Unix 系统的特点之一是能控制一个进程相对于同时运行的其它进程的优先级。这就是它的“niceness”（友好度）值，-20 对该进程最有利。有些图形任务管理器能设此值，否则你可用“renice”命令。
+</p><p><code>sudo renice -n -20 -p $(pgrep Dwarf_Fortress)</code> 若你用的是游戏 <a href="../pages/Steam.html">Steam</a> 版，命令会是：
+</p><p><code>sudo renice -n -20 -p $(pgrep dwarfort)</code> 若命令成功，输出应是：
+</p><p>(PID #) (process ID) old <a href="../pages/Priority.html">priority</a> (whatever the old number was), new priority -20
+</p>
+<h2><span class="mw-headline" id="See_also">参见</span></h2>
+<ul><li><a href="System_requirements.html" title="System requirements">System requirements</a>（系统需求）- 影响帧率的硬件改动</li></ul>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

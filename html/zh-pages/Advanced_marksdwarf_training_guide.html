@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced marksdwarf training guide - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Advanced_marksdwarf_training_guide" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Advanced_marksdwarf_training_guide.html">英文原页</a></nav>
+<h1>Advanced marksdwarf training guide<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版 · 修订 321123（2026-10-08T10:33:52Z）· <a href="https://dwarffortresswiki.org/index.php/Advanced_marksdwarf_training_guide" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><a href="https://dwarffortresswiki.org/index.php/File:Announce_migrant_icon.png" class="image"><span class="img-ph">🖼 Announce migrant icon.png</span></a></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文迁自 <a href="https://dwarffortresswiki.org/index.php/DF2014:Advanced_marksdwarf_training_guide" title="DF2014:Advanced marksdwarf training guide">DF2014:Advanced marksdwarf training guide</a>，对当前版 DF（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="padding:.2em; border:1px solid #f00; border-radius: 2px; background:#ffccaa;text-decoration:none; color:#ff0000">!!UNKNOWN!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Advanced_marksdwarf_training_guide" title="DF2014:Advanced marksdwarf training guide"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文介绍 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><a href="Marksdwarf.html" class="mw-redirect" title="Marksdwarf">Marksdwarves（弩手）</a>若不熟悉，装备和<a href="Training.html" title="Training">训练</a>得当可能很棘手——他们常似乎拒绝在<a href="Archery_range.html" class="mw-redirect" title="Archery range">射箭场</a>上用<a href="Crossbow.html" title="Crossbow">弩</a>。本指南详述已知 <a href="../pages/Bug.html">bug</a>，并让你的弩手正确训练，也详述各种远程武器。
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">目录</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Understanding_ranged_weaponry"><span class="tocnumber">1</span> <span class="toctext">理解远程武器</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Equipping_your_marksdwarves"><span class="tocnumber">2</span> <span class="toctext">给你的弩手装备</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#The_minimum_outfit"><span class="tocnumber">2.1</span> <span class="toctext">最低装备</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Crossbows"><span class="tocnumber">2.2</span> <span class="toctext">弩</span></a>
+<ul>
+<li class="toclevel-3 tocsection-5"><a href="#Crossbow_material"><span class="tocnumber">2.2.1</span> <span class="toctext">弩的材料</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-6"><a href="#Quivers_and_bolts"><span class="tocnumber">2.3</span> <span class="toctext">箭袋与弩箭</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Avoiding_equipment_issues"><span class="tocnumber">2.4</span> <span class="toctext">避免装备问题</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-8"><a href="#Setting_your_marksdwarf.27s_barracks"><span class="tocnumber">3</span> <span class="toctext">设置你的弩手营房</span></a>
+<ul>
+<li class="toclevel-2 tocsection-9"><a href="#Understanding_possible_training_activities"><span class="tocnumber">3.1</span> <span class="toctext">理解可能的训练活动</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Building_archery_ranges"><span class="tocnumber">3.2</span> <span class="toctext">建造射箭场</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#The_military_management_screen"><span class="tocnumber">3.3</span> <span class="toctext">军务管理界面</span></a>
+<ul>
+<li class="toclevel-3 tocsection-12"><a href="#Uniforms"><span class="tocnumber">3.3.1</span> <span class="toctext">制服</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-13"><a href="#Positions"><span class="tocnumber">3.4</span> <span class="toctext">职位</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Handling_ammo"><span class="tocnumber">3.5</span> <span class="toctext">处理弹药</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Squad_training_orders"><span class="tocnumber">3.6</span> <span class="toctext">小队训练指令</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Why_this_works"><span class="tocnumber">3.7</span> <span class="toctext">为何有效</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-17"><a href="#Stopping_melee_charges"><span class="tocnumber">4</span> <span class="toctext">阻止近战冲锋</span></a></li>
+</ul>
+</div>
+
+<h2><span class="mw-headline" id="Understanding_ranged_weaponry">理解远程武器</span></h2>
+<p>原版 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 里，<a href="../pages/Raws.html">raws</a> 定义了三种远程武器，各有其技能与弹药。
+</p>
+<table class="wikitable">
+<tbody><tr><th colspan="4">远程武器</th></tr>
+<tr><th>远程武器</th><th>远程技能</th><th>近战技能</th><th>弹药</th></tr>
+<tr><td><a href="../pages/Crossbow.html">Crossbow</a></td><td><a href="../pages/Marksdwarf.html">Marksdwarf</a></td><td><a href="../pages/Hammerdwarf.html">Hammerdwarf</a></td><td><a href="../pages/Bolts.html">Bolts</a></td></tr>
+<tr><td><a href="../pages/Bow.html">Bow</a></td><td><a href="../pages/Bowman.html">Bowman</a></td><td>Swordman</td><td><a href="../pages/Arrows.html">Arrows</a></td></tr>
+<tr><td><a href="../pages/Blowgun.html">Blowgun</a></td><td><a href="../pages/Blowgunner.html">Blowgunner</a></td><td>Swordman</td><td>Darts</td></tr></tbody></table>
+<p>其中，矮人只能造弩和弩箭。弓与吹箭筒要从贸易获得、或从倒下敌人身上回收。若玩模组游戏，下文中把弩换成上述一种武器、并换成相应弹药类型即可。
+</p>
+<h2><span class="mw-headline" id="Equipping_your_marksdwarves">给你的弩手装备</span></h2>
+<h3><span class="mw-headline" id="The_minimum_outfit">最低装备</span></h3>
+<p>至少，每名矮人需要以下才能成功使用弩。
+</p>
+<ul><li>一把弩</li>
+<li>一个箭袋</li>
+<li>每名弩手各一堆要射的弩箭</li></ul>
+<p>箭袋装备在上半身槽。一处 <a href="Bug.html">bug</a> 之故，弩手穿着重甲时有时拿不起箭袋，下文给出应对办法。木弩箭与金属弩箭以 25 为一堆生成。骨弩箭以 5 为一堆生成。
+</p>
+<h3><span class="mw-headline" id="Crossbows">弩</span></h3>
+<p>弩可在 <a href="../pages/Bowyer.html">bowyer</a> 工坊用木头或骨头做，或在 <a href="../pages/Metalsmith.html">metalsmith</a>/岩浆熔炉用金属做。金属弩可用铜、青铜、铋青铜、铁、钢，或（不推荐）<a href="Adamantine.html" title="Adamantine">精金</a>锻造。箭袋必须在 <a href="../pages/Leatherworks.html">leatherworks</a> 用皮革做。弩的基础材料似乎对弩箭的致命性毫无影响。然而，当弩手最终陷入近战时，他们会用弩砸击。此砸击攻击使用锤子矮人技能、造成钝器伤害，因此有人建议用最<a href="Density.html" title="Density">致密</a>的材料做弩。不过，截至 v50+，金属密度在战斗砸击伤害中的差异已被最小化<i>（见下文）</i>。
+</p>
+<h4><span class="mw-headline" id="Crossbow_material">弩的材料</span></h4>
+<p>结论是，对<u>无</u>甲对手（即大多数<a href="Creature.html" title="Creature">动物</a>、<a href="Thief.html#Kobold_thieves" title="Thief">狗头人小偷</a>、<a href="Animated_dead.html" title="Animated dead">亡灵</a>等），所有金属都是小题大做，会轻松折断骨头、压碎头骨，连木质砸击武器也会带着些许威力砸。面对任何甲胄，所有金属效果约同、远胜任何次等材料（即木头/骨头）基本无效——讨论到此为止。
+</p><p>这意味着对弩（及所有砸击武器），任何<a href="Weapons-grade.html" class="mw-redirect" title="Weapons-grade">武器级</a>金属都将非常接近相同，且<i>远</i>胜任何木头或骨头。你可放心留着钢（甚至铁与青铜），用手头过剩的任何金属来做，玩法上你不会以任何人能注意到的程度伤害你的弩手。所以，木弩诚然是你初期防御的好帮手，但你显然要在把弩手送去面对<a href="Siege.html" title="Siege">围攻</a>前换掉它们。
+</p><p>再技术一点，砸击伤害与切割或穿刺的工作方式不同；它依靠重量，但现在也依靠武器挥动速度——而<i>较轻</i>的武器挥动更快。铜（密度 8,930）比铁或钢（均为 7,850）重近 14%，但那额外重量也让武器挥动更慢，有效抵消了那优势。钢是最硬的武器级金属，在此或有（非常）微小优势，进一步抵消了密度差异。但在当前游戏机制中，这些差异变得非常、<i>非常</i>微小（常小于 1%）。
+</p><p>此结论对木弩可能并非<i>技术上</i>成立，例如 <a href="Oak.html" title="Oak">oak（橡木）</a>（密度 700）密度近乎是 <a href="Willow.html" title="Willow">willow（柳木）</a>（390）的两倍。然而，绝对最致密的木材 <a href="Blood_thorn.html" title="Blood thorn">blood thorn</a>（1,250）重量仍不到任何武器金属的 16%。不幸的是，挥速不会快到 6 倍，意味着任何木头在近战中按任何衡量标准都弱得令人痛苦。（出于好奇，所有<a href="Bone.html" title="Bone">骨头</a>密度均为 500，正落入与木头相同无效范围。）<a href="../pages/Urist.html">Urist</a> OakenBow 若对上任何有甲对手而需近战，终将很差劲，无论如何。
+</p><p>请注意，银（密度 10,490，比其他<a href="Weapons-grade.html" class="mw-redirect" title="Weapons-grade">武器级</a>金属重 17.5% 或更多）不可用于制造弩。
+</p>
+<ul><li>更多技术信息见 <a href="Material_science.html#Attack_Momentum" title="Material science">Material science#Attack Momentum（材料科学#攻击动量）</a>。</li></ul>
+<h3><span class="mw-headline" id="Quivers_and_bolts">箭袋与弩箭</span></h3>
+<p>请注意，弩箭是分配给<i>小队</i>的，而不是单个矮人。分配给小队的弩箭数量将平均分给所有已占用小队职位。（例如，若你有一队 10 名弩手，你须为小队分配<i>至少</i> 250 支弩箭，每个职位才能装备 25 支。）
+</p><p>箭袋可装 25 到 49 支弩箭，矮人会按需拿多堆以达到该范围内数量。换言之，矮人将不断拿取成堆弩箭，直至箭袋里至少 25 支（或他们用完小队已分配的弩箭堆）。弩箭堆按后进先出（LIFO）顺序收集；即矮人总会去拿要塞里最新的弩箭，哪怕弹药仓库离他们只有三步。每个有弩手的小队必须分配弹药。当他们用尽它时，游戏会自动在要塞还有的情况下给小队再加弹药，同样遵循 LIFO 原则。
+</p>
+<h3><span class="mw-headline" id="Avoiding_equipment_issues">避免装备问题</span></h3>
+<p>采矿、砍树与狩猎劳动有一套“隐形制服”，与军用装备冲突。这些劳动启用时，矮人下班时会丢下全部已分配军用装备，重新上班时他们花额外时间收集装备，最终可能缺着某件装备上报到。因此建议你禁用所有军用矮人的采矿、砍树与狩猎。
+</p><p>“<a href="Equipment_mismatch.html" title="Equipment mismatch">equipment mismatch（装备不匹配）</a>”错误听起来可怕，但只是一条诊断信息，告诉你某矮人的已分配装备在矮人前往拿取先前分配装备途中变了。几乎所有情况下，矮人会自动收集新分配装备、无需玩家干预。一个常报告的装备不匹配刷屏原因是弹药存进容器（<a href="../pages/Bin.html">bin</a>）。
+</p>
+<h2><span id="Setting_your_marksdwarf&#39;s_barracks"></span><span class="mw-headline" id="Setting_your_marksdwarf.27s_barracks">设置你的弩手营房</span></h2>
+<h3><span class="mw-headline" id="Understanding_possible_training_activities">理解可能的训练活动</span></h3>
+<p>弩手训练的第一条规则是，若你想让他们用<a href="Archery_target.html" title="Archery target">射箭靶</a>练 <a href="../pages/Archer.html">Archer</a> 与 Marksdwarf 经验，就<b>不要</b>给他们指派普通<a href="Barracks.html" title="Barracks">营房</a>——若指派了营房，他们会像锤子矮人一样拿弩训练，而不是真正向射箭靶射箭。此外，由于游戏给近战训练优先权，他们几乎永远不用射箭场，即使指派了、若有选择的话。
+</p><p>训练时，矮人有四个可能选项，他们大概按下序取舍：
+</p>
+<ul><li>小队训练（<a href="../pages/Lead.html">Lead</a>/Watch <a href="../pages/Demonstration.html">demonstration</a>，领袖/观看演示）</li>
+<li>单人战斗演习（Individual <a href="../pages/Combat_drill.html">Combat Drill</a>）</li>
+<li>陪练（<a href="../pages/Spar.html">Spar</a>，需 Competent <a href="../pages/Fighter.html">Fighter</a> 技能）</li>
+<li>射箭训练（<a href="../pages/Archery.html">Archery</a> <a href="../pages/Training.html">Training</a>）</li></ul>
+<p>小队训练与陪练需要多名矮人（是的，弩手<b>确实会</b>陪练，只要他们是 Competent Fighter 技能等级，同时训练近战技能）。除射箭训练外，矮人进行上述任何活动都需要标准营房。值得注意的是，弩手确实可通过演示训练，Crossbow 与 Archery 技能都可如此训练。结合训练指令，便可让射箭训练成为唯一有效选项，从而让他们持续训练。
+</p>
+<h3><span class="mw-headline" id="Building_archery_ranges">建造射箭场</span></h3>
+<p>因此，第一步是建一个塞满射箭靶的房间，建议每个已填小队职位建一个射箭靶（多名弩手不能同时在同一个射箭靶训练 &lt;- 此信息为假。多名弩手<b>确实会</b>同时在同一射箭场训练）。房间须足够大，弩手与靶之间有一格间隔；有些人直接把他们的“营房”做成 10×10，放一个弹药仓库在里面。值得注意的是（这是先前版本的变化），矮人<i>必须</i>能走到靶前；在靶前方挖沟会阻止他们训练。
+</p><p>建成射箭场后（<kbd>b</kbd>-<kbd>A</kbd>），你必须把它定义为一个房间（<kbd>q</kbd>-<kbd>r</kbd>）。让它碰到远墙，别担心，射箭场房间可重叠。每个射箭靶都须这样做。务必确保射击方向正确！另外，你的弩手小队至少须在每个射箭靶上用（<kbd>q</kbd>-<kbd>t</kbd>）设好训练。再一次，任一时刻只有一名弩手能用一个靶的说法与上文相同是假的——多名可同时用。</p>
+<p><span class="img-ph">🖼 A properly setup <a href="../pages/Archery_target.html">archery target</a></span></p>
+<p>每个射箭场重复一遍；你将有 1–10 个彼此重叠、且指派给你的弩手小队的靶（截图中它们叫 “The Delights of <a href="Gold.html">Gold</a>”）。
+</p>
+<h3><span class="mw-headline" id="The_military_management_screen">军务管理界面</span></h3>
+<p>这迄今是最难的一部分——<kbd>m</kbd>ilitary（军务）菜单即便在最好状态下也令人困惑，但本指南会带你走完。（有些人认为这界面是倒置设计的：这菜单中切换‘页面’或‘标签’的选项在底部，而当前页面/标签的具体详细命令在顶部。我们称之为‘页面’。）
+</p><p>先忽略默认页面 <b><span style="color: #13FD65; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">p</span><span style="color: #12FECF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #207DF1">: Positions</span></b> 页，因为你要为你的弩手做对的 <b><span style="color: #13FD65; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">n</span><span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">: <a href="../pages/Uniforms.html">Uniforms</a></span></b>。
+</p>
+<h4><span class="mw-headline" id="Uniforms">制服</span></h4>
+<p>按 <kbd>n</kbd> 调出制服界面。建议你干脆向下滚动、用 <kbd>d</kbd>elete（删除）默认的 ‘<a href="Archer.html">archer</a>’ 制服。它是错的、不会正常工作。
+</p><p>用 <kbd>c</kbd> 建一套新制服。
+</p><p>你将用 <kbd>m</kbd> 界面顶部第二行看到的热键，创建如下制服：
+</p>
+<ul><li><kbd>A</kbd>rmor（甲胄）：<a href="../pages/Leather_armor.html">leather armor</a>（皮甲）</li>
+<li><kbd>L</kbd>egs（腿）：<a href="../pages/Leather.html">leather</a> legwear（皮腿甲）</li>
+<li><kbd>H</kbd>elm（头盔）：<a href="Leather.html">leather</a> headwear（皮帽）</li>
+<li><kbd>G</kbd>loves（手套）：leather handwear（皮手套）</li>
+<li><kbd>B</kbd>oots（靴）：leather footwear（皮靴）</li>
+<li><kbd>S</kbd>hield（盾）：<a href="../pages/Shields.html">shields</a>/<a href="../pages/Bucklers.html">bucklers</a>（盾牌/小圆盾）</li>
+<li><kbd>W</kbd>eapon（武器）：<a href="../pages/Crossbows.html">crossbows</a>（弩）（<b>不要</b>用 individual choice（单项选择）的 ranged（远程）；你<b>会</b>得到的矮人会以为<i>斧子</i>是远程武器）:p</li></ul>
+<p>导航很<i>棘手</i>，所以我们一起做前 3 项选择：
+</p>
+<ol><li><kbd>A</kbd>rmor 显示 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span>（选择）列的甲胄物品列表
+<ol><li>用 <kbd>→</kbd> 导航到 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列表</li>
+<li>用 <kbd>↑</kbd>/<kbd>↓</kbd> 与 Enter 选 “leather <a href="Armor.html">armor</a>”。你现在应在屏幕中央 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列表下看到 “leather armor”。</li>
+<li>好，那是最<b>容易</b>的。所以请紧跟这些步骤。</li></ol></li>
+<li><kbd>L</kbd>egs 显示 Leg 物品的 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列表
+<ol><li>用 <kbd>↑</kbd>/<kbd>↓</kbd> 与 Enter 选 “legwear”。你现在应在 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列表下 “leather armor” 之下看到 “legwear”。但……绿色 leather armor 意为它那一列的选择。</li>
+<li>向后导航 <kbd>←</kbd>/<kbd>↓</kbd> 以高亮 <span style="color: #12FECF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">legwear</span></li>
+<li><kbd>M</kbd>aterial（材料）揭示将出现在 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列下的材料选项。</li>
+<li>用 <kbd>↑</kbd>/<kbd>↓</kbd> 与 Enter 选 “leather” 材料。你现在应在屏幕中央的 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列表下看到 leather legwear（皮腿甲）。</li></ol></li>
+<li>现在 <kbd>H</kbd>elm 得到你的皮帽
+<ol><li>用 <kbd>↑</kbd>/<kbd>↓</kbd> 与 Enter 选 “headwear”（它可能是第一选项，所以直接按 Enter 即可）</li>
+<li>向后导航 <kbd>←</kbd>/<kbd>↓</kbd> 以高亮 <span style="color: #12FECF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #000000">headware</span></li>
+<li><kbd>M</kbd>aterial 揭示将出现在 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列下的材料选项。</li>
+<li>用 <kbd>↑</kbd>/<kbd>↓</kbd> 与 Enter 选 “leather” 材料。你现在应在屏幕中央的 <span style="color: #FFFFFF; font-size: 12.5px; font-family: 'fixedsys', 'IBM Plex Mono Medium', 'Consolas', monospace; background: #C0C0C0"> SELECTION </span> 列表下看到 leather headwear（皮帽）。</li></ol></li></ol>
+<p>当心在错误时间按 Enter 导致条目复制或删除。若做对了，应如下所示：
+</p><p><span class="img-ph">🖼 <a href="../pages/Uniform.html">Uniform</a> that gets them training</span></p>
+<p>现在按 <kbd>m</kbd> 把右上角从 “Partial matches”（部分匹配）切换到 “Exact matches”（精确匹配）。这似乎可修复你矮人不拿箭袋的大多数问题。你可能可用 <kbd>r</kbd> “Over <a href="Clothing.html">clothing</a>”（遮盖衣物），意为矮人将在当前 clothing 之上穿这套制服。
+</p><p>至此你已创建制服的概念，但尚未告诉你的小队穿这套制服。
+</p><p>请进下一节。
+</p>
+<h3><span class="mw-headline" id="Positions">职位</span></h3>
+<p>现在按 <kbd>p</kbd> 回到职位菜单。若你在创建 <kbd>l</kbd> 新小队，它会先提示制服，然后显示空缺小队职位与候选人列表。
+</p><p>选好新兵后，切到 <kbd>e</kbd> 菜单。选中你的小队，再按 <kbd>U</kbd>（大写 U）调出 <kbd>U</kbd>niform 选择界面。
+</p><p><b>注意：</b>若按 <kbd>U</kbd>niform 选择界面时某职位（如 commander/<a href="../pages/Captain.html">captain</a>，指挥官/队长）被高亮，你的选择将<i>仅</i>适用于那名单个士兵。按 <kbd>shift</kbd> + <kbd>enter</kbd> 确保你把它分配给小队全部职位。
+</p><p>你也可看屏幕顶部了解你的矮人将被训练成什么（即 10/10 <a href="../pages/Marksdwarves.html">Marksdwarves</a>（10/10 弩手），而不是 1/1 markdwarf 9/9 <a href="../pages/Wrestlers.html">wrestlers</a>（1/1 弩手 9/9 摔跤手））。
+</p><p><span class="img-ph">🖼 10/10 Marksdwarves</span></p>
+<h3><span class="mw-headline" id="Handling_ammo">处理弹药</span></h3>
+<p>快完成了。去弹药界面。
+</p><p>（注：<a href="../pages/Steam.html">Steam</a> 版做不到。没有弹药界面）
+</p><p><span class="img-ph">🖼 <a href="../pages/Ammo.html">Ammo</a></span></p>
+<p>若你手动设置，这里是要点。每个小队需要正确的弹药。弩箭按“每件物品”分配，即标为训练用的一堆弩箭只用于训练、反之亦然。
+默认顶部槽为猎人预留弹药。若你没有猎人，你可能想从弹药界面移除该预留，把那些弩箭释放给你的军团。
+</p>
+<h3><span class="mw-headline" id="Squad_training_orders">小队训练指令</span></h3>
+<p>现在，魔法环节——让他们只做训练。用 <kbd>s</kbd> 打开日程界面，看指令。默认是 “<a href="../pages/Train.html">Train</a>, 10 minimum”（训练，最少 10）。<b>这是错的！</b>
+</p><p><span class="img-ph">🖼 Default Training <a href="../pages/Order.html">Order</a></span></p>
+<p>按 <kbd>x</kbd> 删除该指令。日程界面随即变为无已排指令。
+</p><p><span class="img-ph">🖼 no_orders</span></p>
+<p>按 <kbd>o</kbd> 调出下指令界面。反复按 <kbd>o</kbd> 直至设好 ‘Train’，再按 <kbd>+</kbd> 使它显示最少 1，如下。然后按 shift-enter 下达指令。界面应如下：
+</p><p><span class="img-ph">🖼 train 1</span></p>
+<p><span class="img-ph">🖼 after giving train 1 order</span></p>
+<p>再重复，直至指令数等于你小队总人数（用 <a href="Macro.html" class="mw-redirect" title="Macro">macro（宏）</a> 可方便重复此过程）。你可下超过 5 条指令，只需在指令界面滚动查看。完成时（做了 10 次后）应如下：
+</p><p><span class="img-ph">🖼 Multiple train one <a href="../pages/Orders.html">orders</a></span></p>
+<p>把指令复制粘贴到所有月份。你也可把 <a href="../pages/Sleep.html">Sleep</a> in <a href="../pages/Barracks.html">Barracks</a>（在营房睡）设为按需，以增加他们的训练时间，不过这会因疲惫想法增加小队矮人的压力等级。
+</p><p>你快完成了。激活你的小队，等他们拿好装备后，看你的弩箭储备消失——你的弩手什么都不做、<i>只</i>做射箭训练。
+</p>
+<h3><span class="mw-headline" id="Why_this_works">为何有效</span></h3>
+<p>小队训练与陪练需要多名矮人（是的，弩手<i>会</i>陪练，只要他们是 Competent Fighters（胜任的战士））。最少 1 的训练迫使他们单干。由于他们没有普通营房，他们无法演习，这让射箭训练成为唯一可能的训练方式。由于弩手的重新装载一直不稳定，他们做完射箭训练后会经常报告 “No Orders” 或类似信息；直至游戏注意到某矮人没弹药了，此时他们会去拿更多。
+</p><p>射箭靶训练给的经验比实弹射击少 5 倍（射箭靶每支箭 6XP，实弹目标每支箭 30XP），但无需微操、无需搬运、一次布置到位，你可一直不管它，直至得到那条荣耀公告：Urist McMarksdwarf 已成为 <a href="../pages/Elite.html">Elite</a> Marksdwarf（精英弩手）。
+</p>
+<h2><span class="mw-headline" id="Stopping_melee_charges">阻止近战冲锋</span></h2>
+<p><b>不要</b>使用 <a href="Scheduling.html#Stations" title="Scheduling">station scheduling order（驻地排班指令）</a>！
+</p><p>矮人有敌人视线时，会做两件事之一：逃跑；或冲上去打。他们冲向敌人时，有弩箭便会射箭，但随即用弩作锤子与敌人交战、而非射击。因此，必须建物理屏障让你的弩手不可能冲向敌人。别无他法。围攻更新让弩手不那么急于近战了。
+</p><p>有来源称 Defend <a href="../pages/Burrows.html">Burrows</a>（防御藏身区）指令可能把弩手限制在藏身区所定区域内。Defend <a href="../pages/Burrow.html">Burrow</a> 指令阻止近战冲锋的完整效果未知。<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Advanced_marksdwarf_training_guide" title="Talk:Advanced marksdwarf training guide"><span title="此标记附近页面内容可能不准确或不实">Verify</span></a>&#93;</sup>
+</p><p>最容易做到的办法是用工事碉堡（也叫 <a href="Archery_tower.html" title="Archery tower">archery towers（射箭塔）</a>），配一条让他们失去视线的 <a href="Scheduling.html#Orders" title="Scheduling">patrol order（巡逻指令）</a>。
+</p><p>巡逻路线上，只要有敌人视线，弩手不会可靠地接受 Pickup <a href="../pages/Equipment.html">Equipment</a>（拿取装备）指令；他们通常站在那里瞪着。让他们穿过一扇门什么的，他们一失去哥布林/遗忘兽/恶魔的视线，便立即去找弩箭并重新装载。
+</p><p>另一办法是放弃所有排班的东西，用直接移动指令。<a href="../pages/Station.html">Station</a>（驻地移动）你的弩手到你想让他们站的位置，确保该位置与敌人物理隔开。记住每名矮人实际上会在你的驻地点 3 格内、同一 <a href="../pages/Z.html">Z</a> 层选一个随机位置，并试着走到那位置。确保每个可达位置都在工事的<i>你方</i>一侧。
+</p><p>所有情况下，你须记住矮人<b>能而且会爬</b>墙壁或工事去够敌人。为防止弩手越过工事自杀式扑到下方杀戮场，在上一 Z 层建一屋顶（<a href="Floor.html" title="Floor">地板</a>）来物理阻挡他们的垂直移动。
+</p>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #dae3c0;;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_military" title="Template:V50 military"><span title="查看此模板">V</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_military" class="new" title="Template talk:V50 military (page does not exist)"><span title="讨论此模板">T</span></a><span style="font-weight: bold;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_military"><span title="编辑此模板">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Military.html" title="Military">军事与防御导航</a></div></th></tr><tr style="line-height: 1.5em;"><td colspan="2" style="background: #ddf; padding: 0.25em 1em; text-align: center; background-color: #dae3c0;;">
+<a href="Military_F.A.Q.html" title="Military F.A.Q.">F.A.Q.</a></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #dae3c0;;&#32;;">指南</th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Military_quickstart.html" title="Military quickstart">Military quickstart</a> • <a href="Defense_guide.html" title="Defense guide">Defense guide</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #dae3c0;;&#32;;">管理士兵</th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Soldier.html" title="Soldier">Soldiers</a> • <a href="Scheduling.html" title="Scheduling">Scheduling and alerts</a> • <a href="Squad.html" title="Squad">Squads interface</a> • <a href="Equipment.html" title="Equipment">Equipment</a> • <a href="Training.html" title="Training">Training</a> • <a href="Advanced_marksdwarf_training_guide.html" class="mw-redirect" title="Advanced Marksdwarf Training Guide">Marksdwarf training</a> • <a href="Mission.html" title="Mission">Missions</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #dae3c0;;&#32;;">设计提示</th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Military_design.html" title="Military design">Military design</a> • <a href="Security_design.html" title="Security design">Security design</a> • <a href="Trap_design.html" title="Trap design">Trap design</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #dae3c0;;&#32;;"><a href="Invader.html" title="Invader">入侵者</a></th><td style="background: transparent; padding: 0; text-align: left;"><div style="padding: 0em 0.25em">
+<a href="Ambush.html" title="Ambush">Ambush</a> • <a href="Megabeast.html" title="Megabeast">Megabeast</a> • <a href="Semi-megabeast.html" title="Semi-megabeast">Semi-megabeast</a> • <a href="Siege.html" title="Siege">Siege</a> • <a href="Thief.html" title="Thief">Thief</a> • <a href="Werebeast.html" title="Werebeast">Werebeast</a></div></td></tr></tbody></table>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

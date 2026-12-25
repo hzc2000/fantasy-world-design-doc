@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divine fabric - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Divine_fabric" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Divine_fabric.html">英文原页</a></nav>
+<h1>Divine fabric<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Divine_fabric" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<p>🖼 <span class="fname">File:Spoiler2010.png</span>——本文含 massive spoilers（巨大剧透）。若你不愿游戏体验被剧透，不要向下滚动！</p>
+<div class="infobox"><dl>
+<dt>Divine fabric（神圣织物）</dt>
+<dd>Material value（材料价值）：300</dd>
+<dd>Melting point（熔点）：None（无）；Boiling point（沸点）：None（无）；Ignition point（燃点）：None（无）；Heat damage point（热损伤点）：10250 °U；Cold damage point（冷损伤点）：9900 °U；Specific heat（比热）：420</dd>
+</dl></div>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Divine_fabric">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。More Info · V</p>
+<p>神圣织物（Divine fabrics）是 special, procedurally generated fabrics（特殊、程序生成的织物），可在 vaults（穹室）找到。神圣织物作 angels（天使）所用物品与 clothing（衣物）的材料，天使 ruthlessly protect（ ruthlessly protect）穹室的 priceless treasures（无价珍宝）。与 divine metals（神圣金属）不同，神圣织物不能被 modified into other items（改造成其它物品），也不 appreciably better than their mundane counterparts（明显优于其 Mundane counterparts（ Mundane counterparts））。</p>
+<p>As a quirk（作为 quirks），human and elven caravans（人类与精灵商队）可能带来 instruments and instrument parts（乐器与乐器部件）made out of divine fabric for trade（用神圣织物制成以交易）。Bug：9275。</p>
+<p>神圣织物 appear to have identical material properties to standard silk cloth except a lack of ignition point（除无燃点外 appear to have identical material properties to standard silk cloth（ appear to have identical material properties to standard silk cloth））。虽然它们 cannot catch fire（不能着火），仍 suffer damage from high temperatures（受高温损伤）且 not fire-safe（非防火）。不同神圣织物之间唯一差别是 their name and their color [Verify]（名称与颜色 [Verify]），both decided by a selected sphere of the deity involved in their creation（均由 involved in their creation（ involved in their creation）的 deity（神祇）的 selected sphere（选中领域）决定）。</p>
+<p><figure>🖼 <span class="fname">File:Divine_fabric_preview.jpg</span><br>Its texture can cure depression. Its color can remove pain. Its sheen can spawn happiness.（其纹理可治愈抑郁。其颜色可移除疼痛。其光泽可生成幸福。）</figure></p>
+<p>（表：神圣织物名称/颜色对照，见下。） never-still cloth · translucent cloth · flickering cloth · still blue fabric · pitch-black fabric · screaming mouths · undulating cloth · multicolored cloth · clear blue cloth · shimmering cloth。The color name represents their arbitrary color token, while the background is their ASCII color. See color.（color name（颜色名）代表 their arbitrary color token（任意颜色 token），background（背景）是 their ASCII color（ASCII 颜色）。见 color（颜色）。）</p>
+<h3>Example raws (as extracted from world.dat in version 0.47.05)（示例 Raws，自 0.47.05 world.dat 提取）</h3>
+<pre>[INORGANIC:DIVINE_2]
+[DISPLAY_COLOR:7:0:1]
+[BUILD_COLOR:7:0:1]
+[STATE_COLOR:ALL_SOLID:WHITE]
+[USE_MATERIAL_TEMPLATE:SILK_TEMPLATE]
+[STATE_NAME_ADJ:ALL_SOLID:motes of light]
+[IGNITE_POINT:NONE]
+[MATERIAL_VALUE:300]
+[SOLID_DENSITY:1]
+
+[INORGANIC:DIVINE_4]
+[DISPLAY_COLOR:1:0:1]
+[BUILD_COLOR:1:0:1]
+[STATE_COLOR:ALL_SOLID:BLUE]
+[USE_MATERIAL_TEMPLATE:SILK_TEMPLATE]
+[STATE_NAME_ADJ:ALL_SOLID:liquid cloth]
+[IGNITE_POINT:NONE]
+[MATERIAL_VALUE:300]
+[SOLID_DENSITY:1]
+
+[INORGANIC:DIVINE_6]
+[DISPLAY_COLOR:0:0:1]
+[BUILD_COLOR:0:0:1]
+[STATE_COLOR:ALL_SOLID:BLACK]
+[USE_MATERIAL_TEMPLATE:SILK_TEMPLATE]
+[STATE_NAME_ADJ:ALL_SOLID:sonorous lines]
+[IGNITE_POINT:NONE]
+[MATERIAL_VALUE:300]
+[SOLID_DENSITY:1]
+
+[INORGANIC:DIVINE_8]
+[DISPLAY_COLOR:3:0:1]
+[BUILD_COLOR:3:0:1]
+[STATE_COLOR:ALL_SOLID:CLEAR]
+[USE_MATERIAL_TEMPLATE:SILK_TEMPLATE]
+[STATE_NAME_ADJ:ALL_SOLID:moist fabric]
+[IGNITE_POINT:NONE]
+[MATERIAL_VALUE:300]
+[SOLID_DENSITY:1]</pre>
+<p><b>Materials（材料）导航框</b>：More（更多）：Gems（宝石）· Metals（金属）· Stones（石料）；Creature（生物材料）：Blood · Bone · Cartilage · Cheese · Chitin · Egg · Fat · Feather · Hair (Wool · Yarn) · Hoof · Horn · Ichor · Leather · Milk · Meat · Nail · Nervous tissue · Organs · Parchment · Pearl · Scale · Shell · Silk · Skin · Spit · Sweat · Tallow · Tears · Teeth · Wax；Plant（植物材料）：Fiber (Paper · Slurry) · Flower · Fruit · Leaf · Oil · Plant powders (Dye · Flour · Sugar) · Seed (Press cake) · Wood；Creature/Plant（生物/植物共有）：Alcohol · Cloth/Thread · Extract (Golden salve · Gnomeblight · Honey · Royal jelly · Syrup · Venom) · Glob · Liquids · Soap；Inorganic（无机物）：Metal · Milk of lime · Soil (Clay · Sand) · Stone (Ash glaze · Earthenware · Gem · Gypsum plaster · Porcelain · Quicklime · Stoneware · Tin glaze)；Hardcoded（硬编码）：Amber · Ash · Coral · Filth · Fuel（燃料）· Glass · Grime · Ice · Lye · Magma · Mud · Pearlash · Potash · Salt · Unknown substance · Vomit · Water；Glitch（故障类）：Unknown material · Unknown frozen creature substance · Unknown frozen plant substance。另见：Material science（材料学）。（行头译中文，条目名保留英文，链接同原页紧凑罗列含归属行。）</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

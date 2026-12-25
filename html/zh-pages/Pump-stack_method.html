@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pump-stack method - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Pump-stack_method" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Pump-stack_method.html">英文原页</a></nav>
+<h1>Pump-stack method<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 277921（2022-12-21T00:42:56Z）· <a href="https://dwarffortresswiki.org/index.php/Pump-stack_method" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress_Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_migrant_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文自 <a href="https://dwarffortresswiki.org/index.php/DF2014:Pump-stack_method" title="DF2014:Pump-stack method">DF2014:Pump-stack method</a> 迁移而来，对 DF 当前版本（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。</span></td></tr></tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Pump-stack_method" title="DF2014:Pump-stack method"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<figure>🖼 <span class="fname">File:Pump_aquifer_main.png</span><br>运行中的泵堆含水层穿透顶部。</figure>
+<p><a href="Kingubu.html" title="Kingubu">Kingubu</a> 在 Bay12 论坛发布了这一新奇的含水层穿透方法。本教程基于他的视频大量扩展，只加入了此后对该方法的一些改进。Kingubu 的方法，他松散地称为 no-cancellation-spam method（无取消刷屏法），但此处称为 pump-stack method（泵堆法），比著名的 Double-slit method（双缝法）快得多，但确实需要更多材料与劳工，因为它涉及建造双泵堆。在其最简形式中，该方法大量利用 Dwarven water reactor（矮人水反应堆）exploit（漏洞），因此可能不适合所有人。然而，完全不用该漏洞也能完成此方法，只是稍慢，因为你需要建造动力系统来驱动泵堆。
+</p><p>Kingubu 的视频以及 TacoMagic 制作的视频链接在教程末尾的链接章节。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Before_You_Start">1 开始前</a><ul><li><a href="#Double-slit_method">1.1 双缝法</a></li><li><a href="#Pump_stacks">1.2 泵堆</a></li></ul></li><li><a href="#The_Embark">2 出发（The Embark）</a></li><li><a href="#The_Method">3 方法（The Method）</a><ul><li><a href="#Prepping_the_site">3.1 准备场地</a></li><li><a href="#Getting_started">3.2 开始</a></li><li><a href="#Draining_an_aquifer_layer_into_a_lower_one">3.3 将含水层排水到下层</a></li><li><a href="#Walling_off_and_extending_the_stack">3.4 封墙并扩展泵堆</a></li><li><a href="#Continuing_down">3.5 继续向下</a></li><li><a href="#Draining_the_lowest_layer">3.6 排干最底层</a></li></ul></li><li><a href="#F.A.Q.">4 常见问题</a></li><li><a href="#Appendix_A:_No_Stone_Version">5 附录 A：无石版本</a></li><li><a href="#Appendix_B:_More_efficient_top_setup">6 附录 B：更高效的顶部设置</a></li><li><a href="#Links">7 链接</a></li></ul></details>
+<h2><span class="mw-headline" id="Before_You_Start">开始前（Before You Start）</span></h2>
+<h3><span class="mw-headline" id="Double-slit_method">双缝法（Double-slit method）</span></h3>
+<p>去读双缝法教程，可能在含水层上跑一遍。了解含水层排水的基础对让此方法工作至关重要。特别注意排水含水层章节。
+</p>
+<h3><span class="mw-headline" id="Pump_stacks">泵堆（Pump stacks）</span></h3>
+<p>若不熟悉，先让自己熟悉建造动力泵堆。
+</p>
+<h2><span class="mw-headline" id="The_Embark">出发（The Embark）</span></h2>
+<p>你第一次尝试此含水层穿透时，最好至少带：
+</p>
+<ul><li>1 名熟练技工/木匠（Proficient Mechanic/Carpenter）</li>
+<li>3 名熟练木匠/建筑师（Proficient Carpenters/Architects）</li>
+<li>1 名熟练伐木工/木匠（proficient Wood Cutter/Carpenter）</li>
+<li>2 名熟练矿工（Proficient miners）</li>
+<li>10 块石头（stone）</li>
+<li>2 把镐（picks）</li>
+<li>1 把斧（axe）</li>
+<li>大量食物与酒精（Lots of food and alcohol）</li></ul>
+<p>出发到有含水层与大量树木的区域。选深土壤区域可增加获得多层含水层练习的机会。建议第一次尝试选尽可能平坦的区域。选平静、关闭入侵者的场地可提供更少干扰的学习环境。
+</p>
+<h2><span class="mw-headline" id="The_Method">方法（The Method）</span></h2>
+<h3><span class="mw-headline" id="Prepping_the_site">准备场地（Prepping the site）</span></h3>
+<p>首先你要做的是：排队砍很多树，建三座木匠工坊、一座技工工坊，从地表向下挖 4×3 楼梯竖井直到打到含水层。重要的是，一层一层挖竖井，并在挖土前检查楼梯下一层。一旦看到潮湿土壤（damp soil）就停。不要在其中挖楼梯。
+</p><p>工坊建好后排队：
+</p>
+<ul><li>6 块木板（wood blocks）（做好后多排一些，后面建墙会更快）</li>
+<li>6 个巨型木螺旋钻（enormous wooden corkscrews）</li>
+<li>6 个木管节（wooden pipe sections）</li>
+<li>1 个木舱口盖（wooden hatch cover）</li>
+<li>3 个石质机构（rock mechanisms）</li></ul>
+<p>同时，一旦打到含水层，在含水层上一层建一个相当大的房间。你需要足够空间工作；至少 10×6 的房间，向下并向楼梯左侧延伸，周围留 1 图块缓冲。见下：
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_prep.png</span><br>准备场地应如图。含水层是此层正下方。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_pre_dig.png</span><br>楼梯下方的含水层层，当前未挖出。</figure>
+<p>接下来，暂停游戏，从含水层开始向下设 4×3 上/下楼梯指定，延伸约 10 层。这用于下挖时测试含水层。更多见后文。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_designation.png</span><br>10 层这样，从准备房间正下方未挖的含水层开始。</figure>
+<p>现在你已设置好，准备开始挖。
+</p>
+<h3><span class="mw-headline" id="Getting_started">开始（Getting started）</span></h3>
+<p>取消暂停，等矿工挖出一个指定的含水层图块。你在找 damp stone（潮湿石材）取消。若楼梯刚挖完就取消，说明含水层不止一层。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_damp_cancel.png</span><br>若正在挖的图块下方有含水层，楼梯下的图块会取消挖掘指定。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_damp_message.png</span><br>你将收到的消息，游戏会暂停。</figure>
+<p>若得到取消，移除新潮湿石材层上的上/下楼梯指定。然后取消暂停，让矿工挖完含水层顶层。若未得到取消，暂停游戏，移除指定，完成本节然后进入排干最底层章节。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_designation_cancell.png</span><br>矿工挖出第一组楼梯后，移除被揭示石材周围的指定。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_flooded_stairs.png</span><br>让挖工完成含水层第一层的上/下楼梯。</figure>
+<p>现在回到顶层。你需要按如下指定沟渠。左侧挖出的沟渠将是泵堆含水层穿透所有水的排水沟。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_channel.png</span><br>按这样设置沟渠。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_channeled.png</span><br>沟渠完成后。</figure>
+<p>现在该建造第一组螺旋泵（screw pumps）、一些齿轮组件（gear assemblies）与驱动一切的水轮（water wheel）了。泵应设为从楼梯向外泵入排水沟。此例中，从东泵向西。分两步：先两泵与它们南侧的齿轮组件，然后水轮与悬垂齿轮。见下。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_pumps.png</span><br>先建这两泵（向东泵）与其下方齿轮组件。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_wheel.png</span><br>接下来，把水轮附到下方齿轮组件，并在顶泵旁建一个悬垂于沟渠*的组件。</figure>
+<p>*若含水层仅 1 层厚，你不需要这个齿轮组件。
+</p><p>泵建好、动力就绪后，启动它们。挖出那个缺失图块，泵就开始了（否则可启用某人的泵送劳工并手动启动）。启动时会有少量飞溅，但正常，不必担心。它立刻停止，一两分钟后蒸发。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_start.png</span><br>挖出这个左上图块启动一切。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_splatter.png</span><br>启动时水会溅出一点，但只留下几图块 1/7 水，会蒸发。</figure>
+<p>泵工作后，你看到在楼梯中创造了几处安全工作点，以设置排水沟。如何完成取决于本层下方是否有含水层。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_pumping.png</span><br>泵创造了不错的工作干点，但要完全征服此含水层你需要更多。</figure>
+<p>若含水层仅 1 层深，去排干最底层章节并按那里方向。否则继续下一节。
+</p>
+<h3><span class="mw-headline" id="Draining_an_aquifer_layer_into_a_lower_one">将含水层排水到下层（Draining an aquifer layer into a lower one）</span></h3>
+<p>若当前泵送层下方还有含水层，第一件事是向下钻入该含水层，看看下面是否还有另一层含水层。这叫钻探孔（pilot hole）。方法：在坑中左上楼梯下方挖上/下楼梯。这对应被顶泵主动抽干的图块。再次，楼梯挖成后你在找 damp stone 取消。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_second_dig.png</span><br>在被泵送的含水层图块下方挖上/下楼梯。此指定可能因危险地形取消。若发生，重启它，矿工会最终找到清晰路径完成。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_third_damp.png</span><br>再次，你在找矿工在新上/下楼梯正下方取消指定。此例中矿工因 damp stone 取消。下一层是另一含水层。</figure>
+<p>挖成这些楼梯并得到取消或未得到后，移除刚挖楼梯所在层下方的上/下楼梯指定，继续。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_third_designation_cancel.png</span><br>就像上次钻探孔。无论是否得到 damp stone 警告，取消该层全部指定。这应留下单个可见图块。</figure>
+<p>此时你已准备好挖出泵送层下方的含水层。最好一列一列挖，避免“dangerous terrain（危险地形）”取消。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_first_row.png</span><br>从探孔正下方开始，一列一列挖上/下楼梯。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_second_row.png</span><br>你一列一列做以避免上方水造成危险地形的取消。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_third_row.png</span><br>那些取消很烦人，常需重新指定该层挖掘区域。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_fourth_row.png</span><br>最后一列！此列完成后，正上方含水层层将直接排入此层。</figure>
+<p>此时你已有整个上方含水层层的工作排水沟。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_draining.png</span><br>你的顶层含水层。如你所见，楼梯上不再有水。它直接排入下方层。此层已准备好封墙。</figure>
+<h3><span class="mw-headline" id="Walling_off_and_extending_the_stack">封墙并扩展泵堆（Walling off and extending the stack）</span></h3>
+<p>在泵堆法中封含水层极为容易。你只需挖出楼梯周围每隔一图块，然后在那里建墙。这样封墙几乎从不 suspended，这就是它最初被标为“no-job-cancellation（无作业取消）”方法的原因。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_wall_dig.png</span><br>设楼梯周围每隔一图块采矿。记住，含水层不斜向排水，所以你不必数角。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_wall_dug.png</span><br>挖出后，你准备封墙。这就是建议多做木板的原因。可用它们加速建墙。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_wall_walled.png</span><br>全封好了！现在你准备做其余。</figure>
+<p>做其余全部同样容易。指定所有剩余含水层图块（注意忽略斜向图块）并以墙替换。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_wall_dig2.png</span><br>指定所有剩余图块。如前所述，你不必挖斜向。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_wall_dug2.png</span><br>全挖出并准备封墙。同样，你只会极少得到 suspended construction。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_walled2.png</span><br>现在地板完全封好了。</figure>
+<p>封好并干后，该把泵堆扩展到此地板了。方法：先按如下挖出四图块。矮人挖这些沟渠时，设一个齿轮悬挂在顶层建的齿轮下。这同时作为从顶泵的电力传输，并给你在此层可附泵的东西。你只需在多层含水层的第一层做这个齿轮悬挂。在单层含水层中你只用顶泵；在多层含水层的下层，你把泵悬挂在正上方的泵下。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_channel.png</span><br>挖出这些图块。远右侧图块挖出以便泵从中抽水。左侧图块挖出以便泵向下传输电力。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_gear.png</span><br>挖沟渠时，让矮人把齿轮悬挂在顶层建的那个下。</figure>
+<p>齿轮建好、沟渠挖好后，放置泵。它们需从东泵向西。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_first_pumps.png</span><br>建好的泵。它们把右侧沟渠的水泵到左侧楼梯。此水随后在落回下方含水层层前被上层泵抽出。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_second_draining.png</span><br>就像第一层，右侧有少量工作空间，足够开始。</figure>
+<p>至此泵堆第一段完成。此时你或者打到更多含水层，或者准备收尾。
+</p>
+<h3><span class="mw-headline" id="Continuing_down">继续向下（Continuing down）</span></h3>
+<p>此后每层含水层都差不多。你挖探孔上/下楼梯进入下一层看下面是否还有含水层，找到或未找到都记下，取消指定，挖出下一层含水层以创建排水沟，封上工作层，加泵，移往下一层。
+</p><p>由于泵在工作层右上创建你的工作点，你把上/下楼梯挖在探孔正下方的右上图块下。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_fourth_damp.png</span><br>此例中，又有 damp stone 指定取消。那意味着排水层下方还有含水层。取消该层其余上/下楼梯指定。</figure>
+<p>探孔完成后，用上/下楼梯一列一列挖出该层。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_fourth_first_row.png</span><br>这次从探孔南侧的两图块开始向左移动。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_fourth_dug.png</span><br>完成后，你又创建了排水沟。该封上层了。</figure>
+<p>排水沟设好后，封层。或者，若你幸运地在砂岩或砾岩层有含水层，只需磨平墙。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_third_draining.png</span><br>真幸运！砂岩，你可以磨平而非挖出含水层建墙。那节省很多时间！</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_second_smooth.png</span><br>磨平并干了！比建墙更快更易。</figure>
+<p>封好后，该把泵堆向下扩展到此层了。你只需挖四图块并建泵。这些新泵通过电力传输沟渠悬挂在上方泵下。记住这些泵方向相反，所以一切要镜像左右。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_second_channel.png</span><br>挖出这四图块。靠近墙的图块让水进泵，朝中心的图块传输电力并给你挂下一组泵的地方。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_second_pumps.png</span><br>泵就位，从西泵。</figure>
+<p>至此你已准备好下一层。继续往泵堆加层直到你挖探孔而无 damp stone 取消。得到无取消后，完成当前工作层的封墙，进入最底层章节。
+</p><p>另：若含水层够深，顶上那一个水轮大概不够。含水层深于 3 层时通常需要第二个轮。在极不可能需要第三轮时，只需把墙向西延伸并再挖一列进入排水沟。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_wheel2.png</span><br>动力发电机上加的第二个轮。在极不可能需要第三轮时，只需把墙向西延伸并再挖一列进入排水沟。</figure>
+<h3><span class="mw-headline" id="Draining_the_lowest_layer">排干最底层（Draining the lowest layer）</span></h3>
+<p>最底层对任何含水层穿透方法都是问题层，因为没有地方直接排入。双缝法能通过排干小空间并利用巧妙的建墙与蒸发来收尾。不幸，这里不行。
+</p><p>找到底层后，你将在刚挖探孔下方看到类似下图。此时你不妨取消不仅这一组指定，还有你为定位 damp stone 放的所有其他剩余指定。此时你有机会检查工作。探孔下有单个可见图块。若此图块是层石材，或不会出现在沉积岩中的东西，则你安全。若它是矿石、宝石，或可出现在沉积层中的石材，则谨慎进行，因为你可能只是挖入矿脉，仍可能有含水层要处理。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_no_damp.png</span><br>留下全部指定的探孔。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_no_damp_cancel_deg.png</span><br>检查你能看到的单个图块。若它不会出现在沉积层中，则你没事。此例中我们有板岩（slate），所以知道到底了。</figure>
+<p>此时挖出探孔所在层（这是含水层底层），并如常封上底层上方的层。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_bottom.png</span><br>挖出的底层，带上/下楼梯。它像任何其他层一样充当排水沟。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_below.png</span><br>再次，检查工作。我们有实心板岩，所以知道真的到底了。</figure>
+<p>一旦底层上方层的泵堆就位并把水从最底层抽出，该用开始时建的那个舱口盖了。把舱口盖建在你通常挖探孔的角落。放置此舱口盖时你可能会得到大量 build suspensions。只需持续 unsuspending，它最终会建好。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_hatch.png</span><br>通常探孔在这里，但在最后一层，你建舱口盖。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_suspended.png</span><br>你会经常看到这个。持续 unsuspending，它最终会建好。</figure>
+<p>舱口盖放下后， firmly 关闭以免动物下去。若你曾在要塞建石料堆栈或任何堆栈启用石材，现在是禁用它们的好时机。你希望除矿工外没人通过刚建的舱口，所以防止动物寻路与石材收集可把不该下去的东西挡在外面。该舱口盖用于在矿工挖排水沟时阻水。
+</p><p>舱口就位后，这是基本的排水 101。在舱口下挖单图块 1 上/下楼梯竖井，向下几层。你可以试图把竖井挖到洞穴层排入，或 aiming 把水排到地图边缘。此例假设你选侧排。向下几层后，挖通道到最近的地图边缘。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_below_dig.png</span><br>舱口下的单图块上/下楼梯竖井。你想向下至少 3 或 4 z 层。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain.png</span><br>向下几层后，一路挖通道到地图边缘。</figure>
+<p>通道挖出后，磨平地图边缘图块，然后刻成堡垒。这是你的排水口。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain_end.png</span><br>地图边缘。你不能挖这些边缘图块。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain_smooth.png</span><br>改为磨平它们。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain_fortification.png</span><br>最后，刻成堡垒。你有了排水口。</figure>
+<p>排水口就绪后，该把它连到含水层底层了。方法：在与其余楼梯相同的 4×3 区域挖上/下楼梯。从排水口开始挖，一次一层向上挖，最后连到含水层层。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain_stairs.png</span><br>从这里开始挖 4×3 上/下楼梯竖井。挖好后，在上一层挖。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain_stairs_up.png</span><br>一次一层向上挖。最终会连到你的含水层底层。</figure>
+<p>该竖井连到含水层底层后，水开始沿竖井向下排到地图外。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_drain_working.png</span><br>排水口在工作。</figure>
+<p>此时取下舱口盖，封墙或磨平底层。你完成了！现在只需等排水通道的水排到地图外并蒸发。
+</p>
+<h2><span class="mw-headline" id="F.A.Q.">常见问题（F.A.Q.）</span></h2>
+<p><b>问：为何用此方法而非 2 缝法？</b>
+</p><p><b>答：</b>此方法快得多。用此方法 3 个月或更少即可穿透 7 层含水层，少于 2 缝法时间的一半。它还涉及更少的取消刷屏。典型穿透中，你可能只看到这里那里几处指定取消，以及舱口盖的 suspension 刷屏。
+</p>
+<p><b>问：为何不用此方法？</b>
+</p><p><b>答：</b>此方法资源密集，且依赖矮人水反应堆漏洞。虽可不用漏洞以其他方式供能完成，但你无法摆脱它用很多资源的事实。仅运行部件，此方法至少需要顶部泵送系统 9 木 + 3 石，每层 6 木。在无树出发地，那是很多木头要带。相比之下，2 缝法只需 6 木或 2 木 + 5 岩石砖块。此外，此方法每层比 2 缝法多需 2 块墙材。
+</p>
+<p><b>问：我忘了带石，全被困在含水层下了！能不用石吗？</b>
+</p><p><b>答：</b>是的。教程附录在制作中，演练不用石的方法。
+</p>
+<p><b>问：能用矮人劳工而非动力吗？</b>
+</p><p><b>答：</b>对浅含水层当然可能。含水层越深越不可能，因为任一矮人休息都会让整个泵链崩解。大概不完全不可能，只是非常不切实际。
+</p>
+<h2><span class="mw-headline" id="Appendix_A:_No_Stone_Version">附录 A：无石版本（Appendix A: No Stone Version）</span></h2>
+<p>完全不用石也能做此方法。需用 3 个额外泵代替机构，净功耗增 15。不用石只改变泵堆顶部与第一含水层层。
+</p><p>先按正常步骤，直到刚要建顶含水层两泵处。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_top_channeled.png</span><br>你想要顶部这样。</figure>
+<p>不要建 2 泵与 1 机构，改为一排建 3 泵。之后，建一个从南泵悬下的单泵，以及悬挂在同泵的水轮。注意悬下泵需设为向它附着的泵泵送。
+</p>
+<figure>🖼 <span class="fname">File:Pump_stack_stoneless_pump_top.png</span><br>3 泵全从东泵向西。</figure>
+<figure>🖼 <span class="fname">File:Pump_stack_stoneless_wheel_top.png</span><br>在底泵加水轮，然后从另一端悬下泵。悬下泵从东泵向西。</figure>
+<p>从 there，按正常进行直到第一含水层层挖出两沟渠。
+</p>
+<figure>🖼 <span class="fname">File:Pump_stack_stoneless_aquifer_channeled.png</span><br>此步。第一含水层层，2 沟渠挖出。</figure>
+<p>先建一个向左下墙泵送的螺旋泵。它将悬挂在上方含水层。然后如常建两泵。
+</p>
+<figure>🖼 <span class="fname">File:Pump_stack_stoneless_aquifer_transpump.png</span><br>电力传输泵。从东泵向西，向墙。</figure>
+<figure>🖼 <span class="fname">File:Pump_stack_stoneless_aquifer_pumps.png</span><br>如常建其他两泵，从东抽出沟渠水。</figure>
+<p>就是这样。穿透其余按正常进行。所以，此法与正常法的唯一区别是，你用 3 泵作电力传输单元。所以，若你树多且不想带石，只需 15 额外动力，就能把石留在山都。
+</p>
+<h2><span class="mw-headline" id="Appendix_B:_More_efficient_top_setup">附录 B：更高效的顶部设置（Appendix B: More efficient top setup）</span></h2>
+<p>这是更高效的顶部堆栈布局，但需要更多规划，且在拆解时多一步（除非你不介意损失几根原木）。
+</p><p>做此版本时，到达准备挖顶层处，但不要建 10×6 房间，建 11×5 房间（或若你怀疑含水层少于 3 层则 10×5）。然后按如下步骤。
+</p>
+<figure>🖼 <span class="fname">File:Pump_aquifer_effecient_top_start.png</span><br>如上挖、沟渠、挖楼梯。确保在这些下楼梯下挖上/下楼梯，未做会导致泵室被淹。若含水层 3 层或更少，可用 10×5 房间。11×5 给你足够空间加第二个水轮。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_effecient_top_axes.png</span><br>如上建 2 个水平轴。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_effecient_top_third.png</span><br>在楼梯轴末端建一个从东泵的泵或齿轮组件。这传输电力到泵堆，移除第一含水层层为电力传输建任何东西的需要。</figure>
+<figure>🖼 <span class="fname">File:Pump_aquifer_effecient_top_finished.png</span><br>最后，从排水轴挂水轮。若想加另一轮，需在排水西侧再沟渠 3 图块。</figure>
+<p>此后，把每层作为泵堆的继续完成。你不需要在第一含水层层为电力传输建任何特殊东西，因为电力从楼梯上建的齿轮/泵传输。此顶部建造方法比主教程所示标准方法节省相当多动力。
+</p><p>注意：下楼梯为工人在建造与拆解水平轴时提供站立处。用沟渠会阻止通行，导致轴显示为不可建。
+</p>
+<h2><span class="mw-headline" id="Links">链接（Links）</span></h2>
+<ul><li><a href="Kingubu.html" title="Kingubu">Kingubu</a> 的原始论坛帖子。</li>
+<li>Kingubu 的多层泵堆教程视频。</li>
+<li>也是 Kingubu 的单层变体视频。</li>
+<li>TacoMagic 制作的教程视频。</li>
+<li>由 TacoMagic 组装的完整可探索逐步泵堆法沙盒出发。附 readme 文件含逐步描述。</li></ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

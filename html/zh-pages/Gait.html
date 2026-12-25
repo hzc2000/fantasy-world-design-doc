@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gait - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Gait" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Gait.html">英文原页</a></nav>
+<h1>Gait<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 326828（2026-12-25T02:01:17Z）· <a href="https://dwarffortresswiki.org/index.php/Gait" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +FINE+（良好）· *SUPERIOR*（优良）· ≡EXCEPTIONAL≡（卓越）· ☼MASTERWORK☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p>A gait is a mode of movement which a creature can use. In real life, the word only applies to movement on land; but in Dwarf Fortress, the term describes any mode of movement by a creature, including swimming, flying, and climbing.</p>
+<p>（译：A gait is a mode of movement which a creature can use.（一种 gait（步态）是 creature 可用的 movement mode（移动方式）。)）In real life, word only applies to movement on land; but in Dwarf Fortress, term describes any mode of movement by creature, including swimming, flying, climbing.（现实中该词仅指 land（陆地）移动；but 在《Dwarf Fortress》此 term 指 creature 的任何移动方式，包括 swimming（游泳）、flying（飞行）与 climbing（攀爬）。)））</p>
+<p>In Adventurer mode, you can choose your preferred gait in the <span class="img-ph">🖼 Adv ui m.png</span> m movement menu, determining your speed.</p>
+<p>（译：In Adventurer mode, you can choose your preferred gait in m movement menu, determining your speed.（冒险模式里，你可在 m（移动）菜单选自己喜欢的 gait，决定你的 speed（速度）。)））</p>
+<p><b>目录（Contents）：</b>1 Gait Types 步态类型 · 2 Speed 速度 · 3 Standard Gaits 标准步态 · 4 Gaits and Modding 步态与模组（专名保留英文）</p>
+<h2><span class="mw-headline" id="Gait_Types">步态类型（Gait Types）</span></h2>
+<p>There are 5 different types of gaits: walking, crawling, climbing, swimming, and flying.</p>
+<p>（译：There are 5 different types of gaits: walking, crawling, climbing, swimming, and flying.（有 5 种不同 gait types（步态类型）：walking（行走）、crawling（爬行）、climbing（攀爬）、swimming（游泳）与 flying（飞行）。)））</p>
+<p>Walking gaits are land-based gaits which require the creature to be standing up, and have more than half of their [STANCE] body parts, e.g. legs, intact and working. They can be used to move across flat ground, and go up and down ramps and stairs.</p>
+<p>（译：Walking gaits are land-based gaits which require creature to be standing up, and have more than half of their [STANCE] body parts, e.g. legs, intact and working. They can be used to move across flat ground, and go up and down ramps and stairs.（详译：Walking gaits（行走步态）是 land-based gaits（陆地步态），which require creature to be standing up（须生物 standing up（站立）），and have more than half of their [STANCE] body parts（且 [STANCE] 身体部位（站立肢，如腿）超过一半 intact and working（完好能动））。)）They can be used to move across flat ground, and go up and down ramps and stairs.（它们可用于 across flat ground（平地横移），and go up/down ramps and stairs.（上下 ramps（坡）与 stairs（楼梯）。)）token [STANCE] 原样保留。））</p>
+<p>Crawling gaits are like walking gaits, except that they require neither standing up nor [STANCE] body parts. They are much slower than walking gaits. Please note that an uninjured, slithering snake is considered to be using a walking gait, not a crawling gait: its body is its [STANCE] body part. If a snake is injured in the body, it will revert to a crawling gait.</p>
+<p>（译：Crawling gaits are like walking gaits, except require neither standing up nor [STANCE] body parts. They are much slower than walking gaits. Please note uninjured slithering snake considered using walking gait not crawling gait: body its [STANCE] body part. If snake injured body will revert to crawling gait.（详译：Crawling gaits（爬行步态）像 walking gaits，except（只是）require neither standing up nor [STANCE] body parts.（既不需站立，也不需 [STANCE] 部位。）))They are much slower than walking gaits.（They are much slower（慢得多）。)）Please note an uninjured slithering snake is considered using walking gait not crawling gait: its body is its [STANCE] body part.（Please note（请注意）：uninjured slithering snake（未伤的滑行蛇）被 considered（视为）using walking gait not crawling gait：its body is its [STANCE] body part.（其身体就是它的 [STANCE] 部位。）)）If a snake is injured in the body, it will revert to a crawling gait.（If snake injured in body（蛇身 injured（受伤）时），it will revert to crawling gait.（将 revert to（退回）crawling gait 爬行步态。）)））</p>
+<p>Climbing gaits are used for moving up and down vertical surfaces, such as trees or walls, as well as for moving horizontally while supporting oneself against a vertical surface. In order to climb, a creature needs intact body parts to climb with: [GRASP] body parts by default, or [STANCE] body parts if the creature has the [STANCE_CLIMBER] token. Stance climbers include cats and giant cave spiders.</p>
+<p>（译：Climbing gaits are used for moving up/down vertical surfaces such as trees/walls, as well for moving horizontally while supporting oneself against vertical surface. In order to climb, creature needs intact body parts to climb with: [GRASP] body parts default, or [STANCE] body parts if creature has [STANCE_CLIMBER] token. Stance climbers include cats and giant cave spiders.（详译：Climbing gaits（攀爬步态）用于 moving up/down vertical surfaces（上下垂直面），such as trees or walls（如树或墙），as well as for moving horizontally while supporting oneself against vertical surface.（亦能 horizontally（横向）移动同时以自身体撑着垂直面。）)）In order to climb, a creature needs intact body parts to climb with: [GRASP] body parts by default, or [STANCE] body parts if creature has [STANCE_CLIMBER] token.（为了 climb（攀爬），生物需要 intact body parts（完好部位）爬：默认 [GRASP]（抓握）部位，或若有 [STANCE_CLIMBER] token（站立攀爬令牌）则 [STANCE]（站立）部位。）)）Stance climbers include cats and giant cave spiders.（Stance climbers（站立型攀爬者）include cats（包括猫）and giant cave spiders.（与 giant cave spiders（巨洞穴蜘蛛）。)）token 原样保留。））</p>
+<p>Swimming gaits are used for moving in the water. In order to swim, a creature needs either the [SWIMS_INNATE] tag, or [SWIMS_LEARNED], [CAN_LEARN] and skill in swimming.</p>
+<p>（译：Swimming gaits are used for moving in water. In order to swim, creature needs either [SWIMS_INNATE] tag, or [SWIMS_LEARNED], [CAN_LEARN] and skill swimming.（译：Swimming gaits 用于 moving in water（水中移动）。)）In order to swim（要游泳），生物要么需 [SWIMS_INNATE] tag（天生游泳标），要么 [SWIMS_LEARNED]（习得游泳）、[CAN_LEARN]（可学习）与 swimming（游泳）skill（技能）三者。)）token 原样保留。））</p>
+<p>Flying gaits are used for moving in the air. In order to fly, a creature needs the [FLIER] tag, and for enough of its body parts tagged [FLIER] (e.g. wings) to be intact, if applicable. Flying does not require a minimum speed to stay airborne, and turning while flying is no more difficult than turning while walking.</p>
+<p>（译：Flying gaits are used moving air. In order fly creature needs [FLIER] tag, enough body parts tagged [FLIER] (e.g. wings) intact if applicable. Flying does not require minimum speed stay airborne, turning while flying no more difficult than turning while walking.（详译：Flying gaits（飞行步态）用于 moving in air（空中移动）。)）In order to fly, creature needs [FLIER] tag（要飞行生物需 [FLIER] 标），and for enough of its body parts tagged [FLIER] (e.g. wings) to be intact, if applicable.（且足够多被标记 [FLIER]（如 wings（翅膀））的身体部位 intact（完好），若适用。）)）Flying does not require a minimum speed to stay airborne, and turning while flying is no more difficult than turning while walking.（Flying does not require minimum speed to stay airborne（飞行不需 minimum 空速呆在空中）。)）and turning while flying no more difficult than turning while walking.（而 flying 时转向 no more difficult（不比行走时难）。))））</p>
+<h2><span class="mw-headline" id="Speed">速度（Speed）</span></h2>
+<p>Gait speeds are expressed in ticks/100 tiles. This means that "larger" speeds are slower than "smaller" speeds. Currently, the maximum allowed speed is 100 ticks/100 tiles, or 1 tick per tile.</p>
+<p>（译：Gait speeds expressed ticks/100 tiles. This means “larger” speeds slower than “smaller” speeds. Currently maximum allowed speed is 100 ticks/100 tiles, or 1 tick per tile.（详译：Gait speeds（步态速度）表达为 ticks/100 tiles（每百格 tick 数）。)）This means that "larger" speeds are slower than "smaller" speeds.（意即 "larger" 长得大反而 slower（比）than "smaller" speeds.（比"smaller" 小数值的速度更慢）——因以时间计。）)）Currently maximum allowed speed is 100 ticks/100 tiles, or 1 tick per tile.（Currently maximum allowed speed（当前最大允许速度）是 100 ticks/100 tiles，或 1 tick per tile（每格一 tick）。)））</p>
+<p>The speeds of each gait are only a baseline for how fast a creature of that species will move. In practice, speed can also be affected by factors such as what a creature is wearing or carrying, as well as its skills, attributes, and even its personality [Verify].</p>
+<p>（译：Speeds each gait only baseline how fast creature species will move. In practice speed can affected factors what wearing/carrying as well skills/attributes/even personality [Verify].（详译：The speeds of each gait（每种 gait 之速）are only baseline（仅是 baseline（基准））for how fast creature of that species will move.（那物种生物将行多快之底线。）)）In practice, speed also be affected factors such as what creature wearing/carrying（实务中速度亦被生物 wearing（所穿）或 carrying（所持）之类因素影响），as well as skills/attributes/even personality [Verify].（以及其 skills（技能）attributes（属性）甚至 personality（性格）[ 待核 ]）。)））</p>
+<p>Here are some speeds for reference.</p>
+<table class="wikitable"><tbody>
+<tr><th>Gait Speed（步速 tick）</th><th>kph（公里/时）</th><th>mph（英里/时）</th><th>Example（示例）</th></tr>
+<tr><td>8775</td><td>1</td><td>0.6</td><td>average giant earthworm's top speed</td></tr>
+<tr><td>6561</td><td>1.3</td><td>0.8</td><td>normal human/goblin climbing speed</td></tr>
+<tr><td>5951</td><td>1.5</td><td>0.9</td><td>normal dwarven climbing speed</td></tr>
+<tr><td>3512</td><td>2.5</td><td>1.5</td><td>normal kobold climbing speed</td></tr>
+<tr><td>2206</td><td>4</td><td>2.5</td><td>normal elven climbing speed</td></tr>
+<tr><td>1422</td><td>6.2</td><td>3.9</td><td>normal ogre walking speed</td></tr>
+<tr><td>900</td><td>9.6</td><td>6</td><td>normal walking speed</td></tr>
+<tr><td>488</td><td>18</td><td>11</td><td>average ogre's top speed</td></tr>
+<tr><td>439</td><td>20</td><td>12</td><td>average troll's top speed</td></tr>
+<tr><td>351</td><td>25</td><td>16</td><td>average dragon's top speed</td></tr>
+<tr><td>293</td><td>30</td><td>19</td><td>average dwarf's top speed</td></tr>
+<tr><td>293</td><td>30</td><td>19</td><td>average giant cave spider's top running and climbing speed</td></tr>
+<tr><td>251</td><td>35</td><td>22</td><td>average kobold's top speed</td></tr>
+<tr><td>225</td><td>39</td><td>24</td><td>average human's/goblin's top speed</td></tr>
+<tr><td>219</td><td>40</td><td>25</td><td>average bronze colossus's top speed</td></tr>
+<tr><td>214</td><td>41</td><td>25</td><td>average elf's top speed</td></tr>
+<tr><td>195</td><td>45</td><td>28</td><td>average beak dog's top speed</td></tr>
+<tr><td>183</td><td>48</td><td>30</td><td>average cat's top speed</td></tr>
+<tr><td>176</td><td>50</td><td>31</td><td>average roc's top speed</td></tr>
+<tr><td>157</td><td>56</td><td>35</td><td>average gibbon's top climbing speed</td></tr>
+<tr><td>149</td><td>59</td><td>37</td><td>average dog's top speed</td></tr>
+<tr><td>125</td><td>70</td><td>43</td><td>average horse's top speed</td></tr>
+<tr><td>109</td><td>80</td><td>50</td><td>average gazelle's top speed</td></tr>
+<tr><td>100</td><td>87</td><td>54</td><td>maximum allowed gait speed, average peregrine falcon's top speed</td></tr></tbody></table>
+<p>（译注：上表数值与生物专名原样保留；Example 列（average... top speed 等短语）意为该生物的平均顶速，仅供参考。）</p>
+<h2><span class="mw-headline" id="Standard_Gaits">标准步态（Standard Gaits）</span></h2>
+<p>The vast majority of standard DF creatures use predefined gait patterns. While their gaits vary in speed from type to type and from creature to creature, the gaits' relations to each other are mostly uniform.</p>
+<p>（译：The vast majority of standard DF creatures use predefined gait patterns. While gaits vary speed from type type creature creature gaits' relations each other mostly uniform.（详译：标准 DF creatures（生物）vast majority（绝大多数）use predefined gait patterns.（用预定义步态模式。）)）While their gaits vary in speed from type to type and from creature to creature, gaits' relations to each other are mostly uniform.（while（虽然）步态 speed 依 type（类）与 creature（生物）而异，它们的 relations to each other（相互关系）mostly uniform（大体统一）。)）））</p>
+<table class="wikitable"><tbody>
+<tr><th>Relative Gait（相对步态）</th><th>Gait Names（步态名）</th><th>Gait Types（类型）</th><th>Build-up（蓄速）</th><th>Turning（转向）</th><th>Speed Affected by Physique（体格影响速）</th><th>Slowed by Stealth（潜行减速）</th><th>Energy Drain（精力消耗）</th></tr>
+<tr><td>Fastest（最快）</td><td>Sprint · Gallop · Fastest Walk · Scramble · Maximum Swim Speed · Scramble · Maximum Flight Speed · Scramble</td><td>WALK (biped) WALK (quadruped) WALK (general) CLIMB SWIM CRAWL FLY WALK (no legs)</td><td>10, from a start speed of Fast</td><td>No</td><td>Yes</td><td>50</td><td>50</td></tr>
+<tr><td>Faster（更快）</td><td>Run · Canter · Faster Walk · Faster Climb · Faster Swim · Faster Crawl · Faster Flight · Faster Crawl</td><td>WALK (biped) WALK (quadruped) WALK (general) CLIMB SWIM CRAWL FLY WALK (no legs)</td><td>5, from a start speed of Fast</td><td>No</td><td>Yes</td><td>20</td><td>10</td></tr>
+<tr><td>Fast（快）</td><td>Jog · Trot · Fast Walk · Fast Climb · Fast Swim · Fast Crawl · Fast Flight · Fast Crawl</td><td>WALK (biped) WALK (quadruped) WALK (general) CLIMB SWIM CRAWL FLY WALK (no legs)</td><td>No</td><td>Yes</td><td>Yes</td><td>10</td><td>5</td></tr>
+<tr><td>Normal（常速）</td><td>Walk · Walk · Walk · Climb · Swim · Crawl · Fly · Crawl</td><td>WALK (biped) WALK (quadruped) WALK (general) CLIMB SWIM CRAWL FLY WALK (no legs)</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>0</td></tr>
+<tr><td>Slow（慢）</td><td>Stroll · Stroll · Slow Walk · Slow Climb · Slow Swim · Slow Crawl · Slow Fly · Slow Crawl</td><td>WALK (biped) WALK (quadruped) WALK (general) CLIMB SWIM CRAWL FLY WALK (no legs)</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>0</td></tr>
+<tr><td>Slowest（最慢）</td><td>Creep · Creep · Slowest Walk · Creep · Creeping Swim · Creep · Hover · Creep</td><td>WALK (biped) WALK (quadruped) WALK (general) CLIMB SWIM CRAWL FLY WALK (no legs)</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>0</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Gaits_and_Modding">步态与模组（Gaits and Modding）</span></h2>
+<p>In the vanilla game, gait templates are specified as creature variations in the c_variation_default.txt raw file. These standard templates, each pertaining to a specific gait type, contain 6 individual gaits which detail the different movement speeds available for that gait type, and are shown below.</p>
+<p>（译：In vanilla game, gait templates specified as creature variations in c_variation_default.txt raw file. These standard templates each pertaining to specific gait type contain 6 individual gaits which detail different movement speeds available for that gait type shown below.（详译：vanilla game（原版游戏）里 gait templates（步态模板）以 creature variations（生物变体）指定于 c_variation_default.txt raw file（原始数据文件）。)）These standard templates（这些标准模板），each pertaining to a specific gait type（各自隶属特定 gait type），contain 6 individual gaits（各含 6  individual gaits（单 strides？单步态））which detail the different movement speeds available for that gait type, and are shown below.（detail（详列）该 gait type 可用的不同 movement speeds（移动速度），见下。）)）文件名与 token 原样保留。））</p>
+<p>To specify one of these predefined gaits, the token [APPLY_CREATURE_VARIATION] should be used. Within this token, specify the desired gait template, and include maximum speed values (which will be inserted into the template in place of its !ARG1, !ARG2, etc. tokens, where the first value specified replaces !ARG1) in this order:</p>
+<p>（译：To specify one of these predefined gaits, token [APPLY_CREATURE_VARIATION] should be used. Within token, specify desired gait template, include maximum speed values (which will be inserted into template in place of its !ARG1, !ARG2 etc tokens, where first value specified replaces !ARG1) in this order:（详译：要 specify（指定）这些 predefined gaits（预定义步态）之一，应使用 token [APPLY_CREATURE_VARIATION]。)）Within this token（在此 token 里），specify desired gait template（指定 desired gait template（所需步态模板）），and include maximum speed values (which will be inserted into template in place of its !ARG1, !ARG2, etc. tokens, where first value specified replaces !ARG1) in this order:（并 include maximum speed values（包含最大速度值）（which 将 inserted into template in place of its !ARG1, !ARG2 etc tokens（插入模板代替其 !ARG1、!ARG2 等 tokens 处），where first value specified replaces !ARG1（首个指定值替换 !ARG1））in this order:（以此顺序：）)））</p>
+<pre class="mw-collapsible">normal:fast:faster:fastest:slow:slower</pre>
+<p>Example, taken from the dwarf: [APPLY_CREATURE_VARIATION:STANDARD_BIPED_GAITS:900:711:521:293:1900:2900] where the speeds are: "walk:jog:run:sprint:stroll:creep". Sprint and run start at jog's max speed and gradually build up to their own, whereas the rest start off at max immediately.</p>
+<p>（译：Example, taken from dwarf: [APPLY_CREATURE_VARIATION:STANDARD_BIPED_GAITS:900:711:521:293:1900:2900] where speeds are: "walk:jog:run:sprint:stroll:creep". Sprint and run start at jog's max speed gradually build up to their own, whereas rest start off at max immediately.（详译：Example（例）taken from dwarf（取自 dwarf 矮人例——其命令如下）：[APPLY_CREATURE_VARIATION:STANDARD_BIPED_GAITS:900:711:521:293:1900:2900]，where the speeds are: "walk:jog:run:sprint:stroll:creep".（其中 speeds 是："walk（行走）:jog（慢跑）:run（跑）:sprint（冲刺）:stroll（散步）:creep（潜行）"。)）Sprint and run start at jog's max speed and gradually build up to their own, whereas rest start off at max immediately.（Sprint（冲刺）与 run（跑）start at jog's max speed（自 jog 最大速起）and gradually build up to their own（逐渐加速到自己最大值），whereas rest start off at max immediately.（其余则 immediately（立即）start off at max（起跑即最大）。)）））</p>
+<p>Of course, it's entirely possible to write your own custom gait templates. Note that it isn't necessary to strictly mimic the predefined gaits; your templates can contain any number and mixture of individual gaits (including those of different gait types), and you can place argument tags (!ARG1, !ARG2, etc.) wherever you want to. It's also possible to do away with templates altogether and build up gaits from scratch within an individual creature's raw definition, if you're so inclined. See [GAIT] for more information.</p>
+<p>（译：Of course, it's entirely possible to write your own custom gait templates. Note isn't necessary strictly mimic predefined gaits; your templates can contain any number/mixture individual gaits (including different gait types), and you can place argument tags (!ARG1, !ARG2 etc) wherever you want. Also possible do away templates altogether build up gaits from scratch within individual creature's raw definition if so inclined. See [GAIT] more information.（详译：Of course（当然），it's entirely possible to write your own custom gait templates.（完全可能写自己的 custom gait templates（自定义步态模板）。)）Note that it isn't necessary to strictly mimic predefined gaits; your templates can contain any number and mixture of individual gaits (including those of different gait types), and you can place argument tags (!ARG1, !ARG2, etc.) wherever you want to.（注意 isn't necessary strictly mimic predefined gaits（不必严格模仿预定义步态）；你的 templates 能 contain any number/mixture individual gaits（含任意数量与混合的单步态）（including those of different gait types）（包括不同 gait types 的），and you can place argument tags (!ARG1, !ARG2, etc.) wherever you want to.（且 argument tags（参数标）(!ARG1、!ARG2 等）可 wherever（任意处）放。）)）It's also possible to do away with templates altogether and build up gaits from scratch within an individual creature's raw definition, if you're so inclined. See [GAIT] for more information.（It's also possible to do away with templates altogether（亦可完全不用模板），and build up gaits from scratch within an individual creature's raw definition, if you're so inclined.（在 individual creature's raw definition（单只生物的原始定义）里从 scratch（从零）拼步态，若你 so inclined（有此兴致）。)）See [GAIT] for more information.（更多信息见 [GAIT]。）））)</p>
+<p>Biped walking gaits raws（双足行走步态 raws——下列代码块中注释行如 GAIT:type:name:... 为源文件说明，保留英文）</p>
+<pre>[CREATURE_VARIATION:STANDARD_BIPED_GAITS]
+GAIT:type:name:full speed:build up time:turning max:start speed:energy use
+use NO_BUILD_UP if you jump immediately to full speed
+these optional flags go at the end:
+LAYERS_SLOW - fat/muscle layers slow the movement (muscle-slowing counter-acted by strength bonus)
+STRENGTH - strength attribute can speed/slow movement
+AGILITY - agility attribute can speed/slow movement
+STEALTH_SLOWS:&lt;n&gt; - n is percentage slowed
+it would be interesting to allow quirky attributes (like mental stats), but they aren't supported yet
+[CV_NEW_TAG:GAIT:WALK:Sprint:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:WALK:Run:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:WALK:Jog:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:WALK:Walk:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Stroll:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Creep:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Quadruped walking gaits raws（四足行走步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_QUADRUPED_GAITS]
+[CV_NEW_TAG:GAIT:WALK:Gallop:!ARG4:10:3:!ARG2:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:WALK:Canter:!ARG3:5:3:!ARG2:3:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:WALK:Trot:!ARG2:NO_BUILD_UP:0:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:WALK:Walk:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Stroll:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Creep:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Walking gaits raws（行走步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_WALKING_GAITS]
+[CV_NEW_TAG:GAIT:WALK:Fastest Walk:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:WALK:Faster Walk:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:WALK:Fast Walk:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:WALK:Walk:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Slow Walk:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Slowest Walk:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Climbing gaits raws（攀爬步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_CLIMBING_GAITS]
+[CV_NEW_TAG:GAIT:CLIMB:Scramble:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:CLIMB:Faster Climb:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:CLIMB:Fast Climb:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:CLIMB:Climb:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:CLIMB:Slow Climb:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:CLIMB:Creep:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Swimming gaits raws（游泳步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_SWIMMING_GAITS]
+[CV_NEW_TAG:GAIT:SWIM:Maximum Swim Speed:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:SWIM:Faster Swim:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:SWIM:Fast Swim:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:SWIM:Swim:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:SWIM:Slow Swim:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:SWIM:Creeping Swim:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Crawling gaits raws（爬行步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_CRAWLING_GAITS]
+[CV_NEW_TAG:GAIT:CRAWL:Scramble:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:CRAWL:Faster Crawl:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:CRAWL:Fast Crawl:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:CRAWL:Crawl:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:CRAWL:Slow Crawl:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:CRAWL:Creep:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Flying gaits raws（飞行步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_FLYING_GAITS]
+[CV_NEW_TAG:GAIT:FLY:Maximum Flight Speed:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:FLY:Faster Flight:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:FLY:Fast Flight:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:FLY:Fly:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:FLY:Slow Flight:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:FLY:Hover:!ARG6:NO_BUILD_UP:0]</pre>
+<p>Walk Crawl gaits raws（行走爬行混合步态 raws）</p>
+<pre>[CREATURE_VARIATION:STANDARD_WALK_CRAWL_GAITS]
+[CV_NEW_TAG:GAIT:WALK:Scramble:!ARG4:10:3:!ARG2:50:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:50]
+[CV_NEW_TAG:GAIT:WALK:Faster Crawl:!ARG3:5:3:!ARG2:10:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:20]
+[CV_NEW_TAG:GAIT:WALK:Fast Crawl:!ARG2:NO_BUILD_UP:5:LAYERS_SLOW:STRENGTH:AGILITY:STEALTH_SLOWS:10]
+[CV_NEW_TAG:GAIT:WALK:Crawl:!ARG1:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Slow Crawl:!ARG5:NO_BUILD_UP:0]
+[CV_NEW_TAG:GAIT:WALK:Creep:!ARG6:NO_BUILD_UP:0]</pre>
+<p>The "Walk Crawl" gait is used for various creatures including worms, slugs, snakes, lizards, etc, that normally crawl (or slither).</p>
+<p>（译：The "Walk Crawl" gait is used for various creatures including worms, slugs, snakes, lizards, etc, that normally crawl (or slither).（"Walk Crawl" 步态用于各种生物，包括 worms（虫）、slugs（蛞蝓）、snakes（蛇）、lizards（蜥蜴）等，它们 normally crawl (or slither).（通常 crawl（爬）或 slither（游行）。)））</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

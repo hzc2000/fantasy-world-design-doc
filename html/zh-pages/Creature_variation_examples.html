@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creature variation examples - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Creature_variation_examples" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Creature_variation_examples.html">英文原页</a></nav>
+<h1>Creature variation examples<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 324668（2026-08-26T14:19:00Z）· <a href="https://dwarffortresswiki.org/index.php/Creature_variation_examples" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>质量评级：xTATTEREDx（破烂）· +FINE+（良好）· *SUPERIOR*（优良）· ≡EXCEPTIONAL≡（卓越）· ☼MASTERWORK☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.17）。注意，部分内容可能仍需更新。更多信息（More Info）</p>
+<p>全部适用 token 清单见<a href="Creature_variation_token.html" title="Creature variation token">Creature variation token</a>条目。Creature variations can be a very powerful tool for modders, especially when wanting to avoid cutting or replacing the content of vanilla raws, so as to maximise cross-mod compatibility. Below are some examples and guidance for using these tokens and tags when creating or editing raw files.</p>
+<p>（译：Creature variations 对 modders（模组作者）可是 very powerful tool（强力工具），especially when wanting to avoid cutting or replacing content of vanilla raws（尤其想避免 cut/replace（删/替）vanilla raws（原版数据）内容时），so as to maximise cross-mod compatibility.（以 maximised cross-mod compatibility（最大跨模组兼容性）。）)Below are some examples and guidance for using these tokens and tags when creating or editing raw files.（下为一些例子与用这些 tokens 与 tags 在创建或编辑 raw 文件时的指南。)）</p>
+<p><b>目录（Contents）：</b>1 Application 应用 · 2 Arguments and conditional tokens 参数与条件令牌（2.1 Comprehensive example 综合示例）· 3 Tips 贴士（专名保留英文）</p>
+<h2><span class="mw-headline" id="Application">应用（Application）</span></h2>
+<p>The two ways of applying creature variations are [APPLY_CREATURE_VARIATION] and [APPLY_CURRENT_CREATURE_VARIATION].</p>
+<p>（译：应用 creature variations 有 two ways（两种）：[APPLY_CREATURE_VARIATION] 与 [APPLY_CURRENT_CREATURE_VARIATION]（token 原样）。）</p>
+<p>APPLY_CURRENT_CREATURE_VARIATION takes all creature variation tokens before it in the creature raws (and after previous APPLY_CURRENT_CREATURE_VARIATION tokens, if they exist) and applies them. When tokens are added through APPLY_CURRENT_CREATURE_VARIATION, they are added in the place of APPLY_CURRENT_CREATURE_VARIATION. [Verify]</p>
+<p>（译：APPLY_CURRENT_CREATURE_VARIATION takes all creature variation tokens before it in creature raws（取 creature raws 中它之前的全部 creature variation tokens）（and after previous APPLY_CURRENT_CREATURE_VARIATION tokens, if they exist）（且在前一个 APPLY_CURRENT_CREATURE_VARIATION tokens 之后，若有的话）and applies them.（并 apply（应用）它们）。)When tokens are added through APPLY_CURRENT_CREATURE_VARIATION, they are added in the place of APPLY_CURRENT_CREATURE_VARIATION. [Verify]（tokens 经 APPLY_CURRENT_CREATURE_VARIATION added（加入）时，在 APPLY_CURRENT_CREATURE_VARIATION 之 place（位置）加入。[Verify] 待核。））</p>
+<p>Creature variations have an unusual order of application. First, remove tokens are applied (bottom-up according to Toady in c_variation_default.txt, though this should never matter). Then, convert tokens are applied bottom-up (in "reverse" order). Finally, add tokens are applied from the top. This means that [CV_REMOVE_TAG] won't remove any token added by the same creature variation. It is also why more general conversions can (must) be higher up when overlapping [CVCT_MASTER]s are used. If they were not read bottom-up, e.g.</p>
+<pre>[CV_CONVERT_TAG]
+[CVCT_MASTER:BODY]
+[CVCT_TARGET:QUADRUPED]
+[CVCT_REPLACEMENT:HUMANOID]</pre>
+<p>would convert [BODY:QUADRUPED_FRONT_GRASP:...] and [BODY:QUADRUPED_NECK:...] into [BODY:HUMANOID_FRONT_GRASP:...] and [BODY:HUMANOID_NECK:...] respectively, before</p>
+<pre>[CV_CONVERT_TAG]
+[CVCT_MASTER:BODY]
+[CVCT_TARGET:QUADRUPED_FRONT_GRASP]
+[CVCT_REPLACEMENT:HUMANOID]
+[CV_CONVERT_TAG]
+[CVCT_MASTER:BODY]
+[CVCT_TARGET:QUADRUPED_NECK]
+[CVCT_REPLACEMENT:HUMANOID_NECK:3FINGERS]</pre>
+<p>could convert them into the expected [BODY:HUMANOID:...] and [BODY:HUMANOID_NECK:3_FINGERS:...], as should be.</p>
+<p>（译：上两 <pre> 代码块逐行原样不译（CV_CONVERT_TAG 转换链示例）。Creature variations have an unusual order of application.（Creature variations 的应用顺序 unusual（不寻常）。)）First, remove tokens are applied (bottom-up according to Toady in c_variation_default.txt, though this should never matter).（First，remove tokens（删除令牌）先应用（bottom-up（自底向上），据 Toady 于 c_variation_default.txt 所言，though this should never matter（虽本不应重要）。)）Then, convert tokens are applied bottom-up (in "reverse" order).（Then，convert tokens（转换令牌）bottom-up 应用（in "reverse" order 反序）。)）Finally, add tokens are applied from the top.（Finally，add tokens（添加令牌）自 top 顶应用。））This means that [CV_REMOVE_TAG] won't remove any token added by same creature variation.（This means（意即）[CV_REMOVE_TAG] won't remove any token added by same creature variation.（不会 remove 同一 creature variation 所加的任一 token。)）It is also why more general conversions can (must) be higher up when overlapping [CVCT_MASTER]s are used.（It is also why（此亦为因）more general conversions can (must) be higher up when overlapping [CVCT_MASTER]s are used.（当 overlapping [CVCT_MASTER]s（重叠主令牌）使用时，更一般的 conversions can (must) be higher up（必须更高）。)）If they were not read bottom-up, e.g. would convert [BODY:QUADRUPED_FRONT_GRASP:...] and [BODY:QUADRUPED_NECK:...] into [BODY:HUMANOID_FRONT_GRASP:...] and [BODY:HUMANOID_NECK:...] respectively, before could convert them into expected [BODY:HUMANOID:...] and [BODY:HUMANOID_NECK:3_FINGERS:...], as should be.（若非 bottom-up 读取，如上（代码块）将把两 BODY 串先转成 HUMANOID_FRONT_GRASP 与 HUMANOID_NECK before（才）能转成应有之 [BODY:HUMANOID:...] 与 [BODY:HUMANOID_NECK:3_FINGERS:...]，as should be（本应如此）。））</p>
+<h2><span class="mw-headline" id="Arguments_and_conditional_tokens">参数与条件令牌（Arguments and conditional tokens）</span></h2>
+<p>[APPLY_CREATURE_VARIATION] may be given arguments (in addition to the required creature variation ID). These arguments will replace instances of "!ARG n ", where n is the index of the argument given to APPLY_CREATURE_VARIATION; the first argument will replace any "!ARG1", the second any "!ARG2" and so on. You may use any number of arguments [1].</p>
+<p>（译：[APPLY_CREATURE_VARIATION] may be given arguments (in addition to required creature variation ID). These arguments will replace instances of "!ARG n ", where n is index of argument given to APPLY_CREATURE_VARIATION; first argument will replace any "!ARG1", second any "!ARG2" and so on. You may use any number of arguments [1].（译：[APPLY_CREATURE_VARIATION] 可给 arguments（参数）（除 required creature variation ID（必需的变体 ID）外）。）These arguments will replace instances of "!ARG n "（这些参数将替换"!ARG n "的实例），where n is index of argument given to APPLY_CREATURE_VARIATION;（其中 n 是给 APPLY_CREATURE_VARIATION 的参数 index（下标））；the first argument will replace any "!ARG1", second any "!ARG2" and so on.（first 参数替换任一"!ARG1"，second 任一"!ARG2"，以此类推。））You may use any number of arguments [1] 1.（可用任意数参数 [1]。注脚 1：Functionally. Up to 65537=2^16+1 arguments have been tested, with no problems other than a long load time.（功能上已测至 65537=2^16+1 参数，除 load time 长外无问题）。））</p>
+<p>If you have an "!ARG n " of a higher number than the argument given the replacements will act oddly, depending on if n has more digits than the number of arguments given. E.g. [APPLY_CREATURE_VARIATION:EXAMPLE_CV:one:two:three], which has three arguments given, will leave all "!ARG5" in EXAMPLE_CV intact as "!ARG5", but "!ARG10" will become "one0".</p>
+<p>（译：If you have an "!ARG n " of higher number than argument given replacements will act oddly, depending if n has more digits than number arguments given. E.g. [APPLY_CREATURE_VARIATION:EXAMPLE_CV:one:two:three], which has three arguments given, will leave all "!ARG5" in EXAMPLE_CV intact as "!ARG5", but "!ARG10" will become "one0".（译：若你所给参数数小于 "!ARG n "之高数，replacements 将 act oddly（表现古怪），depending if n has more digits than number of arguments given.（依 n 是否比所给参数位数多而定）。)E.g. [APPLY_CREATURE_VARIATION:EXAMPLE_CV:one:two:three]（三参数已给），will leave all "!ARG5" in EXAMPLE_CV intact as "!ARG5", but "!ARG10" will become "one0".（将 EXAMPLE_CV 里全部"!ARG5" intact 原样留"!ARG5"，但"!ARG10"将成"one0"。））</p>
+<p>The pipe character "|" is turned into ":" when inserted, so single arguments in APPLY_CREATURE_VARIATION may be turned into multi-argument segments in the output. E.g. given</p>
+<pre>[CREATURE_VARIATION:DIMORPHIC_FEATHER_COLORS]
+[CV_NEW_TAG:SELECT_CASTE:FEMALE]
+[CV_NEW_TAG:SET_TL_GROUP:BY_CATEGORY:ALL:FEATHER]
+[CV_NEW_TAG:TL_COLOR_MODIFIER:!ARG1]
+[CV_NEW_TAG:TLCM_NOUN:feathers:PLURAL]
+[CV_NEW_TAG:SELECT_CASTE:MALE]
+[CV_NEW_TAG:SET_TL_GROUP:BY_CATEGORY:ALL:FEATHER]
+[CV_NEW_TAG:TL_COLOR_MODIFIER:!ARG2]
+[CV_NEW_TAG:TLCM_NOUN:feathers:PLURAL]
+[CV_NEW_TAG:SELECT_CASTE:ALL]</pre>
+<p>and [APPLY_CREATURE_VARIATION:DIMORPHIC_FEATHER_COLORS:BROWN|1:BLUE|10|GREEN|1|BLACK|1] we get</p>
+<pre>[SELECT_CASTE:FEMALE]
+[SET_TL_GROUP:BY_CATEGORY:ALL:FEATHER]
+[TL_COLOR_MODIFIER:BROWN:1]
+[TLCM_NOUN:feathers:PLURAL]
+[SELECT_CASTE:MALE]
+[SET_TL_GROUP:BY_CATEGORY:ALL:FEATHER]
+[TL_COLOR_MODIFIER:BLUE:10:GREEN:1:BLACK:1]
+[TLCM_NOUN:feathers:PLURAL]
+[SELECT_CASTE:ALL]</pre>
+<p>as the tokens added to the target creature.</p>
+<p>（译：The pipe character "|" is turned into ":" when inserted, so single arguments in APPLY_CREATURE_VARIATION may be turned into multi-argument segments in the output.（pipe 字符"|"插入时 turned into ":"（变冒号），故 APPLY_CREATURE_VARIATION 中 single arguments（单参数）may be turned into multi-argument segments in output.（输出中或成 multi-argument 段）。)E.g. given [CREATURE_VARIATION:DIMORPHIC_FEATHER_COLORS]（源代码块一，&lt;pre&gt; 原样保留）and [APPLY_CREATURE_VARIATION:DIMORPHIC_FEATHER_COLORS:BROWN|1:BLUE|10|GREEN|1|BLACK|1] we get（加上下 &lt;pre&gt; 结果块）as tokens added to target creature.（即加至目标生物的 tokens。以上两 &lt;pre&gt; 代码块逐行原样不译。））</p>
+<p>The conditional tags ([CV_NEW_CTAG]/[CV_ADD_CTAG], [CV_REMOVE_CTAG] and [CV_CONVERT_CTAG]) are copies of CV_NEW_TAG/CV_ADD_TAG, CV_REMOVE_TAG and CV_CONVERT_TAG, except they only work if a numbered argument of APPLY_CREATURE_VARIATION has an arbitrary value. E.g. [CV_ADD_CTAG:2:HUMANOID:CAN_SPEAK] will only add [CAN_SPEAK] if argument number two is "HUMANOID".</p>
+<p>（译：The conditional tags ([CV_NEW_CTAG]/[CV_ADD_CTAG], [CV_REMOVE_CTAG] and [CV_CONVERT_CTAG]) are copies of CV_NEW_TAG/CV_ADD_TAG, CV_REMOVE_TAG and CV_CONVERT_TAG（条件 tags 是 CV_NEW_TAG/CV_ADD_TAG、CV_REMOVE_TAG 与 CV_CONVERT_TAG 之 copies（拷贝）），except they only work if numbered argument of APPLY_CREATURE_VARIATION has arbitrary value.（except（只是）仅当 APPLY_CREATURE_VARIATION 的 numbered argument（编号参数）has arbitrary value（有任意值）时才 work）。)E.g. [CV_ADD_CTAG:2:HUMANOID:CAN_SPEAK] will only add [CAN_SPEAK] if argument number two is "HUMANOID".（如 [CV_ADD_CTAG:2:HUMANOID:CAN_SPEAK] 仅当 argument number two（二号参数）is "HUMANOID"时 add [CAN_SPEAK]。)）</p>
+<h3><span class="mw-headline" id="Comprehensive_example">综合示例（Comprehensive example）</span></h3>
+<p>The following is an example of a creature variation, demonstrating most of the tokens and arguments mentioned above and on the creature variation token page; with an explanation of how you would use it to change the properties of a cow.</p>
+<pre>[CREATURE_VARIATION :CREATURE_EDIT ]
+[CV_CONVERT_CTAG :1:NAME ]
+[CVCT_MASTER :NAME ]
+[CVCT_TARGET :!ARG3:!ARG3s:!ARG4 ]
+[CVCT_REPLACEMENT :!ARG5:!ARG5s:!ARG6 ]
+[CV_CONVERT_CTAG :2:CASTENAME ]
+[CVCT_MASTER :CASTE_NAME ]
+[CVCT_TARGET :!ARG3:!ARG3s:!ARG4 ]
+[CVCT_REPLACEMENT :!ARG5:!ARG5s:!ARG6 ]
+[CV_NEW_CTAG :7:FEMALECOLOR:SELECT_CASTE:FEMALE ]
+[CV_NEW_CTAG :7:FEMALECOLOR:COLOR:!ARG8 ]
+[CV_CONVERT_TAG]
+[CVCT_MASTER :STATE_NAME:LIQUID ]
+[CVCT_TARGET :!ARG3's milk ]
+[CVCT_REPLACEMENT :!ARG5's milk ]
+[CV_CONVERT_TAG]
+[CVCT_MASTER :STATE_ADJ:LIQUID ]
+[CVCT_TARGET :!ARG3's milk ]
+[CVCT_REPLACEMENT :!ARG5's milk ]
+[CV_NEW_CTAG :9:MALERED:SELECT_CASTE:MALE ]
+[CV_NEW_CTAG :9:MALERED:CASTE_COLOR:4:0:0 ]
+[CV_NEW_CTAG :9:MALEYELLOW:SELECT_CASTE:MALE ]
+[CV_NEW_CTAG :9:MALEYELLOW:CASTE_COLOR:6:0:1 ]</pre>
+<p>（译：上综合示例 <pre> 代码逐行原样保留不译（CREATURE_EDIT 变体含 NAME/CASTENAME 条件转换、雌雄颜色 CTAG、milk 状态名/形容词转换等）。）</p>
+<p>With the above creature variation defined and saved in a raw file, we add the following to a creature file：</p>
+<pre>[SELECT_CREATURE :COW ]
+[APPLY_CREATURE_VARIATION :CREATURE_EDIT:X:CASTENAME:cow:bovine:super-cow:cowtastic:FEMALECOLOR:7|0|1:MALEYELLOW ]</pre>
+<p>This will change the cow creature file so that the cows are now called "super-cows", which can be described as "cowtastic", are white colored and produce "super-cow's milk", and it will also change the color of the bulls to yellow.</p>
+<p>（译：With the above creature variation defined and saved in a raw file（上变体已在 raw 文件定义保存后），we add following to a creature file:（加至 creature 文件如下代码块，原样保留）。)This will change cow creature file so that cows now called "super-cows", described as "cowtastic", white colored produce "super-cow's milk", also change color bulls yellow.（此将改 cow 文件：cows 现称"super-cows（超级牛）"，described as"cowtastic（牛劲十足）"，white colored（白色）且 produce "super-cow's milk"（产超级牛牛奶），and also change color of bulls to yellow.（并把 bulls 公牛颜色改 yellow 黄色）。)）</p>
+<p>Here is a step-by-step explanation of what is happening, in order of the CTAGs and arguments defined above：</p>
+<ul>
+<li>"X" doesn't match the first CTAG argument of "NAME", so we have decided not to change the overall name of the creature.（"X"不匹配首 CTAG 参数"NAME"，故决定不改生物 overall name（总名）。）</li>
+<li>"CASTENAME" does match the second CTAG so we are changing the name of a caste which matches arguments !ARG3 &amp; !ARG4, as well as looking for specific liquids with state names that contain !ARG3 followed by the characters "'s milk".（"CASTENAME"匹配第二 CTAG，故我们正改一 caste 名：与参数 !ARG3 与 !ARG4 匹配者，as well as（以及）寻找 state names 含 !ARG3 再跟"'s milk"字符的特定 liquids（液体）。）</li>
+<li>Using arguments 3 &amp; 4 we look for a caste name that matches "cow:cows:bovine"...（用参数 3 与 4，我们找 caste name 匹配"cow:cows:bovine"的……）</li>
+<li>...and any liquid name or adjective that matches "cow's milk".（……以及任何匹配"cow's milk"的 liquid name 或 adjective（液体名或形容词）。）</li>
+<li>The caste name and liquids do exist, so !ARG5 &amp; !ARG6 now declare what we want to change these names to; in this case the caste name "super-cow:super-cows:cowtastic"...（caste name 与 liquids 都 exist（存在），故 !ARG5 与 !ARG6 now declare（现宣告）我们要把这些名改成什么；此例 caste name 为"super-cow:super-cows:cowtastic"……）</li>
+<li>...and liquid name and adjective "super-cow's milk".（……与 liquid name/形容词"super-cow's milk"。）</li>
+<li>Now we declare that we want CTAG argument 7 to match "FEMALECOLOR" which means we will select the [FEMALE] caste and add a color to it which is decided by the next argument !ARG8.（Now 我们 declare 要 CTAG 参数 7 match "FEMALECOLOR"，which means（意即）我们将 select [FEMALE] caste（选雌性种姓）and add a color to it（为其加色），which is decided by next argument !ARG8.（由下一参数 !ARG8 决定）。）</li>
+<li>We need to choose three digits but they need to be separated by ":". Using this character here will move us onto the next argument, so we separate the digits with "|" instead, choosing "7|0|1" (white), for a white cow (not necessarily represented by the graphics).</li>
+<li>The next argument has multiple CTAGs numbered "9", but with different arguments. Either option will use [SELECT_CASTE:MALE] but we can choose between the argument "MALERED" or "MALEYELLOW". We have chosen "MALEYELLOW" which adds the tag [CASTE_COLOR:6:0:1] (yellow) for us, giving the male caste (in this case a bull) yellow as a caste color.</li></ul>
+<p>（译：步骤说明续——上 bullet 列表中英文原文保留各句：We need to choose three digits but they need to be separated by ":".（需选三数字但须以":"分隔。））Using this character here will move us onto next argument, so we separate digits with "|" instead, choosing "7|0|1" (white), for white cow (not necessarily graphics represented).（在此用此字符将 move us onto next argument（移至下一参数），故我们改用"|"分隔数字，选"7|0|1"（white 白），for a white cow（造白牛）（not necessarily represented by graphics）（图形未必显）。））The next argument has multiple CTAGs numbered "9", but different arguments. Either option will use [SELECT_CASTE:MALE] but we can choose between argument "MALERED" or "MALEYELLOW". We have chosen "MALEYELLOW" adds tag [CASTE_COLOR:6:0:1] (yellow), giving male caste (bull case) yellow caste color.（Next argument 有多个编号"9"的 CTAGs，但 arguments 不同。任一 option 都用 [SELECT_CASTE:MALE]，but 介于"MALERED（雄红）"或"MALEYELLOW（雄黄）"二者择一。我们选了"MALEYELLOW"，which adds tag [CASTE_COLOR:6:0:1]（黄）for us，给 male caste（本例 a bull 公牛）yellow 作 caste color 种姓色。））</p>
+<h2><span class="mw-headline" id="Tips">贴士（Tips）</span></h2>
+<p>You can add [LOG_CURRENT_ENTRY] at the end of an edited creature object to output all the changes made by a creature variation as the relevant file is loaded into the game. It will be saved under your main installation path in ...Dwarf Fortress\logs\current_entry.txt. This can be particularly useful for troubleshooting problems caused by the order of application of creature variation tokens and tags.</p>
+<p>（译：You can add [LOG_CURRENT_ENTRY] at end of edited creature object to output all changes made by creature variation as relevant file loaded into game. Save under main installation path ...Dwarf Fortress\logs\current_entry.txt. Particularly useful troubleshooting problems caused order application creature variation tokens/tags.（译：可在 edited creature object（编辑过的生物对象）末加 [LOG_CURRENT_ENTRY]，to output all changes made by creature variation（输出变体所做全部更改），as relevant file loaded into game.（于相关文件载入游戏时。））It will be saved under main installation path in ...Dwarf Fortress\logs\current_entry.txt.（它将存于 main installation path（主安装路径）下 ...Dwarf Fortress\logs\current_entry.txt。））This can be particularly useful for troubleshooting problems caused by order of application creature variation tokens/tags.（此 particularly useful（尤其有用）for troubleshooting problems caused by order of application of creature variation tokens and tags.（排查因变体 tokens 与 tags 应用次序所致问题）。））</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

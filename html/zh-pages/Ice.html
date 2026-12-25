@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Ice" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Ice.html">英文原页</a></nav>
+<h1>Ice<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Ice" target="_blank" rel="noopener">在原站查看</a></p></header>
+<details class="toc"><summary>本页目录（4 节）</summary><ul><li style="margin-left:0px"><a href="#Ice_in_Fortress_mode">1 要塞模式中的冰</a></li><li style="margin-left:16px"><a href="#Casting_ice">1.1 铸冰</a></li><li style="margin-left:16px"><a href="#Freezing_thawing_and_dying">1.2 冻结、融化与死亡</a></li><li style="margin-left:16px"><a href="#Constructing_around_ice">1.3 围绕冰构造</a></li><li style="margin-left:0px"><a href="#Ice_in_Adventure_mode">2 冒险模式中的冰</a></li><li style="margin-left:0px"><a href="#Bugs">3 错误</a></li></ul></details>
+<main>
+<div class="infobox"><dl>
+<dt>Ice（冰）</dt>
+<dd>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Ice_v50_preview.png</span></dd>
+<dt>Properties（性质）</dt>
+<dd>Not <a href="../pages/Fire-safe.html">fire-safe</a>（非防火）· Not <a href="../pages/Magma-safe.html">magma-safe</a>（非岩浆安全）</dd>
+<dd><a href="../pages/Melting_point.html">Melting point</a>（熔点）：10000 °U (x)；<a href="../pages/Boiling_point.html">Boiling point</a>（沸点）：10180 °U (x)；<a href="../pages/Ignition_point.html">Ignition point</a>（燃点）：none (m)；<a href="../pages/Solid_density.html">Solid density</a>（固体密度）：920 kg/m³；<a href="../pages/Specific_heat.html">Specific heat</a>（比热）：4181 J/kg·K；<a href="Color.html">Color</a>（颜色）：white（白色）</dd>
+<dd><a href="http://en.wikipedia.org/wiki/Ice">Wikipedia article（维基百科条目）</a></dd>
+</dl></div>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Ice">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><b>冰（Ice）</b>是水因寒冷季节（cold <a href="../pages/Seasons.html">seasons</a>）冻结而成。地面以上任何水在寒冷时节都会冻结，但地下图块上的水会保持湿润（<a href="../pages/Wet.html">wet</a>）。</p>
+<p>深度 1-3 的水图块冻结成冰地板（ice <a href="Floor.html">floor</a>）（融化时产出相同深度水）。深度 4 或更深的水图块冻结成冰墙（ice <a href="Wall.html">wall</a>），并在其上一 <a href="../pages/Z.html">Z</a> 层额外造出冰地板（融化时不留额外水）。无论水多深，冰墙相同。因没有 thin ice（薄冰），地板可自由行走。冰墙可像任何天然墙一样采矿（mined）。冰墙在气温转暖时融化成 7/7 深度水，这可使池塘保持满水，哪怕雨水只把它们填到 2/7。若冰地板被打磨（<a href="../pages/Smoothed.html">smoothed</a>），融化时产出 2 水。</p>
+<p>冰墙可被挖出，产出冰巨石（ice <a href="../pages/Boulders.html">boulders</a>），春季暴露于更暖温度时融化成 thin air（空气）。这使冬季成为移除挡路湖泊（lakes）的理想时节。</p>
+<p>寒冷地区整个供水在冬季可能完全冻结。若未准备，这可在第一冬以极快速度 depopulate（ depopulate）一整座要塞。应对之法：事先建蓄水池（<a href="../pages/Cistern.html">cistern</a>）或酿造足够酒精（<a href="../pages/Booze.html">booze</a>）。</p>
+<h2 id="Ice_in_Fortress_mode">1 要塞模式中的冰（Ice in <a href="../pages/Fortress_mode.html">Fortress mode</a>）</h2>
+<p><figure>🖼 <span class="fname">File:Ice_v50_preview.png</span><br>Ice in the <a href="../pages/Premium_version.html">premium version</a>.（<a href="../pages/Premium.html">Premium</a> 版中的冰。）</figure></p>
+<p>冰显示为浅蓝石料（<a href="../pages/Light.html">light</a> blue <a href="Stone.html">stone</a>），可由采矿穿过冰墙得到。冰巨石与冰制物品暴露于更暖温度（如地下）时会过段时间融化，给它相当有限的用途；冰巨石甚至可能在被矮人搬运时融化，使他们丢下物品并在其下地板上留下水渍（smear of <a href="Water.html">water</a>）。</p>
+<p>即使地下也可建冰结构（只要矮人移动足够快、在冰融化前完成建造）。这些结构在气温上升后仍稳定。冰墙柱（pillars of ice <a href="../pages/Walls.html">walls</a>）甚至可建在稍后被岩浆淹没（flooded with <a href="Magma.html">magma</a>）的房间内（尽管墙会变“warm”，但它们不会融化，因为 <a href="../pages/Constructions.html">constructions</a>（建筑）目前不能融化/燃烧 [1]）。</p>
+<p>试图用冰建地下作坊（<a href="../pages/Workshops.html">workshops</a>）、铺路或其他非建筑结构，通常会导致冰立即融化、消息 “The <a href="../pages/Dwarves.html">dwarves</a> <a href="../pages/Were.html">were</a> unable to complete the [workshop_name]”（矮人无法完成该作坊），并完全取消作坊建造。冰建筑可在冰冻天气的地上建造，但会在春/夏融雪时融化，或其中央图块变暖时（如冰屠宰店中新鲜 homeotherm 尸体）融化。</p>
+<p>冰不能用于制作（<a href="../pages/Craft.html">craft</a>），也不能从它制造门、舱口等物品。</p>
+<p>游戏把冰巨石称为“ice”。它不出现在任何 <a href="Stockpile.html">stockpile</a> <a href="../pages/Options.html">options</a>（仓库选项）或 <a href="Manager.html">manager</a>（经理）中，所以不能通过指定仓库移动，只能 <a href="../pages/Dump.html">dump</a>（倾倒）它。或者，大概快得多：在地下用这些冰块指定建造如墙（wall），然后 leisure（随你）地拆解它（假设该区域仍足够冷）。</p>
+<p>融化的冰巨石不能作水源。</p>
+<p>一根冰巨石交易价值 3☼，重 92Γ（Gamma，原文此符号）。</p>
+<h3 id="Casting_ice">1.1 铸冰（Casting ice）</h3>
+<p><figure>🖼 <span class="fname">File:Icebridge.png</span><br>An ice <a href="Bridge.html">bridge</a> <a href="../pages/Cast.html">cast</a> in <a href="../pages/Place.html">place</a> across a <a href="../pages/Chasm.html">chasm</a>, in ASCII mode.（在 ASCII 模式下原地铸成跨越深渊的冰桥。）</figure></p>
+<p>每个池塘区（<a href="Pond.html">pond</a> <a href="../pages/Zone.html">zone</a>）只创建一个 fill pond <a href="../pages/Job.html">job</a>（填池塘工作），所以多个池塘区会加速铸冰。这些额外区可简单互相重叠，或可分作不同区域，如一连串 10×1 区。一旦任一池塘区完全铸满，你将开始收到它们无法 fill the pond（填池 pond）的取消通知。届时你只需删除该区，fill pond job 会自行消失。</p>
+<p>铸冰第一层每图块需两桶水：第一桶在下层造冰地板，第二桶在下层造冰墙并在上层造冰地板。后续层每图块只需一桶（因冰地板已存在）。</p>
+<p>把你的水源（<a href="../pages/Water_source.html">water source</a>）尽可能靠近施工点。水源须在地下以免冻结，但更近意味着更快从冰铸成。</p>
+<p>桶中水在桶内结冰成冰块前会维持惊人的长时间——除非桶被放下并留在室外，真的不是问题。若桶水冻结，只需下令倾倒冰块，冰块会被搬去垃圾区（garbage zone）。注意这受温度影响——例如 <a href="Glacier.html">glacier</a>（冰川）群系桶中水冻结远快于 cold <a href="../pages/Temperate.html">temperate</a>（寒温带）群系的同等水与桶。</p>
+<p>把桶仓库（<a href="Bucket.html">bucket</a> stockpile）紧邻水源，并生产大量桶，确保总有另一桶可装。</p>
+<p>你可把冰铸在 ledge（岩架）上。冰地板与冰墙都在池塘区正下层铸成。这意味着若你从 2 Z 层高墙上倾倒水桶，你将铸成 solid ice roof（实心冰屋顶），下方区域完全无冰、甚至在铸冰过程中也可安全行走。</p>
+<p>Cast ice（铸冰）可完全无支撑地“悬空”相当长时间，但支撑被检查时终会 <a href="Cave-in.html">cave-in</a>（塌方）。</p>
+<p>你可在地图边缘铸冰墙，不过边缘图块只能靠融化清除。其对在该处生成生物的影响未知。</p>
+<h3 id="Freezing_thawing_and_dying">1.2 冻结、融化与死亡（<a href="../pages/Freezing.html">Freezing</a>, thawing, and dying）</h3>
+<p>若水冻结，任何站在水图块上的生物都会被铸进冰中并即时死亡。这也适用于只有 1/7 水、本可安全站立的图块。至少尸体可通过采矿冰块取回。</p>
+<p>因矮人物理学的 intricacies（精妙之处），冰可成为 formidable enemy（强大敌人），尤其在分阶段融化的地图上：若你有浅层地表水，如排干浑浊池塘的残余，全部 1/7 水会冻结成冰墙。春将至时，冰墙融化成 7/7 水。水散入周围，把图块填到 1/7。很快约一半水会再冻成 damp ice walls（潮湿冰墙），随后再融成 7/7 水。此过程可淹没与冻结地表很大一部分，造成比围攻更糟的条件。</p>
+<p>若冻结的浑浊池塘融化，它也会瞬间融化。任何站在冰上的矮人将坠入水并溺亡（除非有 Adequate 或更高 <a href="../pages/Swimming.html">swimming</a> <a href="Skill.html">skill</a>（游泳技能），跌落会 stunned（眩晕）他们）。为降低此风险，可用 <a href="../pages/Traffic.html">traffic</a> <a href="../pages/Designations.html">designations</a>（交通指定）：把冰标为 restricted（限制），并在池塘周边设 high traffic <a href="../pages/Ring.html">ring</a>（高交通环）。或若你不必从它捕鱼，可 around it 建墙或 over it 铺地板。</p>
+<p>把岩浆（magma）引到未开采冰下会融化它。这似乎是把大量冰转成可用水源的最佳方式，只要你只有冰与岩浆。</p>
+<p>极热生物，如 <a href="../pages/Magma_men.html">magma men</a>（岩浆人），会融化周围未开采冰，可能 <a href="Lead.html">lead</a> to <a href="../pages/Fun.html">fun</a>（导致乐子）。</p>
+<h3 id="Constructing_around_ice">1.3 围绕冰构造（Constructing around ice）</h3>
+<p>对冰使用 “<a href="../pages/Smooth_stone.html">smooth stone</a>”（打磨石头）与 “carve <a href="../pages/Fortification.html">fortification</a>”（刻防御墙）指定如常工作。然而，若新防御墙旁有含水层（<a href="Aquifer.html">aquifer</a>）或其它水源，水流入时会立即冻结成冰墙。</p>
+<p>冰的冻结/融化会解构占同空间的任何东西，包括其上 Z 层建造的 floor hatches（地板舱口）、<a href="../pages/Grates.html">grates</a>（栅格）、<a href="../pages/Wells.html">wells</a>（水井）与 supports（支撑）（因为冻结的下层冰墙在上层造出隐含的冻结冰地板）。它还有 potential to <a href="Trap.html">trap</a> dwarves in ice（把矮人困在冰中），即时杀死他们。释放冰块后方的水时须 extreme care（极端小心）。</p>
+<h2 id="Ice_in_Adventure_mode">2 冒险模式中的冰（Ice in <a href="../pages/Adventure_mode.html">adventure mode</a>）</h2>
+<p>如要塞模式一样，冒险者（<a href="../pages/Adventurer.html">adventurer</a>）站在冻结水图块时会被杀。然而，可能步行跨越冻结海洋（frozen <a href="../pages/Oceans.html">oceans</a>）到达否则无法抵达的岛屿与大陆。</p>
+<p>冒险者随身任何容器中携带的水，若带到足够冷的区域会冻结。冻结水不能（显然）被饮用以满足口渴需求，所以必须融化它。</p>
+<ul><li>按 <kbd>g</kbd> 并选 “Make <a href="Campfire.html">Campfire</a>”（生营火）</li>
+<li>与库存中的冰或含冰容器交互（<kbd>I</kbd>）</li>
+<li>选 “<a href="../pages/Heat.html">Heat</a> ice near campfire”（在营火旁加热冰）</li>
+<li>冰将融化成可饮之水，可按 <kbd>e</kbd> 饮用</li>
+<li>你也可用同样方法从雪（<a href="../pages/Snow.html">snow</a>）融化得到可饮之水</li></ul>
+<h2 id="Bugs">3 错误（<a href="../pages/Bugs.html">Bugs</a>）</h2>
+<ul><li>若结构由冰支撑、冰随后季节性融化，游戏不检查结构是否应坍塌，导致建筑悬于已融冰之上。<a href="Bug.html">Bug</a>：227</li>
+<li>移除冰斜坡（ice <a href="../pages/Ramp.html">ramp</a>）可创建“void”（空隙）图块。Bug：1981。在该图块铸冰再挖沟可移除“void”状态。</li>
+<li>冰巨石地下融化时，变成名为“water”的物品，与常规水不同：无液体深度、蒸发不留泥、青色而非蓝色，矮人最终以“<a href="../pages/Clean.html">clean</a>”（清洁）工作移除它。Bug：360</li></ul>
+<p><b>"Ice" in other <a href="../pages/Languages.html">Languages</a>（其他语言中的“冰”）</b> 🖼 <span class="fname">File:Story_tell_indicator.png</span> 见原页四语表（词形以原页为准，专名保留英文）。</p>
+<h3><a href="../pages/Raws.html">Raws</a>（原始文件）</h3>
+<pre>[MATERIAL:WATER] - reconstructed from code disassembly
+[STATE_NAME_ADJ:SOLID:ice]
+[STATE_NAME_ADJ:SOLID_POWDER:snow]
+[STATE_NAME_ADJ:SOLID_PASTE:slush]
+[STATE_NAME_ADJ:SOLID_PRESSED:ice]
+[STATE_NAME_ADJ:LIQUID:water]
+[STATE_NAME_ADJ:GAS:steam]
+[STATE_COLOR:ALL_SOLID:WHITE]
+[STATE_COLOR:LIQUID:CLEAR]
+[STATE_COLOR:GAS:CLEAR]
+[EXTRACT_STORAGE_ITEM:BARREL]</pre>
+<p><b><a href="../pages/Materials.html">Materials</a>（材料）导航框</b>：More（更多）：<a href="../pages/Gems.html">Gems</a>（宝石）· <a href="../pages/Metals.html">Metals</a>（金属）· <a href="../pages/Stones.html">Stones</a>（石料）；<a href="Creature.html">Creature</a>（生物材料）：<a href="Blood.html">Blood</a> · <a href="Bone.html">Bone</a> · <a href="Cartilage.html">Cartilage</a> · <a href="Cheese.html">Cheese</a> · <a href="../pages/Chitin.html">Chitin</a> · <a href="Egg.html">Egg</a> · <a href="../pages/Fat.html">Fat</a> · <a href="../pages/Feather.html">Feather</a> · <a href="../pages/Hair.html">Hair</a> (<a href="../pages/Wool.html">Wool</a> · <a href="../pages/Yarn.html">Yarn</a>) · <a href="../pages/Hoof.html">Hoof</a> · <a href="Horn.html">Horn</a> · <a href="../pages/Ichor.html">Ichor</a> · <a href="Leather.html">Leather</a> · <a href="Milk.html">Milk</a> · <a href="../pages/Meat.html">Meat</a> · <a href="../pages/Nail.html">Nail</a> · <a href="../pages/Nervous_tissue.html">Nervous tissue</a> · Organs · <a href="../pages/Parchment.html">Parchment</a> · <a href="../pages/Pearl.html">Pearl</a> · <a href="../pages/Scale.html">Scale</a> · <a href="../pages/Shell.html">Shell</a> · <a href="Silk.html">Silk</a> · <a href="../pages/Skin.html">Skin</a> · <a href="../pages/Spit.html">Spit</a> · <a href="../pages/Sweat.html">Sweat</a> · <a href="../pages/Tallow.html">Tallow</a> · <a href="../pages/Tears.html">Tears</a> · <a href="../pages/Teeth.html">Teeth</a> · <a href="../pages/Wax.html">Wax</a>；<a href="../pages/Plant_fiber.html">Plant（植物材料）：Fiber</a> (<a href="../pages/Paper.html">Paper</a> · <a href="../pages/Slurry.html">Slurry</a>) · <a href="../pages/Flower.html">Flower</a> · <a href="Fruit.html">Fruit</a> · <a href="../pages/Leaf.html">Leaf</a> · <a href="../pages/Oil.html">Oil</a> · <a href="Plant.html">Plant</a> powders (<a href="Dye.html">Dye</a> · <a href="../pages/Flour.html">Flour</a> · <a href="../pages/Sugar.html">Sugar</a>) · <a href="Seed.html">Seed</a> (<a href="../pages/Press_cake.html">Press cake</a>) · <a href="Wood.html">Wood</a>；Creature/Plant（生物/植物共有）：<a href="Alcohol.html">Alcohol</a> · <a href="Cloth.html">Cloth</a>/<a href="../pages/Thread.html">Thread</a> · <a href="../pages/Extract.html">Extract</a> (<a href="../pages/Golden_salve.html">Golden salve</a> · <a href="../pages/Gnomeblight.html">Gnomeblight</a> · <a href="../pages/Honey.html">Honey</a> · <a href="../pages/Royal_jelly.html">Royal jelly</a> · <a href="../pages/Syrup.html">Syrup</a> · <a href="../pages/Venom.html">Venom</a>) · <a href="../pages/Glob.html">Glob</a> · <a href="../pages/Liquids.html">Liquids</a> · <a href="Soap.html">Soap</a>；Inorganic（无机物）：<a href="Metal.html">Metal</a> · <a href="../pages/Milk_of_lime.html">Milk of lime</a> · <a href="../pages/Soil.html">Soil</a> (<a href="Clay.html">Clay</a> · <a href="Sand.html">Sand</a>) · Stone (<a href="Ash_glaze.html">Ash glaze</a> · <a href="Earthenware.html">Earthenware</a> · <a href="Gem.html">Gem</a> · <a href="../pages/Gypsum_plaster.html">Gypsum plaster</a> · <a href="../pages/Porcelain.html">Porcelain</a> · <a href="../pages/Quicklime.html">Quicklime</a> · <a href="../pages/Stoneware.html">Stoneware</a> · <a href="../pages/Tin_glaze.html">Tin glaze</a>)；Hardcoded（硬编码）：<a href="Amber.html">Amber</a> · <a href="Ash.html">Ash</a> · <a href="../pages/Coral.html">Coral</a> · <a href="../pages/Filth.html">Filth</a> · <a href="Fuel.html">Fuel</a>（燃料）· <a href="Glass.html">Glass</a> · <a href="../pages/Grime.html">Grime</a> · Ice（冰，本页）· <a href="../pages/Lye.html">Lye</a> · Magma · <a href="../pages/Mud.html">Mud</a> · <a href="../pages/Pearlash.html">Pearlash</a> · <a href="Potash.html">Potash</a> · <a href="Salt.html">Salt</a> · <a href="../pages/Unknown_substance.html">Unknown substance</a> · <a href="../pages/Vomit.html">Vomit</a> · Water；Glitch（故障类）：<a href="../pages/Unknown_material.html">Unknown material</a> · <a href="../pages/Unknown_frozen_creature_substance.html">Unknown frozen creature substance</a> · <a href="../pages/Unknown_frozen_plant_substance.html">Unknown frozen plant substance</a>。另见：<a href="Material_science.html">Material science</a>（材料学）。（行头译中文，条目名保留英文，链接同原页紧凑罗列含归属行。）</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>

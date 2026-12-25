@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Save compatibility - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Save_compatibility" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Save_compatibility.html">英文原页</a></nav>
+<h1>Save compatibility<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 309365（2025-05-12T02:28:47Z）· <a href="https://dwarffortresswiki.org/index.php/Save_compatibility" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<p><b>存档兼容性</b>（Save compatibility）允许旧版 <i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 的<a href="Save.html" class="mw-redirect" title="Save">存档</a>（saves）在新版 <i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 上游玩。一般而言，<i>Dwarf Fortress</i> 版本<i>向后兼容</i>（backwards-compatible），即旧存档可无问题导入新版。不过，许多新功能与一些错误修复不适用于旧存档。原因是这些更改影响<a href="World_generation.html" title="World generation">世界生成</a>（world generation）或<a href="Raw_file.html" title="Raw file">raw 文件</a>（<a href="../pages/RAW.html">raw</a> <a href="../pages/Files.html">files</a>）。
+</p><p>一般而言，<i>Dwarf Fortress</i> 版本不前向兼容（forwards-compatible），即新存档<i>无法</i>导入旧版，极少数微小版本发布是例外。然而这很少有必要；若新版引入 <a href="../pages/Bug.html">bug</a> 使游戏无法游玩，新版的热修复（hotfix）通常会很快发布。
+</p><p>有时，某次发布会“打破存档兼容性”（breaks save compatibility）。意思是全部旧存档都不适用于该发布。存档兼容性通常在新<a href="Version_number.html" title="Version number">主版本</a>（major <a href="../pages/Version.html">version</a>）发布时打破，如 50.01 或 0.40.01。有时因存档文件损坏 <a href="Bug.html">bug</a>，尽管所作更改很小，存档兼容性仍被打破；这会在<a href="Release_information.html" title="Release information">版本列表</a>（version list）中注明。
+</p>
+<h2><span id="Premium_/_Freeware_Save_Compatibility"></span><span class="mw-headline" id="Premium_.2F_Freeware_Save_Compatibility"><a href="../pages/Premium.html">Premium</a> / Freeware 存档兼容性</span></h2>
+<p><a href="Classic.html" class="mw-redirect" title="Classic">classic</a>（经典）免费版 <i>Dwarf Fortress</i> 中创建的存档游戏与 <a href="Premium.html" class="mw-redirect" title="Premium">premium</a>（高级）版 <i>Dwarf Fortress</i> 兼容，反之亦然。v50 之前 <a href="../pages/Classic.html">classic</a> 版本创建的存档游戏与 50 后版本不兼容，反之亦然。不过，<a href="Release_information_51.11.html" title="Release information/51.11">51.11</a> 引入了一个 bug，可能阻止 classic 存档在 premium 中加载，变通办法是把 <code>data\vanilla\vanilla_music\objects\music_standard.txt</code> 从 classic 复制到 premium。<span class=""><sup><a href="#Bugs">Bug</a>:<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=13170">13170</a></sup></span>
+</p>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computing - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Computing" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Computing.html">英文原页</a></nav>
+<h1>Computing<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 310179（2025-07-04T20:07:16Z）· <a href="https://dwarffortresswiki.org/index.php/Computing" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<table class="metadata plainlinks ambox ambox-content" style="background-color:#fc9;" role="presentation">
+<tbody><tr><td class="mbox-image"><div style="width: 52px;"><span class="img-ph">🖼 Announce_migrant_icon.png</span></div></td><td class="mbox-text" style=""><span class="mbox-text-span">本文迁自 <a href="https://dwarffortresswiki.org/index.php/DF2014:Computing" title="DF2014:Computing">DF2014:Computing</a>，对当前版本 DF（v53.17）可能不准确。更多信息见<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Version_migration" title="Dwarf Fortress Wiki:Version migration">此页</a>。<span class="hide-when-compact">  </span><span class="hide-when-compact"> </span></span></td></tr></tbody></table><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="unknown-quality" style="padding:.2em; border:1px solid #f00; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; background:#ffccaa;text-decoration:none; color:#ff0000">!!UNKNOWN!!</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="vertical-navbox nowraplinks" cellspacing="5" cellpadding="0" style="float:right;clear:right;width:22.0em;margin:0 0 1.0em 1.0em;background:#f9f9f9;border:1px solid #aaa;padding:0.2em;border-spacing:0.4em 0;text-align:center;line-height:1.4em;font-size:88%;"><tbody><tr><td class="" style=";padding-top:0.4em;line-height:1.2em;">系列的一部分
+      </tr><tr><th class="" style=";padding:0.2em 0.4em 0.2em;padding-top:0;font-size:145%;line-height:1.2em;"><a class="mw-selflink selflink">Computing</a></th>
+      </tr><tr><td class="" style="padding:0.2em 0 0.4em;"><div class="center"><div class="floatnone"><span class="img-ph">🖼 7x191.PNG</span></div></div></td>
+      </tr><tr>
+<td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;;">
+<b><a href="https://dwarffortresswiki.org/index.php/Category:Logic" title="Category:Logic">Logic</a></b>（逻辑）: <a href="Animal_logic.html" title="Animal logic">Animal</a> • <a href="Creature_logic.html" title="Creature logic">Creature</a> • <a href="Fluid_logic.html" title="Fluid logic">Fluid</a> • <a href="Mechanical_Logic.html" title="Mechanical logic">Mechanical</a> • <a href="Minecart_logic.html" title="Minecart logic">Minecart</a></td>
+</tr><tr>
+<td class="" style="padding:0 0.1em 0.4em;font-size: 12px; padding-left: 5px; text-align: center;;">
+<b><a href="https://dwarffortresswiki.org/index.php/Category:Computing" title="Category:Computing">Components</a></b>（组件）: <a href="Adder_(Computing).html" title="Adder (Computing)">Adder</a> • <a href="Memory_(computing).html" title="Memory (computing)">Memory</a> • <a href="Repeater.html" title="Repeater">Repeater</a></td>
+</tr><tr><td style="text-align:right;font-size:115%;"><div class="noprint plainlinks hlist navbar mini" style="text-transform:uppercase; font-size:80%;"><div><span class="nv-view"><a href="https://dwarffortresswiki.org/index.php/Template:V50_computing" title="Template:V50 computing"><span title="View this template" style="">v</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-talk"><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_computing" class="new" title="Template talk:V50 computing (page does not exist)"><span title="Discuss this template" style="">t</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="nv-edit"><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_computing"><span title="Edit this template" style="">e</span></a></span></div></div></td></tr>
+</tbody></table>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Computing" title="DF2014:Computing"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<p><i><a href="Dwarf_Fortress.html">Dwarf Fortress</a></i> 中的“Computing（计算）”是指搭建复杂装置来执行逻辑运算与计算的做法；理想情况下，用于控制要塞的某种功能。即使它已不是什么新概念，仍有很大的改进和发展空间。一个原因是：一个问题有许多解法。创新与发明受到鼓励。
+</p>
+<details class="toc"><summary>目录</summary><ul><li><a href="#Binary_information">1 二进制信息</a></li><li><a href="#Input.2FOutput">2 输入/输出</a><ul><li><a href="#Input_elements">2.1 输入元件</a></li><li><a href="#Output_elements">2.2 输出元件</a></li></ul></li><li><a href="#Binary_logic">3 二进制逻辑</a></li><li><a href="#Complex_gates">4 复杂门</a></li><li><a href="#Disciplines">5 学科</a><ul><li><a href="#Fluid_logic">5.1 流体逻辑</a></li><li><a href="#Mechanical_logic">5.2 机械逻辑</a></li><li><a href="#Creature_logic">5.3 生物逻辑</a></li><li><a href="#Minecart_logic">5.4 矿车逻辑</a></li><li><a href="#Examples_of_things_you_could_do_with_logic_gates">5.5 用逻辑门能做的事情示例</a></li></ul></li><li><a href="#Examples">6 示例</a><ul><li><a href="#Useful">6.1 有用</a></li><li><a href="#Concepts">6.2 概念</a></li><li><a href="#Such_a_doddle">6.3 Such a doddle（小菜一碟）</a></li></ul></li><li><a href="#Related_user_pages">7 相关用户页面</a></li></ul></details>
+<h3><span class="mw-headline" id="Binary_information">二进制信息</span></h3>
+<p>二进制信息只有两种可能状态：真（true）或假（false），分别对应 1 或 0。在 <i><a href="Dwarf.html">Dwarf</a> <a href="../pages/Fortress.html">Fortress</a></i> 中，它们可用不同的实体表示：
+</p>
+<ul><li>触发器（<a href="Pressure_Plate.html" title="Pressure plate">pressure plate</a> 压力板或 <a href="Lever.html" title="Lever">lever</a> 拉杆）的开/关状态或信号</li>
+<li><a href="Machine_component.html" title="Machine component">机器组件</a>的动力或连接状态</li>
+<li><a href="Door.html" title="Door">门</a>或类似建筑的开/闭状态</li>
+<li><a href="Pressure_Plate.html" title="Pressure plate">低/高</a>或<a href="Flow.html" title="Flow">流动/静止</a>的<a href="Water.html" title="Water">流体</a></li>
+<li>在场的<a href="Creature.html" title="Creature">生物</a>与<a href="Dwarf.html" title="Dwarf">borgs</a>（生物人）</li>
+<li>轨道上在场的<a href="Minecart.html" title="Minecart">矿车</a></li></ul>
+<p>电子装置和计算机都基于这种基本形式的信息，若你想进入计算领域，你必须熟悉它：<a rel="nofollow" class="external text" href="http://en.wikipedia.org/wiki/Propositional_calculus">命题逻辑</a>（propositional calculus）
+</p>
+<h3><span id="Input/Output"></span><span class="mw-headline" id="Input.2FOutput">输入/输出</span></h3>
+<p>输入可以是任何能通过机构与另一装置连接的装置，如<a href="Lever.html" title="Lever">拉杆</a>（levers）或<a href="Pressure_Plate.html" title="Pressure plate">压力板</a>（<a href="../pages/Pressure_plates.html">pressure plates</a>）。压力板可以测量水或岩浆的深度，或生物或矿车的重量，并可在测量生物重量时设置为只对你自己的矮人作出反应。测量水或岩浆时，你指定它应在何种最小和最大水位输出‘on（开）’信号，在其他所有水位则输出‘off（关）’信号。无论你压力板上的水或岩浆的实际量、或生物或矿车的确切重量如何，压力板都只能向与其连接的任何装置输出‘on’或‘off’信号（1 或 0）。所以你建造的一切都有二进制基础。
+</p>
+<h4><span class="mw-headline" id="Input_elements">输入元件</span></h4>
+<ul><li>手动的：<a href="Lever.html" title="Lever">拉杆</a> -> 二进制开/关信号</li>
+<li>触发的：<a href="Pressure_Plate.html" title="Pressure plate">压力板</a> -> 二进制开/关信号</li></ul>
+<p>根据输入，输出可以是任何能对开/关信号作出反应的东西。这可以是门、桥、允许或阻止水流的防洪闸、控制泵的齿轮等等。在某些特殊配置中——当涉及<a href="Mechanical_Logic.html" title="Mechanical logic">机械逻辑</a>时——输出可能不是开/关信号，而是动力，即运行或不运行一个机器组件。
+</p><p>目前，要从动力转换为开/关信号，唯一的方法是使用某种<a href="Mechanical_Logic.html#Power_to_signal_converter" title="Mechanical logic">动力转信号转换器</a>（<a href="../pages/Power.html">power</a> to signal converter）。这可以是一台连接到该动力源的螺旋泵，再加一块压力板测量是否有水被泵送；或一辆被滚轮推动的矿车，经过闭合轨道上有压力板被其经过激活。
+</p>
+<h4><span class="mw-headline" id="Output_elements">输出元件</span></h4>
+<ul><li>信号：<a href="Pressure_Plate.html" title="Pressure plate">压力板</a> -> 二进制开/关信号 -> 可连接物体</li>
+<li>动力：<a href="Gear_assembly.html" title="Gear assembly">齿轮组</a> -> 动力开/动力关 -> 机器</li></ul>
+<h3><span class="mw-headline" id="Binary_logic">二进制逻辑</span></h3>
+<p>基本二进制逻辑取一个或两个输入位，并基于它们产生输出。执行这些运算的装置通常称为<b>逻辑门</b>（<a href="../pages/Logic.html">logic</a> gates）。
+</p>
+<ul><li>NOT（非门）- 取一个输入，返回其相反值</li></ul>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>输入 A
+</th>
+<th>NOT
+</th></tr>
+<tr>
+<td>0
+</td>
+<td>1
+</td></tr>
+<tr>
+<td>1
+</td>
+<td>0
+</td></tr></tbody></table>
+<ul><li>AND（与门）- 取两个输入，两者均为真时返回真</li>
+<li>OR（或门）- 取两个输入，至少一个为真时返回真</li>
+<li>XOR（异或门）- 取两个输入，恰好一个为真时返回真</li>
+<li>NAND（与非门）- 取两个输入，任一为假时返回真</li>
+<li>NOR（或非门）- 取两个输入，两者均为假时返回真</li>
+<li>XNOR（同或门）- 取两个输入，两者相同（均为真或均为假）时返回真</li></ul>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>输入 A
+</th>
+<th>输入 B
+</th>
+<th>AND
+</th>
+<th>OR
+</th>
+<th>XOR
+</th>
+<th>NAND
+</th>
+<th>NOR
+</th>
+<th>NXOR
+</th></tr>
+<tr>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>1
+</td></tr>
+<tr>
+<td>0
+</td>
+<td>1
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>0
+</td>
+<td>0
+</td></tr>
+<tr>
+<td>1
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>0
+</td>
+<td>0
+</td></tr>
+<tr>
+<td>1
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td></tr></tbody></table>
+<p>最易为人类理解的逻辑系统需要 NOT、AND 和 OR 门，但有了 NAND 或 NOR 门的设计，就足以构建任何其他门。有些门比其他门更容易建造或需要的组件更少，这取决于你的逻辑所依赖的学科。与其用多个 NAND 门等拼出一个逻辑门，一般来说，单独设计你需要的每一个门（或使用已有每个门设计的设计），会让你的矮人计算机（dorfputer）反应更快，并使用更少的资源（动力、水、小猫、建筑材料等一切）。
+</p>
+<h3><span class="mw-headline" id="Complex_gates">复杂门</span></h3>
+<ul><li><a href="Latch.html" class="mw-redirect" title="Latch">Latch</a>（锁存器）- 存储和读取单个二进制值</li>
+<li><a href="Repeater.html" title="Repeater">Repeater</a>（重复器）- 发送重复信号</li>
+<li><a href="Adder_(Computing).html" title="Adder (Computing)">Counter/Adder</a>（计数器/加法器）- 二进制计算</li></ul>
+<h2><span class="mw-headline" id="Disciplines">学科</span></h2>
+<p>矮人计算主要有四个学科，取决于用什么来驱动矮人计算机。每个都有其长处与短处。
+</p><p>四个学科是：
+</p>
+<h3><span class="mw-headline" id="Fluid_logic">流体逻辑</span></h3>
+<p><a href="Fluid_logic.html" title="Fluid logic">流体逻辑</a>（<a href="../pages/Fluid_logic.html">Fluid logic</a>）是控制<i>流体流动</i>流过不同的压力板。流体逻辑易于建造，已知的每种矮人要塞逻辑门都已用它建造过。另一方面，该学科依赖于某种近乎无限的所用流体来源，以应对其<a href="Evaporation.html" class="mw-redirect" title="Evaporation">蒸发</a>（<a href="../pages/Evaporation.html">evaporation</a>）和<a href="Water.html#Water_in_Fortress_Mode" title="Water">销毁</a>（destruction）。
+</p>
+<h3><span class="mw-headline" id="Mechanical_logic">机械逻辑</span></h3>
+<p><a href="Mechanical_Logic.html" title="Mechanical logic">机械逻辑</a>（<a href="../pages/Mechanical_Logic.html">Mechanical logic</a>）使用轴与<a href="Gear_assembly.html" title="Gear assembly">齿轮组</a>（<a href="../pages/Gear_assemblies.html">gear assemblies</a>）系统来构建逻辑门。机械逻辑反应非常快，且易于建造。由于每个齿轮本身都可以连接到触发器（或多个触发器），并自动与相邻齿轮相连以传递动力或负载，机械逻辑门非常灵活，无需流体逻辑门中常常用到的那么多不同装置。消极的一面是，该学科使用大量的机械动力，而基本机械门的输出不是信号而是动力。若你需要信号作为输出——无论是控制信号驱动的建筑如门或桥，还是进行进一步的逻辑运算——你都需要动力转信号转换器。不过，有一种完全可用的保流体“旋转传感器”（rotation sensor）设计。随着<a href="Minecart.html" title="Minecart">矿车</a>的出现，紧凑的无流体动力转信号转换器问世，使<a href="Minecart_logic.html" title="Minecart logic">矿车逻辑</a>成为在你的要塞中部署机械逻辑的有吸引力的替代方案。再加上通过“预切换”（pre-toggling）齿轮组来构建逻辑门的高级技术（见 <a href="Pre-Toggled_Mechanical_Logic.html" class="mw-redirect" title="Pre-Toggled Mechanical Logic">Pre-Toggled Mechanical Logic</a>），只要游戏里空间足够，任何逻辑电路都能建成。
+</p>
+<h3><span class="mw-headline" id="Creature_logic">生物逻辑</span></h3>
+<p><a href="Creature_logic.html" title="Creature logic">生物逻辑</a>（<a href="Creature_logic.html">Creature logic</a>）使用压力板，并通过门、<a href="Hatch_Cover.html" title="Hatch cover">舱口盖</a>（hatches）等建筑限制生物的移动——结合它们的<a href="Path.html" title="Path">寻路</a>（<a href="../pages/Pathing.html">pathing</a>）行为——来构建逻辑门。生物逻辑非常占用空间，但无需动力、流体或贵重材料。用生物逻辑可以构建任何种类的逻辑电路。
+</p><p><a href="Animal_logic.html" title="Animal logic">动物逻辑</a>（<a href="Animal_logic.html">Animal logic</a>）是一种特殊的生物逻辑，依赖动物试图穿过紧闭的门。动物逻辑电路可比其他形式的生物逻辑节约得多空间，但有些不可靠。
+</p>
+<h3><span class="mw-headline" id="Minecart_logic">矿车逻辑</span></h3>
+<p><a href="Minecart_logic.html" title="Minecart logic">矿车逻辑</a>（<a href="../pages/Minecart_logic.html">Minecart logic</a>）涉及控制<a href="Minecart.html" title="Minecart">矿车</a>在压力板上经过的路径来构建逻辑门。矿车逻辑易于与机械逻辑整合。动力——也许令人惊讶——是可选的。矿车逻辑完整且紧凑。它的速度不如机械电路那样极快，但对一些建筑师来说，矿车电路设计可能简单得多、也更直观。
+</p>
+<h3><span class="mw-headline" id="Examples_of_things_you_could_do_with_logic_gates">用逻辑门能做的事情示例</span></h3>
+<ul><li><a href="../pages/Repeater.html">Repeater</a>（重复器）：反复开关舱口盖，或上下伸缩尖刺。</li>
+<li><a href="../pages/Latch.html">Latch</a>（锁存器）：做成可复位的一次性压力板，由拉杆复位。</li>
+<li>NOT 门：反转开关或生物感应压力板的效果，通常连接到锁存装置。</li>
+<li>AND 门：要求多个条件同时为真某事才发生。例如，你可以有一组 AND 门，配一个系统开/关开关和其他触发器，每个触发器连到不同的 AND 门，且系统开/关开关连到每个 AND 门的第二个输入，这样当系统开/关开关为 OFF 时，所有 AND 门输出都为 OFF。</li>
+<li>OR 门：你可把两个 1-7 水位传感器连到 OR 门，再连到 NOT 门，再连到某些防洪闸或门充当紧急密封舱壁，在区域检测到水时关闭。或者，把 OR 门连到能升起的桥（但你可能会压到东西，而且桥比门慢）。</li>
+<li>XOR 门：你可在要塞不同位置用连到锁存器的压力板检测敌入侵，并设置为入侵发生时同时封内外密封舱壁，但把锁存器与 XOR 门相连、输出连到内密封舱壁，若压力板检测到敌人已通过它，就解封内舱。</li>
+<li>NOR 门：NOR 门仅当两个输入都为 FALSE 时返回 TRUE（ON）。与其用 OR 门接 NOT 门的例子，你可用 NOR 门连两个 1-7 水位传感器，输出连到门或防洪闸。当两块压力板都无水时，防洪闸打开。当任一块检测到水，防洪闸关闭。（若你用 0-0 压力板配 OR 门，两块都检测到水时会得到 OFF 信号，否则 ON（这与 1-7 NAND 1-7 相同））</li>
+<li>NAND 门：只要两个输入并非都为 TRUE，NAND 门就返回 TRUE（ON）（例如 ON NAND ON 为 OFF，其余每种组合都是 ON)。与其用 OR NOT 或 NOR 的例子，你可把两个 0-0 水位传感器连到 NAND 门，并把 NAND 门输出连到升起桥。0-0 NAND 0-0 与 1-7 OR 1-7 相同。若两块压力板都无水，NAND 门输出 OFF 信号。但若任一块有水，它输出 ON 信号。</li></ul>
+<ul><li>还有一个更复杂的例子（省略该用哪些门的细节）：一个自动游泳训练房，你拉动拉杆关闭出口门、打开舱口盖往里放水，然后压力板检测到水足够时关闭舱口盖，经过一段时间（例如用非常慢的重复器）后，排水和出口门打开，系统复位，直到你再次拉下拉杆。或者，拉杆也可以完全拿掉，用重复器把系统做成完全自动化（例如让矮人在房里训练）。</li></ul>
+<h2><span class="mw-headline" id="Examples">示例</span></h2>
+<p>有几个真正有用的矮人计算机例子，还有一些有潜力变得对他人有用的概念。但在大多数情况下，它们只是为了好玩而做。这并不贬低它们设计者的成就，因为这些一般是更复杂的。目前还没有已知动物逻辑或 borg 逻辑的例子。
+</p>
+<h3><span class="mw-headline" id="Useful">有用</span></h3>
+<ul><li>岩浆陷阱（<a href="Magma.html">Magma</a> <a href="Trap.html">trap</a>）
+<ul><li>这是一个有用的矮人计算机控制岩浆陷阱的例子。它自动用熔岩淹没一片区域，之后清理并复位。时机完美调校，使受害者消失、只留下其贵重金属
+<ul><li>video（视频）：<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1808-perfectmagmatrap">http://mkv25.net/dfma/movie-1808-perfectmagmatrap</a></li>
+<li>design（设计）：<a rel="nofollow" class="external free" href="http://i576.photobucket.com/albums/ss208/kanddak/magmatrap.png">http://i576.photobucket.com/albums/ss208/kanddak/magmatrap.png</a></li></ul></li></ul></li></ul>
+<h3><span class="mw-headline" id="Concepts">概念</span></h3>
+<ul><li>repeater（重复器）
+<ul><li>mechanical logic（机械逻辑）<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1370-pump-basedautorepeater">http://mkv25.net/dfma/movie-1370-pump-basedautorepeater</a></li></ul></li>
+<li>adding <a href="../pages/Machine.html">machine</a>（加法机）
+<ul><li>mechanical logic（机械逻辑），6-bit（6 位）：<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1561-addingmachine">http://mkv25.net/dfma/movie-1561-addingmachine</a></li>
+<li>fluid logic（流体逻辑），8-bit（8 位）：<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1084-numberabbeydemonstration">http://mkv25.net/dfma/movie-1084-numberabbeydemonstration</a></li></ul></li></ul>
+<figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Armoc <a href="../pages/Invaders.html">Invaders</a> intro.png</span><br><i><a href="https://dwarffortresswiki.org/index.php/User:BaronW" title="User:BaronW">Armok Invaders</a>，一款可玩的游戏</i></figure>
+<h3><span class="mw-headline" id="Such_a_doddle">小菜一碟（Such a doddle）</span></h3>
+<ul><li>4 位二进制输入的十进制显示
+<ul><li>mechanical logic（机械逻辑），带溢出位的十进制：<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1745-dwarfputerv01">http://mkv25.net/dfma/movie-1745-dwarfputerv01</a></li>
+<li>大概是 fluid logic（流体逻辑）：<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1657-7segmentlcddisplay">http://mkv25.net/dfma/movie-1657-7segmentlcddisplay</a></li>
+<li>fluid logic（流体逻辑），十六进制：<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1092-7-segmentdisplaydemonstration">http://mkv25.net/dfma/movie-1092-7-segmentdisplaydemonstration</a></li></ul></li>
+<li>tic tac toe（井字棋）
+<ul><li>mechanical logic（机械逻辑）<a rel="nofollow" class="external free" href="http://mkv25.net/dfma/movie-1813-tictactoev10simple">http://mkv25.net/dfma/movie-1813-tictactoev10simple</a></li></ul></li>
+<li><a href="../pages/Armok.html">Armok</a> Invaders
+<ul><li>mechanical &amp; minecart logic（机械与矿车逻辑）：<a rel="nofollow" class="external free" href="https://www.youtube.com/watch?v=j2cMHwo3nAU">https://www.youtube.com/watch?v=j2cMHwo3nAU</a></li></ul></li></ul>
+<h2><span class="mw-headline" id="Related_user_pages">相关用户页面</span></h2>
+<ul><li><a href="https://dwarffortresswiki.org/index.php/User:BaronW" title="User:BaronW">User:BaronW</a> - 全能的矮人计算器（Almighty <a href="../pages/Dwarven.html">Dwarven</a> Calculator）与 <a href="Armok.html">Armok</a> Invaders</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Jong/Dwarven_Computer" title="User:Jong/Dwarven Computer">User:Jong/Dwarven_Computer</a> - 第一个完全可编程的数字矮人计算机</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:SL/Logic_Gates" title="User:SL/Logic Gates">User:SL/Logic Gates</a> - 这些用机构连接逻辑门和装置等，但逻辑用流体。它们建在一片水体之上，需要动力（每个门一到两台泵）。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Kyace/Adder" title="User:Kyace/Adder">User:Kyace/Adder</a> - 用流体逻辑建造的全加法器，附粗糙原型的视频。把 8 个这样的器件组合起来，就能造出一个能把两个 8 位数相加的流体装置，轻而易举。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Soundandfury" title="User:Soundandfury">User:Soundandfury#Logic_Gates</a> - 这些上方有供水水库、下方有排水口。排出的水可用泵抽回供水水库。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Bidok" title="User:Bidok">User:Bidok</a> - 含全部逻辑门、存储器、重复器和计数器的动物逻辑。全部由小猫供能。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:LordOOTFD" title="User:LordOOTFD">User:LordOOTFD#Animal_Logic</a> - 快速复杂门的动物逻辑，在 Bidok 的小猫供能系统基础上改进。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Hussell" title="User:Hussell">User:Hussell#Assorted_Devices</a> - 流体逻辑</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Gammon" title="User:Gammon">User:Gammon</a> - 流体逻辑。非常详细的 CMOS 门。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Root_Infinity" title="User:Root Infinity">User:Root Infinity</a> - 杂项逻辑门。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Vasiln/Goblin_Logic_1" title="User:Vasiln/Goblin Logic 1">User:Vasiln/Goblin Logic 1</a> - 基于入侵者的生物逻辑理论与实践。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Larix" title="User:Larix">User:Larix</a> - 各种工程项目，包括第二个完全可编程的矮人计算机（可以说第一个能自主执行的）和对基于移动矿车的逻辑的全面论述。</li>
+<li><a href="https://dwarffortresswiki.org/index.php/User:Gnidan" title="User:Gnidan">User:Gnidan</a> - 矿车路由系统，用共享轨道点对点移动货物</li></ul>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

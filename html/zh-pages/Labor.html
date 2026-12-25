@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labor - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Labor" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Labor.html">英文原页</a></nav>
+<h1>Labor<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML（本页为中文译文）· 修订 325758（2026-12-10T10:08:25Z）· <a href="https://dwarffortresswiki.org/index.php/Labor" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">xTATTEREDx</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+FINE+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*SUPERIOR*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="exceptional-quality" style="padding:0.2em; border:1px solid #9df; border-radius: 2px; -webkit-border-radius: 2px; -moz-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; background:#cce4ff; color:#0088CC;">≡EXCEPTIONAL≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼MASTERWORK☼</span></a></div>
+<table class="version-table" style="text-align: center; margin: 3px auto 5px; padding: 0.25em; border-radius: 3px; -webkit-border-radius: 3px; -moz-border-radius: 3px; -o-border-radius: 3px; -ms-border-radius: 3px;; border: 2px solid #bbdd88; background: #f5ffee; min-width:27em"><tbody><tr><td style="padding: 0.3em 0.3em; width: 100%;"><div style="margin-bottom:6px;" class="version-links-r1"><span style="font-size:100%"><span class="version-link"><span style="text-decoration: none; color: #72A329; background-color: #E2FDCE; border-radius: 2px; -webkit-border-radius: 2px; -moz-border-radius: 2px; -o-border-radius: 2px; -ms-border-radius: 2px; border: 1px solid #bbdd88; padding: 0.2em;"><b>v53.17</b></span></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/DF2014:Labor" title="DF2014:Labor"><span style="text-decoration: none; color: #72A329;">v0.47.05</span></a></span></span></div><span>本文关于 DF 的当前版本。<br />请注意，某些内容可能仍需更新。</span><br />
+<div style="float: right; font-size:75%; padding-right:2px; margin-top:-2px; margin-bottom:-7px;"><span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V"><span style="text-decoration: none; color: #72A329;">更多信息</span></a></span><span style="font-weight:bold;" class="dot">&#160;·</span> <span class="version-link"><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span style="text-decoration: none; color: #72A329;">V</span></a></span></div></td></tr>
+</tbody></table>
+<div style="margin: 1em; padding: 1em; margin-top: 0.5em; border: 1px solid #ccc; background: #eee; text-align: center"><i><b>“想把一件事做完，矮人必须亲自去做。”</b> —— <a href="../pages/Boss.html">Boss</a> <a href="../pages/Urist.html">Urist</a> McOverstates-the-obvious</i></div><figure>🖼 <span class="fname"><a href="../pages/File.html">File</a>:Labor <a href="../pages/Icon.html">icon</a> preview.png</span></figure><p><b>Labor</b>（劳工）决定了要塞里各项活计如何完成；限制某个矮人可以做哪些 Labor，就决定了他能做或不能做哪些工作。单个矮人的<a href="Skill.html" title="Skill">技能</a>等级与<a href="Attribute.html" title="Attribute">属性</a>决定了他完成工作的效率如何。
+</p><p>游戏为玩家提供了许多灵活的选项，可以允许或禁止矮人进行某些行为，从而进一步提高要塞的效率。访问要塞的<a href="Citizen.html" class="mw-redirect" title="Citizen">公民</a>也可以承担某些劳工。
+</p>
+<details class="toc"><summary>本页目录（15 节）</summary><ul><li><a href="#Introduction_to_labor">劳工简介</a></li><li><a href="#Labor_menu">劳工菜单</a><ul><li><a href="#Work_details">工作详情</a><ul><li><a href="#Default_work_details">默认工作详情</a></li><li><a href="#Custom_work_details">自定义工作详情</a></li></ul></li><li><a href="#Standing_orders">常设命令</a></li><li><a href="#Kitchen">厨房</a></li><li><a href="#Stone_use">石头使用</a></li></ul></li><li><a href="#Tool_requirements">工具要求</a></li><li><a href="#Facility_requirements">设施要求</a></li><li><a href="#Managing_labor_and_demand">管理劳工与需求</a></li><li><a href="#Advanced_labor_management_and_design">高级劳工管理与设计</a></li><li><a href="#Labor.2C_skill.2C_and_product_quality">劳工、技能与产品质量</a></li><li><a href="#Strange_moods">怪心情</a></li><li><a href="#List_of_labors">劳工列表</a></li></ul></details>
+<h2><span class="mw-headline" id="Introduction_to_labor">劳工简介</span></h2>
+<ul><li><figure>🖼 <span class="fname">File:V50 labor preview.png</span></figure>你的矮人像是半自治的个体，通常会自己满足基本需求，并在力所能及时主动去做工作。</li>
+<li>大多数工作都对应一项 <b>labor</b>（劳工），可以限制矮人不去做。</li>
+<li>劳工可以按组限定给特定的矮人，这些组称为 <b>work details</b>（工作详情）。</li>
+<li><b><a href="../pages/Jobs.html">Jobs</a></b>（工作），即需要完成的具体任务，可以通过多种方式创建，包括<a href="Designation.html" class="mw-redirect" title="Designation">指定</a>、<a href="Zone.html" title="Zone">区域</a>、<a href="Workshop.html" title="Workshop">工坊</a>任务和<a href="Manager.html" title="Manager">经理</a>工作订单；一旦创建，没有禁用对应 Labor 的空闲矮人就会被分配去做这项工作。</li>
+<li>矮人在完成工作的过程中，其在相应领域的 <b><a href="Skill.html">skill</a></b>（技能）会提高。（术语 labor 与 skill <b>不是</b>同义词：Skill 是某项 Labor 的熟练程度衡量，labor 则是做这项工作的能力。）
+<ul><li>有些技能并不对应任何工作，例如<a href="Social_skills.html" class="mw-redirect" title="Social skills">社交技能</a>以及<a href="Swimming.html" class="mw-redirect" title="Swimming">游泳</a>这类杂项能力。</li></ul></li></ul>
+<h2><span class="mw-headline" id="Labor_menu">劳工菜单</span></h2>
+<p><b>Labor</b> 菜单标签页可以通过 <kbd>y</kbd>，或主<a href="Interface.html" title="Interface">界面</a>左下角第四个菜单按钮 <span class="img-ph">🖼 Ui_y.png</span> <kbd>y</kbd> 打开。它包含四个子标签页：<a href="#Work_details">Work details（工作详情）</a>、<a href="#Standing_orders">Standing orders（常设命令）</a>、<a href="#Kitchen">Kitchen（厨房）</a>和 <a href="#Stone_use">Stone use（石头使用）</a>。
+</p>
+<h3><span class="mw-headline" id="Work_details">工作详情</span></h3>
+<p><b>Work details</b>（工作详情）标签页列出了当前的劳工组合以及谁可以做这些劳工。工作详情列在屏幕左侧，选中一项后，右侧会显示要塞中所有可分配该详情的公民列表。每一行显示公民的姓名、职业、该详情适用的技能等级、专精按钮、已分配的详情，最后是该选中工作详情的勾选标记。
+</p><p>列表上方，每项工作详情都有一个设置，控制它如何分配给公民：
+</p>
+<ul><li>选中“Only selected do this（仅选中者做）”时，工作详情只会分配给其行最右侧方框中打勾的公民。</li>
+<li>选中“Everybody does this（所有人都做）”时，要塞内所有公民都有权限做该工作详情的劳工。（已勾选的方框会变为白色，表示该公民即使已专精也会做这项工作）。</li>
+<li>选中“Nobody does this（谁都不做）”时，要塞内所有公民都会被 <i>禁止</i> 做该工作详情的劳工。这<em>不会</em>覆盖其他工作详情给出的权限。在选中“Nobody does this”之前设置好的勾选标记/权限会变红，表示它们被暂停；如果切回“Only selected do this”，就会恢复。</li></ul>
+<p>与矮人的<a href="Occupation.html" title="Occupation">职业</a>（例如成为 <a href="Doctor.html" title="Doctor">Doctor</a>（医生））关联的劳工始终允许。
+</p><p>此外，每位公民都可以设置为 <b>specialized</b>（专精）；其标志是姓名右边紧邻的锤子与锁图标（也可以在 <span class="img-ph">🖼 Ui_u.png</span> <kbd>u</kbd> <a href="Unit_list.html" title="Unit list">Citizens 菜单</a>中查看和操作）。此设置开启时（图标为红色 <span class="img-ph">🖼 Labor_specialized.png</span>），该公民只会接受指派给他的工坊/<a href="Occupation.html" title="Occupation">职业</a>所给出的任务，以及已分配给他、且未被限制为“Nobody does this”的劳工。
+</p><p>以下是全部可能性：
+</p>
+<table class="wikitable">
+<caption>矮人在满足以下任一“是（Yes）”条件时可以接下工作：
+</caption>
+<tbody><tr>
+<th></th>
+<th>已专精 <span class="img-ph">🖼 Labor_specialized.png</span></th>
+<th>未专精 <span class="img-ph">🖼 Labor_unspecialized.png</span>
+</th></tr>
+<tr>
+<td><span class="img-ph">🖼 UI_add_worker.png</span> 该矮人已被分配到给出这项工作的<a href="Workshop.html" title="Workshop">工坊</a>或<a href="Lever.html" title="Lever">拉杆</a>。</td>
+<td style="background:lightgreen">是</td>
+<td style="background:pink">否，除非满足某个“是”条件
+</td></tr>
+<tr>
+<td><span class="img-ph">🖼 UI_add_worker.png</span> 该矮人已被分配到给出这项工作的<a href="Occupation.html" title="Occupation">职业</a>。</td>
+<td style="background:lightgreen">是</td>
+<td style="background:lightgreen">是
+</td></tr>
+<tr>
+<td>该矮人在包含此工作的任一工作详情中被 <b>选中</b>，且该详情设置为：
+<p><span class="img-ph">🖼 Interface_white_check.png</span> “Everybody does this（所有人都做）” 或
+</p><p><span class="img-ph">🖼 Interface_green_check.png</span> “Only selected do this（仅选中者做）”
+</p>
+</td>
+<td style="background:lightgreen">是
+</td>
+<td style="background:lightgreen">是
+</td></tr>
+<tr>
+<td>没有任何工作详情包含此工作，或该矮人在包含此工作且设置为
+<p><span class="img-ph">🖼 Interface_empty_check.png</span> “Everybody does this（所有人都做）”的工作详情中 <b>未被选中</b>
+</p>
+</td>
+<td style="background:pink">否，除非满足某个“是”条件
+</td>
+<td style="background:lightgreen">是
+</td></tr>
+</tbody></table>
+<h4><span class="mw-headline" id="Default_work_details">默认工作详情</span></h4>
+<p>默认情况下，工作详情及其关联的劳工如下<sup class="plainlinks" style="line-height: 0; position: relative; vertical-align: baseline; top: -0.5em;"><a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf/index.php?topic=180804.msg8438104#msg8438104">&#91;1&#93;</a></sup>
+</p>
+<table class="wikitable">
+<tbody><tr>
+<td>Miners†
+</td>
+<td>
+<ul><li><a href="Mining.html" title="Mining">Mining</a></li></ul>
+</td></tr>
+<tr>
+<td>Woodcutters†
+</td>
+<td>
+<ul><li><a href="Woodcutting.html" class="mw-redirect" title="Woodcutting">Woodcutting</a></li></ul>
+</td></tr>
+<tr>
+<td>Hunters†
+</td>
+<td>
+<ul><li><a href="Hunting.html" class="mw-redirect" title="Hunting">Hunting</a></li></ul>
+</td></tr>
+<tr>
+<td>Planters
+</td>
+<td>
+<ul><li><a href="Farming_(fields).html" class="mw-redirect" title="Farming (fields)">Farming (fields)</a></li></ul>
+</td></tr>
+<tr>
+<td>Fisherdwarves
+</td>
+<td>
+<ul><li><a href="Fishing.html" class="mw-redirect" title="Fishing">Fishing</a></li></ul>
+</td></tr>
+<tr>
+<td><a href="Plant.html">Plant</a> gatherers
+</td>
+<td>
+<ul><li><a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">Plant gathering</a></li></ul>
+</td></tr>
+<tr>
+<td>Stonecutters
+</td>
+<td>
+<ul><li><a href="Stonecutting.html" class="mw-redirect" title="Stonecutting">Stonecutting</a></li></ul>
+</td></tr>
+<tr>
+<td>Engravers
+</td>
+<td>
+<ul><li><a href="Stone_Engraving.html" class="mw-redirect" title="Stone engraving">Stone engraving</a></li></ul>
+</td></tr>
+<tr>
+<td>Haulers
+</td>
+<td>
+<ul><li>全部 <a href="Hauling.html" title="Hauling">hauling</a> 劳工</li></ul>
+</td></tr>
+<tr>
+<td>Orderlies
+</td>
+<td>
+<ul><li><a href="Suturing.html" class="mw-redirect" title="Suturing">Suturing</a></li>
+<li><a href="Dressing_wounds.html" class="mw-redirect" title="Dressing wounds">Dressing wounds</a></li>
+<li><a href="Feed_patients_prisoners.html" class="mw-redirect" title="Feed patients/prisoners">Feed patients/prisoners</a></li>
+<li><a href="Recovering_wounded.html" class="mw-redirect" title="Recovering wounded">Recovering wounded</a></li></ul>
+</td></tr>
+<tr>
+<td><a href="Siege.html">Siege</a> Operators
+</td>
+<td>
+<ul><li><a href="Siege_Operating.html" class="mw-redirect" title="Siege Operating">Siege Operating</a></li></ul>
+</td></tr></tbody></table>
+<p>† <a href="Mining.html">Mining</a>、<a href="../pages/Woodcutting.html">Woodcutting</a> 和 <a href="../pages/Hunting.html">Hunting</a> 这三项 Labor 只能通过这些默认工作详情访问。
+</p>
+<h4><span class="mw-headline" id="Custom_work_details">自定义工作详情</span></h4>
+<aside class="tip"><strong class="t">工具</strong>如果你想对劳工分配有更多控制或信息，在可用时，<a href="https://dwarffortresswiki.org/index.php/Utility:Dwarf_therapist" title="Utility:Dwarf therapist">Dwarf Therapist</a> 和/或 <a href="https://dwarffortresswiki.org/index.php/Utility:DFHack" title="Utility:DFHack">DFHack</a> 会很有帮助。</aside>
+<p>可以定义额外的工作详情。点击“Add new <a href="../pages/Work_detail.html">work detail</a>（添加新工作详情）”，选择要关联的 Labor，然后点击完成。之后还可以给新的工作详情改名。
+</p><p>目前无法选择工作详情的图标，所以只能接受游戏随机选的。罗马数字位于文件 <code>Dwarf Fortress\data\vanilla\vanilla_interface\graphics\images\interface_bits_labor.png</code> 中，可以修改，但仍会按顺序使用。
+</p>
+<h3><span class="mw-headline" id="Standing_orders">常设命令</span></h3>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Standing_orders.html" title="Standing orders">Standing orders</a></i></div></dd></dl>
+<p><b><a href="../pages/Standing_orders.html">Standing Orders</a></b>（常设命令）标签页允许你为整个要塞内平民矮人的行为与工作设置一般规则。这些设置涵盖自动<a href="Workshop.html" title="Workshop">工坊</a>工作、资源的收集与<a href="Hauling.html" title="Hauling">搬运</a>、<a href="Refuse.html" title="Refuse">垃圾</a>管理、自动<a href="Forbid.html" title="Forbid">禁止</a>、<a href="Cleaning.html" title="Cleaning">清扫</a>以及<a href="Trap.html" title="Trap">陷阱</a>重置。此外，你还可以用它们管理<a href="Children.html" title="Children">儿童</a>的杂务，为<a href="Hunting.html" class="mw-redirect" title="Hunting">Hunting</a>、<a href="Fishing.html" class="mw-redirect" title="Fishing">Fishing</a>和<a href="Farming.html" title="Farming">收割</a>配置设置，并调整要塞日常生活的某些<a href="Announcements.html" class="mw-redirect" title="Announcements">公告</a>与各种其他方面。
+</p>
+<h3><span class="mw-headline" id="Kitchen">厨房</span></h3>
+<p>此标签页列出了要塞内当前所有可用于<a href="Cooking.html" class="mw-redirect" title="Cooking">烹饪</a>或<a href="Brewing.html" class="mw-redirect" title="Brewing">酿造</a>的物品类型。它分为四个标签页：
+</p>
+<ul><li>蔬菜、水果与叶子</li>
+<li>种子</li>
+<li>饮料</li>
+<li>肉、鱼与其他。</li></ul>
+<p>每个标签页中，物品列在最左侧列（<span style="color: #FFFFFF; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Ingredient Type</span>）。第二列（<span style="color: #FFFFFF; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Number</span>）列出当前拥有的每种食材数量。最后一列（<span style="color: #FFFFFF; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000">Permissions</span>）再细分为烹饪与酿造两列。这是最重要的一部分，它显示矮人当前是否被允许把该食材用于对应任务。可能的值为：
+</p>
+<ul><li><span class="img-ph">🖼 Cook_disabled_icon.png</span> 或 <span class="img-ph">🖼 Brew_disabled_icon.png</span>（ASCII 模式下为 <span style="color: #FFE111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>+</kbd></span><span style="color: #FF7111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>C</kbd></span> 或 <span style="color: #FFE111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>+</kbd></span><span style="color: #A73CD5; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>B</kbd></span>）——该物品可用于此任务，但目前被禁止。</li>
+<li><span class="img-ph">🖼 Cook_enabled_icon.png</span> 或 <span class="img-ph">🖼 Brew_enabled_icon.png</span>（ASCII 模式下为 <span style="color: #FFE111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>+</kbd></span><span style="color: #FF7111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>C</kbd></span> 或 <span style="color: #FF113A; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>-</kbd></span><span style="color: #A73CD5; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>B</kbd></span>）——该物品已启用可用于此任务，矮人有权限这样做。</li>
+<li><span class="img-ph">🖼 Cook_unused_icon.png</span> 或 <span class="img-ph">🖼 Brew_unused_icon.png</span>（ASCII 模式下为 <span style="color: #D79B2D; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>X</kbd></span><span style="color: #FF7111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>C</kbd></span> 或 <span style="color: #D79B2D; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>X</kbd></span><span style="color: #A73CD5; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>B</kbd></span>）——表示该物品不能以这种方式使用。例如，鹿肉不能用来酿造（任何<a href="Alcohol.html#Cooking" title="Alcohol">酒精都可以烹饪</a>）。</li></ul>
+<p>请注意，当获得一种新食物时，默认状态为 <span class="img-ph">🖼 Cook_enabled_icon.png</span> 和 <span class="img-ph">🖼 Brew_enabled_icon.png</span>（<span style="color: #D79B2D; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>X</kbd></span><span style="color: #FF7111; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>C</kbd></span> 或 <span style="color: #D79B2D; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>X</kbd></span><span style="color: #A73CD5; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>B</kbd></span>）。这包括最近<a href="Butcher.html" title="Butcher">屠宰</a>的动物、通过贸易获得的<a href="Food.html" title="Food">食物</a>、从<a href="Seed.html" title="Seed">种子</a>收获的第一批<a href="Crop.html" title="Crop">作物</a>，以及从野外<a href="Plant_gathering.html" class="mw-redirect" title="Plant gathering">采集</a>的植物。所有同类物品都已被<a href="Forbid.html" title="Forbid">禁用</a>的物品类型不会在此菜单中列出。
+</p>
+<h3><span class="mw-headline" id="Stone_use">石头使用</span></h3>
+<p>石头使用标签页分为两个标签：<a href="../pages/Economic_stone.html">Economic Stone</a>（经济石）与 <a href="../pages/Other_stone.html">Other Stone</a>（其他石头）。<a href="../pages/Economic.html">Economic</a> <a href="../pages/Stone.html">Stone</a> 列出了游戏中可能存在的所有<a href="Economic_stone.html" title="Economic stone">经济石</a>（在砌筑之外还有价值与用途的石头）。例如，<a href="Chalk.html" title="Chalk">chalk</a> 可以用于生产<a href="Steel.html" title="Steel">钢</a>的过程中。Other <a href="Stone.html">Stone</a> 列出所有非经济石。
+</p><p>两个标签页都允许你控制哪些石头可用于杂役用途（砌筑、建筑施工、墙体等）。默认情况下，所有经济石（地图上存在的层岩除外）都被禁止使用，所有其他石头都被允许使用。
+</p><p>Economic Stone 标签页还提供了每种经济石完整用途的列表，以及它是否<a href="Magma-safe.html" title="Magma-safe">耐岩浆</a>。
+</p>
+<h2><span class="mw-headline" id="Tool_requirements">工具要求</span></h2>
+<p>对于少数特定工作，矮人履行工作分配时还需要一件对应的 <b><a href="../pages/Tool.html">tool</a></b>（工具）。任何在岗的<a href="Miner.html" title="Miner">Miner（矿工）</a>需要一把<a href="Pick.html" title="Pick">pick（镐）</a>，任何在岗的伐木工需要一把<a href="Battle_axe.html" title="Battle axe">battle axe（战斧）</a>，任何在岗的<a href="Hunter.html" class="mw-redirect" title="Hunter">Hunter（猎人）</a>需要一把<a href="Crossbow.html" title="Crossbow">crossbow（弩）</a>（配箭筒与弩箭）。如果某项 Labor 需要工具，该 Labor 就被视为 <b>exclusive</b>（排他）的：同一时刻，你只能把列出的三项 Labor 中的 <u>一</u> 项分配给任意单个矮人。
+</p><p>这意味着矮人不能同时既是 <a href="Miner.html" title="Miner">Miner</a> 又是 <a href="Hunter.html" class="mw-redirect" title="Hunter">Hunter</a>，因为两项 Labor 都需要工具。如果给矮人分配了一项工具型 Labor，而他之前已被分配另一项工具型 Labor，旧的工具型 Labor 会被自动静默取消，那件工具会立即在他当时站立的位置被丢下。
+</p><p>此外，这些工具的分配会 <b>覆盖</b> 分配给矮人<a href="Squad.html" title="Squad">小队</a>的任何<a href="Squad.html" title="Squad">制服</a>，所以<a href="Military.html" title="Military">军事</a>矮人绝不应该被分配上述任何 Labor。
+</p><p>工具要能被使用，不能被<a href="Forbidden.html" class="mw-redirect" title="Forbidden">禁止</a>，也不能在另一名矮人手中（即使对方当前没有工作），且矮人与该类型工具之间必须有<a href="Path.html" title="Path">路径</a>。工具不可用时，矮人通常会转而尝试满足其他<a href="Personality_need.html" title="Personality need">需求</a>。可以通过锁门等限制路径，迫使某件特定工具分配给某个矮人；但在其他情况下，工具是随机分配的，有时还会出现矮人走很远的路、绕过完全可用的工具，去找他自以为想要的那件工具。
+</p>
+<h2><span class="mw-headline" id="Facility_requirements">设施要求</span></h2>
+<p>许多工作需要工坊或某种其他<a href="Furnace.html" title="Furnace">设施</a>才能完成。工作通过工坊指定，拥有对应工坊 Labor 的任何矮人都会前往工坊——前提是他们没有在吃饭、睡觉、喝酒等——并开始完成任务。大多数工坊工作还需要一些原材料才能完成生产。
+</p>
+<h2><span class="mw-headline" id="Managing_labor_and_demand">管理劳工与需求</span></h2>
+<p>这可以在劳工菜单 <span class="img-ph">🖼 Ui_y.png</span> <kbd>y</kbd> 的<a href="Work_detail.html" class="mw-redirect" title="Work detail">工作详情</a>标签页下完成。
+</p>
+<ul><li>在任务菜单 <span class="img-ph">🖼 Ui_t.png</span> <kbd>t</kbd> 里，你可以查看所有当前、排队中和已暂停的工作列表，以及由哪些矮人在做。</li>
+<li><a href="Manager.html" title="Manager">经理</a>对管理生产工作（基于<a href="Workshop.html" title="Workshop">工坊</a>）非常有用。他们无需逐个选择各个工坊，就能排上一长串工作，并批量下单（或重复下单）。话虽如此，也有一些注意事项，最重要的是排队的工作必须按所需材料的正确顺序完成，否则订单会自动取消。另外，你不应给经理分配高需求的 Labor，因为这会让他们没法去<a href="Office.html" title="Office">办公室</a>下订单。</li>
+<li><a href="Migrants.html" class="mw-redirect" title="Migrants">移民</a>矮人到来时通常已经分配了某些工作详情。你大概会想调整这些分配，让他们以最适合要塞的方式工作。</li></ul>
+<h2><span class="mw-headline" id="Advanced_labor_management_and_design">高级劳工管理与设计</span></h2>
+<p>管理你的矮人可能是一门棘手的事。如果游戏内的劳工菜单不合你意，<a href="Utilities.html#Dwarf_Therapist" title="Utilities">Dwarf Therapist</a> 或 <a href="https://dwarffortresswiki.org/index.php/Utility:DFHack" title="Utility:DFHack">DFHack</a> 都是有用的工具，可以协助你管理 Labor。
+</p><p>随着要塞壮大，劳工池也会扩大，分配劳工的方式会随时间而变化。刚出发时，你通常至少会有一名 <a href="../pages/Miner.html">Miner</a>、一名 <a href="../pages/Wood_cutter.html">Wood cutter</a>、一名 <a href="Farmer.html">Farmer</a>、一名 <a href="Carpenter.html">Carpenter</a>、一名 <a href="../pages/Stoneworker.html">Stoneworker</a>、一名 <a href="Cook.html">Cook</a>/<a href="Brewer.html">Brewer</a>、一名 <a href="../pages/Planter.html">Planter</a>，其中一人还会兼任 <a href="Broker.html">Broker</a>/<a href="../pages/Appraiser.html">Appraiser</a>。组合方式有很多，但常见的是这样（参见 <a href="Embark.html" title="Embark">Embark（出发）</a>与<a href="Starting_build.html" title="Starting build">起始配置</a>）。初期，你大概会想专注于要塞的设计与开发，因此会优先考虑<a href="Mining.html" title="Mining">Mining（采矿）</a>与<a href="Stoneworker.html" title="Stoneworker">石工</a>，再辅以<a href="Carpentry.html" class="mw-redirect" title="Carpentry">Carpentry（木工）</a>。
+</p><p>为了让高技能劳工的收益最大化，你最终会希望让劳工专精化，使每个矮人只被分配极少数 Labor。不过请记住，有些矮人如果太久不能从事某种工艺或武艺，会产生轻微的负面情绪。
+</p><p>搬运：没有什么比搬运工作的干扰更能拖慢生产。你的要塞在围攻中陷落固然很好玩（<a href="Fun.html" class="mw-redirect" title="Fun">乐趣</a>），但因为所有熟练劳动者都整天忙着搬东西而失败就毫无乐趣了。一个解决办法是使用专职搬运工。那些到来时没有任何熟练技能、且各项属性都差不多一塌糊涂的移民，也就是<a href="Peasant.html" title="Peasant">peasant（农民）</a>，最适合做专职搬运工。
+</p>
+<h2><span id="Labor,_skill,_and_product_quality"></span><span class="mw-headline" id="Labor.2C_skill.2C_and_product_quality">劳工、技能与产品质量</span></h2>
+<p>矮人在某项 Labor 上的<a href="Experience.html" title="Experience">经验</a>量决定了他完成这项 Labor 的水平如何；经验越多，技能越高。某些工作类型可以根据 Labor 技能更快完成。但也有例外，例如<a href="Health_Care.html" title="Health care">护理</a>与<a href="Hauling.html" title="Hauling">搬运</a>无论技能如何都永远不会更快完成。
+</p><p>某些 Labor 会生产带有<a href="Quality.html" class="mw-redirect" title="Quality">质量</a>标签的产品，通常是那些与工坊物品生产关联的 Labor。下表列出了哪些 Labor 中矮人的经验会影响所生产物品的质量，哪些 Labor 中更高经验只对生产速度有益。
+</p>
+<ul><li>许多 Labor，尤其是<a href="Hauling.html" title="Hauling">搬运</a>，没有对应技能，不会产生经验，也不会随练习而提升。</li></ul>
+<h2><span class="mw-headline" id="Strange_moods">怪心情</span></h2>
+<dl><dd><div class="noprint relarticle mainarticle"><i>主条目：<a href="Strange_mood.html" title="Strange mood">Strange mood</a></i></div></dd></dl>
+<p>处于怪心情下的矮人会执行一项特定任务，创造一件不受玩家控制的<a href="Artifact.html" class="mw-redirect" title="Artifact">神器</a>。在任务完成之前，他本人和他占用的工坊都无法用于任何 Labor。如果矮人无法完成该神器，他会<a href="Insane.html" class="mw-redirect" title="Insane">发疯</a>，并永久无法从事任何 Labor。
+</p>
+<table class="wikitable floatright" style="text-align:center;">
+<tbody><tr>
+<td>其他<a href="Language.html" title="Language"><b>语言</b></a>中的“Labor” <span class="img-ph">🖼 Story_tell_indicator.png</span>
+<table style="text-align:left;">
+<tbody><tr>
+<th><b><a href="Dwarven_language.html" title="Dwarven language">Dwarven</a></b>（矮人语）:
+</th>
+<td>èrith
+</td></tr>
+<tr>
+<th><b><a href="Elven_language.html" title="Elven language">Elven</a></b>（精灵语）:
+</th>
+<td>equa
+</td></tr>
+<tr>
+<th><b><a href="Goblin_language.html" title="Goblin language">Goblin</a></b>（哥布林语）:
+</th>
+<td>akul
+</td></tr>
+<tr>
+<th><b><a href="Human_language.html" title="Human language">Human</a></b>（人类语）:
+</th>
+<td>ebe
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="List_of_labors">劳工列表</span></h2>
+<table border="1" cellpadding="5" cellspacing="0" class="wikitable">
+<tbody><tr>
+<th>类别</th>
+<th>Labor（劳工）</th>
+<th>技能</th>
+<th>技能提高的收益
+</th></tr>
+<tr>
+<td style="background-color:#eee">Miner
+</td>
+<td><a href="Mining.html" title="Mining">Mining</a>
+</td>
+<td><a href="Miner.html" title="Miner">Miner</a>
+</td>
+<td>仅速度
+</td></tr>
+<tr>
+<td rowspan="3" style="background-color:#ffb"><a href="Woodworker.html" title="Woodworker">Woodworker</a>
+</td>
+<td><a href="../pages/Carpentry.html">Carpentry</a></td>
+<td><a href="Carpenter.html" title="Carpenter">Carpenter</a></td>
+<td>速度；物品与家具质量
+</td></tr>
+<tr>
+<td><a href="../pages/Crossbow-making.html">Crossbow-making</a>
+</td>
+<td><a href="Bowyer.html" title="Bowyer">Bowyer</a>
+</td>
+<td>速度；武器质量
+</td></tr>
+<tr>
+<td><a href="../pages/Wood_cutting.html">Wood cutting</a>
+</td>
+<td><a href="Wood_cutter.html" title="Wood cutter">Wood cutter</a>
+</td>
+<td>仅速度
+</td></tr>
+<tr>
+<td rowspan="4" style="background-color:#fff"><a href="Stoneworker.html" title="Stoneworker">Stoneworker</a>
+</td>
+<td><a href="../pages/Masonry.html">Masonry</a>
+</td>
+<td><a href="Mason.html" title="Mason">Mason</a>
+</td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Stone_carving.html">Stone carving</a>
+</td>
+<td><a href="Stone_carver.html" title="Stone carver">Stone carver</a>
+</td>
+<td>速度；物品与家具质量
+</td></tr>
+<tr>
+<td><a href="../pages/Stonecutting.html">Stonecutting</a>
+</td>
+<td><a href="Stonecutter.html" title="Stonecutter">Stonecutter</a>
+</td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="Stone_Engraving.html" class="mw-redirect" title="Stone engraving">Stone engraving</a>
+</td>
+<td><a href="Engraver.html" title="Engraver">Engraver</a>
+</td>
+<td>速度；雕刻质量
+</td></tr>
+<tr>
+<td rowspan="5" style="background-color:#bfb"><a href="Ranger.html" title="Ranger">Ranger</a>
+</td>
+<td><a href="../pages/Animal_Training.html">Animal training</a>
+</td>
+<td><a href="Animal_trainer.html" title="Animal trainer">Animal trainer</a>
+</td>
+<td>速度；训练质量
+</td></tr>
+<tr>
+<td><a href="../pages/Animal_Care.html">Animal care</a>
+</td>
+<td><a href="Animal_caretaker.html" title="Animal caretaker">Animal caretaker</a>
+</td>
+<td>无（未实装）
+</td></tr>
+<tr>
+<td>Hunting
+</td>
+<td><a href="Ambusher.html" title="Ambusher">Ambusher</a>
+</td>
+<td>降低被发现的概率
+</td></tr>
+<tr>
+<td><a href="../pages/Trapping.html">Trapping</a>
+</td>
+<td><a href="Trapper.html" title="Trapper">Trapper</a>
+</td>
+<td>成功率？陷阱质量？<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Labor" title="Talk:Labor"><span title="The page content near this tag is possibly inaccurate or nonfactual.">Verify</span></a>&#93;</sup>
+</td></tr>
+<tr>
+<td><a href="../pages/Small_animal_dissection.html">Small animal dissection</a>
+</td>
+<td><a href="Animal_Dissector.html" title="Animal dissector">Animal dissector</a>
+</td>
+<td>仅速度
+</td></tr>
+<tr>
+<td rowspan="5" style="background-color:#fbf"><a href="Doctor.html" title="Doctor">Doctor</a>
+</td>
+<td><a href="../pages/Diagnosis.html">Diagnosis</a></td>
+<td><a href="Diagnostician.html" title="Diagnostician">Diagnostician</a></td>
+<td>速度；准确诊断<a href="Syndrome.html" title="Syndrome">综合征</a>的概率
+</td></tr>
+<tr>
+<td><a href="../pages/Surgery.html">Surgery</a></td>
+<td><a href="Surgeon.html" title="Surgeon">Surgeon</a></td>
+<td>速度、造成的出血量、失败概率
+</td></tr>
+<tr>
+<td><a href="../pages/Setting_bones.html">Setting bones</a></td>
+<td><a href="Bone_doctor.html" title="Bone doctor">Bone doctor</a></td>
+<td rowspan="3">仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Suturing.html">Suturing</a></td>
+<td><a href="Suturer.html" title="Suturer">Suturer</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Dressing_wounds.html">Dressing wounds</a></td>
+<td><a href="Wound_dresser.html" title="Wound dresser">Wound dresser</a>
+</td></tr>
+<tr>
+<td rowspan="2" style="background-color:#fbf">其他 <a href="Healthcare.html" class="mw-redirect" title="Healthcare">Healthcare</a>
+</td>
+<td><a href="../pages/Feed_patients_prisoners.html">Feed patients/prisoners</a>
+</td>
+<td rowspan="2" colspan="2">无对应技能
+</td></tr>
+<tr>
+<td><a href="../pages/Recovering_wounded.html">Recovering wounded</a>
+</td></tr>
+<tr>
+<td rowspan="20" style="background-color:#eeb"><a href="Farmer.html" title="Farmer">Farmer</a>
+</td>
+<td><a href="../pages/Butchery.html">Butchery</a></td>
+<td><a href="Butcher.html" title="Butcher">Butcher</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Tanning.html">Tanning</a></td>
+<td><a href="Tanner.html" title="Tanner">Tanner</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Farming_(fields).html">Farming (fields</a>)</td>
+<td><a href="Planter.html" title="Planter">Planter</a></td>
+<td>速度；作物产量（堆叠大小）
+</td></tr>
+<tr>
+<td><a href="../pages/Dyeing.html">Dyeing</a></td>
+<td><a href="Dyer.html" title="Dyer">Dyer</a></td>
+<td>速度；染料质量
+</td></tr>
+<tr>
+<td><a href="../pages/Gelding.html">Gelding</a></td>
+<td><a href="Gelder.html" title="Gelder">Gelder</a></td>
+<td>受伤概率更低
+</td></tr>
+<tr>
+<td><a href="../pages/Soap_making.html">Soap making</a></td>
+<td><a href="Soaper.html" title="Soaper">Soaper</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Wood_burning.html">Wood burning</a></td>
+<td><a href="Wood_burner.html" title="Wood burner">Wood burner</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Potash_making.html">Potash making</a></td>
+<td><a href="Potash_maker.html" title="Potash maker">Potash maker</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Lye_making.html">Lye making</a></td>
+<td><a href="Lye_maker.html" title="Lye maker">Lye maker</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Milling.html">Milling</a></td>
+<td><a href="Miller.html" title="Miller">Miller</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Brewing.html">Brewing</a></td>
+<td><a href="Brewer.html" title="Brewer">Brewer</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Plant_gathering.html">Plant gathering</a></td>
+<td><a href="Herbalist.html" title="Herbalist">Herbalist</a></td>
+<td>速度；成功率与植物产量（堆叠大小）
+</td></tr>
+<tr>
+<td><a href="../pages/Plant_Processing.html">Plant processing</a></td>
+<td><a href="Thresher.html" title="Thresher">Thresher</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Cheese_Making.html">Cheese making</a></td>
+<td><a href="Cheese_maker.html" title="Cheese maker">Cheese maker</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Milking.html">Milking</a></td>
+<td><a href="Milker.html" title="Milker">Milker</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Shearing.html">Shearing</a></td>
+<td><a href="Shearer.html" title="Shearer">Shearer</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Spinning.html">Spinning</a></td>
+<td><a href="Spinner.html" title="Spinner">Spinner</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Cooking.html">Cooking</a></td>
+<td><a href="Cook.html" title="Cook">Cook</a></td>
+<td>速度；餐食与食材质量
+</td></tr>
+<tr>
+<td><a href="../pages/Pressing.html">Pressing</a></td>
+<td><a href="Presser.html" title="Presser">Presser</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Beekeeping.html">Beekeeping</a></td>
+<td><a href="Beekeeper.html" title="Beekeeper">Beekeeper</a></td>
+<td>仅速度<sup style="font-size: 80%;">&#91;<a href="https://dwarffortresswiki.org/index.php/Talk:Labor" title="Talk:Labor"><span title="The page content near this tag is possibly inaccurate or nonfactual.">Verify</span></a>&#93;</sup>
+</td></tr>
+<tr>
+<td rowspan="3" style="background-color:#bbf"><a href="Fishery_Worker.html" title="Fishery worker">Fishery worker</a>
+</td>
+<td><a href="../pages/Fishing.html">Fishing</a></td>
+<td><a href="Fisherdwarf.html" title="Fisherdwarf">Fisherdwarf</a></td>
+<td>速度；鱼类堆叠大小
+</td></tr>
+<tr>
+<td><a href="../pages/Fish_cleaning.html">Fish cleaning</a></td>
+<td><a href="Fish_cleaner.html" title="Fish cleaner">Fish cleaner</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Fish_Dissection.html">Fish dissection</a></td>
+<td><a href="Fish_dissector.html" title="Fish dissector">Fish dissector</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td rowspan="5" style="background-color:#ddd"><a href="Metalsmith.html" title="Metalsmith">Metalsmith</a>
+</td>
+<td><a href="../pages/Furnace_Operating.html">Furnace operating</a></td>
+<td><a href="Furnace_Operator.html" title="Furnace operator">Furnace operator</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Weaponsmithing.html">Weaponsmithing</a></td>
+<td><a href="Weaponsmith.html" title="Weaponsmith">Weaponsmith</a></td>
+<td>速度；武器质量
+</td></tr>
+<tr>
+<td><a href="../pages/Armoring.html">Armoring</a></td>
+<td><a href="Armorsmith.html" title="Armorsmith">Armorsmith</a></td>
+<td>速度；护甲质量
+</td></tr>
+<tr>
+<td><a href="../pages/Blacksmithing.html">Blacksmithing</a></td>
+<td><a href="Blacksmith.html" title="Blacksmith">Blacksmith</a></td>
+<td>速度；物品与家具质量
+</td></tr>
+<tr>
+<td><a href="../pages/Metalcrafting.html">Metalcrafting</a></td>
+<td><a href="Metal_crafter.html" title="Metal crafter">Metal crafter</a></td>
+<td>速度；工艺品、物品、装饰、设计建筑的质量
+</td></tr>
+<tr>
+<td rowspan="2" style="background-color:#cfc"><a href="Jeweler.html" title="Jeweler">Jeweler</a>
+</td>
+<td><a href="Gem_cutting.html">Gem cutting</a></td>
+<td><a href="Gem_cutter.html" title="Gem cutter">Gem cutter</a></td>
+<td>速度；宝石工艺质量
+</td></tr>
+<tr>
+<td><a href="Gem_setting.html">Gem setting</a></td>
+<td><a href="Gem_setter.html" title="Gem setter">Gem setter</a></td>
+<td>速度；装饰质量
+</td></tr>
+<tr>
+<td rowspan="13" style="background-color:#ccf"><a href="Craftsdwarf.html" title="Craftsdwarf">Craftsdwarf</a>
+</td>
+<td><a href="../pages/Bookbinding.html">Bookbinding</a></td>
+<td><a href="Bookbinder.html" title="Bookbinder">Bookbinder</a></td>
+<td>速度；卷轴与书籍质量
+</td></tr>
+<tr>
+<td><a href="../pages/Papermaking.html">Papermaking</a></td>
+<td><a href="Papermaker.html" title="Papermaker">Papermaker</a></td>
+<td>速度；纸张质量
+</td></tr>
+<tr>
+<td><a href="../pages/Leatherworking.html">Leatherworking</a></td>
+<td><a href="Leatherworker.html" title="Leatherworker">Leatherworker</a></td>
+<td>速度；衣物、装饰、工艺品质量
+</td></tr>
+<tr>
+<td><a href="../pages/Woodcrafting.html">Woodcrafting</a></td>
+<td><a href="Wood_crafter.html" title="Wood crafter">Wood crafter</a></td>
+<td>速度；工艺品质量
+</td></tr>
+<tr>
+<td><a href="../pages/Stonecrafting.html">Stonecrafting</a></td>
+<td><a href="Stone_crafter.html" title="Stone crafter">Stone crafter</a></td>
+<td>速度；工艺品质量
+</td></tr>
+<tr>
+<td><a href="../pages/Bone_carving.html">Bone carving</a></td>
+<td><a href="Bone_carver.html" title="Bone carver">Bone carver</a></td>
+<td>速度；工艺品、装饰质量
+</td></tr>
+<tr>
+<td><a href="../pages/Glassmaking.html">Glassmaking</a></td>
+<td><a href="Glassmaker.html" title="Glassmaker">Glassmaker</a></td>
+<td>速度；工艺品、物品、家具质量
+</td></tr>
+<tr>
+<td><a href="../pages/Weaving.html">Weaving</a></td>
+<td><a href="Weaver.html" title="Weaver">Weaver</a></td>
+<td>速度；布料质量
+</td></tr>
+<tr>
+<td><a href="../pages/Clothesmaking.html">Clothesmaking</a></td>
+<td><a href="Clothier.html" title="Clothier">Clothier</a></td>
+<td>速度；衣物、装饰质量
+</td></tr>
+<tr>
+<td><a href="../pages/Strand_extraction.html">Strand extraction</a></td>
+<td><a href="Strand_extractor.html" title="Strand extractor">Strand extractor</a></td>
+<td>仅速度
+</td></tr>
+<tr>
+<td><a href="../pages/Pottery.html">Pottery</a></td>
+<td><a href="Potter.html" title="Potter">Potter</a></td>
+<td>速度；工艺品、物品、家具质量
+</td></tr>
+<tr>
+<td><a href="../pages/Glazing.html">Glazing</a></td>
+<td><a href="Glazer.html" title="Glazer">Glazer</a></td>
+<td>速度；釉面质量
+</td></tr>
+<tr>
+<td><a href="../pages/Wax_working.html">Wax working</a></td>
+<td><a href="Wax_worker.html" title="Wax worker">Wax worker</a></td>
+<td>速度；工艺品质量
+</td></tr>
+<tr>
+<td rowspan="4" style="background-color:#fcc"><a href="Engineer.html" title="Engineer">Engineer</a>
+</td>
+<td><a href="../pages/Siege_Engineering.html">Siege engineering</a></td>
+<td><a href="Siege_engineer.html" title="Siege engineer">Siege engineer</a></td>
+<td>速度；零件、弹药质量
+</td></tr>
+<tr>
+<td><a href="../pages/Siege_Operating.html">Siege operating</a></td>
+<td><a href="Siege_operator.html" title="Siege operator">Siege operator</a></td>
+<td>速度；命中精度
+</td></tr>
+<tr>
+<td><a href="../pages/Mechanics.html">Mechanics</a></td>
+<td><a href="Mechanic.html" title="Mechanic">Mechanic</a></td>
+<td>速度；机构、家具质量
+</td></tr>
+<tr>
+<td><a href="../pages/Pump_operating.html">Pump operating</a></td>
+<td><a href="Pump_operator.html" title="Pump operator">Pump operator</a></td>
+<td>无
+</td></tr>
+<tr>
+<td rowspan="11" style="background-color:#bff"><a href="Hauling.html" title="Hauling">Hauling</a>
+</td>
+<td><a href="../pages/Stone_hauling.html">Stone hauling</a>
+</td>
+<td rowspan="11" colspan="2">无对应技能
+</td></tr>
+<tr>
+<td><a href="../pages/Wood_hauling.html">Wood hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Item_hauling.html">Item hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Burial.html">Burial</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Food_hauling.html">Food hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Refuse_hauling.html">Refuse hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Furniture_hauling.html">Furniture hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Animal_hauling.html">Animal hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Trade_good_hauling.html">Trade Good Hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Water_hauling.html">Water Hauling</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Push.html">Push</a>/<a href="../pages/Haul.html">Haul</a> Vehicle
+</td></tr>
+<tr>
+<td rowspan="4" style="background-color:#eee">其他工作
+</td>
+<td><a href="Cleaning.html" title="Cleaning">Cleaning</a>
+</td>
+<td rowspan="4" colspan="2">无对应技能
+</td></tr>
+<tr>
+<td><a href="Lever_operation.html" title="Lever operation">Lever operation</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Road.html">Road</a> <a href="../pages/Building.html">building</a>
+</td></tr>
+<tr>
+<td><a href="../pages/Wall.html">Wall</a>/<a href="../pages/Floor.html">floor</a> <a href="../pages/Construction.html">construction</a>
+</td></tr></tbody></table>
+<p>有些工作并不与任何 Labor 关联：<a href="Food.html" title="Food">进食</a>、<a href="Thirst.html" title="Thirst">饮水</a>、<a href="Sleep.html" title="Sleep">睡觉</a>、<a href="Clean_self.html" title="Clean self">清洁自己</a>、<a href="Social_skill.html" title="Social skill">社交</a>、<a href="Rest.html" title="Rest">休息</a>、某些<a href="Occupation.html" title="Occupation">职业</a>（<a href="Performance.html" class="mw-redirect" title="Performance">表演</a>或<a href="Tavern_keeper.html" title="Tavern keeper">在酒馆服务</a>），以及大多数<a href="Noble.html" title="Noble">贵族</a>与<a href="Squad.html" title="Squad">军事</a>职责。
+</p><p>有几件事被列为“No <a href="../pages/Job.html">Job</a>（无工作）”，但从另一个意义上可视为 Labor：因恐惧逃跑、没有通往任何有用地点的路径，以及<a href="Insane.html" class="mw-redirect" title="Insane">发疯</a>。
+</p>
+<table style="border-collapse: collapse; background: #f0f0f0; border: 1px solid #aaa; border-left: 10px solid #666666; max-width:75%; margin-top: 24px; margin-bottom: -10px; margin-left:auto; margin-right:auto">
+<tbody><tr>
+<td style="padding: 0.5em 1em 0.5em 0.5em; text-align: center;"><span class="img-ph">🖼 D4Dwarf.png</span>
+</td>
+<td style="padding: 0.5em 0.5em; width: 100%;">本文或本节已被评为 <b><a href="../pages/D_for_dwarf.html">D for Dwarf</a></b>。它可能包含机智的幽默、不那么机智的幽默、拙劣的幽默、内部梗、流行文化引用，以及对 <a rel="nofollow" class="external text" href="http://www.bay12forums.com/smf">Bay12 论坛</a>的引用。不要相信你读到的一切；如果你错过了一些引用，也别担心。那是不可避免的。
+</td></tr></tbody></table>
+<p><br />
+在试着让矮人去做事之前，请知悉：他们大概不会去做。这是悲哀的事实……矮人蠢到这种地步：当他们断粮时，甚至不会踏出大门去摘门外那株多汁的植物，除非你像要累死自己一样微操他们。另一个名场面：一只遗忘兽正穿过隧道走向你的要塞，你这个聪明人决定筑一堵墙。然后你叫某个人去筑。幸运的是，Urist McForgotWhatSide 来筑这堵墙。他会拿一块石头——多半来自地图另一端——拖到墙边，开始施工，然后需要喝一杯。他放下石头去喝啤酒，既然都到上面了，干脆小睡一会儿。好吧，他终于醒了，下去筑墙，却发现 Urist McMason 把他的石头偷走了，于是他又横穿地图去找另一块巨石。他终于把墙筑完，却听见墙对面传来声音：“你筑墙筑错边了！”随后隧道下方传来嘶嘶声。遗忘兽走向 Urist McForgotWhatSide，一口咬在他的头上：断头带着弧线飞了出去。可怜的老 Urist，死因写的是“老死”。
+</p>
+<figure>🖼 <span class="fname">File:Labor_preview.jpg</span><br>“两边都一起使劲顶！”</figure>
+<p><span style="color: #13FD65; font-size: 12.5px; font-family: &#39;fixedsys&#39;, &#39;IBM Plex Mono Medium&#39;, &#39;Consolas&#39;, monospace; background: #000000"><kbd>&lt;(: &lt;(: () &lt;): T</kbd></span>
+</p>
+<table class="collapsible autocollapse infobox" style="background: #fdfdfd; border: 1px solid #aaa; font-size: 88%; margin: 0 auto -1px; vertical-align: middle; width: 100%; max-width: 100em;"><tbody><tr style="line-height: 1.5em;"><th scope="col" colspan="2" style="background: #ccf; padding: 0.25em 1em; text-align: center; background-color: #cebedf;;"><div class="plainlinks" style="float: left; padding-left: 0.4em; font-size: 70%; font-weight: normal; white-space: nowrap;"><a href="https://dwarffortresswiki.org/index.php/Template:V50_menus" title="Template:V50 menus"><span title="View this template">V</span></a><span style="font-weight: bold; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;">&#160;·&#160;</span><a href="https://dwarffortresswiki.org/index.php/Template_talk:V50_menus" title="Template talk:V50 menus"><span title="Discuss this template">T</span></a><span style="font-weight: bold; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;">&#160;·&#160;</span><a rel="nofollow" class="external text" href="https://dwarffortresswiki.org/index.php/Template:V50_menus"><span title="Edit this template">E</span></a></div><div style="font-size: 114%; margin: 0 6em;">
+<a href="Menu.html" title="Menu">菜单标签页</a></div></th></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="Unit_list.html" title="Unit list">生物</a> <span class="img-ph">🖼 Ui_u.png</span> <kbd>u</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Unit_list.html#Citizens_tab" title="Unit list">Citizens</a> • <a href="Unit_list.html#Pets_2FLivestock_tab" title="Unit list">Pets/Livestock</a> • <a href="Unit_list.html#Others_tab" title="Unit list">Others</a> • <a href="Unit_list.html#Dead_2FMissing_tab" title="Unit list">Dead/Missing</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="https://dwarffortresswiki.org/index.php/Tasks" class="new" title="Tasks (page does not exist)">任务</a> <span class="img-ph">🖼 Ui_t.png</span> <kbd>t</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="https://dwarffortresswiki.org/index.php/Tasks" class="new" title="Tasks (page does not exist)">Tasks</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="Places.html" title="Places">地点</a> <span class="img-ph">🖼 Ui_P.png</span> <kbd>P</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Zone.html" title="Zone">Zones</a> • <a href="Location.html" title="Location">Locations</a> • <a href="Stockpile.html" title="Stockpile">Stockpiles</a> • <a href="Workshop.html" title="Workshop">Workshops</a> • <a href="Farming.html" title="Farming">Farm plots</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a class="mw-selflink selflink">Labor</a> <span class="img-ph">🖼 Ui_y.png</span> <kbd>y</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Labor.html#Work_details" title="Labor">Work details</a> • <a href="Standing_orders.html" title="Standing orders">Standing orders</a> • <a href="Labor.html#Kitchen" title="Labor">Kitchen</a> • <a href="Labor.html#Stone_use" title="Labor">Stone use</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="Work_orders.html" title="Work orders">工作订单</a> <span class="img-ph">🖼 Ui_o.png</span> <kbd>o</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Work_orders.html" title="Work orders">Work orders</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="Noble.html" title="Noble">贵族与管理者</a> <span class="img-ph">🖼 Ui_n.png</span> <kbd>n</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Noble.html#Menu" title="Noble">Nobles and Administrators</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="Objects.html" title="Objects">物体</a> <span class="img-ph">🖼 Ui_O.png</span> <kbd>O</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Artifacts.html" class="mw-redirect" title="Artifacts">Artifacts</a> • <a href="Symbol_of_office.html#Symbols" title="Symbol of office">Symbols</a> • <a href="Symbol_of_office.html#Named_objects" title="Symbol of office">Named objects</a> • <a href="Book.html" title="Book">Written content</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;"><a href="Justice.html" title="Justice">司法</a> <span class="img-ph">🖼 Ui_j.png</span> <kbd>j</kbd></th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Justice.html#Open_cases_tab" title="Justice">Open cases</a> • <a href="Justice.html#Closed_cases_tab" title="Justice">Closed cases</a> • <a href="Justice.html#Cold_cases_tab" title="Justice">Cold cases</a> • <a href="Justice.html#Fortress_guard_tab" title="Justice">Fortress Guard</a> • <a href="Justice.html#Convicts_tab" title="Justice">Convicts</a> • <a href="Justice.html#Intelligence_tab" title="Justice">Intelligence</a></div></td></tr><tr style="line-height: 1.5em;"><th scope="row" style="background: #ddf; padding: 0.25em 1em; text-align: right; white-space: nowrap; width: 1%; background-color: #cebedf;;&#32;;">其他</th><td style="background: transparent; padding: 0; text-align: left;&#32;;"><div style="padding: 0em 0.25em">
+<a href="Civilization_and_World_Info.html" title="Civilization and World Info">Civilization and World Info</a> • <a href="Designations_menu.html" title="Designations menu">Designations menu</a> • <a href="Status.html" title="Status">Status</a> • <a href="Stocks.html" title="Stocks">Stocks</a> • <a href="Squad.html" title="Squad">Squads</a></div></td></tr></tbody></table>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）· 本页为中文译文</p></footer>
+</body></html>

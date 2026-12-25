@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trap design - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Trap_design" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Trap_design.html">英文原页</a></nav>
+<h1>Trap design<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 311419（2025-11-04T23:52:34Z）· <a href="https://dwarffortresswiki.org/index.php/Trap_design" target="_blank" rel="noopener">在原站查看</a></p></header>
+
+<main>
+<div class="mw-parser-output"><div id="page-quality-rating" style="text-align: right;margin: 0.8em 0;font-size:75%">
+ <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="stub-quality" style="text-decoration:none; color:#333333">x破损x</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="fine-quality" style="text-decoration:none; color:#CA7A02;">+精良+</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="superior-quality" style="text-decoration:none; color:#8800cc;">*优良*</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="exceptional-quality" style="text-decoration:none; color:#0088CC;">≡卓越≡</span></a> <span style="font-weight:bold;" class="dot">&#160;·</span> <a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:Quality" title="Dwarf_Fortress Wiki:Quality"><span id="masterwork-quality" style="text-decoration:none; color:#72A329;">☼大师级☼</span></a></div>
+<table class="version-table"><tbody><tr><td><span><b>v53.17</b></span> · <span><a href="https://dwarffortresswiki.org/index.php/DF2014:Trap_design" title="DF2014:Trap design"><span>v0.47.05</span></a></span><br /><span>本文介绍 DF 的当前版本。<br />请注意，部分内容可能仍需更新。</span><br />
+<span><a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf_Fortress Wiki:V"><span>更多信息</span></a></span> · <span><a href="https://dwarffortresswiki.org/index.php/Template:Av" class="mw-redirect" title="Template:Av"><span>V</span></a></span></td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Introduction">简介</span></h2>
+<p>简单单格陷阱（simple one-tile traps）顾名思义——只存在于其自身地块，目标走上该格时自触发，只影响该格。复杂陷阱与自动化依赖把门、舱口、水闸和桥梁联动到拉杆或压力板，并用机械提供部分更 diabolical（恶毒）设计所需动力。触发器激活时，向联动设备发送信号。该信号不总是简单的“立刻做”，而是具体地 either 开启或关闭。通过操纵何事何时做什么、以及由此引发后果，可取得令人印象深刻的结果。
+</p><p>要完全理解这些部件单独如何运作（在组合成 diabolical 复杂组合之前），见各主文章。
+</p>
+<h2><span class="mw-headline" id="Basic_traps">基础陷阱</span></h2>
+<p>这些是机关匠放置的简单陷阱。它们需要一个机关，但不需要拉杆或压力板。它们可以是新要塞快速、容易且 brutal（残暴）有效的“第一道防线”，也可组合成更复杂设置的關鍵部分。有效使用这些基础陷阱的提示，见陷阱策略一节。
+</p>
+<h3><span class="mw-headline" id="Stone_fall_trap">石落陷阱</span></h3>
+<h3><span class="mw-headline" id="Weapon_trap">武器陷阱</span></h3>
+<h3><span class="mw-headline" id="Cage_trap">笼陷阱</span></h3>
+<h2><span class="mw-headline" id="Linked_traps">联动陷阱</span></h2>
+<p>这些陷阱需要触发器如压力板或拉杆。它们至少需要三个机关，一个给触发器，两个建联动。触发器可离陷阱任意距离，压力板通常近、拉杆通常远。
+</p><p>要一个无论敌人是否都自动反复规律激活的系统，见 Repeater（重复器）。
+</p>
+<h3><span class="mw-headline" id="Upright_Weapon_Spike">直立武器 / 尖刺</span></h3>
+<p>直立武器/尖刺（Upright weapons / spikes）是遥控激活陷阱，可造成巨大伤害且不卡住，但只有敌人落在其上或在其下方激活时才会受伤。如标准武器陷阱一样，你可在陷阱内放多达 10 件武器，额外限制只接受矛和尖刺。因它们不会卡住，除成本和建造时间外，把 10 个武器槽全填满无缺点。尽管它们看似在走廊放着杀恐怖生物的好选择，这些陷阱不分敌友。它们会对站在格上的任何东西造成穿刺伤害，无论敌友。你可用交通指定有所帮助。把尖刺陷阱格指定为受限，然后造一条绕过尖刺的更长路径指定为高交通。宠物和商人/外交官可能仍会被串刺。
+</p><p>建这些陷阱时注意“closest materials”（就近材料），你的矮人可能选无用的木训练矛而非你众多的凶恶钢刺。
+</p>
+<h2><span class="mw-headline" id="Trap_strategies">陷阱策略</span></h2>
+<p>这些是可用于大多数陷阱设计（基础或复杂）的一些基本技巧。
+</p>
+<h3><span class="mw-headline" id="Bait_animals">诱饵动物</span></h3>
+<p>敌人若无更好事做，会猎杀并杀死在外游荡的友善驯养动物。在屋外某随机点用约束器或 1x1 围栏放一只可牺牲的动物，在其周围建几根柱子减少它们射击它的几率，并把该区域陷阱布满到极点。
+</p><p>请注意这是处理猫的糟糕方法，因为它们常会收养一名矮人，该矮人会试图释放那只猫。这可能导致 Urist McCatlover 在去释放 Mr. Baitykins 途中被埋伏队串刺的不幸处境。
+</p>
+<h3><span class="mw-headline" id="Bait_furniture">诱饵家具</span></h3>
+<p>建筑破坏者（building destroyers）可用家具诱饵——它们会寻路去破坏之，若能行。家具诱饵让你可选择性瞄准建筑破坏者，把它们拽离其它攻击者，或引向不同陷阱。这在例如你想把巨洞穴蜘蛛（giant cave spider）这样的建筑破坏者引入笼陷阱、但不想麻烦笼住其周围所有其它野生动物时有用。它也可用于捕捉有特殊攻击、你宁愿它别放出的怪物，因为建筑破坏者不会对家具使用特殊攻击，如它对动物时那样。例如，你可用诱饵家具在不引发致命粉尘喷出的情况下捕捉遗忘兽（forgotten beast）。
+</p><p>诱饵家具与神器品质家具一起用尤其有效。神器家具cannot被毁，但建筑破坏者仍会试图寻路到它，此时 ineffective 地试图毁掉家具。这使神器家具陷阱易于重复使用。
+</p>
+<h3><span class="mw-headline" id="Trapping_efficiently">高效布陷</span></h3>
+<h4><span class="mw-headline" id="Crosshair_trapping">十字准星布陷</span></h4>
+<p>与其到处建许多陷阱，不如考虑把敌人赶进少数陷阱。十字准星（cross-hair）图案的墙或不可通行沟道、中间缺口布陷阱阵列，会提高每座单独陷阱的使用率。这对捕捉野生动物尤其有用。你也可能想在边缘放几个陷阱，捕捉那些试图绕过的生物。
+</p>
+<h4><span class="mw-headline" id="Inside_corner_trapping">内角布陷</span></h4>
+<p>若放陷阱的路径有弯，预期敌人会走最直接的路——不保证，但他们往往贴着内侧拐角走，很少绕去死胡同。
+</p><p>一旦在直走廊中，什么都可能，但把最好（或第一）陷阱放在“内侧”拐角附近的内路（弱化外侧“死胡同”拐角）是最好的赌注。若两名入侵者并排，他们会游荡，随机行动总可能，但若必须猜，这是做法。
+</p>
+<h4><span class="mw-headline" id="Pass_trapping">关口布陷</span></h4>
+<p>若屋外丘陵很多，移除大多数坡道，然后陷阱化那最后几条路线。生物能绕的唯一办法就是走过你的陷阱。
+</p>
+<pre>░░░░░░░░░░░░░░░░░░ ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ Before
+++++++++++++++++++ ░░░░░░░░░░░░░░░░░░
++++++++^▲^++++++++ After
++++++++^^^++++++++</pre>
+<h4><span class="mw-headline" id="Ford_trapping">浅滩布陷</span></h4>
+<p>有河流或任何种裂隙？在它上方建地板（非桥），然后在其上建陷阱。小溪（Brooks）行不通，因一切已经能走过小溪顶。在会结冰的地图上冬季也不那么行得通。
+</p>
+<pre>^^^^ ░^^░ ░^^░           ░^^░
+     ~~ ~~ ~~ ~~░^^░~~ ~~ ~~ ~~
+     ~~ ~~ ~~ ~~░^^░~~ ~~ ~~ ~~
+     ~~ ~~ ~~ ~~░^^░~~ ~~ ~~ ~~
+          ░^^░
+          ░^^░
+          ^^^^</pre>
+<p>没人说它必须在河岸结束。沿侧建墙让你可把它做得更长，并给你空间放更多陷阱。额外陷阱覆盖所有可能的进出格。
+</p>
+<h4><span class="mw-headline" id="Maze_Labyrinth">迷宫</span></h4>
+<p>迷宫不仅看起来酷，它们是非常有效的陷阱。本质上，你想要要塞的 2 个入口：一个给你的矮人和贸易商队，另一个给入侵者——迷宫。围城时，关闭你矮人的入口。这留下入侵者必须穿过的长迷宫。这让你可在关闭入口时把整个入侵部队都置于迷宫中，将它们封死。凭借桥梁的巧用，你可按你能应付的速率把入侵者从迷宫引出并投入你的陷阱/军队怀抱。若你的地图没有铁，这会大大减少入侵部队开始溃败逃跑时你通常会损失的铁。注：与现实迷宫不同，最好用从入口到出口的单条蜿蜒路径来建你的迷宫。入侵者有千里眼，会直接寻路进你的要塞。屋顶也必不可少，因为墙在它们能爬过时毫无意义。若你在迷宫本身放陷阱，把它们放在末端附近，因为入侵者在开始被陷阱撕碎时会逃跑。（示例（注：桥已放下供通行），MS Paint 插图）
+</p>
+<ul><li>我喜欢把迷宫入口放在贸易站入口正下方，然后在开口上架桥。若桥放下则可通往我的站，桥升起则入口变迷宫。简化了图中给出的多步流程。务必让迷宫对你的矮人行走安全，或有其它方法在围城开始时帮助矮人。</li></ul>
+<h2><span class="mw-headline" id="Trap_Designs">陷阱设计</span></h2>
+<h3><span class="mw-headline" id="Bridge_and_drop_traps">桥落陷阱</span></h3>
+<h4><span class="mw-headline" id="Drawbridge_trap">吊桥陷阱</span></h4>
+<p>把吊桥落在入侵者身上会把他们压成虚无。桥梁被称为 Dwarven Atom Smasher（矮人浓缩机），会毁掉大多数东西，著名例外包括 jabberers（牙牙兽）和 elephants（大象），它们不仅毫发无损还会毁掉桥。
+</p><p>试着用吊桥替代主入口部分侧墙，要大到横跨整个走廊。把吊桥连到触发器，想用时随时激活陷阱。这可用最少精力做成，用来压碎入侵者、不想要的移民、烦人的贵族，或干脆毁掉你的垃圾。
+</p>
+<h4><span class="mw-headline" id="Pit_trap">坑陷阱</span></h4>
+<p>入口隧道里一座长缩回桥，压力板就在要塞门前。先锋哥布林抵达它们时只能眼看着战友坠入你备好的惨烈命运，那表情值得珍藏一世。设计此陷阱时请记住，桥梁触发后要等 100 tick 才开启。
+</p><p>你也可考虑把这些桥连到拉杆以便更多控制，以防哥布林窃贼在商队在桥上时触发压力板。或者，你可考虑把桥连到重复器（repeater）。
+</p>
+<h4><span class="mw-headline" id="Cave-in_trap">塌方陷阱</span></h4>
+<p>支撑可连到触发器。建一段只由陷阱支撑撑着的地板，可造出 intentional（故意）塌方。
+</p><p>此种陷阱最大缺点是“装填”过程，相对费时。让一座吊桥能封住工作区，使你的机关匠和砌石匠能安心的重建设置。
+</p><p>在任何未被下方挖空的合适开阔区，建一个支架和相邻多用途压力板（设为只触发生物不触发市民），把它们连起来，在支架和压力板上方建地板格。敌人踩上压力板时，游戏会暂停并以公告“A section of the cavern has collapsed!”（洞穴一段塌陷了！）重新居中视图，此时敌人会被压碎，其同伴会被尘云震晕或击昏（尽管在埋伏情形下未必被看见）。
+</p><ul><li>掉进坑中的入侵者可被弄伤或杀死。</li>
+<li>把地板或墙直接掉到任何生物身上会立即杀死它，无论其体型。</li>
+<li>塌方还会击昏附近入侵者。这会使他们震晕，并易受简单陷阱影响（哪怕它们有 TRAPAVOID token）。</li>
+<li>塌方不会揭露隐形入侵者，如埋伏者，除非它当场把他们杀死，此时尸体会变可见。</li></ul>
+<h5><span class="mw-headline" id="Land_mines">地雷</span></h5>
+<p>更“传统”的地雷也存在，利用一个 bug。这涉及设定一座桥待拆解，然后取消该订单，全在桥落下时进行。桥随后会让流体通过，配加压岩浆就是 potent（强效）武器。
+</p>
+<h4><span class="mw-headline" id="Falling_debris_trap">落物陷阱</span></h4>
+<p>最容易的裂隙陷阱就是一个仅由缩回桥或格栅连接、由支架支撑的平台，位置极高或在极深洞上方。支架连到平台上的压力板，由入侵者触发。
+</p><p>一个无用复杂化的塌陷螺旋陷阱一次可消灭十名哥布林。完成时看起来像这样：
+</p><p>哥布林被绑住的诱饵动物引诱，因周围墙壁射不着它。他们抵达诱饵前触发压力板，缩回桥并塌掉撑起整个螺旋的支架。哥布林、诱饵动物、墙壁和一切坠入裂隙。
+</p><p>请注意，为防攀爬者绕过压力板，压力板与动物之间的路径（至少）上方应覆一层地板。你还应避免把压力板放在可被生物对角移动绕过的拐角。
+</p><p>建造时，你需要先在下方建一段地板放支架，因桥梁不支撑构造（这也是你想要桥或格栅作入口的原因，如此它不会撑起陷阱*）。你还需要在建造时在你的地板与坚实地面或墙之间有一块地板格，因桥单独不足作基底，但支架就位后你可移除它。
+</p><p>落物往往对下方生物造成 ridiculous（荒谬）伤害，磨损袜子还有什么比用来残害入侵者更好。混入松散石头、低质家具和周围任何哥布林装备，然后把你的敌人埋在一堆垃圾下。
+</p><p>缩回桥是好触发机制（连到拉杆或压力板），桥上垃圾倾倒区提供装填陷阱的简易手段。要重置陷阱，用 <kbd>i</kbd> <kbd>F</kbd> 回收垃圾、<kbd>i</kbd> <kbd>p</kbd> 让你的矮人把垃圾运回上方倾倒区。此陷阱也可通过矿车全自动。
+</p>
+<h4><span class="mw-headline" id="Canceled_construction_deadfall">取消建造落石</span></h4>
+<p>取消未完成建造会立即释放建材。武器化此知识最简单方法，是建一条宽 1 格、高数 z 层走廊，从上层向下雕楼梯到屋顶。指派你的砌石匠在走廊顶层建楼梯，但每格开始后暂停建造。下方危险威胁时，只需取消建造，把建材如下雨般砸向下方敌人。
+</p><p>更高级的设计用未完成的 8x1 桥——每座桥取消时释放三块石头。这些石头通常会落在设计桥时建筑师站立的格上。一座（已完成）缩回桥在走廊顶可供建筑师在其上装填陷阱，同时桥缩回时仍让岩石落下。
+</p>
+<p>此陷阱的特点是唯一 overseer（监督者）触发陷阱——它不需要矮人拉拉杆、敌人踩压力板或任何时序延迟。练习后，可选择性消灭优先目标（精英射手、小队领袖、危险生物等）。
+</p>
+<h3><span class="mw-headline" id="Water_traps">水陷阱</span></h3>
+<p>这些陷阱把目标淹死、冻死、煮死或冲走。执行错误对你的要塞 fun（乐趣）相当有害，请谨慎使用。
+</p>
+<h4><span class="mw-headline" id="Drown_and_burn">溺与烧</span></h4>
+<p>水淹房间陷阱结合不可熄灭的燃烧褐煤箱。水会在箱格上蒸发，使周围格的水流向它，然后同样被蒸发。水还会把入侵者推向火，使他们在水淹室中烧死……
+</p><p>注：大量水变蒸汽的陷阱杀哥布林与杀你帧率同样有效。请谨慎使用，并备好断流拉杆。
+</p>
+<h4><span class="mw-headline" id="Drowning_hall">溺水大厅</span></h4>
+<p>此陷阱可以离散单元建造。每单元需大量劳动且只保护小区域，不过方式戏剧化。环地图一堵这样的墙共享一座巨大水库，是非常有效的围城防御，因每个塔组件可连到拉杆，一次消灭一支入侵小队。注：此法可能算 stupid dwarf trick（愚蠢矮人把戏）。
+</p><p>尽管中央压力板可触发它并淹死隐藏埋伏者，此种布置易双重激活和失效。只触发一次的压力板会坏掉，系统将无法自重装。强烈推荐拉杆或锁扣（latch）。
+</p><p>用十字准星墙图案，入侵者被赶穿陷阱。要塞内，Urist McLeverpuller 做他的工作。地面水闸关闭，天花板舱口开启，水淹开始。敌人全死后，再拉拉杆。舱口关闭，水闸开启，允许水流和尸体冲出。
+</p><p>所示 schematic（示意图）是一座独立塔，不过上层可与许多类似塔连接成网格防御系统。
+</p>
+<pre>Level 0
+░░░░░░░░░░░░░░░░░░░░░░░░░░░
+░ – Wall        -&gt;++▼··················▼++-&gt;
+-&gt; – Direction of traffic    -&gt;++▼··················▼++-&gt;
+▼ – Down-Ramps (as visible from one level above = see ramp)
+-&gt;++▼··················▼++-&gt;
++ – Floor       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+· – Open space
+
+Level -1
+░░░░░░XX░░░░░░░░XX░░░░░░
+░░▲++▼··▼++++++▼··▼++▲░░
+░░▲++▼··▼++++++▼··▼++▲░░
+░░▲++▼··▼++++++▼··▼++▲░░
+░░░░░░XX░░░░░░░░XX░░░░░░
+X – Inflow ▲ – Up-Ramps ▼ – Down-Ramps
+
+Level -2
+░░░░░░xx░░░░░░░░xx░░░░░░
+░░░░░▲++▲░░░░░░▲++▲░░░░░
+░░░░░▲++▲░░░░░░▲++▲░░░░░
+░░░░░▲++▲░░░░░░▲++▲░░░░░
+░░░░░░xx░░░░░░░░xx░░░░░░
+x – Outflow</pre>
+<p>若敌人在 Level -1 中间，打开 inflow（进水），水先困住他们，然后淹死他们。若坑满，关闭进水打开 outflow（出水）。你可用压力板自动化此过程，或若你想更有 fun，用岩浆替代水（这将需要压力板和水闸耐岩浆）。
+</p>
+<h4><span class="mw-headline" id="Drowning_tower">溺水塔</span></h4>
+<p>此结构上层与压力板及下它的溺水塔结合时……（见溺水大厅层图 Level 0/1 两层：X 窗口/水闸、+ 地板、H 舱口、- 水库）。
+</p>
+<pre>Level 0
+░░X░░X░X░░X░░
+░ – Wall
+░+++++░+++++░ + – Floor
+X+++++░+++++X X – Floodgate
+░+++++░+++++░ H – Hatch
+░+++++░+++++░ - – Water reservoir
+X+++++░+++++X
+░░░░░░+░░░░░░
+X+++++░+++++X ░+++++░+++++░
+░+++++░+++++░ ░+++++░+++++░
+X+++++░+++++X ░+++++░+++++░
+░░X░░X░X░░X░░
+
+Level 1
+░░░░░░░░░░░░░
+░-----------░
+░-H--H-H--H-░
+░-----------░
+░-----------░
+░-H-------H-░
+░-----------░
+░-H-------H-░
+░-----------░
+░-----------░
+░-H--H-H--H-░
+░░░░░░░░░░░░░</pre>
+<h4><span class="mw-headline" id="Ice_trap">冰陷阱</span></h4>
+<p>冻土生物群落中露天的水会瞬间结冰，把困在其中一切彻底毁掉。挖一条通往要塞的沟道入口，选择性让它在入侵者穿过时进水，你可惊人高效地进行大屠杀。此陷阱唯一缺点是尺寸：因水冻得如此之快，每条入口沟道旁都必须有一处不冻水源。
+</p><p>在此观看实况，或更宽版本在此。更多信息见这些详细说明。
+</p><p>走廊露天，其水瞬间冻结。陷阱其余部分在地下。敌人踩上压力板时，走廊立即进水。未冻结的水有些还会触发第二个压力板。第二压力板把岩浆泵入主走廊正下方房间，融化冰。水被抽走，缩回桥随后把水和岩浆送回原位。此陷阱也受 Degrinchinator 启发。
+</p><p>观看：http://mkv25.net/dfma/movie-2239-automaticresettingicetrap
+</p><p>更多信息见此贴。
+</p>
+<h4><span class="mw-headline" id="Flusher">冲洗器</span></h4>
+<p>在入侵者应走路径一侧设水库，另一侧设深裂隙。入侵者在路径上时，只需拉拉杆把他们冲出——或冲进通向鳄鱼坑的布陷走廊。
+</p><p>紧凑版可用水库塔加绕塔路径设立：
+</p>
+<pre>Level 0
+·····························
+░ – Wall
+-&gt;++++++++++++++++++++++++++·
+-&gt; – Direction of traffic
+-&gt;++++++++++++++++++++++++++·
+▼ – Down-Ramps (as visible from one level above = see ramp)
+-&gt;++++++++++++++++++++++++++·
++ – Floor
+░XXXXXXXXXXXXXXXXXXXXXXX░+++·
+· – Open space
+░~~~~~~~~~~~~~~~~~~~~~~~X+++·
+X – Floodgate OR retracting bridge
+░~~~~~~~~~~~~~~~~~~~~~~~X+++·
+~ – Water
+░~~~~~~~~~~~~~~~~~~~~~~~X+++·
+░~~~~~~~~~~~~~~~~~~~~~~~X+++·
+░XXXXXXXXXXXXXXXXXXXXXXX░+++·
+&lt;-++++++++++++++++++++++++++·
+&lt;-++++++++++++++++++++++++++·
+&lt;-++++++++++++++++++++++++++·
+·····························</pre>
+<p>务必让水库能装足够水冲出一切（3 层应足够），能自动或易于快速补满，并知会冲洗你自己的矮人可能很有 fun。裂隙高度依你想对入侵者或无辜旁观者造成的伤害调整（7 层开始造成严重伤害）。
+</p><p>被冲后，受害者会试图找路出去（重新入侵要塞，或逃跑）。确保它们路上有些免维护陷阱。若你计划之后收集哥布林装备（goblinite），要有办法把陷阱底部排干。
+</p>
+<h3><span class="mw-headline" id="Magma_and_fire_traps">岩浆与火陷阱</span></h3>
+<p>这些陷阱焚烧目标，或可能把它们封入黑曜石。岩浆不偏不倚——重读（再次）岩浆，并极其谨慎使用。火陷阱归入此类是因为岩浆常是起火最佳方法。
+</p>
+<h4><span class="mw-headline" id="Magma_chamber">岩浆室</span></h4>
+<p>用两桥、两门或你最喜欢之物建气闸。做成中等大小腔室，或许约 10x10。把边缘周围地板挖掉，布置系统把岩浆泵入房间，或从屋顶落下。敌人迅速被毁，有沟道的岩浆仍可抽出日后用或放着不管。此处想法是可重复用岩浆陷阱；你也可配合压力板使用。它还留下入侵者所携任何耐岩浆物品。
+</p><p>变体：在天花板放耐岩浆舱口，快速激活和关闭陷阱，可限制岩浆用量。让哥布林着火不需要很多岩浆：仅 1/7 深即可，用更少岩浆意味着它自行干涸。敌人烧死要花一阵，但看一屋烟和垂死哥布林过一夏还有什么比这更好？
+</p>
+<h4><span class="mw-headline" id="Incinerator_hall">焚化厅</span></h4>
+<p>某些矿物如褐煤（lignite）和石墨有燃点却无熔点，意味着一旦点燃会燃烧很长时间（约 9-10 个月），除非暴露于水或雨。任何由这些材质做的物品都有此性质，可用来设计恐怖的 fiery death traps（火焰死亡陷阱）。
+</p><p>考虑一条满是褐煤地板格栅（floor grates）的走廊，可直接建在地板上且不妨碍敌人通行。往任一格栅倒岩浆会点燃它，火势蔓延到所有相连格栅。结果是持续浓烟和一条穿过即死的走廊。考虑限制你的矮人访问，或在此坑上方建缩回桥：位置在着火本身不会阻止他们走过。积极面是，哥布林同样蠢。
+</p>
+<h4><span class="mw-headline" id="Flamethrower_bunker">喷火掩体</span></h4>
+<p>捉一只火呼吸攻击生物，如龙（dragon）、火魔（fire imp）、火人（fire man）或任何其它。能驯就驯，把它丢进防御工事围成的 3x3 广场，周围是桥梁。必要时落桥，看生物在对手身上大开杀戒。注意若野兽不敌对入侵者，这可能让你暴怒。也要小心敌方射手小队。
+</p><p>你可能想用龙火安全（dragonfire-safe）材质建桥和机关（若用龙的话）。
+</p><p>你可用岩浆蟹（magma crabs）（但先要捉一只）做机枪掩体，或巨洞穴蜘蛛（或任何有网攻击者）做麻痹掩体。
+</p>
+<h3><span class="mw-headline" id="Weapon_traps">武器陷阱</span></h3>
+<h4><span class="mw-headline" id="Casual_impalement">随意刺杀</span></h4>
+<p>传统陷阱部件有时可有趣地用。在主餐厅或主走廊把压力板连到一片凶恶尖刺或矛上。你的矮人/宠物在其周围交谈/交配时，会不断触发尖刺系统而不顾后果。
+</p><p>变体：把哥布林丢进关押坑，坑中各处巧布连到你压力板的尖刺陷阱。看着每场餐厅派对开始以哥布林血计。
+</p>
+<h3><span class="mw-headline" id="Caravan-Safe_Traps">商队安全陷阱</span></h3>
+<p>陷阱阻挡商队，如何既有仓库又无陷阱的要塞入口？简单！商队需要 3 格宽走廊，但该走廊不必直。入侵者会直走（或尽可能直走）。知此可做布局：3 格宽走廊与直路相交处布陷阱。
+</p>
+<pre>Zig-Zag
+Alternating U                T+P+T+++
+T = Trap                     T+++ T
+++++P+++++++++++++P++++      +T+P+T++
++T+P+T++                      + = Ground/floor
+++T+P+TTTTTTTTTTT+P+T++
+++T+P+T+++++++++T+P+T++
++++T+P+T to tunnel to depot
+++T+P+T+++++++++T+P+T++
+++++T+P+                      P = Caravan path
+++T+P+T+++++++++T+P+T++
+++++T+P+
+++T+P+T+++EEE+++T+P+T++
++++T+P+T
+++T+P+++++++++++++P+T++
+++T+P+T+
+++T+PPPPPPPPPPPPPPP+T++
++T+P+T++
+++T+++++++++++++++++T++
+T+P+T+++
+++TTTTTTTTTTTTTTTTTTT++
++P+T++++
++++++++++++++++++++++++
+
+Both designs can be repeated for maximum effect or used together (make the entrance on the U wider and put Zig-Zag traps on the corridor to the depot).</pre>
+<p>两种设计都可重复以达最大效果，或合用（把 U 的入口做宽，把 Zig-Zag 陷阱放在通往仓库的走廊上）。
+</p>
+<h3><span class="mw-headline" id="Dodge_Me_Trap">闪避我陷阱</span></h3>
+<p>走过陷阱猫道，入侵者会发现自己闪避进你的坑。因你可用桥梁封坑，它激活时不会复杂化对要塞的访问。若激活时矮人在其上战斗，要小心，他们也会闪避。用多击可能武器陷阱可让入侵者一次闪避多次，使他闪过开放空间格，跳过坑。此可在某些变体中通过策略墙位和/或极宽的坑解决。用低品质机关也会迫使入侵者闪避，而武器陷阱用高品质机关则会真正对入侵者造成命中。
+</p><p>注：自 0.42.05 版起，僵尸不再闪避。
+</p><p>简单版：
+</p>
+<pre>+............+ ^ weapon trap
++............+
++ floor, your fort on one side; the savage wilds on the other
++^^^^^^^^^^^^+
+. Pit
++............+
++............+</pre>
+<p>紧凑版：
+</p>
+<pre>+#########+
+# retractable bridge with pit underneath
++#^^^^^^^^+
++#^#######+
++ floor
++#^^^^^^^#+
++#######^#+
+^ traps
++#^^^^^^^#+
+══+++═══════</pre>
+<p>这里是建在岩浆之上的 Dodge Me Trap 示例/演示存档（ver 0.42.03），展示其效果。存档显示 140 名巨魔、哥布林和喙犬（Beak Dogs）通过以下设计使 280 名敌人围城锐减：
+</p>
+<pre>╔═════════╗
+╝·········╚
++^·^·^·^·^+
+╗·^·^·^·^·╔
+║·········║
+╚═════════╝</pre>
+<p>此设计每武器陷阱放 3 支木训练矛，并用无品质机关。陷阱罕有或从不卡住，也不需清洁。哪怕在示例中导致 140 名敌人闪避后，陷阱仍从不卡住，也无矮人试图清洁它们。
+</p><p>注：截至 0.43.04 版，武器在战斗中会磨损——陷阱中的木训练矛亦然，且磨损很快。
+</p>
+<h3><span class="mw-headline" id="Building_destroyer_and_trapavoid_traps">建筑破坏者与避陷陷阱</span></h3>
+<h4><span class="mw-headline" id="Door_number_one">一号门</span></h4>
+<p>若你正为不触发陷阱的建筑破坏者发愁，考虑以下设计，侧面看：
+</p><p>把岩浆 ~ 放在水闸 X 后面。水闸前方放压力板 ^，设为岩浆 0 到 0 触发。把压力板连到覆盖通往该区出口坡道 ▲ 的缩回桥 ╬。尽管你无法让生物触发陷阱，当它破门时，岩浆会溢过压力板，把生物锁在迅速充斥岩浆的走廊里。你可把它与简单拉杆舱口结合排水，但只有一种方法确定：从轨道上把它变成黑曜石。
+</p><p>请注意图中陷阱太短——为困住生物，桥必须在生物逃出隧道前关闭。
+</p>
+<h4><span class="mw-headline" id="Artifact_awe_trap">神器敬畏陷阱</span></h4>
+<p>此简单封锁陷阱设计在单格困住任意数量建筑破坏者，哪怕是避陷建筑破坏者，之后你可随意处置它们——射它们、冰它们、掉它们、刺它们，都行。建筑破坏者被一件神器品质家具吸引，此例为舱口盖 ¢。一扇门 + 阻止它们看到要塞更深处并被家具的迷人美丽分心。当你已在该格捕获足够多生物时，简单升起两桥 ╬——先远的那座，再神器附近的那座——你甚至可移除神器，在别处新建陷阱。
+</p>
+<h3><span class="mw-headline" id="Other_traps">其它陷阱</span></h3>
+<h4><span class="mw-headline" id="Bioweapon_trap">生物武器陷阱</span></h4>
+<p>任何可武器化之物都可变成陷阱。而任何东西都可武器化。
+</p><p>地下一些更 nasty（讨厌）的生物能呼吸带综合征的致命粉尘。尽管此类粉尘易扩散并导致大量 fun（乐趣），更受虐的玩家可能寻求武器化它。带综合征的血也可类似使用，但陷阱放置要困难得多。
+</p><p>最简单时，生物武器陷阱是单格带综合征提取物（extract）。它可通过把覆粉物品经储存或倾倒移到期望位置，再往物品倒一桶水实现，把粉尘从物品转到其所坐地格。让你的矮人往物品倒水的一个简单方法，是指定水塘区（pond zone）。或者，你可利用矮人浴缸的自然倾向，干脆把污染物品拖过浅水壕沟造出污染沟。
+</p><p>任何受影响生物很可能把污染携带过生物武器位置。若你已发现特别有意思的提取物、且再无生成办法，这有用，但对要塞福祉也可危险。一堆提取物放在 2/7 水中不会阻挡寻路，并会同时感染和洗净穿过它的生物。把提取物放进潮湿壕沟可能很难，因水会把提取物冲到墙上，但坚持可成。此类提取物/水组合最好放在地下以防冻结或蒸发。你可能难以阻止矮人清洁受提取物影响的格。
+</p><p>生物武器的致命性完全取决于所用提取物，可从 debilitating nausea（使人衰弱的恶心——让你军队收拾入侵者时完美、却不大可能严重伤害自己要塞）到 600 tick（半天）内失血致死不等。用恰当提取物，你甚至可造出有益生物武器陷阱，让受影响者不再感到疼痛。鞋子似乎有防护，使任何生物武器陷阱对你自己的矮人远比对入侵者致命。
+</p><p>生物武器陷阱潜力极强，但应视为 extremely fun（极有趣），因提取物能繁殖且不分敌友。单个生物武器陷阱一季内轻松杀光你所有矮人。生物武器永不需要清洁或重置，但对许多敌人不起作用。
+</p><p>替代生物陷阱可能。用‘deadly dust’（致命粉尘）生物而非其提取物是可能的，但此类互动射程相当短（至少 2 格），可能忽略绕得稍远的入侵者。通过迫使入侵者紧贴隔开野兽与入侵者的防御工事走，可确保对不受欢迎客人的 syndromey 问候，但该生物易受敌方射手攻击。若你发现带低沸点毒性分泌的生物，此种生物哪怕关笼中也可使用：其分泌物影响附近一切，但带综合征的生物本身不因攻击而脆弱。祝你把笼子弄到想要位置好运！
+</p>
+<h3><span class="mw-headline" id="Animal_Gladiator_Traps">动物/角斗士陷阱</span></h3>
+<p>战争动物可成为清理入侵者的 messy（混乱）方式。因大多数战争动物不是食草动物，你可在房间里建牧场，指派一堆战争动物无需维护。记住体型，战争犬对付巨魔远不如狮子。但 5 条犬应能胜之。若不想动物死去，简单用笼陷阱捉入侵者，缴械他们，然后把他们空手丢进上方有坑的动物竞技场。尽管这不保证；空手哥布林弱得不可思议。此陷阱比其它陷阱随机性大得多，更是新奇而非有效实用的陷阱。异域动物可残暴得多，所以捉老虎、熊（或从精灵处买）或龙可加分。若你真捉到龙并驯服，你可能想清掉任何其它动物，除非它们不介意龙火。
+</p><p>若你矮人中有一位被吸血鬼症（Vampirism）缠身，那就更好了。为他/她建一座配齐军营的好坑，扔进好武器和护甲，看他们不停训练自己到大多数战斗能力的 Legendary（传奇）技能。
+</p><p>当你想让他们练习时，扔一个关笼囚犯进去，命令他们打开，看他们把囚犯撕碎。
+</p>
+<h3><span class="mw-headline" id="Minecarts">矿车</span></h3>
+<p>矿车，当你想想看，只是一大块金属，以极快速度沿直线行进。其性质可为你所用。
+</p><p>你只需一条直窄走廊、一些轨道，和让矿车获得动量的方法（沿 3 个 z 层坡道滚下应绰绰有余）。
+</p>
+<h4><span class="mw-headline" id="Minecart_grinder">矿车绞肉机</span></h4>
+<p>用搬运指定，把矿车指派到坡道顶，不给任何出发条件。敌人接近走廊另一侧时，把出发条件改为“push”（推）和“always”（始终）。矮人路过一推，矿车会猛冲过走廊，碾平路上一切，甚至可能在攻击的巨兽（Megabeast）身上撞出凹痕。或者，你可多花点时间建自动触发器；把矿车放在连到压力板或拉杆的舱口上，你可免去 tedious（繁琐）并把矿车从轨道上方落下。通过把矿车倾倒到滚轮或向下坡道，多辆车可在同轨道上用，无需任何搬运路线，允许多发武器，提高陷阱效率。滚轮或 impulse ramps（冲量坡道）可用来做矿车返回系统，实现全自动系统。
+</p>
+<h4><span class="mw-headline" id="Shotgun">霰弹枪</span></h4>
+<p>矿车撞上如另一辆矿车等坚硬物体高速时，会洒出内容物。这可通过把矿车装满重物如石头、利器如多余武器或干脆很多它们，然后沿坡道送向目标利用。撞击时，内容物继续高速前进，对路上一切造成伤害。你现在就想用矿车装满 !!lignite blocks!!（褐煤块）了吧。这里有个例子。
+</p>
+<h4><span class="mw-headline" id="Water_Magma_gun">水/岩浆枪</span></h4>
+<p>浸在水中的矿车会灌满液体，液体便成了相当重的物体。用霰弹效应，这允许无需手动装填矿车即可开火，射速更高，且潜在致命轨道上跑的矮人更少。最初在此提出，更新版在此。
+</p><p>装填与加速矿车已有众多改良被提出。一个既紧凑又展示加速的复杂例子在此。
+</p><p>用岩浆使设计潜在更有趣、肯定更矮人。
+</p>
+<h4><span class="mw-headline" id="Minecart_thumper">矿车捣击器</span></h4>
+<p>下落中的矿车落在地板上时，会伤到下方格中生物。<span class=""><sup><a href="#Bugs">Bug</a>：<a rel="nofollow" class="external text" href="https://dwarffortressbugtracker.com/view.php?id=6068">6068</a></sup></span> 加些滚轮和很短轨道环最大化伤害潜力。因矿车与目标物理分离，它不应该卡住或脱轨。
+</p>
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
+
+
+

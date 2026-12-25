@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creature token - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Creature_token" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Creature_token__page31265.html">英文原页</a></nav>
+<h1>Creature token<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 中文版离线 HTML（原站渲染页）· 修订 325891（2026-12-19T20:36:44Z）· <a href="https://dwarffortresswiki.org/index.php/Creature_token" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<div class="mw-parser-output">
+<p>页面质量评级：xTATTEREDx（破烂）· +<a href="../pages/Fine.html">FINE</a>+（良好）· *SUPERIOR*（优良）· ≡<a href="../pages/Exceptional.html">EXCEPTIONAL</a>≡（卓越）· ☼<a href="../pages/Masterwork.html">MASTERWORK</a>☼（大师之作）。版本提示：本条目关于 DF 的当前版本（v53.18）。注意，部分内容可能仍需更新。<a href="https://dwarffortresswiki.org/index.php/Dwarf_Fortress_Wiki:V" class="mw-redirect" title="Dwarf Fortress Wiki:V">更多信息（More Info）</a></p>
+<p><b><a href="Modding.html" title="Modding">Modding（模组）</a> 导航：<a href="Token.html" title="Token">Tokens（标记）</a></b>：<a href="Audio.html" title="Audio">Audio</a> · <a href="Biome_token.html" title="Biome token">Biome</a> · <a href="Graphics_token.html" title="Graphics token">Graphics</a> · <a href="Graphics.html#Tile_Page" title="Graphics">Tile page</a> · <a href="Interaction_token.html" title="Interaction token">Interaction</a> · <a href="Mod_info_token.html" title="Mod info token">Mod info</a> · <a href="Plant_token.html" title="Plant token">Plant</a> · <a href="Speech_file.html" title="Speech file">Speech</a> · <a href="Sphere.html#Sphere_tokens" title="Sphere">Sphere</a> · <a href="Syndrome.html#The_anatomy_of_a_syndrome" title="Syndrome">Syndrome</a> · <a href="World_token.html" title="World token">World</a>。<b><a href="../pages/Body_Tokens.html">Body tokens</a>（身体标记）</b>：<a href="Body_token.html" title="Body token">Body</a> · <a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan</a> · <a href="Bodygloss.html" title="Bodygloss">Bodygloss</a> · <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue</a>。<b><a href="../pages/Creature_Tokens.html">Creature tokens</a>（生物标记）</b>：<a class="mw-selflink selflink">Creature</a> · <a href="Creature_mannerism_token.html" title="Creature mannerism token">Creature mannerism</a> · <a href="Personality_facet.html" title="Personality facet">Personality facet</a> · <a href="Creature_variation_token.html" title="Creature variation token">Creature variation</a> · <a href="Procedural_graphics_layer.html" title="Procedural graphics layer">Procedural graphics layer</a>。<b>Descriptor <a href="../pages/Tokens.html">tokens</a>（描述标记）</b>：<a href="Descriptor_color_token.html" title="Descriptor color token">Descriptor color</a> · <a href="Color.html" title="Color">Color</a> · <a href="Descriptor_pattern_token.html" title="Descriptor pattern token">Descriptor pattern</a> · <a href="Descriptor_shape_token.html" title="Descriptor shape token">Descriptor shape</a>。<b><a href="../pages/Entity_tokens.html">Entity tokens</a>（实体标记）</b>：<a href="Entity_token.html" title="Entity token">Entity</a> · <a href="Ethic.html" title="Ethic">Ethic</a> · <a href="Language_token.html" title="Language token">Language</a> · <a href="Personality_value.html" title="Personality value">Value</a> · <a href="Position_token.html" title="Position token">Position</a>（<a href="Variable_positions.html" title="Variable positions">Variable positions</a>）。<b><a href="../pages/Job.html">Job</a> tokens（工种标记）</b>：<a href="Building_token.html" title="Building token">Building</a> · <a href="Labor_token.html" title="Labor token">Labor</a> · <a href="Reaction.html" title="Reaction">Reaction</a> · <a href="Skill_token.html" title="Skill token">Skill</a> · <a href="Unit_type_token.html" title="Unit type token">Unit type</a>。<b><a href="../pages/Item_tokens.html">Item tokens</a>（物品标记）</b>：<a href="Item_token.html" title="Item token">Item type</a> · <a href="Item_definition_token.html" title="Item definition token">Item definition</a> · <a href="Ammo_token.html" title="Ammo token">Ammo</a> · <a href="Armor_token.html" title="Armor token">Armor</a> · <a href="Instrument_token.html" title="Instrument token">Instrument</a> · <a href="Tool_token.html" title="Tool token">Tool</a> · <a href="Trap_component_token.html" title="Trap component token">Trap component</a> · <a href="Weapon_token.html" title="Weapon token">Weapon</a>。<b><a href="../pages/Material_tokens.html">Material tokens</a>（材料标记）</b>：<a href="Material_token.html" title="Material token">Material type</a> · <a href="Material_definition_token.html" title="Material definition token">Material definition</a> · <a href="Inorganic_material_definition_token.html" title="Inorganic material definition token">Inorganic material definition</a>。<b><a href="../pages/Lua.html">Lua</a></b>：<a href="Lua_scripting.html" title="Lua scripting">Scripting</a> · <a href="Lua_script_examples.html" title="Lua script examples">Examples</a> · <a href="Lua_functions.html" title="Lua functions">Functions</a></p>
+<p><code>[OBJECT:CREATURE]</code> <a href="Token.html" title="Token">标记（token）</a>开启一个《<a href="Dwarf_Fortress.html">Dwarf Fortress</a>》<a href="Creature.html" title="Creature">生物（creature）</a><a href="Raw_file.html" title="Raw file">原始文件（raw file）</a>中的定义。随后的每个生物定义都以 <code>[<a href="Creature_Token.html#CREATURE" title="Creature token">CREATURE</a>:creature ID]</code> 标记开头，然后通过使用更多生物标记来指定生物的确切属性与行为。下文列出所有已知的生物标记。</p>
+<p>原版生物定义可以在 <code><a href="Game_folder.html" class="mw-redirect" title="Game folder">&lt;Dwarf Fortress&gt;</a>\data\vanilla\vanilla_creatures\</code> 中找到。所有原始文件在存档（<a href="Saved_game_folder.html" title="Saved game folder">saves</a>）之间共享，程序生成的生物除外，其标记保存在世界数据中，只能通过<a href="Memory_hacking.html" title="Memory hacking">内存修改（memory hacking）</a>编辑。生物 ID 还与<a href="Graphics_token.html" title="Graphics token">图形标记（graphics tokens）</a>一起使用，以制作可自定义的<a href="Graphics_set.html" class="mw-redirect" title="Graphics set">图形集（graphics sets）</a>。</p>
+<p><a href="Caste.html" title="Caste">种姓（caste）</a>标记允许在更广的生物定义中定义亚种，包括真正的生物学种姓和较小的变异（如性别）。生物标记可以是只能分别应用于生物或种姓的‘<a href="Creature.html">Creature</a>’或‘CASTE-only’类型，或可应用于两者的‘<a href="../pages/Caste.html">CASTE</a>’。下表中，生物类型区分只能应用于生物、只能应用于种姓、以及两者（分别记为‘creature’、‘CASTE-only’和‘CASTE’）的标记。</p>
+<p><b>目录：</b><a href="#A">A</a> <a href="#B">B</a> <a href="#C">C</a> <a href="#D">D</a> <a href="#E">E</a> <a href="#F">F</a> <a href="#G">G</a> <a href="#H">H</a> <a href="#I">I</a> <a href="#L">L</a> <a href="#M">M</a> <a href="#N">N</a> <a href="#O">O</a> <a href="#P">P</a> <a href="#R">R</a> <a href="#S">S</a> <a href="#T">T</a> <a href="#U">U</a> <a href="#V">V</a> <a href="#W">W</a> <a href="#Attack_Tokens">攻击标记（Attack Tokens）</a> <a href="#Tissue_Layer_Tokens">组织层标记（Tissue Layer Tokens）</a> <a href="#See_Also">另见</a></p>
+<p>下表“类型”：Caste＝种姓层、Creature＝生物层、Appearance Modifier＝外观修正、Special＝特殊；“参数（Arguments）”为原始数据参数原样保留；“描述”译为中文，文中 [<a href="Token.html">TOKEN</a>] 与专名保留英文。</p>
+<h2><span class="mw-headline" id="A">A</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#ADOPTS_OWNER">ADOPTS_OWNER</a></td><td>种姓层（Caste）</td><td></td><td>防止驯服的生物被提供领养，而是让它自动收养它想要收养的人。领养的基本要求保持不变，生物只会收养对自己物种有<a href="Preference.html" class="mw-redirect" title="Preference">偏好（preference）</a>的人。原版游戏中猫使用。查看带有此标记的可驯生物时，会显示“This <a href="../pages/Animal.html">animal</a> isn't interested in your wishes（这只动物不感兴趣）”，而不是“This [adorable] animal can't work（这只[可爱的]动物无法工作）”或“This animal is waiting to be <a href="../pages/Trained.html">trained</a>（这只动物等待训练）”。</td></tr>
+<tr><td><a href="#ALCOHOL_DEPENDENT">ALCOHOL_DEPENDENT</a></td><td>种姓层</td><td></td><td>使生物需要<a href="Alcohol.html" title="Alcohol">酒精（alcohol）</a>才能度过工作日；可能时它会选择喝酒而非<a href="Water.html" title="Water">水</a>。戒酒太久会降低速度。原版游戏中用于矮人。</td></tr>
+<tr><td><a href="#ALL_ACTIVE">ALL_ACTIVE</a></td><td>种姓层</td><td></td><td>设置时，生物会在一天中任何时间出现。覆盖冒险模式下使生物在特定时间出现的所有标记，即 <code>[DIURNAL]</code>、<code>[NOCTURNAL]</code>、<code>[CREPUSCULAR]</code>、<code>[MATUTINAL]</code> 和 <code>[VESPERTINE]</code>。</td></tr>
+<tr><td><a href="#ALTTILE">ALTTILE</a></td><td>生物层（Creature）</td><td>'character' or <a href="../pages/Tile.html">tile</a> number（字符或图块编号）</td><td>如设置，生物会在其 <code>[TILE]</code> 与 ALTTILE 之间闪烁。</td></tr>
+<tr><td><a href="#AMBUSHPREDATOR">AMBUSHPREDATOR</a></td><td>种姓层</td><td></td><td>使生物一开始就隐藏，并停留在原位置附近，直到猎物靠近。与 <code>[WEBBER]</code> 结合时，使它们在生成位置附近铺设巨大蛛网，但仅对出发（<a href="Embark.html">embark</a>）时存在的生物有效。</td></tr>
+<tr><td><a href="#AMPHIBIOUS">AMPHIBIOUS</a></td><td>种姓层</td><td></td><td>允许生物在水内和水外呼吸（不同于 <code>[AQUATIC]</code>）——不能防止在<a href="Magma.html" title="Magma">岩浆</a>中溺亡。</td></tr>
+<tr><td><a href="#APP_MOD_DESC_RANGE">APP_MOD_DESC_RANGE</a></td><td>外观修正</td><td>范围（6 个值，从低到高）</td><td>据论坛 Wannabehero 的信息：与外观修正标记（BP_APPEARANCE_MODIFIER 或 BODY_APPEARANCE_MODIFIER）一起使用时，告诉游戏把哪些数值范围映射到哪些描述词。游戏对每个修正使用 7 个描述等级，中间一个通常表示把该事物从生物描述中完全省略。APP_MOD_DESC_RANGE 中的六个值定义每个描述区间的边界。如未指定，使用数字 10:50:95:105:150:190。</td></tr>
+<tr><td><a href="#APP_MOD_GENETIC_MODEL">APP_MOD_GENETIC_MODEL</a></td><td>外观修正</td><td>模型（接受 DOMINANT_MORE、DOMINANT_LESS 和 MIX）</td><td>为相关外观修正定义遗传模型。目前可能做也可能不做什么显著的事。</td></tr>
+<tr><td><a href="#APP_MOD_IMPORTANCE">APP_MOD_IMPORTANCE</a></td><td>外观修正</td><td>数值（number）</td><td>决定外观修正的重要性，用于判断它是否出现在生物描述中。[<a href="../pages/Verify.html">Verify</a>]</td></tr>
+<tr><td><a href="#APP_MOD_NOUN">APP_MOD_NOUN</a></td><td>外观修正</td><td>名词 SINGULAR 或 PLURAL</td><td>为外观创建一个名词，并说明其单数或复数——“His ears are narrow.”（他的耳朵窄。）未给出时，默认用身体部位的名称，多个时用最后一个——“His left ear is narrow.”（他的左耳窄。）</td></tr>
+<tr><td><a href="#APP_MOD_RATE">APP_MOD_RATE</a></td><td>外观修正</td><td>速率（整数）刻度（DAILY、YEARLY）最小（生长）最大（生长）起始年起始日结束年结束日</td><td>设定修正的生长速率。最后两个标记可替换为 NO_END 以使生长无限继续。</td></tr>
+<tr><td><a href="#APPLY_CREATURE_VARIATION">APPLY_CREATURE_VARIATION</a></td><td>种姓层</td><td>生物变异 ID（可选）任意数量任意参数</td><td>应用指定的生物变异（creature variation）。后续参数的用法见生物变异示例。</td></tr>
+<tr><td><a href="#APPLY_CURRENT_CREATURE_VARIATION">APPLY_CURRENT_CREATURE_VARIATION</a></td><td>特殊（Special）</td><td></td><td>应用当前生物中定义的所有待处理的 [CV_ADD_TAG] 和 [CV_REMOVE_TAG] 标记的效果。</td></tr>
+<tr><td><a href="#AQUATIC">AQUATIC</a></td><td>种姓层</td><td></td><td>使生物能在水中呼吸，但会在陆地上因空气溺亡（air-drown）。</td></tr>
+<tr><td><a href="#ARENA_RESTRICTED">ARENA_RESTRICTED</a></td><td>种姓层</td><td></td><td>使生物被排除出物体测试竞技场（<a href="Object_testing_arena.html">object testing arena</a>）的生物生成列表。通常用于有剧透的生物。</td></tr>
+<tr><td><a href="#ARTIFICIAL_HIVEABLE">ARTIFICIAL_HIVEABLE</a></td><td>生物层</td><td></td><td>使生物能被养蜂人（<a href="../pages/Beekeeper.html">beekeeper</a>）饲养在人工蜂巢中。</td></tr>
+<tr><td><a href="#AT_PEACE_WITH_WILDLIFE">AT_PEACE_WITH_WILDLIFE</a></td><td>种姓层</td><td></td><td>防止生物攻击或惊吓带有 [NATURAL] 标签的生物。</td></tr>
+<tr><td><a href="#ATTACK">ATTACK</a></td><td>种姓层</td><td>选择标准（比较复杂）</td><td>定义攻击名称，以及所用的身体部位。有效子标记见下文。示例：[<a href="../pages/Attack.html">ATTACK</a>:<a href="../pages/Gore.html">GORE</a>:BODYPART:BY_CATEGORY:<a href="../pages/Horn.html">HORN</a>]，GORE = 攻击的名称，BODYPART:BY_CATEGORY:<a href="Horn.html">HORN</a> = 用角攻击（前提是生物有角）。</td></tr>
+<tr><td><a href="#ATTACK_TRIGGER">ATTACK_TRIGGER</a></td><td>种姓层</td><td>人口出口财富已创造财富</td><td>指定巨兽（<a href="../pages/Megabeast.html">megabeast</a>）或半巨兽（<a href="../pages/Semi-megabeast.html">semi-megabeast</a>）何时攻击要塞。所有要求都满足时攻击开始。设置为 0 禁用该触发。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="B">B</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#BABY">BABY</a></td><td>种姓层</td><td>整数（integer）</td><td>生物被视为儿童的年龄，默认为零。可以看作婴儿阶段的持续时间。</td></tr>
+<tr><td><a href="#BABYNAME">BABYNAME</a></td><td>种姓层</td><td>单数 复数（singular plural）</td><td>在种姓层为处于婴儿状态的生物定义新名称。非特定种姓的婴儿名见 [GENERAL_BABY_NAME]。</td></tr>
+<tr><td><a href="#BEACH_FREQUENCY">BEACH_FREQUENCY</a></td><td>种姓层</td><td>整数</td><td>生物可能搁浅（<a href="../pages/Beaching.html">beaching</a>），被困在岸边，最终因空气溺亡。数字表示发生频率。大概要求生物为 [<a href="../pages/Aquatic.html">AQUATIC</a>]。原版游戏中逆戟鲸（<a href="../pages/Orca.html">orca</a>）、抹香鲸和海刺水母使用。</td></tr>
+<tr><td><a href="#BENIGN">BENIGN</a></td><td>种姓层</td><td></td><td>生物默认非攻击性，永远不会被同伴或士兵自动交战，会逃离对自己不友好的任何生物，只有在变得狂怒时才会自卫。可以看作 [LARGE_PREDATOR] 标签的反面。驯服后，带此标签的动物对要塞防御无用。此标签与 [TRADE_CAPACITY] 是 [PACK_ANIMAL] 正常工作的前提；如果动物含有上述要求却没有此标签：商人装载的物品会在离开时被丢下。</td></tr>
+<tr><td><a href="#BIOME">BIOME</a></td><td>生物层</td><td>生物群系标记（<a href="../pages/Biome_token.html">biome token</a>）</td><td>选择生物可能出现的生态群系（<a href="Biome.html">biome</a>）。</td></tr>
+<tr><td><a href="#BLOOD">BLOOD</a></td><td>种姓层</td><td>&lt;材料标记&gt; &lt;材料状态&gt;</td><td>指定生物的血液由什么构成。</td></tr>
+<tr><td><a href="#BLOODSUCKER">BLOODSUCKER</a></td><td>种姓层</td><td></td><td>使生物有吸血鬼式行为；当其对鲜血的渴望足够大时，会吸食无意识受害者的血。在冒险模式中控制该生物时，可以随意进行。似乎是使生物在（世界内）被指认为夜之生物所必需的。</td></tr>
+<tr><td><a href="#BODY">BODY</a></td><td>种姓层</td><td>身体部位（<a href="../pages/Body_parts.html">body parts</a>）</td><td>从 OBJECT:<a href="../pages/Body.html">BODY</a> 文件（如 body_default.txt）抽取身体部位。示例：[BODY:BODY_WITH_HEAD_FLAG:<a href="../pages/Heart.html">HEART</a>:GUTS:<a href="../pages/Brain.html">BRAIN</a>:MOUTH]。这是 <a href="../pages/Purring_maggot.html">purring maggot</a>（呼噜幼虫）的身体。它创建一个身体：一个头、一颗心、一些内脏、一个脑和一张嘴。幼虫只需要这些。身体部位需要按顺序列出，使任何父部位出现在其连接的子部位之前。例如 [BODY:HEART:BODY_WITH_HEAD_FLAG] 会产生“<a href="../pages/Body_token.html">Body Token</a> Recognized But Could Not Connect: HEART”错误，因为 HEART 找不到任何 UPPERBODY(<a href="../pages/%s.html">s</a>) 连接。交换为 [BODY:BODY_WITH_HEAD_FLAG:HEART] 就修复了问题，因为 UPPERBODY 在 HEART 试图连接之前就创建了。如果身体未定义，该生物（或种姓）将被标记为 [DOES_NOT_EXIST]。[Verify]</td></tr>
+<tr><td><a href="#BODY_APPEARANCE_MODIFIER">BODY_APPEARANCE_MODIFIER</a></td><td>种姓层</td><td><a href="Attribute.html">ATTRIBUTE</a> lowest lower low median high higher highest（属性 最低…最高）</td><td>这些身体修正让单个生物有不同特征。对 HEIGHT、BROADNESS 和 LENGTH 而言，修正也是对单个生物 BODY_SIZE 的百分比改变。后面的七个数字给出区间分布。每个区间出现概率相等。示例：[BODY_APPEARANCE_MODIFIER:HEIGHT:90:95:98:100:102:105:110]。HEIGHT：标记要改变的身高。90:95:98:100:102:105:110：设定从最矮（平均身高 90 个百分点）到最高（110 个百分点）的生物变异范围。</td></tr>
+<tr><td><a href="#BODY_DETAIL_PLAN">BODY_DETAIL_PLAN</a></td><td>种姓层</td><td>PlanName 参数</td><td>从列出的 OBJECT:BODY_DETAIL_PLAN 文件（如 b_detail_plan_default.txt）加载计划。质量（<a href="../pages/Mass.html">mass</a>）应用 USE_MATERIAL_TEMPLATE，mass 改变 RELSIZE，改变身体部位位置，并允许定义组织层。组织层在这里按皮肤到骨头的顺序定义。示例：[BODY_DETAIL_PLAN:VERTEBRATE_TISSUE_LAYERS:<a href="../pages/Skin.html">SKIN</a>:<a href="../pages/Fat.html">FAT</a>:MUSCLE:<a href="../pages/Bone.html">BONE</a>:<a href="../pages/Cartilage.html">CARTILAGE</a>]。这创建狐狸的详细身体，用脊椎动物组织制成的皮肤、脂肪、肌肉、骨骼和软骨。幼虫只需要：[BODY_DETAIL_PLAN:EXOSKELETON_TISSUE_LAYERS:SKIN:FAT:MUSCLE]</td></tr>
+<tr><td><a href="#BODY_SIZE">BODY_SIZE</a></td><td>种姓层</td><td>年 日 体型</td><td>在给定年龄设定体型——体型以立方厘米计，对普通身体材料而言，大约等于生物以克计的平均体重。示例：[BODY_SIZE:0:0:10000] [BODY_SIZE:1:168:50000] [BODY_SIZE:12:0:220000]。这描述牛头怪（<a href="../pages/Minotaur.html">minotaur</a>）的体型。出生体型 10,000 cm<sup>3</sup>（约 10 kg）。1 岁零 168 天时 50,000 cm<sup>3</sup>（约 50 kg）。成年（12 岁）时 220,000 cm<sup>3</sup>，体重约 220 kg。</td></tr>
+<tr><td><a href="#BODYGLOSS">BODYGLOSS</a></td><td>种姓层</td><td>gloss（ gloss 条目）</td><td>用替换文本替换身体部位文本。从 OBJECT:BODY 文件（如 body_default.txt）抽取 gloss 信息。</td></tr>
+<tr><td><a href="#BONECARN">BONECARN</a></td><td>种姓层</td><td></td><td>生物是 [CARNIVORE]（食肉动物），也吃骨头。由于错误（<a href="../pages/Bug.html">Bug</a>：11069），目前吃骨头无法工作。</td></tr>
+<tr><td><a href="#BP_ADD_TYPE">BP_ADD_TYPE</a></td><td>种姓层</td><td></td><td>给身体部位添加类型——与 [SET_BP_GROUP] 一起使用。原版 DF 中，用于给某些生物的下半身添加类型 ‘GELDABLE’。</td></tr>
+<tr><td><a href="#BP_APPEARANCE_MODIFIER">BP_APPEARANCE_MODIFIER</a></td><td>种姓层</td><td><a href="../pages/Quality.html">QUALITY</a> lowest lower low median high higher highest</td><td>为所选 BP 组设定外观品质的可能性范围。例如：Eyes（眼睛）（CLOSE_SET、DEEP_SET、ROUND_VS_NARROW、LARGE_IRIS）、Lips（嘴唇）（THICKNESS）、Nose（鼻子）（BROADNESS、LENGTH、UPTURNED、CONVEX）、Ear（耳朵）（SPLAYED_OUT、HANGING_LOBES、BROADNESS、HEIGHT）、<a href="../pages/Tooth.html">Tooth</a>（牙齿）（GAPS）、<a href="../pages/Skull.html">Skull</a>（头骨）（HIGH_CHEEKBONES、BROAD_CHIN、JUTTING CHIN、SQUARE_CHIN）、Neck（脖子）（DEEP_VOICE、RASPY_VOICE）、<a href="../pages/Head.html">Head</a>（头部）（BROADNESS、HEIGHT）。</td></tr>
+<tr><td><a href="#BP_REMOVE_TYPE">BP_REMOVE_TYPE</a></td><td>种姓层</td><td></td><td>从身体部位移除类型。与 [SET_BP_GROUP] 一起使用。</td></tr>
+<tr><td><a href="#BUILDINGDESTROYER">BUILDINGDESTROYER</a></td><td>种姓层</td><td>1 或 2</td><td>允许生物摧毁家具和建筑。值 [1] 主要针对门、舱门、家具等。值 [2] 针对任何不是用 b + C 命令制造的东西。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="C">C</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#CAN_DO_INTERACTION">CAN_DO_INTERACTION</a></td><td>种姓层</td><td><a href="../pages/Interaction_token.html">interaction token</a>（交互标记）</td><td>该生物可以执行一个交互（<a href="../pages/Interaction.html">interaction</a>）。见交互标记（interaction token）。</td></tr>
+<tr><td><a href="#CAN_LEARN">CAN_LEARN</a></td><td>种姓层</td><td></td><td>生物获得技能并可以拥有职业。如果某文明成员（哪怕是宠物）有此标记，它就需要吃、喝和睡眠。注意，此标记使生物不能被冒险者吃掉，因此不建议用于未开化的怪物。缺乏此标记的冒险者可以分配但不能提升属性与技能。分配的技能在开始时会消失。至少有此标记或 [CAN_SPEAK] 标记的生物可以有价值观（<a href="../pages/Values.html">values</a>）与目标（goals）。</td></tr>
+<tr><td><a href="#CAN_SPEAK">CAN_SPEAK</a></td><td>种姓层</td><td></td><td>能说话。注意，这并非生物获得社交技能所必需，但在要塞模式中交朋友是必要的。至少有此标记或 [CAN_LEARN] 标记的生物可以有价值观与目标。作为要塞成员时，该生物在单位列表中显示为公民而非牲畜，除非它同时也是 [<a href="../pages/Pet.html">PET</a>] 或 [PET_EXOTIC]。</td></tr>
+<tr><td><a href="#CANNOT_CLIMB">CANNOT_CLIMB</a></td><td>种姓层</td><td></td><td>生物不能攀爬，即使它有可抓握部位。</td></tr>
+<tr><td><a href="#CANNOT_JUMP">CANNOT_JUMP</a></td><td>种姓层</td><td></td><td>生物不能跳跃。</td></tr>
+<tr><td><a href="#CANNOT_UNDEAD">CANNOT_UNDEAD</a></td><td>种姓层</td><td></td><td>表现像 [NOT_LIVING]，但 [OPPOSED_TO_LIFE] 生物会攻击它们。</td></tr>
+<tr><td><a href="#CANOPENDOORS">CANOPENDOORS</a></td><td>种姓层</td><td></td><td>已失效，因为门不能再设置为紧闭。</td></tr>
+<tr><td><a href="#CARNIVORE">CARNIVORE</a></td><td>种姓层</td><td></td><td>生物只吃肉。如果生物在世界生成中狂暴，它常会吞食所杀的人/动物。</td></tr>
+<tr><td><a href="#CASTE">CASTE</a></td><td>生物层</td><td>名称（<a href="../pages/Name.html">name</a>）</td><td>定义一个种姓（caste）。</td></tr>
+<tr><td><a href="#CASTE_ALTTILE">CASTE_ALTTILE</a></td><td>种姓层</td><td>图块编号或“字符”</td><td>特定种姓的 [ALTTILE]。需要 [CASTE_TILE]。</td></tr>
+<tr><td><a href="#CASTE_COLOR">CASTE_COLOR</a></td><td>种姓层</td><td>fg bg brightness（前景 背景 亮度）</td><td>特定种姓的 [<a href="Color.html">COLOR</a>]。</td></tr>
+<tr><td><a href="#CASTE_GLOWCOLOR">CASTE_GLOWCOLOR</a></td><td>种姓层</td><td>fg bg brightness</td><td>特定种姓的 [GLOWCOLOR]。</td></tr>
+<tr><td><a href="#CASTE_GLOWTILE">CASTE_GLOWTILE</a></td><td>种姓层</td><td>图块值或“字符”</td><td>特定种姓的 [GLOWTILE]。</td></tr>
+<tr><td><a href="#CASTE_NAME">CASTE_NAME</a></td><td>种姓层</td><td>单数 复数 形容词（singular plural adjective）</td><td>[NAME] 描述物种的名称，而 [CASTE_NAME] 命名物种的个体。与其他种姓特定描述不同，此标记是必需的，即使对没有单独种姓的生物也是如此。如未定义，生物不会出现在竞技场中，物种成员会被标记为“nothing（无）”。</td></tr>
+<tr><td><a href="#CASTE_PROFESSION_NAME">CASTE_PROFESSION_NAME</a></td><td>种姓层</td><td>单位类型标记（<a href="../pages/Profession.html">Profession</a>）单数 复数</td><td>特定种姓的 [PROFESSION_NAME]。</td></tr>
+<tr><td><a href="#CASTE_SOLDIER_ALTTILE">CASTE_SOLDIER_ALTTILE</a></td><td>种姓层</td><td>'性格'或图块编号</td><td>特定种姓的 [SOLDIER_ALTTILE]。需要 [CASTE_SOLDIER_TILE]。</td></tr>
+<tr><td><a href="#CASTE_SOLDIER_TILE">CASTE_SOLDIER_TILE</a></td><td>种姓层</td><td>'字符'或图块编号</td><td>特定种姓的 [CREATURE_SOLDIER_TILE]。</td></tr>
+<tr><td><a href="#CASTE_TILE">CASTE_TILE</a></td><td>种姓层</td><td>图块编号或“字符”</td><td>特定种姓的 [CREATURE_TILE]。</td></tr>
+<tr><td><a href="#CAVE_ADAPT">CAVE_ADAPT</a></td><td>种姓层</td><td></td><td>使生物发展出洞穴适应（<a href="../pages/Cave_adaptation.html">cave adaptation</a>）。使生物种族能卷入以“And the [<a href="../pages/Race.html">race</a>] saw <a href="../pages/The_Sun.html">the sun</a> and vomited on the spot!（而[种族]看到了太阳，当场呕吐了！）”结尾的笑话。</td></tr>
+<tr><td><a href="#CDI">CDI</a></td><td>种姓层</td><td>不固定（Varies）</td><td>在 [CAN_DO_INTERACTION] 标记之后指定交互细节。见交互标记。</td></tr>
+<tr><td><a href="#CHANGE_BODY_SIZE_PERC">CHANGE_BODY_SIZE_PERC</a></td><td>种姓层</td><td>整数</td><td>把体型乘以（整数）% 的系数。50 使体型减半，200 使其翻倍。</td></tr>
+<tr><td><a href="#CHANGE_FREQUENCY_PERC">CHANGE_FREQUENCY_PERC</a></td><td>生物层</td><td>整数</td><td>把频率乘以（整数）% 的系数。</td></tr>
+<tr><td><a href="#CHILD">CHILD</a></td><td>种姓层</td><td>整数</td><td>生物被视为成人的年龄——可以看作儿童阶段的持续时间。使生物的后代如果在童年被训练，可变得完全驯服。</td></tr>
+<tr><td><a href="#CHILDNAME">CHILDNAME</a></td><td>种姓层</td><td>单数 复数</td><td>在种姓层为处于儿童状态的生物定义新名称。非特定种姓的儿童名见 [GENERAL_CHILD_NAME]。</td></tr>
+<tr><td><a href="#CLUSTER_NUMBER">CLUSTER_NUMBER</a></td><td>生物层</td><td>最小 最大</td><td>每群生成的生物数量的最小/最大值。带此标记、且处于温带海洋和河流生物群系的害虫鱼会进行季节性迁徙。如未指定，默认为 1:1。</td></tr>
+<tr><td><a href="#CLUTCH_SIZE">CLUTCH_SIZE</a></td><td>种姓层</td><td>最小 最大</td><td>一次产下的卵数。</td></tr>
+<tr><td><a href="#COLONY_EXTERNAL">COLONY_EXTERNAL</a></td><td>种姓层</td><td></td><td>种姓 hover 在群体周围。</td></tr>
+<tr><td><a href="#COLOR">COLOR</a></td><td>生物层</td><td>前景 背景 亮度（foreground background brightness）</td><td>生物图块的颜色。（用法见 Color。）</td></tr>
+<tr><td><a href="#COMMON_DOMESTIC">COMMON_DOMESTIC</a></td><td>种姓层</td><td></td><td>与 [PET]、[PACK_ANIMAL]、[WAGON_PULLER] 和/或 [<a href="../pages/Mount.html">MOUNT</a>] 中任一结合时，生物 guaranteed（必然）被带有 [COMMON_DOMESTIC_PET]、[COMMON_DOMESTIC_PACK]、[COMMON_DOMESTIC_PULL] 和/或 [COMMON_DOMESTIC_MOUNT] 的文明分别驯化。这样的文明总能获得该生物，即使没有野生种群。此标记对 [<a href="../pages/Fanciful.html">FANCIFUL</a>] 生物无效。</td></tr>
+<tr><td><a href="#CONVERTED_SPOUSE">CONVERTED_SPOUSE</a></td><td>种姓层</td><td></td><td>该种姓物种中带有 [SPOUSE_CONVERTER] 和 [NIGHT_CREATURE_HUNTER] 标记的生物，会绑架合适性别的 [SPOUSE_CONVERSION_TARGET]，并把它们转化为带有 CONVERTED_SPOUSE 的种姓。</td></tr>
+<tr><td><a href="#COOKABLE_LIVE">COOKABLE_LIVE</a></td><td>种姓层</td><td></td><td>对此害虫生物设定，使其活着时也能像死后但未清理时一样被烹饪入餐。一些水生害虫如贻贝、牡蛎和洞穴龙虾使用。当前对非 [FISHITEM] 害虫应用时不能正确工作。错误：13200。</td></tr>
+<tr><td><a href="#CRAZED">CRAZED</a></td><td>种姓层</td><td></td><td>生物是“<a href="../pages/Berserk.html">berserk</a>（狂暴）”的，会攻击所有其他生物，同物种中也带有 CRAZED 标签的成员除外。它在单位列表中显示 Berserk。狂暴生物在世界生成中狂暴的频率远高于非狂暴者。原版游戏中狼人生物使用。</td></tr>
+<tr><td><a href="#COPY_TAGS_FROM">COPY_TAGS_FROM</a></td><td>特殊</td><td>生物 ID</td><td>复制另一个指定的生物。这会覆盖此前所做的任何定义；本质上，它使此生物与另一个相同，随后可加以修改。常与 [APPLY_CREATURE_VARIATION] 结合使用，从文件中导入标准变异。原版巨型动物与动物人就是这种组合的例子。</td></tr>
+<tr><td><a href="#CREATURE">CREATURE</a></td><td>生物层</td><td>生物 ID</td><td>一个唯一的、任意的标识符，开启每个新生物的定义，用于在其他标记和 <a href="../pages/Raws.html">raws</a> 中引用该生物。</td></tr>
+<tr><td><a href="#CREATURE_CLASS">CREATURE_CLASS</a></td><td>种姓层</td><td>classname（类名）</td><td>任意的生物分类——可设为任意值，但原版唯一的用途是 GENERAL_POISON（用于综合征（<a href="Syndrome.html">syndrome</a>））、EDIBLE_GROUND_BUG（用作 [GOBBLE_VERMIN_CLASS] 的目标）、MAMMAL 和 POISONOUS（两者均用于狗头人宠物资格）。如果生物有 REAL_WORLD_EXTINCT 类，它可以在世界生成中自定义其出现方式，并还会有一个生物类标记表示其存在的史前时期。一个生物可有多个类。使用生物类的标记全表：生物标记：[GOBBLE_VERMIN_CLASS]、[SENSE_CREATURE_CLASS]；交互标记：[IT_AFFECTED_CLASS]、[IT_IMMUNE_CLASS]；动物定义（<a href="../pages/Entity.html">Entity</a>）标记：[ANIMAL_CLASS]、[ANIMAL_FORBIDDEN_CLASS]；位置（Entity）标记：[ALLOWED_CLASS]；综合征标记：[SYN_AFFECTED_CLASS]、[SYN_IMMUNE_CLASS]、[CE_SENSE_CREATURE_CLASS]；灭绝标记：CAMBRIAN、CARBONIFEROUS、CENOZOIC、CRETACEOUS、DEVONIAN、JURASSIC、ORDOVICIAN、PERMIAN、SILURIAN、TRIASSIC。</td></tr>
+<tr><td><a href="#CREATURE_SOLDIER_TILE">CREATURE_SOLDIER_TILE</a></td><td>生物层</td><td>'字符'或图块编号</td><td>在其文明军事部门中活跃的生物会改用此图块。</td></tr>
+<tr><td><a href="#CREATURE_TILE">CREATURE_TILE</a></td><td>生物层</td><td>'字符'或图块编号</td><td>生物在 ASCII 模式中的符号。</td></tr>
+<tr><td><a href="#CREPUSCULAR">CREPUSCULAR</a></td><td>种姓层</td><td></td><td>设置时，生物在冒险模式中于黎明（4:30 AM 到 6:00 AM）与傍晚（8:00 PM 到 10:05 PM）出现。</td></tr>
+<tr><td><a href="#CURIOUSBEAST_EATER">CURIOUSBEAST_EATER</a></td><td>种姓层</td><td></td><td>允许生物从站点偷吃可食用物品。它会试图抓起食物立刻向地图边缘移动，在那里带着食物消失。如果生物在世界生成中狂暴，它常偷食物而不是攻击。被训练和驯服的该生物个体将不再表现此行为。</td></tr>
+<tr><td><a href="#CURIOUSBEAST_GUZZLER">CURIOUSBEAST_GUZZLER</a></td><td>种姓层</td><td></td><td>允许生物（非常快地）喝你的酒。或者把酒桶洒到地上。也影响该生物的不死版本。与食物或物品窃贼不同，饮料窃贼会在原地喝掉你的酒，而不是带着其中一件跑掉。被训练和驯服的个体将不再表现此行为。</td></tr>
+<tr><td><a href="#CURIOUSBEAST_ITEM">CURIOUSBEAST_ITEM</a></td><td>种姓层</td><td></td><td>允许生物偷东西（显然是它能找到的最高价值物品）。它会试图抓起一件有价值的物品立刻向地图边缘移动，在那里带着它消失——<a href="../pages/Kea.html">kea</a> 鸟以此臭名昭著。如果带有任一 CURIOUSBEAST 标记的生物把任何东西带出地图，即使是商队的驮兽，也会被报告为偷走了它携带的一切。如果生物在世界生成中狂暴，它常偷物品而不是攻击。与偷食物不同，偷了物品的动物会成为历史人物（historical figures），允许你后来在冒险模式中从它们那里找回该物品。被训练和驯服的个体将不再表现此行为。此外，使生物在进入战斗之前无法放下被搬运的物品。</td></tr>
+<tr><td><a href="#CV_ADD_TAG">CV_ADD_TAG</a></td><td>特殊</td><td>TAG NAME（标签名）</td><td>添加一个标签。与生物变异模板结合使用。</td></tr>
+<tr><td><a href="#CV_REMOVE_TAG">CV_REMOVE_TAG</a></td><td>特殊</td><td>TAG NAME</td><td>移除一个标签。与生物变异模板结合使用。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="D">D</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#DEMON">DEMON</a></td><td>种姓层</td><td></td><td>见于生成的恶魔（<a href="../pages/Demons.html">demons</a>）。至少有 1 个生成或自定义的恶魔必须有 [FLIER] 标记，恐怖尖叫事件才会触发。</td></tr>
+<tr><td><a href="#DESCRIPTION">DESCRIPTION</a></td><td>种姓层</td><td>文本（text）</td><td>生物类型的简要描述，查看生物描述/想法与偏好界面时显示。</td></tr>
+<tr><td><a href="#DIE_WHEN_VERMIN_BITE">DIE_WHEN_VERMIN_BITE</a></td><td>种姓层</td><td></td><td>使生物在攻击时死亡。蜜蜂用它模拟使用毒刺后死亡。</td></tr>
+<tr><td><a href="#DIFFICULTY">DIFFICULTY</a></td><td>种姓层</td><td>整数</td><td>增加冒险模式中的经验获得。难度 ≥11 的生物不会在冒险模式任务中被指派。原版半巨兽难度 5，巨兽难度 10。</td></tr>
+<tr><td><a href="#DIURNAL">DIURNAL</a></td><td>种姓层</td><td></td><td>设置时，生物只在冒险者模式白天（6:00 AM 到 8:00 PM）出现。</td></tr>
+<tr><td><a href="#DIVE_HUNTS_VERMIN">DIVE_HUNTS_VERMIN</a></td><td>种姓层</td><td></td><td>生物从空中俯冲猎食害虫。对驯服生物，其效果与 [HUNTS_VERMIN] 相同。见于游隼（peregrine falcons）。</td></tr>
+<tr><td><a href="#DOES_NOT_EXIST">DOES_NOT_EXIST</a></td><td>生物层</td><td></td><td>给生物添加此标记可防止它出现在生成的世界中（除非某文明标记为始终存在）。例如给狗添加，会导致世界生成中没有狗。也把它从物体测试竞技场的生成列表移除。与 [FANCIFUL] 结合时，无论如何仍会出现该生物的艺术描绘。原版人马、奇美拉和狮身鹰首兽使用。注意：标记为 DOES_NOT_EXIST 的生物仍可成功召唤，只要其 raws 中定义了身体[1]，或另一生物可变身为它。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="E">E</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#EBO_ITEM">EBO_ITEM</a></td><td>种姓层</td><td>物品标记 材料标记（ANY_HARD_STONE 可用于材料）</td><td>定义生物被屠宰时掉落的物品。与 [EXTRA_BUTCHER_OBJECT] 一起使用。</td></tr>
+<tr><td><a href="#EBO_SHAPE">EBO_SHAPE</a></td><td>种姓层</td><td>宝石形状（<a href="Gem.html">gem</a> <a href="../pages/Shape.html">shape</a>）</td><td>生物额外屠宰掉落物的形状。与 [EXTRA_BUTCHER_OBJECT] 一起使用。</td></tr>
+<tr><td><a href="#EGG_MATERIAL">EGG_MATERIAL</a></td><td>种姓层</td><td>&lt;材料标记&gt; &lt;材料状态&gt;</td><td>定义生物所产卵的材料组成。默认游戏中的产卵生物会定义 3 次，使用 LOCAL_CREATURE_MAT:EGGSHELL、LOCAL_CREATURE_MAT:EGG_WHITE，然后 LOCAL_CREATURE_MAT:EGG_YOLK。卵由蛋壳制成。可食性由蛋清或蛋黄上的标签决定，但它们否则不存在。</td></tr>
+<tr><td><a href="#EGG_SIZE">EGG_SIZE</a></td><td>种姓层</td><td>体型（<a href="../pages/Size.html">size</a>）</td><td>决定所产卵的体型。不影响孵化或烹饪，但更大的卵更重，根据搬运者力量可能搬运更久。</td></tr>
+<tr><td><a href="#EQUIPMENT_WAGON">EQUIPMENT_WAGON</a></td><td>生物层</td><td></td><td>使生物表现为一辆大 3×3 货车，负责运载贸易品，由两只 [WAGON_PULLER] 生物拉动，商人驾驶。</td></tr>
+<tr><td><a href="#EQUIPS">EQUIPS</a></td><td>种姓层</td><td></td><td>允许生物穿戴或使用物品。</td></tr>
+<tr><td><a href="#EVIL">EVIL</a></td><td>生物层</td><td></td><td>生物被视为邪恶，只出现在邪恶生态群系中。带有 [USE_EVIL_ANIMALS] 的文明可以驯化它们，无论异域状态如何。对洞穴生物除了限制驯服外没有效果。有邪恶生物的文明可以殖民邪恶地区。把邪恶生物列为主人口选项之一的文明，可能在冥界采矿灾难后出现，附带条件是恶魔掌权。该恶魔掌权者采用哪个贵族职位，规则尚不清楚。它要么选一个预定义职位，要么干脆自创一个。</td></tr>
+<tr><td><a href="#EXTRA_BUTCHER_OBJECT">EXTRA_BUTCHER_OBJECT</a></td><td>种姓层</td><td>BY_CATEGORY 或 BY_TYPE 或 BY_TOKEN 类型、类别或标记</td><td>生物被屠宰时掉落一件额外物品，由 [EBO_ITEM] 和 [EBO_SHAPE] 定义。默认生物的砂囊石（<a href="../pages/Gizzard.html">gizzard</a> <a href="../pages/Stones.html">stones</a>）使用。对某些材料，需要在种姓定义之后用 SELECT_CASTE:ALL 定义。错误：6355。</td></tr>
+<tr><td><a href="#EXTRACT">EXTRACT</a></td><td>种姓层</td><td>材料标记</td><td>定义一种生物提取物，可通过小型动物解剖获得。</td></tr>
+<tr><td><a href="#EXTRAVISION">EXTRAVISION</a></td><td>种姓层</td><td></td><td>生物无论眼睛是否工作都能看见，并有完整的 360 度视觉，使在战斗中从盲区打击该生物成为不可能。隐形的生物也会被看见，如使用“vanish（消失）”力量的有智慧不死生物。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="F">F</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#FANCIFUL">FANCIFUL</a></td><td>生物层</td><td></td><td>生物是传奇事物，所有文明都知道它——其材质不能被请求或偏好。此标签还增加一些艺术价值修正。一些生物使用。与 [COMMON_DOMESTIC] 冲突。</td></tr>
+<tr><td><a href="#FEATURE_ATTACK_GROUP">FEATURE_ATTACK_GROUP</a></td><td>种姓层</td><td></td><td>见于地下 animal-man 部落。行为不明。</td></tr>
+<tr><td><a href="#FEATURE_BEAST">FEATURE_BEAST</a></td><td>种姓层</td><td></td><td>见于遗忘兽（<a href="../pages/Forgotten_Beasts.html">forgotten beasts</a>）。大概使它如此行事：发动对要塞的地下攻击，或遇到时弹出消息[Verify]。在传奇模式条目中显示生物的 [DESCRIPTION]，并从 world_sites_and_pops 文件中隐藏该生物。不像生成的遗忘兽那样创建历史人物。需要指定生物生活的 [BIOME]，地表与地下生态群系都允许。与 [LARGE_ROAMING] 不叠加，两者都用则生物不生成。似乎与 [<a href="Demon.html">DEMON</a>] 不兼容，即使用于不同种姓。</td></tr>
+<tr><td><a href="#FEMALE">FEMALE</a></td><td>种姓层</td><td></td><td>使生物在生物学上为雌性，使其能生育后代——通常在种姓内指定。</td></tr>
+<tr><td><a href="#FIREIMMUNE">FIREIMMUNE</a></td><td>种姓层</td><td></td><td>使生物对 FIREBALL 与 FIREJET 攻击免疫，并允许它穿过熔岩或火焰等高温区，但本身并不使生物免疫于火焰燃烧的伤害作用，本身也不防止一般的热伤害或融化（这需要调整生物的身体材料——见龙的 raws 示例）。</td></tr>
+<tr><td><a href="#FIREIMMUNE_SUPER">FIREIMMUNE_SUPER</a></td><td>种姓层</td><td></td><td>像 [FIREIMMUNE]，但还使生物对 <a href="../pages/Dragonfire.html">DRAGONFIRE</a> 攻击免疫。</td></tr>
+<tr><td><a href="#FISHITEM">FISHITEM</a></td><td>种姓层</td><td></td><td>生物的尸体是一个单一的 FISH_RAW 食物物品，需要在鱼类加工场（<a href="Fishery.html">fishery</a>）清理（成 <a href="../pages/Fish.html">FISH</a> 物品）才能食用。清理前物品称为“<a href="../pages/Raw_fish.html">raw”。该食物在食物与库存界面归入“fish</a>（鱼）”，未清理时在库存中归入“raw <a href="Fish.html">fish</a>（生鱼）”（但不在食物界面显示）。没有此或 [COOKABLE_LIVE] 时，钓到的害虫会像非害虫生物一样变成食物，从单个钓到的害虫身上得到多个单位的食物（肉、脑、肺、眼、脾等）。这些食物单位被游戏归类为肉。</td></tr>
+<tr><td><a href="#FIXED_TEMP">FIXED_TEMP</a></td><td>种姓层</td><td>温度（<a href="../pages/Temperature.html">temperature</a>）</td><td>生物身体恒定处于此温度，加热或冷却周围区域。改变生物库存与所有相邻图块的温度，并带来所有由此暗示的效果——在足够高时可能引发野火。只要设定温度对生物构成材料无害，也使生物免疫极端高温或低温。有固定温度的生物的尸体与身体部位死后仍保持温度。注意温度 ≥12000 在要塞模式中可能引起寻路问题。</td></tr>
+<tr><td><a href="#FLEEQUICK">FLEEQUICK</a></td><td>种姓层</td><td></td><td>如卷入战斗，生物会在第一丝抵抗迹象时逃跑。原版游戏中狗头人使用。</td></tr>
+<tr><td><a href="#FLIER">FLIER</a></td><td>种姓层</td><td></td><td>允许生物飞行，与其 [BODY] 是否有翅膀无关。要塞模式寻路只部分纳入飞行——会飞生物需要存在一条陆地路径连接它们与某区域才能进入该区域，但只要有一条这样的路径存在，它们不必使用它，而是能在其上方飞过障碍。有此标记的有翼生物如果翅膀被致残或切断会失去飞行能力。没有此标记的有翼生物将无法飞行。（此语境的“翅膀”指有自身 FLIER 标记的任意身体部位。）驯服生物永远不会飞，即使本能飞。至少 1 个恶魔必须有 flier 标记，恐怖尖叫事件才会触发。</td></tr>
+<tr><td><a href="#FREQUENCY">FREQUENCY</a></td><td>生物层</td><td>数值，最大 100</td><td>[FREQUENCY] 值有两种用途。其一是决定生物在世界地图上的初始分布。每种生物被随机分配世界地图上单个 x、y 坐标，作为其分布的震中。以该 x、y 坐标为中心画一个曼哈顿半径等于 [FREQUENCY] 值除以 100 乘以世界地图大小的正方形。例如在 256×256 世界地图中，狮子可能被分配 14、112。狮子有 [FREQUENCY:5]，因此从狮子的 x、y 坐标向各方向移动 13 格画出一个正方形。这是狮子的“territory（领地）”。世界每个子区域会尝试填充野生生物列表。共有五个列表——[VERMIN_GROUNDER]、[VERMIN_SOIL]、[VERMIN_SOIL_COLONY]、[LARGE_ROAMING] 和 [LARGE_PREDATOR]，对应相关标记。游戏会为每个子区域的每个列表尝试放置七个生物，会选七个最近的有效生物。生物对子区域列表有效，若它有该列表所需标记、有该子区域生态群系的有效标记（例如 [<a href="../pages/Lion.html">lion</a>] 只能被选入 [BIOME:SAVANNA_TROPICAL]、[BIOME:GRASSLAND_TROPICAL] 和 [BIOME:SHRUBLAND_TROPICAL]），且其由随机震中与 [FREQUENCY] 半径定义的“领地”与该子区域重叠。这些列表随后决定玩法中哪些生物实际上能出现在该子区域中。上文有些例外。如果游戏无法填满列表的全部七个条目，会放弃重叠领地要求，简单地拉取最近的、带有正确标记与生态群系可用性的生物。反之，如果生物有震中却未出现在世界地图任一子区域的任何列表中，该生物会被分配到最近适当子区域的相关列表——意味着偶尔会有八个或更多生物的列表。这在较小世界中更常见，因为可分配的子区域更少。带 [<a href="../pages/Good.html">GOOD</a>] 和 [<a href="../pages/Evil.html">EVIL</a>] 标记的生物完全忽略震中分布系统。它们总能出现在 [GOOD] 或 [EVIL] 的适当生态群系中。[<a href="../pages/Savage.html">SAVAGE</a>] 并非如此，它更像生态群系标记。带 [UBIQUITOUS] 的生物有覆盖整幅地图的“领地”，无论其震中如何（尽管若有 7 个符合资格且震中更近的生物，仍可能不被选中）。[FREQUENCY] 的第二个用途是决定生物实际上在地图上出现的频率。在要塞模式中，游戏会以较有规律的波次尝试生成大型野生生物（带 [LARGE_ROAMING] 或 [LARGE_PREDATOR] 的生物）。这些波次包括 [LARGE_ROAMING]、[LARGE_ROAMING] 结合 [FLIER]、[LARGE_PREDATOR] 和 [CURIOUS_BEAST]——所以狮子不与 <a href="../pages/Gazelle.html">gazelle</a>（瞪羚）竞争选择。当游戏决定需要生成一波新的例如 [LARGE_ROAMING] 生物时，会从该子区域的可用列表中随机选一个生物，所有生物权重相等。选定后，它实际上对该生物的 [FREQUENCY] 掷 d100。如果 d100 ≤ 生物的 [FREQUENCY]，该生物生成。如果 d100 大于其 [FREQUENCY]，游戏回到相关列表再次选择。[UBIQUITOUS] 在此用途中相当于 [FREQUENCY:100]——即生物不可能通过不了 d100 检查，只要从列表选中必定生成。默认为 50。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="G">G</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#GAIT">GAIT</a></td><td>种姓层</td><td>&lt;<a href="../pages/Gait.html">gait</a> type&gt; &lt;gait name&gt; &lt;max <a href="../pages/Speed.html">speed</a>&gt; &lt;build up <a href="../pages/Time.html">time</a>&gt; &lt;max turning speed&gt; &lt;start speed&gt; &lt;energy expenditure&gt; &lt;gait flag(s)&gt;</td><td>定义生物移动所用的一种步态（gait）。更多信息见 Gait。具体来说，你大概想用现有的 STANDARD_X_GAITS 生物变异之一，如本小节所述。&lt;max speed&gt; 表示使用此步态可达的最大速度；&lt;start speed&gt; 表示开始以此步态移动时的速度；&lt;build up time&gt; 表示生物从 &lt;start speed&gt; 到 &lt;max speed&gt; 需要多久。例如值 10 表示在平坦地面直线移动 10 格即可达最大速度。&lt;max turning speed&gt; 表示突然改变运动方向时允许的最大速度。生物以高于此的速度转弯时速度会被降到 &lt;max turning speed&gt;。&lt;energy expenditure&gt; 表示该步态耗能。值越高生物越快疲劳。持续使用高强度步态最终会导致力竭和倒下。可用 NO_BUILD_UP 代替 &lt;start speed&gt; 值，使 &lt;max speed&gt; 在开始移动时即刻可达（等价于 &lt;build up time&gt; 0）。注意 &lt;build up time&gt; 与 &lt;max turning speed&gt; 若与此一起指定都会被忽略（NO_BUILD_UP 压过 &lt;build up time&gt; 并在转弯时保持 &lt;max speed&gt;，而 &lt;max turning speed&gt; 不能超过 &lt;max speed&gt;），所以只要两者一起省略就可以省略。&lt;start speed&gt; 可大于 &lt;max speed&gt;；此时移动中的生物会减速到 &lt;max speed&gt;。有效步态类型：WALK（地面正常移动）、CRAWL（趴着在地面移动）、<a href="../pages/Swim.html">SWIM</a>（在深度至少 4/7 的水或岩浆图块中移动）、<a href="../pages/Fly.html">FLY</a>（[FLIER] 生物在开阔空间移动）、<a href="../pages/Climb.html">CLIMB</a>（攀爬时移动）。有效步态标志：<a href="../pages/Agility.html">AGILITY</a>（按生物敏捷数值增减移动速度）、<a href="../pages/Strength.html">STRENGTH</a>（按力量数值增减）、LAYERS_SLOW（使 THICKENS_ON_ENERGY_STORAGE 与 THICKENS_ON_STRENGTH 组织层按厚度减缓移动；加 STRENGTH 步态标志抵消后者层的影响）、STEALTH_SLOWS: &lt;percentage&gt;（生物潜行时按指定百分比减缓移动）。</td></tr>
+<tr><td><a href="#GENERAL_BABY_NAME">GENERAL_BABY_NAME</a></td><td>生物层</td><td>单数 复数</td><td>像 [BABYNAME]，但无论种姓都适用。</td></tr>
+<tr><td><a href="#GENERAL_CHILD_NAME">GENERAL_CHILD_NAME</a></td><td>生物层</td><td>单数 复数</td><td>像 [CHILDNAME]，但无论种姓都适用。</td></tr>
+<tr><td><a href="#GENERAL_MATERIAL_FORCE_MULTIPLIER">GENERAL_MATERIAL_FORCE_MULTIPLIER</a></td><td>种姓层</td><td>值 A 值 B</td><td>功能与 [MATERIAL_FORCE_MULTIPLIER] 相同，但适用于所有攻击而非仅涉及特定材料的攻击。似乎被 MATERIAL_FORCE_MULTIPLIER 覆盖（例如狼人生物用这两个标记对所有材料提供抗性，只有一个例外它们特别脆弱）。</td></tr>
+<tr><td><a href="#GENERATED">GENERATED</a></td><td>生物层</td><td></td><td>见于程序生成的生物，如遗忘兽、泰坦、恶魔、天使和夜之生物。不能在用户定义的 raws 中指定。</td></tr>
+<tr><td><a href="#GETS_INFECTIONS_FROM_ROT">GETS_INFECTIONS_FROM_ROT</a></td><td>种姓层</td><td></td><td>使生物从坏死组织感染。</td></tr>
+<tr><td><a href="#GETS_WOUND_INFECTIONS">GETS_WOUND_INFECTIONS</a></td><td>种姓层</td><td></td><td>使生物的伤口如果不及时治疗会感染。</td></tr>
+<tr><td><a href="#GLOWCOLOR">GLOWCOLOR</a></td><td>生物层</td><td>前景 背景 亮度</td><td>生物 [GLOWTILE] 的颜色。</td></tr>
+<tr><td><a href="#GLOWTILE">GLOWTILE</a></td><td>生物层</td><td>ASCII 字符</td><td>如有，存在在黑暗中发光（一般用于冒险者模式）。当其被黑暗遮住视线时，该图块替换存在当前的图块。狗头人的默认设置（黄色引号）提供很好的“发光眼睛”效果。游戏也硬编码：如果生物失去一只眼，自动把引号 GLOWTILES 转换为撇号。这在通用生物层工作——种姓特定的发光图块改用 [CASTE_GLOWTILE]。</td></tr>
+<tr><td><a href="#GNAWER">GNAWER</a></td><td>种姓层</td><td>动词（verb）</td><td>生物能并会用指定的动词，啃穿由其材料（通常木头）制成的动物陷阱和笼子逃出。</td></tr>
+<tr><td><a href="#GOBBLE_VERMIN_CLASS">GOBBLE_VERMIN_CLASS</a></td><td>种姓层</td><td>类（class）</td><td>生物吃指定类的害虫。</td></tr>
+<tr><td><a href="#GOBBLE_VERMIN_CREATURE">GOBBLE_VERMIN_CREATURE</a></td><td>种姓层</td><td>生物 种姓</td><td>生物吃指定的害虫。</td></tr>
+<tr><td><a href="#GO_TO_END">GO_TO_END</a></td><td>特殊</td><td></td><td>使用现有生物的标签时，把新标签插入生物的末尾。</td></tr>
+<tr><td><a href="#GO_TO_START">GO_TO_START</a></td><td>特殊</td><td></td><td>使用现有生物的标签时，把新标签插入生物的开头。</td></tr>
+<tr><td><a href="#GO_TO_TAG">GO_TO_TAG</a></td><td>特殊</td><td></td><td>使用现有生物的标签时，把新标签插入指定标签之前。</td></tr>
+<tr><td><a href="#GOOD">GOOD</a></td><td>生物层</td><td></td><td>生物被视为善良，只出现在善良生态群系——例如独角兽。带有 [USE_GOOD_ANIMALS] 的文明可以驯化它们，无论异域状态如何。对洞穴生物除了限制驯服外没有效果。有善良生物的文明可以在世界生成中殖民善良地区。</td></tr>
+<tr><td><a href="#GRASSTRAMPLE">GRASSTRAMPLE</a></td><td>种姓层</td><td>值</td><td>该值决定生物踩过时草被踩踏的速度——值 0 使生物从不损坏草，值 100 使草以尽可能快的速度被踩踏。默认为 5。</td></tr>
+<tr><td><a href="#GRAVITATE_BODY_SIZE">GRAVITATE_BODY_SIZE</a></td><td>种姓层</td><td>目标值</td><td>用于生物变异。此标记把成年体型改为旧成年体型与目标值的平均，并按相同系数缩放所有中间生长阶段。</td></tr>
+<tr><td><a href="#GRAZER">GRAZER</a></td><td>种姓层</td><td>数值</td><td>生物是食草动物——如果在要塞模式中驯服，需要牧场才能生存。数值越高，需要进食的频率越低。0.40.12 起不再使用，已由 [STANDARD_GRAZER] 替换以修复错误 4113。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="H">H</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#HABIT">HABIT</a></td><td>种姓层</td><td>类型 概率（type probability）</td><td>定义生物的某些行为。习惯类型有：COLLECT_TROPHIES、COOK_PEOPLE、COOK_VERMIN、GRIND_VERMIN、COOK_BLOOD、GRIND_BONE_MEAL、EAT_BONE_PORRIDGE、USE_ANY_MELEE_WEAPON、GIANT_NEST、COLLECT_WEALTH。这些需要生物有 [<a href="../pages/Lair.html">LAIR</a>] 才能正常工作，且似乎对不是 [<a href="../pages/Semimegabeast.html">SEMIMEGABEAST</a>]、[MEGABEAST] 或 [NIGHT_CREATURE_HUNTER] 的生物不起作用。</td></tr>
+<tr><td><a href="#HABIT_NUM">HABIT_NUM</a></td><td>种姓层</td><td>数值或 TEST_ALL</td><td>“If you set HABIT_NUM to a number, it should give you that exact number of habits according to the weights.”[1]（如果你把 HABIT_NUM 设为数值，应按权重精确给你那个数量的习惯。）所有 HABIT 列表都以 [HABIT_NUM:TEST_ALL] 开头。</td></tr>
+<tr><td><a href="#HAS_NERVES">HAS_NERVES</a></td><td>种姓层</td><td></td><td>生物的肌肉里有神经。切断肌肉组织会切断运动与感觉神经，使肢体失效。</td></tr>
+<tr><td><a href="#HASSHELL">HASSHELL</a></td><td>种姓层</td><td></td><td>生物有壳。似乎不再使用——旧版本遗留物。</td></tr>
+<tr><td><a href="#HIVE_PRODUCT">HIVE_PRODUCT</a></td><td>生物层</td><td>数值 时间 物品标记（number time item tokens）</td><td>养蜂采集的产品是什么。</td></tr>
+<tr><td><a href="#HOMEOTHERM">HOMEOTHERM</a></td><td>种姓层</td><td>数值或 NONE</td><td>默认为‘NONE’。生物的正常体温。与固定材料温度不同，生物死亡时停止维持温度。对生物提供对环境温度的轻微防护。</td></tr>
+<tr><td><a href="#HUNTS_VERMIN">HUNTS_VERMIN</a></td><td>种姓层</td><td></td><td>生物猎杀附近的害虫，在地面或库存中有食物的地方随机行走，检查可能的 [VERMIN_EATER] 害虫，但也会杀死任何其他害虫。不要给打算在要塞模式中扮演的有智慧实体加此标记，因为它会阻止它们自己进食。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="I">I</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#IMMOBILE">IMMOBILE</a></td><td>种姓层</td><td></td><td>生物不能移动。见于海绵。也使生物在要塞模式中无法繁殖（<a href="../pages/Male.html">MALE</a> 与 <a href="../pages/Female.html">FEMALE</a> 都受影响，如果一方是 IMMOBILE，则不会繁殖）。</td></tr>
+<tr><td><a href="#IMMOBILE_LAND">IMMOBILE_LAND</a></td><td>种姓层</td><td></td><td>生物在陆地上不能移动。只对不能在陆地上呼吸的 [AQUATIC] 生物有效。</td></tr>
+<tr><td><a href="#IMMOLATE">IMMOLATE</a></td><td>种姓层</td><td></td><td>生物辐射火焰。它会点燃、并可能完全摧毁生物所站的物品。还使害虫有高概率从任意易燃材料制成的动物陷阱和笼子中逃出（具体指可被岩浆点燃的那些）。</td></tr>
+<tr><td><a href="#INTELLIGENT">INTELLIGENT</a></td><td>种姓层</td><td></td><td>[CAN_SPEAK] + [CAN_LEARN] 的别名。</td></tr>
+<tr><td><a href="#ITEMCORPSE">ITEMCORPSE</a></td><td>种姓层</td><td>物品标记 材料标记</td><td>决定生物是否留下一具非标准尸体（即木头、雕像、栏杆、石块、一摊液体等）。伦理（<a href="../pages/Ethics.html">Ethics</a>）可能阻止在工作或反应中实际使用该物品。</td></tr>
+<tr><td><a href="#ITEMCORPSE_QUALITY">ITEMCORPSE_QUALITY</a></td><td>种姓层</td><td>数值</td><td>留下的物品型尸体的品质。有效值：0 普通、1 精制、2 精细制作、3 优良、4 卓越、5 大师之作。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="L">L</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#LAIR">LAIR</a></td><td>种姓层</td><td>类型 概率</td><td>见于巨兽、半巨兽和夜之生物。生物会寻找此类地点并将其作为巢穴（lairs）。巢穴类型有：SIMPLE_BURROW、SIMPLE_MOUND、WILDERNESS_LOCATION、<a href="../pages/Shrine.html">SHRINE</a>、<a href="../pages/Labyrinth.html">LABYRINTH</a>。</td></tr>
+<tr><td><a href="#LAIR_CHARACTERISTIC">LAIR_CHARACTERISTIC</a></td><td>种姓层</td><td>特征 概率（characteristic probability）</td><td>定义生物巢穴的某些特征。唯一有效的特征是 HAS_DOORS。</td></tr>
+<tr><td><a href="#LAIR_HUNTER">LAIR_HUNTER</a></td><td>种姓层</td><td></td><td>此生物会主动在其巢穴中猎杀冒险者。</td></tr>
+<tr><td><a href="#LAIR_HUNTER_SPEECH">LAIR_HUNTER_SPEECH</a></td><td>种姓层</td><td><a href="../pages/Speech_file.html">speech file</a>（言语文件）</td><td>此生物在巢穴中猎杀冒险者时说什么。</td></tr>
+<tr><td><a href="#LARGE_PREDATOR">LARGE_PREDATOR</a></td><td>种姓层</td><td></td><td>会攻击比自己小的其他生物。驯服的大型捕食者仍会攻击野生动物。在要塞模式中，任意给定地图只出现一组“大型捕食者”（在“savage（野蛮）”地图上可能两组）。在冒险者模式中，大型捕食者会试图伏击并攻击你（你的队伍会反击）。驯服后，大型捕食者对敌人倾向于比非大型捕食者更具攻击性，使其成为动物军的好选择。它们可能在世界生成中狂暴，冒险者可能接到杀死它们的任务。另外，开始要塞时，它们可能在引言段落中被提及，如“ere the <a href="../pages/Wolves.html">wolves</a> get <a href="../pages/Hungry.html">hungry</a>.”。单个生态群系支持 7 种大型捕食者物种，随机挑选并对其 [FREQUENCY] 掷 d100，直到 7 个槽位填满。与 [PACK_ANIMAL] 因技术细节不兼容，如包含：即使存在 [TRADE_CAPACITY]，进入地图时搬运的物品也可能被丢弃，不同于商人离开时。</td></tr>
+<tr><td><a href="#LARGE_ROAMING">LARGE_ROAMING</a></td><td>生物层</td><td></td><td>这是允许生物作为野生动物在适当生态群系中生成的核心必要标签。需要指定生物生成的 [BIOME]。不需要指定频率、种群数或群数。此标签与 [MEGABEAST]、[SEMIMEGABEAST] 或 [NIGHT_CREATURE_HUNTER] 叠加；与其中之一一起用，生物会既作为 <a href="../pages/Boss.html">boss</a> 又作为野生动物生成。此标签与 [FEATURE_BEAST] 不叠加，两者都用则生物不生成。此标签不受 [DEMON] 影响。大型漫游者不能在池塘生物群系生成，因为它们不与地图边缘相连且太小，由于错误它们在冒险者模式中也不会在那里生成——湖泊或河流生物群系是合适替代。</td></tr>
+<tr><td><a href="#LAYS_EGGS">LAYS_EGGS</a></td><td>种姓层</td><td></td><td>生物产卵而非生下活幼崽。</td></tr>
+<tr><td><a href="#LAYS_UNUSUAL_EGGS">LAYS_UNUSUAL_EGGS</a></td><td>种姓层</td><td>物品标记 材料标记</td><td>生物产下指定的物品而非普通卵。</td></tr>
+<tr><td><a href="#LIGAMENTS">LIGAMENTS</a></td><td>种姓层</td><td>材料标记 愈合速率（<a href="../pages/Healing.html">healing</a> rate）</td><td>生物在其 [CONNECTIVE_TISSUE_ANCHOR] 组织（默认骨或几丁质）中有韧带。切断骨/几丁质组织会切断韧带，如果目标是肢体则使运动功能失效。</td></tr>
+<tr><td><a href="#LIGHT_GEN">LIGHT_GEN</a></td><td>种姓层</td><td></td><td>带有此标签的害虫即使在夜里对冒险者也仍可见。带此标记的地下害虫在要塞模式玩法中，会在未暴露和未揭示的洞穴层中闪烁。</td></tr>
+<tr><td><a href="#LISP">LISP</a></td><td>种姓层</td><td></td><td>生物使用“sssssnake talk（蛇语）”（说话时乘以 'S'——“My name isss Recisssiz.”）。原版游戏中蛇人（serpent men）与爬虫人（reptile men）使用。发音相同的 C（依单词而定）不受此标记影响。</td></tr>
+<tr><td><a href="#LITTERSIZE">LITTERSIZE</a></td><td>种姓层</td><td>最小 最大</td><td>决定每次生育的后代数量；默认 1-3，原版 raws 不使用。另见 [MULTIPLE_LITTER_RARE]。</td></tr>
+<tr><td><a href="#LOCAL_POPS_CONTROLLABLE">LOCAL_POPS_CONTROLLABLE</a></td><td>生物层</td><td></td><td>允许你在冒险者模式中扮演该物种的野生动物。阻止商队贸易此生物的（驯服）个体。</td></tr>
+<tr><td><a href="#LOCAL_POPS_PRODUCE_HEROES">LOCAL_POPS_PRODUCE_HEROES</a></td><td>生物层</td><td></td><td>该物种的野生动物可能偶尔加入文明。阻止商队贸易此生物的（驯服）个体。</td></tr>
+<tr><td><a href="#LOCKPICKER">LOCKPICKER</a></td><td>种姓层</td><td></td><td>使生物能在要塞模式中打开设为禁止的门。</td></tr>
+<tr><td><a href="#LOOSE_CLUSTERS">LOOSE_CLUSTERS</a></td><td>生物层</td><td></td><td>生物如有此标签会散开，没有则会形成紧密的群。</td></tr>
+<tr><td><a href="#LOW_LIGHT_VISION">LOW_LIGHT_VISION</a></td><td>种姓层</td><td>数值</td><td>决定生物在黑暗中看得多好——越高越好。矮人有 10000，相当于完美夜视。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="M">M</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#MAGICAL">MAGICAL</a></td><td>种姓层</td><td></td><td>据 <a href="../pages/Toady_One.html">Toady One</a> 说，这与 [AT_PEACE_WITH_WILDLIFE] 完全可互换，可能在游戏非常早期的版本中被游荡的巫师，或曾被精灵动画化的 ent 型树生物使用。[2]</td></tr>
+<tr><td><a href="#MAGMA_VISION">MAGMA_VISION</a></td><td>种姓层</td><td></td><td>生物能在岩浆中浸没时看见。</td></tr>
+<tr><td><a href="#MALE">MALE</a></td><td>种姓层</td><td></td><td>使生物在生物学上为雄性；通常在种姓内声明。</td></tr>
+<tr><td><a href="#MANNERISM_*">MANNERISM_*</a></td><td>种姓层</td><td>occasionally 身体部位</td><td>给生物档案添加一个可能的举止（<a href="../pages/Mannerism.html">mannerism</a>）。更多信息见生物举止标记（<a href="../pages/Creature_mannerism_token.html">creature mannerism token</a>）。</td></tr>
+<tr><td><a href="#MATERIAL">MATERIAL</a></td><td>生物层</td><td>材料 ID（<a href="Material.html">material</a> id）</td><td>开始定义一种新的本地材料。随后用标准材料定义标记来定义该材料。任何生物最多可定义 200 种材料。</td></tr>
+<tr><td><a href="#MATERIAL_FORCE_MULTIPLIER">MATERIAL_FORCE_MULTIPLIER</a></td><td>种姓层</td><td>材料标记 值 A 值 B</td><td>当被指定材料制成的武器击打时，施加的力量乘以 A/B，从而使生物对该材料更易或更不易受伤。例如 A 为 2、B 为 1 时，所定义材料的力量翻倍。A 为 1、B 为 2 时减半。另见 [GENERAL_MATERIAL_FORCE_MULTIPLIER]，可使这种效果适用于所有材料。</td></tr>
+<tr><td><a href="#MATUTINAL">MATUTINAL</a></td><td>种姓层</td><td></td><td>设置时，生物只在冒险者模式黎明（4:30 AM 到 6:00 AM）出现。</td></tr>
+<tr><td><a href="#MAXAGE">MAXAGE</a></td><td>种姓层</td><td>最小 最大</td><td>决定生物的自然寿命，使用指定的最小与最大年龄值（以年计）。每个带此标记的单个生物，都会被生成一个预定的死亡日期（计算精确到 <a href="../pages/Tick.html">tick</a>！），在这些值之间，如活得够久将在届时老死。注意，任意给定年龄的死亡概率不会随生物变老而增加[3]。缺乏此标记的生物天然不死。NO_AGING 综合征标签会防止老死发生。另注意，在文明生物中，缺乏此标记的种姓会拒绝与有此标记者结婚，反之亦然。</td></tr>
+<tr><td><a href="#MEANDERER">MEANDERER</a></td><td>种姓层</td><td></td><td>使生物缓慢地四处闲逛，除非它在战斗中或执行工作。与 [CAN_LEARN] 结合时，会严重影响其寻路并导致生物在不执行任何任务时极慢移动。此问题地影响基于动物的动物人与战争训练动物。错误：9588。截至 52.05 版，漫游行为不再适用于动物人与为战争或狩猎训练的动物。</td></tr>
+<tr><td><a href="#MEGABEAST">MEGABEAST</a></td><td>种姓层</td><td></td><td>一个“<a href="Boss.html">boss</a>（首领）”生物；世界生成中创建少量这种生物，它们的历史与后代（如有）会在世界生成中被追踪（而非单纯‘生成’），并会偶尔狂暴，若多次攻击同一地点可能导致崇拜。其存在与数量还会影响世界年龄名称。在要塞模式中出现时，会有弹出消息宣布其到来。即使被驯服后仍对要塞军方敌对。错误：10731。详情见巨兽页面。需要指定生物生活的 [BIOME]。地下生态群系似乎不允许。与 [LARGE_ROAMING] 一起用时，生物会既作为历史首领又作为野生动物生成。</td></tr>
+<tr><td><a href="#MENT_ATT_CAP_PERC">MENT_ATT_CAP_PERC</a></td><td>种姓层</td><td>ATTRIBUTE 标记 上限 %</td><td>默认 200。意思是你能把属性提升到其起始值的 200%（或若平均值更高，则平均值加起始值）。</td></tr>
+<tr><td><a href="#MENT_ATT_RANGE">MENT_ATT_RANGE</a></td><td>种姓层</td><td>ATTRIBUTE lowest lower low median high higher highest</td><td>设定精神属性的数值范围（0-5000）。所有精神属性范围默认为 200:800:900:1000:1100:1300:2000。</td></tr>
+<tr><td><a href="#MENT_ATT_RATES">MENT_ATT_RATES</a></td><td>种姓层</td><td>ATTRIBUTE 用以提升的标记成本 未使用计数器速率 生锈计数器速率 降级计数器速率</td><td>精神属性的获得/衰减速率。最后三个槽位数字越小衰减发生越快。默认 500:4:5:4。</td></tr>
+<tr><td><a href="#MILKABLE">MILKABLE</a></td><td>种姓层</td><td>材料标记 频率（<a href="../pages/Material_token.html">material token</a> frequency）</td><td>允许生物在 <a href="../pages/Farmer&#x27;s_Workshop.html">farmer's workshop</a>（农民作坊）被挤奶。频率是生物需要“recharge（恢复）”的 tick 数（即再次被挤奶前需要过去多久）。对有 <a href="../pages/Sentience.html">sentience</a>（感知）的生物不起作用，无论伦理如何。</td></tr>
+<tr><td><a href="#MISCHIEVIOUS">MISCHIEVIOUS</a></td><td>种姓层</td><td></td><td>[MISCHIEVOUS] 的别名。</td></tr>
+<tr><td><a href="#MISCHIEVOUS">MISCHIEVOUS</a></td><td>种姓层</td><td></td><td>生物潜行生成，会试图潜入要塞，拉动遇到的任何杠杆。在被公民发现前，它在地图与单位列表中不可见，发现时游戏会暂停并把视角重新居中到该生物。原版游戏中贪玩小妖（<a href="../pages/Gremlins.html">gremlins</a>）使用。“They go on little <a href="../pages/Missions.html">missions</a> to mess with various <a href="../pages/Fortress.html">fortress</a> <a href="../pages/Buildings.html">buildings</a>, not just levers.”（它们会进行小任务去搞乱要塞各种建筑，不只是杠杆。）</td></tr>
+<tr><td><a href="#MODVALUE">MODVALUE</a></td><td>种姓层</td><td></td><td>似乎不再使用。</td></tr>
+<tr><td><a href="#MOUNT">MOUNT</a></td><td>种姓层</td><td></td><td>生物可作坐骑（mount）。在要塞模式中玩家无用处，但敌方围攻部队可能带着骑兵到来。坐骑在冒险者模式中可用。</td></tr>
+<tr><td><a href="#MOUNT_EXOTIC">MOUNT_EXOTIC</a></td><td>种姓层</td><td></td><td>生物可作坐骑，但文明在世界生成中无某些例外不能驯化它。</td></tr>
+<tr><td><a href="#MULTIPART_FULL_VISION">MULTIPART_FULL_VISION</a></td><td>种姓层</td><td></td><td>允许生物拥有全方位视觉，只要它有多个能看见的头。</td></tr>
+<tr><td><a href="#MULTIPLE_LITTER_RARE">MULTIPLE_LITTER_RARE</a></td><td>种姓层</td><td></td><td>使物种通常每次生育一胎单仔，有 1/500 的概率按常规使用 [LITTERSIZE]。需要 [FEMALE]。</td></tr>
+<tr><td><a href="#MUNDANE">MUNDANE</a></td><td>生物层</td><td></td><td>标记生物是现实生活中真实存在的生物。目前仅用于年龄名称。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="N">N</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#NAME">NAME</a></td><td>生物层</td><td>单数 复数 形容词</td><td>该类型任意生物的通用名称——用于抽象指代该物种，如默认材料前缀。标记单个生物需用 [CASTE_NAME]。如未定义，游戏会把生物标为“nothing”。形容词用法示例：“super <a href="../pages/Dwarven.html">dwarven</a> strength（超矮人力量）”“the dwarven <a href="../pages/Hillocks.html">hillocks</a> of X（X 的矮人丘陵聚落）”。神祇物种如“feline <a href="../pages/Deity.html">deity</a>（猫科神祇）”。世界生成中的巨兽攻击。一只多条龙是“draconic rampage（龙之狂暴）”。</td></tr>
+<tr><td><a href="#NATURAL">NATURAL</a></td><td>种姓层</td><td></td><td>动物被视为自然的。NATURAL 动物不会与带有 [AT_PEACE_WITH_WILDLIFE] 的生物交战，除非它们是敌对实体成员，反之亦然。</td></tr>
+<tr><td><a href="#NATURAL_ANIMAL">NATURAL_ANIMAL</a></td><td>种姓层</td><td></td><td>[NATURAL] 的别名。</td></tr>
+<tr><td><a href="#NATURAL_SKILL">NATURAL_SKILL</a></td><td>种姓层</td><td>技能标记 值</td><td>生物天生以此等级拥有指定技能——即它以此等级开始，且该技能永不会生锈到其下。值 15 即传奇。</td></tr>
+<tr><td><a href="#NIGHT_CREATURE">NIGHT_CREATURE</a></td><td>种姓层</td><td></td><td>带有此标记的生物可以表现为实验品（experiments）。使生物算作 [NOT_LIVING]。杀死带此标记的生物提供 1 点“<a href="../pages/Hero.html">hero</a>（英雄）”声誉。在传奇模式中，把生物描述加入其历史人物的初始摘要。人们会把带此标记的生物当作夜之生物（natch）看待。在冒险者模式中，涉及这些单位的伏击会说“<a href="../pages/Night_creature.html">Night creature</a>!”而非“<a href="../pages/Ambush.html">Ambush</a>!”。阻止 [LARGE_PREDATOR] 使能的生物行为。移除 [LOCAL_POPS_PRODUCE_HEROES] 施加的高 nature 值检查。阻止 AI 使用 ANIMATE 交互，除非新动画化的 [OPPOSED_TO_LIFE] 不死生物不会攻击它们。检查具体为单位是否是：鬼魂、已动画化的单位、通过 [CE_ADD_TAG] 被添加了 [NO_AGING] 标记的单位。（这允许默认排除精灵和哥布林，除非被复活为有智慧不死生物。）</td></tr>
+<tr><td><a href="#NIGHT_CREATURE_BOGEYMAN">NIGHT_CREATURE_BOGEYMAN</a></td><td>种姓层</td><td></td><td>带此标记的生物可以在冒险者模式的夜魔人（<a href="../pages/Bogeyman.html">bogeyman</a>）伏击中出现，采用经典夜魔人的特质，如跟踪冒险者、黎明时蒸发。这些特质不会在 <a href="Bogeyman.html">bogeyman</a> 伏击之外显现（如作巨兽或文明存在时遇到）。此外，它们的尸体与被切下的身体部位不久后会变成烟。注意，在高级世界生成中把“Bogeyman 类型数”设为 0 只会移除随机生成的夜魔人。</td></tr>
+<tr><td><a href="#NIGHT_CREATURE_EXPERIMENTER">NIGHT_CREATURE_EXPERIMENTER</a></td><td>种姓层</td><td></td><td>见于一些死灵术士（necromancers）。带此标签的生物可能周期性地在幕后“perform horrible experiments（进行可怕的实验）”，期间可对附近活物使用带有 [I_SOURCE:<a href="../pages/Experiment.html">EXPERIMENT</a>] 标签的、针对生物的交互。世界生成时会生成一份程序生成的实验品列表，允许死灵术士把活人与动物变成食尸鬼（ghouls）和其他实验生物，这些会自动对所有实验者可用；似乎无法阻止。你可以模入自定义实验交互，但由于生成实验品数量大，很少用到。</td></tr>
+<tr><td><a href="#NIGHT_CREATURE_HUNTER">NIGHT_CREATURE_HUNTER</a></td><td>种姓层</td><td></td><td>见于夜巨魔（night trolls）与狼人生物（<a href="../pages/Werebeasts.html">werebeasts</a>）。意味着该生物是夜之生物，并在传奇模式条目中显示其描述。生物始终敌对，会对附近任何生物（其自身种族成员除外）发动不留情面的战斗。[Verify] 注意，此标签不覆盖生物在要塞模式中的正常行为（除上述攻击性外），也不会阻止它逃离它发起的战斗。它还会把生物的材料从库存设置列表中移除，使其无论设置如何都存放在那里。与 [LARGE_ROAMING] 叠加时，生物会既作为历史猎手又作为野生动物生成；这需要指定生物生活的 [BIOME]，允许地下生态群系。此标签造成狼人生物在世界生成中的通常行为，即被诅咒后逃离城镇、从巢穴发动突袭。如果神祇诅咒中缺此标签，被诅咒者会被像吸血鬼一样逐出城镇。与 SPOUSE_CONVERTER 配对时，世界生成中会创建极小种群的此生物（有时仅一个个体），其历史会被追踪（即它们不会后来自然生成，必须生孩子或转化其他生物来增加数量）。生物会定居于巢穴并在世界生成中狂暴。它会主动寻找潜在的转化目标，绑架、转化并与之生孩子（如可能）。</td></tr>
+<tr><td><a href="#NIGHT_CREATURE_NIGHTMARE">NIGHT_CREATURE_NIGHTMARE</a></td><td>种姓层</td><td></td><td>见于噩梦（nightmares）。带此标记生物的尸体与被切下的身体部位不久后会变成烟。</td></tr>
+<tr><td><a href="#NO_AUTUMN">NO_AUTUMN</a></td><td>种姓层</td><td></td><td>该生物种姓不在秋季出现。</td></tr>
+<tr><td><a href="#NO_CONNECTIONS_FOR_MOVEMENT">NO_CONNECTIONS_FOR_MOVEMENT</a></td><td>种姓层</td><td></td><td>生物不需要连接的身体部位来移动[Verify]；一般用于连接已腐烂的不死生物。</td></tr>
+<tr><td><a href="#NO_DIZZINESS">NO_DIZZINESS</a></td><td>种姓层</td><td></td><td>生物不能变得头晕。</td></tr>
+<tr><td><a href="#NO_DRINK">NO_DRINK</a></td><td>种姓层</td><td></td><td>生物不需要喝水。</td></tr>
+<tr><td><a href="#NO_EAT">NO_EAT</a></td><td>种姓层</td><td></td><td>生物不需要进食。</td></tr>
+<tr><td><a href="#NO_FEVERS">NO_FEVERS</a></td><td>种姓层</td><td></td><td>生物不能患发烧。</td></tr>
+<tr><td><a href="#NO_GENDER">NO_GENDER</a></td><td>种姓层</td><td></td><td>生物在生物学上无性别，无法繁殖。</td></tr>
+<tr><td><a href="#NO_PHYS_ATT_GAIN">NO_PHYS_ATT_GAIN</a></td><td>种姓层</td><td></td><td>生物不能提升任何身体属性。</td></tr>
+<tr><td><a href="#NO_PHYS_ATT_RUST">NO_PHYS_ATT_RUST</a></td><td>种姓层</td><td></td><td>生物不能失去任何身体属性。</td></tr>
+<tr><td><a href="#NO_SLEEP">NO_SLEEP</a></td><td>种姓层</td><td></td><td>生物不需要睡眠，但仍可因其他方式失去意识。</td></tr>
+<tr><td><a href="#NO_SPRING">NO_SPRING</a></td><td>种姓层</td><td></td><td>该生物种姓不在春季出现。</td></tr>
+<tr><td><a href="#NO_SUMMER">NO_SUMMER</a></td><td>种姓层</td><td></td><td>该生物种姓不在夏季出现。</td></tr>
+<tr><td><a href="#NO_THOUGHT_CENTER_FOR_MOVEMENT">NO_THOUGHT_CENTER_FOR_MOVEMENT</a></td><td>种姓层</td><td></td><td>该生物的身体部位不需要连接到带 [<a href="Thought.html">THOUGHT</a>] 标签的器官才能有运动功能。一般用于没有脑的生物。如果生物没有思考部位且没有此标记，将无法抓握或站立。原版中鹦鹉螺人（<a href="../pages/Nautilus.html">Nautilus</a> men）就遇到此问题。</td></tr>
+<tr><td><a href="#NO_UNIT_TYPE_COLOR">NO_UNIT_TYPE_COLOR</a></td><td>种姓层</td><td></td><td>防止生物按其职业（如 <a href="../pages/Miner.html">Miner</a>、<a href="../pages/Hunter.html">Hunter</a>、<a href="../pages/Wrestler.html">Wrestler</a>）选择颜色。</td></tr>
+<tr><td><a href="#NO_VEGETATION_PERTURB">NO_VEGETATION_PERTURB</a></td><td>种姓层 [Verify]</td><td></td><td>可能防止生物留下破损植被的轨迹。[Verify]</td></tr>
+<tr><td><a href="#NO_WINTER">NO_WINTER</a></td><td>种姓层</td><td></td><td>该生物种姓不在冬季出现。</td></tr>
+<tr><td><a href="#NOBONES">NOBONES</a></td><td>种姓层</td><td></td><td>生物不能被拾起用于世界生成的 fell <a href="../pages/Moods.html">moods</a>（邪恶心情），也不能被做成骷髅神祇。</td></tr>
+<tr><td><a href="#NOBREATHE">NOBREATHE</a></td><td>种姓层</td><td></td><td>生物不需要呼吸，也不需要在身体中有 [BREATHE] 部位，也不能溺亡或被勒死。生活在岩浆中的生物必须有此标签，否则会溺亡。</td></tr>
+<tr><td><a href="#NOCTURNAL">NOCTURNAL</a></td><td>种姓层</td><td></td><td>设置时，生物只在冒险者模式夜里（10:05 PM 后到 4:30 AM 前）出现。</td></tr>
+<tr><td><a href="#NOEMOTION">NOEMOTION</a></td><td>种姓层</td><td></td><td>生物没有情绪，因此免疫压力的影响，也无法狂怒，其需求也无法以任何方式满足。原版游戏中用于不死生物。当应用于已生成的生物时，如通过综合征或生成后模组，该生物保留其记忆中的情绪与先前的压力等级，在获得此标记前若已是 Haggard，仍可能精神崩溃。</td></tr>
+<tr><td><a href="#NOEXERT">NOEXERT</a></td><td>种姓层</td><td></td><td>生物不能因采取太多战斗行动、或长时间全速移动而变得疲惫或过度劳累。</td></tr>
+<tr><td><a href="#NOFEAR">NOFEAR</a></td><td>种姓层</td><td></td><td>生物不感到恐惧，永远不会从战斗中逃跑，并免疫鬼魂试图“吓死”它的尝试。此外，它使夜魔人与噩梦对该生物变得友善。</td></tr>
+<tr><td><a href="#NOMEAT">NOMEAT</a></td><td>种姓层</td><td></td><td>生物不会被猎杀或喂给野兽。</td></tr>
+<tr><td><a href="#NONAUSEA">NONAUSEA</a></td><td>种姓层</td><td></td><td>生物不会因内脏被击中而恶心，也不能呕吐。</td></tr>
+<tr><td><a href="#NOPAIN">NOPAIN</a></td><td>种姓层</td><td></td><td>生物不感到疼痛。</td></tr>
+<tr><td><a href="#NOSKIN">NOSKIN</a></td><td>种姓层</td><td></td><td>生物被屠宰时不会掉落兽皮。</td></tr>
+<tr><td><a href="#NOSKULL">NOSKULL</a></td><td>种姓层</td><td></td><td>生物在屠宰、腐烂或切断的头部腐烂时不会掉落头骨。</td></tr>
+<tr><td><a href="#NOSMELLYROT">NOSMELLYROT</a></td><td>种姓层</td><td></td><td>腐烂时不产生瘴气。</td></tr>
+<tr><td><a href="#NOSTUCKINS">NOSTUCKINS</a></td><td>种姓层</td><td></td><td>武器不能卡在生物身上。</td></tr>
+<tr><td><a href="#NOSTUN">NOSTUN</a></td><td>种姓层</td><td></td><td>生物不能被疼痛或头部伤害眩晕和击昏。带此标签的生物在要塞模式中永远不会从睡眠中醒来。如果玩法中此生物需要睡眠，它会死亡。</td></tr>
+<tr><td><a href="#NOT_BUTCHERABLE">NOT_BUTCHERABLE</a></td><td>种姓层</td><td></td><td>此生物的尸体不能被屠宰。不过，它不能防止生物活着时被屠宰。</td></tr>
+<tr><td><a href="#NOT_LIVING">NOT_LIVING</a></td><td>种姓层</td><td></td><td>不能被死灵术士或邪恶云复活。意味着生物不是普通的活物。吸血鬼、木乃伊和无机生物如紫水晶人与青铜巨像使用。[OPPOSED_TO_LIFE]（不死）生物对带此标记的生物温顺。</td></tr>
+<tr><td><a href="#NOTHOUGHT">NOTHOUGHT</a></td><td>种姓层</td><td></td><td>生物不需要 [THOUGHT] 身体部位就能存活。附加效果是阻止说话，尽管直接控制本可说话的生物时，它们仍可参与交谈。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="O">O</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#ODOR_LEVEL">ODOR_LEVEL</a></td><td>种姓层</td><td>数值</td><td>生物多容易被闻到。数值越高越容易被嗅出。默认 50。原版生物数值从 0（无法察觉）到 90（人类与矮人可察觉）。</td></tr>
+<tr><td><a href="#ODOR_STRING">ODOR_STRING</a></td><td>种姓层</td><td>字符串（string）</td><td>生物闻起来像什么。如未定义气味字符串，用生物名称（不是种姓名称）。</td></tr>
+<tr><td><a href="#OPPOSED_TO_LIFE">OPPOSED_TO_LIFE</a></td><td>种姓层</td><td></td><td>对除不死生物和其他非生物外的所有生物敌对，在单位列表中显示 Opposed to life（与生命对立）。原版游戏中不死生物使用。没有 [NOT_LIVING] 也可工作，似乎也意味着该标记。不死生物不会对被授予此标记的、否则活着的生物敌对。被授予此标记的活物会攻击缺乏此标记的活物，而无视同样带此标记的其他活物。</td></tr>
+<tr><td><a href="#ORIENTATION">ORIENTATION</a></td><td>种姓层</td><td>MALE/FEMALE 无兴趣几率 随便几率 强烈几率</td><td>决定种姓对某些性别有性吸引的可能性。默认值：同性为 75:20:5，异性为 5:20:75。第一个值表示完全对该性别无兴趣的可能性，第二个决定生物能否与该性别成为情人，第三个决定它们能否在世界生成与生成后世界活动中结婚（这意味着能成为情人）。只要是情人，要塞模式中似乎无论如何都能结婚。</td></tr>
+<tr><td><a href="#OUTSIDER_CONTROLLABLE">OUTSIDER_CONTROLLABLE</a></td><td>种姓层</td><td></td><td>允许你在冒险者模式中扮演该物种的外来者。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="P">P</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#PACK_ANIMAL">PACK_ANIMAL</a></td><td>种姓层</td><td></td><td>允许生物用作驮兽（<a href="../pages/Pack_animal.html">pack animal</a>）。无货车商人与冒险者使用。也防止生物自己丢下被搬运的物品——不要用于玩家可控制的生物！即使没有 [COMMON_DOMESTIC]，也可能导致生物在世界生成中被驯化。带此标签但没有 [BENIGN] 和/或带 [LARGE_PREDATOR] 的生物会导致搬运物品被丢弃。</td></tr>
+<tr><td><a href="#PARALYZEIMMUNE">PARALYZEIMMUNE</a></td><td>种姓层</td><td></td><td>生物免疫所有使麻痹的特殊攻击。</td></tr>
+<tr><td><a href="#PATTERNFLIER">PATTERNFLIER</a></td><td>种姓层</td><td></td><td>用于控制用麻痹飞镖吹管飞过 2D 深渊的蝙蝠骑士。现在不起作用。</td></tr>
+<tr><td><a href="#PCG_LAYERING">PCG_LAYERING</a></td><td>生物层</td><td><a href="../pages/Layering.html">Layering</a> type（分层类型）</td><td>给当前 [PROCEDURAL_CREATURE_GRAPHICS] 定义添加一层。</td></tr>
+<tr><td><a href="#PEARL">PEARL</a></td><td>种姓层</td><td></td><td>无作用。</td></tr>
+<tr><td><a href="#PENETRATEPOWER">PENETRATEPOWER</a></td><td>种姓层</td><td>值</td><td>控制害虫在吃库存食物时找到进入容器的能力。大多数材料制成的物体（如金属）掷 0-100 的数字，如结果数大于穿透力，其内容暂时逃出。木、皮革、琥珀或珊瑚制成的物体掷 0-95，布制物品掷 0-90。</td></tr>
+<tr><td><a href="#PERSONALITY">PERSONALITY</a></td><td>种姓层</td><td>ATTRIBUTE lowest median highest</td><td>决定性格侧面的范围与几率。标准为 0:50:100。更多信息见性格侧面（<a href="Personality_facet.html">personality facet</a>）。</td></tr>
+<tr><td><a href="#PET">PET</a></td><td>种姓层</td><td></td><td>允许生物在要塞模式中被驯服。所有其他工作动物角色的前提。在世界生成中遇到它的文明会驯化它供自己使用。给文明成员添加它会把他们归类为宠物而非公民，带来一切相关问题。不过，你可以用流行的插件 <a href="../pages/Dwarf_Therapist.html">Dwarf Therapist</a> 解决这些问题，它完全不受此标签影响。</td></tr>
+<tr><td><a href="#PET_EXOTIC">PET_EXOTIC</a></td><td>种姓层</td><td></td><td>允许生物在要塞模式中被驯服。所有其他工作动物角色的前提。在世界生成中，即使文明能获得此生物，也不能完全驯化它，只能获得其训练的一般熟悉度，除非它们能像原版精灵一样 [USE_ANY_PET_RACE]。给文明成员添加它会把他们归类为宠物而非公民，带来一切相关问题。（示例见源条目。）</td></tr>
+<tr><td><a href="#PETVALUE">PETVALUE</a></td><td>种姓层</td><td>值</td><td>驯服动物有多值钱。出发界面的实际点数成本：未训练动物为 1+(PETVALUE/2)，战争/狩猎动物为 1+PETVALUE。</td></tr>
+<tr><td><a href="#PETVALUE_DIVISOR">PETVALUE_DIVISOR</a></td><td>种姓层</td><td>值</td><td>把生物的 [PETVALUE] 除以指定数。蜜蜂用它防止单蜂巢价值连城。</td></tr>
+<tr><td><a href="#PHYS_ATT_CAP_PERC">PHYS_ATT_CAP_PERC</a></td><td>种姓层</td><td>ATTRIBUTE 标记 上限 %</td><td>默认 200。意思是你能把属性提升到其起始值的 200%（或若平均值更高，则平均值加起始值）。</td></tr>
+<tr><td><a href="#PHYS_ATT_RANGE">PHYS_ATT_RANGE</a></td><td>种姓层</td><td>ATTRIBUTE lowest lower low median high higher highest</td><td>设定身体属性的数值范围（0-5000）。所有身体属性范围默认为 200:700:900:1000:1100:1300:2000。</td></tr>
+<tr><td><a href="#PHYS_ATT_RATES">PHYS_ATT_RATES</a></td><td>种姓层</td><td>ATTRIBUTE 用以提升的标记成本 未使用计数器速率 生锈计数器速率 降级计数器速率</td><td>身体属性的获得/衰减速率。最后三个槽位数字越小衰减发生越快。STRENGTH、AGILITY、<a href="../pages/Toughness.html">TOUGHNESS</a> 与 <a href="../pages/Endurance.html">ENDURANCE</a> 默认为 500:3:4:3，<a href="../pages/Recuperation.html">RECUPERATION</a> 与 DISEASE_RESISTANCE 默认为 500:NONE:NONE:NONE。</td></tr>
+<tr><td><a href="#PLUS_BP_GROUP">PLUS_BP_GROUP</a></td><td>种姓层</td><td>BY_TYPE、BY_CATEGORY 或 BY_TOKEN 身体类型、类别或标记</td><td>给所选身体部位组添加一个身体部位组。大概在 [SET_BP_GROUP] 之后紧接着使用。</td></tr>
+<tr><td><a href="#PLUS_MATERIAL">PLUS_MATERIAL</a></td><td>生物层</td><td>材料（material）</td><td>给所选材料添加一种材料。在 [SELECT_MATERIAL] 之后紧接着使用。</td></tr>
+<tr><td><a href="#POP_RATIO">POP_RATIO</a></td><td>种姓层</td><td>数值（最大 100000）</td><td>种姓的加权种群；越低越稀有。不要与 [FREQUENCY] 混淆。权重 0 将在 v51.06 实验中阻止种姓自然生成。无论 pop ratio 如何，只允许特定种姓的职位可强制其生成。</td></tr>
+<tr><td><a href="#POPULATION_NUMBER">POPULATION_NUMBER</a></td><td>生物层</td><td>最小 最大</td><td>适当区域每世界地图图块中存在这些生物数量的最小/最大值。如未指定默认为 1:1。如果生物选定的 [CLUSTER_NUMBER] 恰好更大，将改用它。</td></tr>
+<tr><td><a href="#POWER">POWER</a></td><td>种姓层</td><td></td><td>允许存在把自己表现为神祇（<a href="Deity.html">deity</a>），从而能成为文明群体的领袖。原版游戏中无任何生物使用。需要 [CAN_SPEAK] 才能做比定居在某处（如写书、率军、亵渎神殿）更多的事。对已文明的生物似乎不起作用。一旦生物升至领袖职位，它会像标准统治者一样运作，并履行相同职能（举办锦标赛、驯服生物等）。</td></tr>
+<tr><td><a href="#PREFSTRING">PREFSTRING</a></td><td>生物层</td><td>字符串</td><td>设定其他生物偏好此生物的方面。“<a href="../pages/Urist.html">Urist</a> <a href="../pages/Likes.html">likes</a> <a href="../pages/Dwarves.html">dwarves</a> for their <a href="../pages/Beards.html">beards</a>.”（乌瑞斯特喜欢矮人的胡须。）多条会随机选。缺乏 PREFSTRING 标记的生物永远不会出现在他人偏好中。每人对生物可有两个偏好——一个家养动物，一个其他生物，排除自身种族。</td></tr>
+<tr><td><a href="#PROCEDURAL_CREATURE_GRAPHICS">PROCEDURAL_CREATURE_GRAPHICS</a></td><td>生物层</td><td>精灵类型或种姓后接精灵类型</td><td>使生物有为其构建的程序图形，如遗忘兽/恶魔/泰坦/实验品。必须与 PCG_LAYERING 标记关联。</td></tr>
+<tr><td><a href="#PROFESSION_NAME">PROFESSION_NAME</a></td><td>生物层</td><td>单位类型标记（Profession）单数 复数</td><td>该职业成员在生物层的通用名称。要给特定种姓成员不同的职业名，改用 [CASTE_PROFESSION_NAME]。</td></tr>
+<tr><td><a href="#PRONE_TO_RAGE">PRONE_TO_RAGE</a></td><td>种姓层</td><td>几率（Chance）</td><td>生物有百分比几率对可见的非友善生物发作。狂怒的生物无视胆怯攻击一切，并获得击打力量加成。这就是獾如此硬核的原因。</td></tr>
+<tr><td><a href="#PUS">PUS</a></td><td>种姓层</td><td>&lt;材料标记&gt; &lt;材料状态&gt;</td><td>生物有脓。指定感染伤口分泌物的物质。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="R">R</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#RELSIZE">RELSIZE</a></td><td>种姓层</td><td>BY_CATEGORY、BY_TYPE、BY_TOKEN 身体类别、类型或标记 Relsize</td><td>为某部位指定不同于身体计划所述的新相对体型。例如矮人肝脏更大。</td></tr>
+<tr><td><a href="#REMAINS">REMAINS</a></td><td>种姓层</td><td>单数 复数</td><td>生物遗骸的称呼。</td></tr>
+<tr><td><a href="#REMAINS_COLOR">REMAINS_COLOR</a></td><td>种姓层</td><td></td><td>生物遗骸的颜色。</td></tr>
+<tr><td><a href="#REMAINS_ON_VERMIN_BITE_DEATH">REMAINS_ON_VERMIN_BITE_DEATH</a></td><td>种姓层</td><td></td><td>与 [VERMIN_BITE] 和 [DIE_WHEN_VERMIN_BITE] 配合，害虫生物在咬噬死亡时会留下遗骸。省略此标签会导致生物咬噬后完全消失。</td></tr>
+<tr><td><a href="#REMAINS_UNDETERMINED">REMAINS_UNDETERMINED</a></td><td>种姓层</td><td></td><td>无作用（Nothing）。</td></tr>
+<tr><td><a href="#REMOVE_MATERIAL">REMOVE_MATERIAL</a></td><td>生物层</td><td>材料标记</td><td>从生物移除一种材料。</td></tr>
+<tr><td><a href="#REMOVE_TISSUE">REMOVE_TISSUE</a></td><td>生物层</td><td>组织标记（tissue token）</td><td>从生物移除一种组织。</td></tr>
+<tr><td><a href="#RETRACT_INTO_BP">RETRACT_INTO_BP</a></td><td>种姓层</td><td>BY_TYPE、BY_CATEGORY 或 BY_TOKEN 身体类型、类别或标记 第二人称（“You”）缩回动词文本 第三人称（“The <a href="../pages/Giant_snail.html">giant snail</a>”）缩回动词文本 第二人称取消缩回文本 第三人称取消缩回文本</td><td>生物受威胁时会缩进指定身体部位。它无法移动或攻击，但敌人只能攻击指定身体部位。当所指定身体部位之一被切断时，生物自动取消缩回且不能再缩回。可用 BY_TYPE 或 BY_CATEGORY 选多个身体部位。第二人称描述用于冒险者模式自然能力。描述中可用“&lt;pro_pos&gt;”，在游戏中替换为恰当的代词（或没有）。蜷缩的不死生物有 <a href="Bug.html">bug</a>，具体是缩入上半身者：针鼹（echidnas）、刺猬（hedgehogs）与穿山甲（pangolins）。错误：11463、错误：10519。上半身被一个单独的身体部位（中间脊柱）阻止塌缩，生物缩回时该部位无法被攻击。见 [PREVENTS_PARENT_COLLAPSE]。活物最终会因失血而屈服，但不死生物不会。巨型生物流血致死也需要很长时间。</td></tr>
+<tr><td><a href="#RETURNS_VERMIN_KILLS_TO_OWNER">RETURNS_VERMIN_KILLS_TO_OWNER</a></td><td>生物层</td><td></td><td>猫的行为。如果它杀死一只害虫生物且有主人，它会把遗骸叼在嘴里丢在主人脚边。需要 [HUNTS_VERMIN]。</td></tr>
+<tr><td><a href="#ROOT_AROUND">ROOT_AROUND</a></td><td>种姓层</td><td>BY_TYPE、BY_CATEGORY 或 BY_TOKEN 身体类型、类别或标记 第二人称（“You”）动词文本 第三人称（“The <a href="../pages/Hen.html">hen</a>”）动词文本</td><td>生物会偶尔在草地里 root around（翻找），寻找昆虫。冒险者模式中用作风味，要塞模式中会为此生物生成可食害虫。缺乏指定身体部位的生物无法执行此动作。动作产生一条消息（冒险者模式可见），形式为：[生物] [动词文本] the [生物位置的描述]。在冒险者模式中，“rooting around”能力会出现在“natural abilities（自然能力）”菜单中，由其第二人称动词文本表示。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="S">S</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#SAVAGE">SAVAGE</a></td><td>生物层</td><td></td><td>生物只出现在“savage（野蛮）”生态群系中。对洞穴生物无效果。不能与 [GOOD] 或 [EVIL] 结合。</td></tr>
+<tr><td><a href="#SECRETION">SECRETION</a></td><td>种姓层</td><td>&lt;材料标记&gt; &lt;材料状态&gt; BY_TOKEN/BY_CATEGORY/BY_TYPE &lt;身体部位 ID&gt;/&lt;类别&gt; 或 ALL/&lt;类型（如 GRASP）&gt; &lt;组织层&gt; 或 ALL &lt;触发器&gt;</td><td>使指定身体部位的指定组织层分泌指定材料。当触发条件满足、且至少一层分泌组织仍完好时，在受影响的身体部位上形成大小 100（‘covering’覆盖）的污染物，其材料状态与该状态的适当温度一致。有效触发器：CONTINUOUS（分泌在要塞模式每 40 tick、冒险者模式每 tick 发生一次）、EXERTION（生物在体力消耗后至少 <a href="../pages/Tired.html">Tired</a> 时持续分泌；注意若生物有 [NOEXERT] 则不能发生）、EXTREME_EMOTION（生物 distressed 时持续分泌；带 [NOEMOTION] 的生物不能发生）。</td></tr>
+<tr><td><a href="#SELECT_ADDITIONAL_CASTE">SELECT_ADDITIONAL_CASTE</a></td><td>生物层</td><td>&lt;caste 种姓&gt;</td><td>在 [SELECT_CASTE] 之后使用，把一个此前定义过的额外种姓加入选择。</td></tr>
+<tr><td><a href="#SELECT_CASTE">SELECT_CASTE</a></td><td>生物层</td><td>&lt;caste 种姓&gt; 或 ALL</td><td>选择一个此前定义过的种姓。</td></tr>
+<tr><td><a href="#SELECT_MATERIAL">SELECT_MATERIAL</a></td><td>生物层</td><td>&lt;材料标记&gt;</td><td>选择一种本地定义的材料。可以是 ALL。</td></tr>
+<tr><td><a href="#SELECT_TISSUE">SELECT_TISSUE</a></td><td>生物层</td><td>组织标记</td><td>选择一种供编辑的组织。</td></tr>
+<tr><td><a href="#SEMIMEGABEAST">SEMIMEGABEAST</a></td><td>种姓层</td><td></td><td>本质上与 [MEGABEAST] 相同，但世界生成时创建的数量更多。详情见半巨兽页面。</td></tr>
+<tr><td><a href="#SENSE_CREATURE_CLASS">SENSE_CREATURE_CLASS</a></td><td>种姓层</td><td>&lt;生物类&gt; &lt;图块值或字符&gt; &lt;前景色&gt;:&lt;背景色&gt;:&lt;前景亮度&gt;</td><td>使生物能感知属于指定生物类的生物，即使它们远在视线之外，包括穿墙穿地板。它似乎还减少或消除盲眼单位对战可感知生物时的战斗惩罚。在冒险者模式中，当感知的生物不能被直接看见时，指定图块用于表示它们。</td></tr>
+<tr><td><a href="#SET_BP_GROUP">SET_BP_GROUP</a></td><td>种姓层</td><td>选择标准 BY_TYPE、BY_CATEGORY、BY_TOKEN 类别、类型或标记</td><td>开始选择身体部位。</td></tr>
+<tr><td><a href="#SKILL_LEARN_RATE">SKILL_LEARN_RATE</a></td><td>种姓层</td><td>&lt;skill_token 技能标记&gt; &lt;百分比&gt;</td><td>此生物学习该技能的速率。需要 [CAN_LEARN] 或 [INTELLIGENT] 才能发挥作用。</td></tr>
+<tr><td><a href="#SKILL_LEARN_RATES">SKILL_LEARN_RATES</a></td><td>种姓层</td><td>&lt;百分比&gt;</td><td>此生物学习所有技能的速率。需要 [CAN_LEARN] 或 [INTELLIGENT]。</td></tr>
+<tr><td><a href="#SKILL_RATE">SKILL_RATE</a></td><td>种姓层</td><td>skill_token &lt;获得的提升点数百分比&gt; &lt;未使用计数器速率&gt; &lt;生锈计数器速率&gt; &lt;降级计数器速率&gt;</td><td>像 [SKILL_RATES]，但应用于单个技能。需要 [CAN_LEARN] 或 [INTELLIGENT]。</td></tr>
+<tr><td><a href="#SKILL_RATES">SKILL_RATES</a></td><td>种姓层</td><td>&lt;获得的提升点数百分比&gt; &lt;未使用计数器速率&gt; &lt;生锈计数器速率&gt; &lt;降级计数器速率&gt;</td><td>影响技能获得与衰减。最后三个槽位数字越小衰减越快（[SKILL_RATES:100:1:1:1] 会导致快速衰减）。计数器速率也可替换为 NONE。默认为 [SKILL_RATES:100:8:16:16]。需要 [CAN_LEARN] 或 [INTELLIGENT]。</td></tr>
+<tr><td><a href="#SKILL_RUST_RATE">SKILL_RUST_RATE</a></td><td>种姓层</td><td>skill_token 值 值 值</td><td>该技能衰减的速率。值越低技能衰减越快。需要 [CAN_LEARN] 或 [INTELLIGENT]。</td></tr>
+<tr><td><a href="#SKILL_RUST_RATES">SKILL_RUST_RATES</a></td><td>种姓层</td><td>值 值 值</td><td>所有技能衰减的速率。值越低技能衰减越快。需要 [CAN_LEARN] 或 [INTELLIGENT]。</td></tr>
+<tr><td><a href="#SLAIN_CASTE_SPEECH">SLAIN_CASTE_SPEECH</a></td><td>种姓层</td><td>文本集（text set）</td><td>特定种姓的 [SLAIN_SPEECH]。</td></tr>
+<tr><td><a href="#SLAIN_SPEECH">SLAIN_SPEECH</a></td><td>生物层</td><td>文本集</td><td>与杀死此生物有关的吹嘘言辞。例子包括 data\vanilla\vanilla_creatures\<a href="../pages/Objects.html">objects</a> 中的 text_dwarf.txt（[SLAIN_SPEECH:SLAIN_DWARF]）与 text_elf.txt（[SLAIN_SPEECH:SLAIN_ELF]）。</td></tr>
+<tr><td><a href="#SLOW_LEARNER">SLOW_LEARNER</a></td><td>种姓层</td><td></td><td>允许生物学习技能而不会使生物被视为有感知（<a href="../pages/Sapient.html">sapient</a>），不过只有正常速率的一半（等价于 [SKILL_LEARN_RATES:50]，并被后续出现的 SKILL_LEARN_RATES 完全覆盖）。原版中使用此标记的所有生物都同时使用 [CAN_LEARN]，因此其单独作用尚不清楚。使生物在要塞模式中无法被玩家指派任何职位。原版游戏中一些‘primitive（原始）’生物使用（如食人魔、巨人、穴居人）。带此标记并结合 [EVIL] 的生物可被带有 [USE_EVIL_ANIMALS] 的文明驯化，哥布林文明驯化巨魔常见即此。</td></tr>
+<tr><td><a href="#SMALL_REMAINS">SMALL_REMAINS</a></td><td>种姓层</td><td></td><td>生物留下“<a href="../pages/Remains.html">remains</a>（遗骸）”而非尸体。害虫使用。</td></tr>
+<tr><td><a href="#SMELL_TRIGGER">SMELL_TRIGGER</a></td><td>种姓层</td><td>值</td><td>决定生物嗅觉的敏锐程度——越低越好。在 10000 时，生物完全闻不到。</td></tr>
+<tr><td><a href="#SOLDIER_ALTTILE">SOLDIER_ALTTILE</a></td><td>生物层</td><td>'字符'或图块编号</td><td>如果此生物在其文明军中活跃，它会在其默认图块与此图块之间闪烁。</td></tr>
+<tr><td><a href="#SOUND">SOUND</a></td><td>种姓层</td><td>声音应用（当前接受 <a href="../pages/Alert.html">ALERT</a> 或 PEACEFUL_INTERMITTENT）声音范围（以图块计）声音延迟（值越小声音越频繁）VOCALIZATION 或 NONE（决定声音是否需要呼吸）第一人称描述 第三人称描述 不在视线时的描述</td><td>生物周期性发出声音，在冒险者模式中可被听见。第一人称读作“You bark（你吠）”，第三人称读作“The <a href="../pages/Capybara.html">capybara</a> barks（水豚吠）”，不在视线时读作“You hear a loud bark（你听到一声大吠）”，加粗文本即该标记的描述参数。</td></tr>
+<tr><td><a href="#SOURCE_HFID">SOURCE_HFID</a></td><td>生物层</td><td>整数</td><td>见于生成的天使。这是与天使关联的神祇的历史人物 ID。由于 HFID 在世界生成前不可预测，这在非 lua 模组中不太可用。</td></tr>
+<tr><td><a href="#SPECIFIC_FOOD">SPECIFIC_FOOD</a></td><td>种姓层</td><td><a href="Plant.html">PLANT</a> 或 CREATURE 植物/生物 ID</td><td>生物只出现在有此植物或生物可用的生态群系中。被给予特定草种的食草动物（如熊猫与竹子）只吃那种草，别无其他，如没有会饿死。</td></tr>
+<tr><td><a href="#SPHERE">SPHERE</a></td><td>生物层</td><td><a href="../pages/Sphere.html">sphere</a>（领域）</td><td>设定生物通过 [<a href="../pages/Power.html">POWER</a>] 标记被崇拜时的宗教领域归属。影响生物名称。领域与 <a href="../pages/Death.html">Death</a>（死亡）相对的生物（如 HEALING 治疗、LONGEVITY 长寿、YOUTH 青春）追求生与死秘密的可能性小得多。</td></tr>
+<tr><td><a href="#SPOUSE_CONVERSION_TARGET">SPOUSE_CONVERSION_TARGET</a></td><td>种姓层</td><td></td><td>此生物可被带有 [SPOUSE_CONVERTER] 的夜之生物转化。</td></tr>
+<tr><td><a href="#SPOUSE_CONVERTER">SPOUSE_CONVERTER</a></td><td>种姓层</td><td></td><td>如果生物有 [NIGHT_CREATURE_HUNTER] 标签，它会在世界生成中绑架 [SPOUSE_CONVERSION_TARGET]，并把它们转化为其物种中带有 [CONVERTED_SPOUSE] 标签的种姓。它还可能以此组建家庭。</td></tr>
+<tr><td><a href="#SPREAD_EVIL_SPHERES_IF_RULER">SPREAD_EVIL_SPHERES_IF_RULER</a></td><td>种姓层</td><td></td><td>如果生物统治某站点，它会使当地景观被生物领域关联的邪恶环境污染。生物必须至少有以下领域之一才生效：BLIGHT、<a href="Death.html">DEATH</a>、DISEASE、DEFORMITY、NIGHTMARES。前三者杀死植被，其他有时杀死。最后两者有时得到邪恶植物与邪恶动物。NIGHTMARES 得到夜魔人（<a href="../pages/Bogeymen.html">bogeymen</a>）。[4] 原版游戏中恶魔使用。</td></tr>
+<tr><td><a href="#STANCE_CLIMBER">STANCE_CLIMBER</a></td><td>种姓层</td><td></td><td>种姓不需要 [GRASP] 身体部位也能攀爬——可用 [STANCE] 部位攀爬。</td></tr>
+<tr><td><a href="#STANDARD_GRAZER">STANDARD_GRAZER</a></td><td>种姓层</td><td></td><td>作用像 [<a href="../pages/Grazer.html">GRAZER</a>]，但设定为 20000*G*(max size)^(-3/4)，其中 G 默认 100，可在 d_init 中设定，整体被限制在 150 到 300 万之间。默认生物 raws 中所有食草动物都用它。</td></tr>
+<tr><td><a href="#STRANGE_MOODS">STRANGE_MOODS</a></td><td>种姓层</td><td></td><td>生物会在要塞模式中进入怪心情，并可生产神器。</td></tr>
+<tr><td><a href="#SUPERNATURAL">SUPERNATURAL</a></td><td>种姓层</td><td></td><td>使生物获得与其领域相匹配的、带有 [SUPERNATURAL_LEARNING_POSSIBLE] 的秘密知识，也防止它变成吸血鬼或狼人生物。其他效果不明。</td></tr>
+<tr><td><a href="#SWIMS_INNATE">SWIMS_INNATE</a></td><td>种姓层</td><td></td><td>生物天生完美会游泳，不使用游泳技能，与下文 [SWIMS_LEARNED] 不同。不过要塞模式 AI 反正不会寻路进水，因此在这里较没用。</td></tr>
+<tr><td><a href="#SWIMS_LEARNED">SWIMS_LEARNED</a></td><td>种姓层</td><td></td><td>生物的游泳水平只与其当前游泳技能允许的一样好。</td></tr>
+<tr><td><a href="#SYNDROME_DILUTION_FACTOR">SYNDROME_DILUTION_FACTOR</a></td><td>种姓层</td><td>&lt;综合征标识符&gt;:&lt;百分比&gt;</td><td>稀释带指定标识符的综合征效果。100 个百分比等于常规综合征效果严重度，更高百分比降低严重度。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="T">T</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#TENDONS">TENDONS</a></td><td>种姓层</td><td>材料标记 愈合速率</td><td>生物在其 [CONNECTIVE_TISSUE_ANCHOR] 组织（默认骨或几丁质）中有肌腱。切断骨/几丁质组织会切断肌腱，如果目标是肢体则使运动功能失效。</td></tr>
+<tr><td><a href="#THICKWEB">THICKWEB</a></td><td>种姓层</td><td></td><td>生物的蛛网能捕捉更大的生物。</td></tr>
+<tr><td><a href="#TISSUE">TISSUE</a></td><td>生物层</td><td>名称（name）</td><td>开始在生物文件中定义一种组织。随后用标准组织定义标记来定义组织属性。</td></tr>
+<tr><td><a href="#TISSUE_LAYER">TISSUE_LAYER</a></td><td>种姓层</td><td>BY_TYPE、BY_CATEGORY、BY_TOKEN TYPE、CATEGORY 或 TOKEN TISSUE <a href="../pages/Location.html">LOCATION</a></td><td>把组织层加到需要的地方。非参数位置可为 FRONT、RIGHT、LEFT、TOP、BOTTOM。参数位置为 AROUND 与 CLEANS，需要进一步指定身体部位与覆盖/清洁百分比。</td></tr>
+<tr><td><a href="#TISSUE_LAYER_OVER">TISSUE_LAYER_OVER</a></td><td>种姓层</td><td>BY_TYPE、BY_CATEGORY、BY_TOKEN TYPE、CATEGORY 或 TOKEN TISSUE LOCATION</td><td>TISSUE_LAYER 的别名。</td></tr>
+<tr><td><a href="#TISSUE_LAYER_UNDER">TISSUE_LAYER_UNDER</a></td><td>种姓层</td><td>BY_TYPE、BY_CATEGORY、BY_TOKEN TYPE、CATEGORY 或 TOKEN TISSUE</td><td>把组织层加在给定部位之下。例如铁人内部有气体毒药，此组织（GAS 为其名）有 [TISSUE_LEAKS] 标记且状态为 GAS，所以刺穿外面铁质并伤害此组织时气体会泄漏（可用生物示例中的前一个综合征）。[TISSUE_LAYER_UNDER:BY_CATEGORY:ALL:{tissue}]，{tissue} 是 TISSUE_LAYER 之下的东西；以下是 <a href="../pages/Iron_man.html">Iron Man</a> 的组织示例：[TISSUE:GAS] [TISSUE_NAME:gas:NP] [TISSUE_MATERIAL:LOCAL_CREATURE_MAT:GAS] [TISSUE_MAT_STATE:GAS] [RELATIVE_THICKNESS:50] [TISSUE_LEAKS] [TISSUE_SHAPE:<a href="../pages/Layer.html">LAYER</a>]。</td></tr>
+<tr><td><a href="#TITAN">TITAN</a></td><td>种姓层</td><td></td><td>见于泰坦。不能在用户定义的 raws 中指定。</td></tr>
+<tr><td><a href="#TRADE_CAPACITY">TRADE_CAPACITY</a></td><td>种姓层</td><td>数值</td><td>生物被商人使用时能携带多少。默认为 1000。如果动物没有 PACK_ANIMAL 或 <a href="../pages/Wagon.html">WAGON</a>，则完全忽略，改用 BODY_SIZE^(2/3)/20，即使它因 ANIMAL_ALWAYS_PACK_ANIMAL 是驮兽。</td></tr>
+<tr><td><a href="#TRAINABLE">TRAINABLE</a></td><td>种姓层</td><td></td><td>[TRAINABLE_HUNTING] + [TRAINABLE_WAR] 的快捷方式。</td></tr>
+<tr><td><a href="#TRAINABLE_HUNTING">TRAINABLE_HUNTING</a></td><td>种姓层</td><td></td><td>可被训练为狩猎动物，提升速度。</td></tr>
+<tr><td><a href="#TRAINABLE_WAR">TRAINABLE_WAR</a></td><td>种姓层</td><td></td><td>可被训练为战争动物，提升力量与耐力。</td></tr>
+<tr><td><a href="#TRANCES">TRANCES</a></td><td>种姓层</td><td></td><td>允许生物进入战斗恍惚（martial trances）。原版游戏中矮人使用。</td></tr>
+<tr><td><a href="#TRAPAVOID">TRAPAVOID</a></td><td>种姓层</td><td></td><td>生物永远不会触发它踩到的陷阱。一些生物使用。不使生物免疫远程触发的陷阱（如生物站着时触发的可伸缩尖刺）。<a href="../pages/Trapavoid.html">TRAPAVOID</a> 生物如果在陷阱中被固定住（如踩上厚网、被麻痹或被击昏），会失去此能力。</td></tr>
+<tr><td><a href="#TRIGGERABLE_GROUP">TRIGGERABLE_GROUP</a></td><td>生物层</td><td>最小 最大</td><td>一大群害虫可被扰动，通常在冒险者模式中。</td></tr>
+<tr><td><a href="#TSU_NOUN">TSU_NOUN</a></td><td>种姓层</td><td>名词 SINGULAR 或 PLURAL</td><td>[TISSUE_STYLE_UNIT] 的名词，用于组织层风格的描述。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="U">U</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#UBIQUITOUS">UBIQUITOUS</a></td><td>生物层</td><td></td><td>生物会出现在每个有正确生态群系的地区。不适用于 [EVIL]/[GOOD] 标签。在通过地图分布种群时取代 [FREQUENCY]，它们出现在有效生态群系的每一部分。尊重 [FREQUENCY] 以决定此物种单位群生成的频率。</td></tr>
+<tr><td><a href="#UNDERGROUND_DEPTH">UNDERGROUND_DEPTH</a></td><td>生物层</td><td>mindepth 最大深度（mindepth maxdepth）</td><td>生物在地下出现的深度。数值可为 0 到 5。0 实际是‘<a href="../pages/Above_ground.html">above ground</a>（地上）’，若生物要同时出现在地上与地下可用。1-3 是各自的洞穴层，4 是岩浆海，5 是 <a href="../pages/HFS.html">HFS</a>。可用单个参数代替 min 与 max。恶魔只用 5:5；用户定义的、既有此深度又有 [FLIER] 的生物会与生成的恶魔一起参与来自 HFS 的初始波次，但没有 [FLIER] 的只会从地图边缘生成。能用地下植物或动物的文明只会出口（通过出发界面或商队）深度 1 可得的东西。</td></tr>
+<tr><td><a href="#UNDERSWIM">UNDERSWIM</a></td><td>种姓层</td><td></td><td>生物在 7/7 水中显示为蓝色。用于在水下游泳的鱼与两栖生物。</td></tr>
+<tr><td><a href="#UNIQUE_DEMON">UNIQUE_DEMON</a></td><td>种姓层</td><td></td><td>见于生成的恶魔；使游戏按种姓为恶魔创建一个具名的单个实例，它会从冥界出现并在世界生成中接管文明。</td></tr>
+<tr><td><a href="#USE_CASTE">USE_CASTE</a></td><td>生物层</td><td>新种姓标记 旧种姓标记</td><td>定义直接源自先前种姓的新种姓。新种姓继承旧种姓的一切属性。如果尚未定义任何种姓，此标签的效果是自动的：“Any caste-level tag that occurs before castes are explicitly declared is saved up and placed on any caste that is declared later, unless the caste is explicitly derived from another caste.”（任何在种姓显式声明之前出现的种姓层标签都会被保存，并放到后来声明的任意种姓上，除非该种姓显式源自另一类种姓。）Roostre 的话：“When DF detects duplicate tokens in the raws of the same object, a failsafe seems to kick in; it takes the bottom-most of the duplicates, and disregards the others. In the case of tokens added by a <a href="../pages/Mod.html">mod</a>, it prioritizes the duplicate in the mod.”（当 DF 检测到同一对象 raws 中有重复标记时，似乎会启动故障保护；它取重复标记中最下方的一个，忽略其余。对模组添加的标记，它优先模组中的重复标记。）意味着如果标签在基础种姓中定义、又在派生种姓中重定义，派生标签会覆盖基础标签。</td></tr>
+<tr><td><a href="#USE_MATERIAL">USE_MATERIAL</a></td><td>生物层</td><td>新材料 ID 旧材料 ID</td><td>定义一种新的本地生物材料，并用指定的本地生物材料中定义的一切属性填充它。任何生物最多可定义 200 种材料。</td></tr>
+<tr><td><a href="#USE_MATERIAL_TEMPLATE">USE_MATERIAL_TEMPLATE</a></td><td>生物层</td><td>新材料标记 材料模板</td><td>定义一种新的本地生物材料，并用指定的模板中定义的一切属性填充它。任何生物最多可定义 200 种材料。</td></tr>
+<tr><td><a href="#USE_TISSUE">USE_TISSUE</a></td><td>生物层</td><td>新组织标记 旧组织 ID</td><td>定义一种新的本地生物组织，并用第二参数指定的本地组织中定义的一切属性填充它。</td></tr>
+<tr><td><a href="#USE_TISSUE_TEMPLATE">USE_TISSUE_TEMPLATE</a></td><td>生物层</td><td>新组织标记 组织模板</td><td>加载 OBJECT:TISSUE_TEMPLATE 文件中所列的组织模板，如 tissue_template_default.txt。</td></tr>
+<tr><td><a href="#UTTERANCES">UTTERANCES</a></td><td>生物层</td><td></td><td>带此标记的主物种的实体会用随机生成的、无翻译的‘kobold-speak（狗头人语）’来命名事物，而非 [TRANSLATION]。与 [CAN_SPEAK] 不冲突，同时有 CAN_SPEAK 与 <a href="../pages/Utterances.html">UTTERANCES</a> 的生物能正常说话交流，同时仍用 utterances 给实体、生物与地点命名。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="V">V</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#VEGETATION">VEGETATION</a></td><td>种姓层</td><td></td><td>像 [AT_PEACE_WITH_WILDLIFE]，但还使生物在带有 PLANT（植物）领域的文明的艺术中更受重视。[5] 原版游戏中贪玩小妖使用。</td></tr>
+<tr><td><a href="#VERMIN_BITE">VERMIN_BITE</a></td><td>种姓层</td><td>发生几率 [Verify] 动词（被咬、被蛰等）材料标记 材料状态</td><td>使害虫能咬其他生物，注入指定材料。注射细节见 [SPECIALATTACK_INJECT_EXTRACT]——此标记大概以类似方式工作。[Verify]</td></tr>
+<tr><td><a href="#VERMIN_EATER">VERMIN_EATER</a></td><td>生物层</td><td></td><td>害虫生物会试图吃暴露的食物。见 [PENETRATEPOWER]。与 [VERMIN_ROTTER] 不同。</td></tr>
+<tr><td><a href="#VERMIN_FISH">VERMIN_FISH</a></td><td>生物层</td><td></td><td>害虫出现在水中并会试图四处游动。需要它才能用捕鱼或捕获活鱼抓到该害虫。</td></tr>
+<tr><td><a href="#VERMIN_GROUNDER">VERMIN_GROUNDER</a></td><td>生物层</td><td></td><td>生物出现在“<a href="../pages/General.html">general</a>（一般）”地表地面位置。注意这不会阻止生物在能飞时飞行（大多数害虫鸟有此标签）。</td></tr>
+<tr><td><a href="#VERMIN_HATEABLE">VERMIN_HATEABLE</a></td><td>种姓层</td><td></td><td>一些矮人会讨厌该生物，在它周围得到不快乐想法。详情见可恨害虫列表（list of <a href="../pages/Hateable.html">hateable</a> <a href="../pages/Vermin.html">vermin</a>）。</td></tr>
+<tr><td><a href="#VERMIN_MICRO">VERMIN_MICRO</a></td><td>种姓层</td><td></td><td>使生物以与自己同种的生物群形式移动（例如一群苍蝇、一群蚂蚁）。</td></tr>
+<tr><td><a href="#VERMIN_NOFISH">VERMIN_NOFISH</a></td><td>种姓层</td><td></td><td>生物不能被捕鱼捕获。</td></tr>
+<tr><td><a href="#VERMIN_NOROAM">VERMIN_NOROAM</a></td><td>种姓层</td><td></td><td>生物不会被观察到在地图上随机漫游。</td></tr>
+<tr><td><a href="#VERMIN_NOTRAP">VERMIN_NOTRAP</a></td><td>种姓层</td><td></td><td>生物不能被诱饵动物陷阱捕获；不过，如果矮人发现一只在四处游荡的，“catch live land animal（捕获活陆地动物）”任务仍可能捕获。</td></tr>
+<tr><td><a href="#VERMIN_ROTTER">VERMIN_ROTTER</a></td><td>生物层</td><td></td><td>害虫被腐烂物与露天散落食物吸引，并使遇到它们的矮人产生不快乐想法。见于苍蝇、knuckle worms（指节虫）、橡子蝇（<a href="../pages/Acorn_flies.html">acorn flies</a>）与血虻（<a href="../pages/Blood_gnats.html">blood gnats</a>）。</td></tr>
+<tr><td><a href="#VERMIN_SOIL">VERMIN_SOIL</a></td><td>生物层</td><td></td><td>生物随机出现在泥土或泥泞附近，可能被带有 [ROOT_AROUND] 交互的生物如鹅与鸡挖出。被给予“Capture live land animal”任务时矮人会无视该生物。</td></tr>
+<tr><td><a href="#VERMIN_SOIL_COLONY">VERMIN_SOIL_COLONY</a></td><td>生物层</td><td></td><td>害虫会以许多害虫的单图块集群形式出现，如一群蚂蚁。</td></tr>
+<tr><td><a href="#VERMINHUNTER">VERMINHUNTER</a></td><td>种姓层</td><td></td><td>“does <a href="../pages/Cat.html">cat</a> stuff（做猫的事）”的旧简写。包含 [AT_PEACE_WITH_WILDLIFE] + [RETURNS_VERMIN_KILLS_TO_OWNER] + [HUNTS_VERMIN] + [ADOPTS_OWNER]。</td></tr>
+<tr><td><a href="#VESPERTINE">VESPERTINE</a></td><td>种姓层</td><td></td><td>设置时，生物只在冒险者模式傍晚（8:00 PM 到 10:05 PM）出现。</td></tr>
+<tr><td><a href="#VIEWRANGE">VIEWRANGE</a></td><td>种姓层</td><td>值</td><td>该值应决定你必须多接近一只小生物它才攻击（或阻止冒险模式旅行等）。默认 20。</td></tr>
+<tr><td><a href="#VISION_ARC">VISION_ARC</a></td><td>种姓层</td><td>双眼视觉弧 非双眼视觉弧（binocular vision <a href="../pages/Arc.html">arc</a> non-binocular vision arc）</td><td>生物视觉弧的宽度，以度计（即 0 到 360）。第一个数是双眼视觉，第二个数是非双眼视觉。双眼视觉最小约 10 度，单眼最大约 350 度。超出这些极限的值会被接受，但分别默认为约 10 度和约 350 度。默认 60:120。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="W">W</span></h2>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#WAGON_PULLER">WAGON_PULLER</a></td><td>种姓层</td><td></td><td>允许生物拉商队货车。如果文明接触不到任何货车生物，它被限制只能用驮兽贸易。</td></tr>
+<tr><td><a href="#WEBBER">WEBBER</a></td><td>种姓层</td><td>材料标记</td><td>允许生物织网，并定义蛛网的材料。</td></tr>
+<tr><td><a href="#WEBIMMUNE">WEBIMMUNE</a></td><td>种姓层</td><td></td><td>生物不会被粗网缠住。能射粗网的生物（如巨型洞穴蜘蛛）使用，使它们免疫于自己的攻击。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Attack_Tokens">攻击标记（<a href="Attack.html">Attack</a> Tokens）</span></h2>
+<p>攻击可以使用四种不同的部位选择标准。除 TISSUE_LAYER 外，原版游戏在其攻击中使用了所有这些。</p>
+<table class="prettytable anchortable">
+<tbody><tr><th>部位类型标记（Part type token）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td>BODYPART</td><td>BY_TYPE/BY_TOKEN/BY_CATEGORY type/token/category（类型/标记/类别）</td><td>此攻击使用某个特定身体部位；例如 ATTACK:PUNCH:BODYPART:BY_TYPE:GRASP 会使其使用任何能抓住物体的部位。</td></tr>
+<tr><td>TISSUE_LAYER</td><td>BY_TYPE/BY_TOKEN/BY_CATEGORY type/token/category 组织层</td><td>此攻击使用特定身体部位上的特定组织层；ATTACK:SCRATCH:TISSUE_LAYER:BY_TYPE:GRASP:<a href="Bone.html">BONE</a> 会使其使用手骨。</td></tr>
+<tr><td>CHILD_BODYPART_GROUP</td><td>BY_TYPE/BY_TOKEN/BY_CATEGORY type/token/category BY_TYPE/BY_TOKEN/BY_CATEGORY type/token/category</td><td>使用从属于另一部位的身体部位；ATTACK:SLAP:CHILD_BODYPART_GROUP:BY_CATEGORY:ARM_LOWER:BY_TYPE:GRASP 会使其使用依附于每个前臂的每只手（因此每个前臂生成一次攻击，每次攻击使用那条手臂上的每只手，假设每臂多只手）。</td></tr>
+<tr><td>CHILD_TISSUE_LAYER_GROUP</td><td>BY_TYPE/BY_TOKEN/BY_CATEGORY type/token/category BY_TYPE/BY_TOKEN/BY_CATEGORY type/token/category 组织层</td><td>同 CHILD_BODYPART_GROUP，但也指定组织；ATTACK:BITE:CHILD_BODYPART_GROUP:BY_CATEGORY:HEAD:BY_CATEGORY:TOOTH。</td></tr></tbody></table>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#ATTACK_SKILL">ATTACK_SKILL</a></td><td>种姓层</td><td>技能标记（<a href="../pages/Skill_token.html">Skill token</a>）</td><td>定义该攻击所用的技能。</td></tr>
+<tr><td><a href="#ATTACK_VERB">ATTACK_VERB</a></td><td>种姓层</td><td>第二人称 第三人称</td><td>该攻击的描述文本。</td></tr>
+<tr><td><a href="#ATTACK_CONTACT_PERC">ATTACK_CONTACT_PERC</a></td><td>种姓层</td><td>% 值</td><td>攻击的接触面积，以身体部位体积的 % 计。注意所有攻击百分比都可超过 100%。</td></tr>
+<tr><td><a href="#ATTACK_PENETRATION_PERC">ATTACK_PENETRATION_PERC</a></td><td>种姓层</td><td>% 值</td><td>攻击的穿透值，以身体部位体积的 % 计。需要 ATTACK_FLAG_EDGE。最大值：15000。</td></tr>
+<tr><td><a href="#ATTACK_PRIORITY">ATTACK_PRIORITY</a></td><td>种姓层</td><td>MAIN 或 SECOND</td><td>使用频率。MAIN 攻击被选用频率是 SECOND 的 100 倍。机会攻击忽略此偏好。</td></tr>
+<tr><td><a href="#ATTACK_VELOCITY_MODIFIER">ATTACK_VELOCITY_MODIFIER</a></td><td>种姓层</td><td>数值</td><td>攻击的速度倍率，乘以 1000。</td></tr>
+<tr><td><a href="#ATTACK_FLAG_CANLATCH">ATTACK_FLAG_CANLATCH</a></td><td>种姓层</td><td></td><td>造成组织伤害的攻击有几率在摔角擒抱中锁住。抓握部位随后可用“shake around（摇晃）”摔角招式，按攻击者身体体积造成严重的、绕过盔甲的拉扯伤害。</td></tr>
+<tr><td><a href="#ATTACK_FLAG_WITH">ATTACK_FLAG_WITH</a></td><td>种姓层</td><td></td><td>在宣布攻击时显示用于执行攻击的身体部位名称，如“The <a href="../pages/Weaver.html">weaver</a> punches the <a href="../pages/Bugbat.html">bugbat</a> with his right hand（织布者用右手打了 bugbat 一拳）”。</td></tr>
+<tr><td><a href="#ATTACK_FLAG_EDGE">ATTACK_FLAG_EDGE</a></td><td>种姓层</td><td></td><td>该攻击是刃攻击，带其一切对物理抗性与接触面积的影响。</td></tr>
+<tr><td><a href="#ATTACK_PREPARE_AND_RECOVER">ATTACK_PREPARE_AND_RECOVER</a></td><td>种姓层</td><td>准备时间 恢复时间</td><td>决定准备此攻击所需时间，以及之后多久能再次执行此攻击。数值似乎以冒险者模式 tick 计算。</td></tr>
+<tr><td><a href="#ATTACK_FLAG_BAD_MULTIATTACK">ATTACK_FLAG_BAD_MULTIATTACK</a></td><td>种姓层</td><td></td><td>此攻击的多次打击不能有效进行。</td></tr>
+<tr><td><a href="#ATTACK_FLAG_INDEPENDENT_MULTIATTACK">ATTACK_FLAG_INDEPENDENT_MULTIATTACK</a></td><td>种姓层</td><td></td><td>此攻击的多次打击可无惩罚进行。生物会同时使用所有带此标记的攻击。</td></tr>
+<tr><td><a href="#SPECIALATTACK_INJECT_EXTRACT">SPECIALATTACK_INJECT_EXTRACT</a></td><td>种姓层</td><td>&lt;材料标记&gt; &lt;材料状态&gt; &lt;最小数量&gt; &lt;最大数量&gt;</td><td>添加到攻击时，使攻击把指定材料注入受害者血液。一旦注入，材料会在生物体内参与热交换——注入熔铁（INORGANIC:<a href="../pages/Iron.html">IRON</a>:<a href="../pages/Liquid.html">LIQUID</a>）之类的会使大多数未模组的生物融化（注意部分注入材料也会溅到用于执行攻击的身体部位，因此应妥善防护）。如果注入的材料带有 [SYN_INJECTED] 标记的关联综合征，它会被传给受害者。如果攻击是钝击、注入材料缺乏 [ENTERS_BLOOD] 标记、被攻击部位没有 [VASCULAR] 组织、或受害者无血，材料会溅到被攻击身体部位上而不是注入。</td></tr>
+<tr><td><a href="#SPECIALATTACK_INTERACTION">SPECIALATTACK_INTERACTION</a></td><td>种姓层</td><td>interaction（交互）</td><td>当此攻击成功命中时，指定交互会对目标生物生效。攻击必须破坏目标生物的皮肤才能生效。此效果在世界生成中也会发生。如果攻击会破皮，交互会在攻击实际命中之前发生。</td></tr>
+<tr><td><a href="#SPECIALATTACK_SUCK_BLOOD">SPECIALATTACK_SUCK_BLOOD</a></td><td>种姓层</td><td>最小 最大</td><td>成功的攻击抽取介于 min 与 max 之间随机量的血液。小心，这会触发目标生物血液上附带的任何摄入综合征——例如对吸血鬼用此攻击会把你也变成吸血鬼。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Tissue_Layer_Tokens">组织层标记（Tissue Layer Tokens）</span></h2>
+<p>组织层通过生物标记 TISSUE_LAYER、TISSUE_LAYER_OVER、TISSUE_LAYER_UNDER，以及身体详细计划标记 TL_LAYERS 添加到生物身体部位。这些组织层与组织不是一回事，组织在生物层定义，但组织层是组织的应用。如果生物的 SKIN 组织是对那种生物“皮肤为何物”的更一般、抽象的概念，那么组织层可能是生物鼻子、头或第二个脚趾上的“实际”皮肤。由于大多数生物有多个身体部位，组织层通常成批选择。一些组织层标记与组织定义标记类似，如 TL_CONNECTS 对应 CONNECTS。</p>
+<table class="prettytable anchortable">
+<tbody><tr><th>标记（Token）</th><th>类型（Type）</th><th>参数（Arguments）</th><th>描述（Description）</th></tr>
+<tr><td><a href="#SELECT_TISSUE_LAYER">SELECT_TISSUE_LAYER</a></td><td>种姓层</td><td>TISSUE BY_CATEGORY、BY_TYPE、BY_TOKEN 位置 - 类别、类型或标记</td><td>在某位置选择一种组织（可选 FRONT、BACK、LEFT、RIGHT、TOP、BOTTOM、AROUND）。开始选择组织层。[SELECT_TISSUE_LAYER:HEART:BY_TYPE:HEART]</td></tr>
+<tr><td><a href="#PLUS_TISSUE_LAYER">PLUS_TISSUE_LAYER</a></td><td>种姓层</td><td>TISSUE BY_CATEGORY、BY_TYPE、BY_TOKEN 位置 - 类别、类型或标记</td><td>给已选定的组织层添加组织层。</td></tr>
+<tr><td><a href="#SET_TL_GROUP">SET_TL_GROUP</a></td><td>种姓层</td><td>TISSUE BY_CATEGORY、BY_TYPE、BY_TOKEN 位置 - 类别、类型或标记 tissue</td><td>开始选择组织层。仅可用于描述与外观目的。研究表明它可能与 SELECT_TISSUE_LAYER 冗余，因为后者允许外观以及 TL_MAJOR_ARTERIES 之类的“功能性”标记。原版 raws 仍用 SET_TL_GROUP 做所有外观目的。这一主题还需要更多研究。</td></tr>
+<tr><td><a href="#PLUS_TL_GROUP">PLUS_TL_GROUP</a></td><td>种姓层</td><td>BY_CATEGORY、BY_TYPE、BY_TOKEN 位置 - 类别、类型或标记 tissue</td><td>给已选定的组织层添加组织层。像 SET_TL_GROUP 一样，即使在原版 raws 中使用也可能冗余。</td></tr>
+<tr><td><a href="#SET_LAYER_TISSUE">SET_LAYER_TISSUE</a></td><td>种姓层</td><td>TISSUE</td><td>把选定的组织层设为由不同组织构成。</td></tr>
+<tr><td><a href="#SHEARABLE_TISSUE_LAYER">SHEARABLE_TISSUE_LAYER</a></td><td>种姓层</td><td>组织 需要的修正值（tissue modifier required <a href="../pages/Value.html">value</a>）</td><td>组织层可为其成分材料被剪毛（<a href="../pages/Shear.html">shear</a>）。指定修正必须至少达到想要的值才可能剪毛（例如羊驼的毛必须有 300 的 LENGTH 才可剪）。</td></tr>
+<tr><td><a href="#TISSUE_LAYER_APPEARANCE_MODIFIER">TISSUE_LAYER_APPEARANCE_MODIFIER</a></td><td>种姓层</td><td>QUALITY lowest lower low median high higher highest</td><td>设定品质范围，包括 LENGTH、<a href="../pages/Dense.html">DENSE</a>、HIGH_POSITION、CURLY、GREASY、WRINKLY。</td></tr>
+<tr><td><a href="#TISSUE_STYLE_UNIT">TISSUE_STYLE_UNIT</a></td><td>种姓层</td><td>组织风格单位 ID shaping</td><td>把组织层设为实体指定的 TISSUE_STYLE 标记的目标，仅对实体成员有效。主要与 <a href="../pages/Hair.html">HAIR</a>、<a href="../pages/Beard.html">BEARD</a>、MOUSTACHE、SIDEBURNS 组织一起用。</td></tr>
+<tr><td><a href="#TL_COLOR_MODIFIER">TL_COLOR_MODIFIER</a></td><td>种姓层</td><td>COLOR freq COLOR freq 等</td><td>创建颜色/颜色图案的列表，给每个一个相对频率。如果所给颜色或图案不存在，组织会被描述为“transparent（透明）”。</td></tr>
+<tr><td><a href="#TLCM_GENETIC_MODEL">TLCM_GENETIC_MODEL</a></td><td>种姓层</td><td></td><td>颜色修正传给后代的方式。目前可能工作也可能不工作。[Verify]</td></tr>
+<tr><td><a href="#TLCM_IMPORTANCE">TLCM_IMPORTANCE</a></td><td>种姓层</td><td>数值</td><td>大概为描述目的修改组织层颜色修正的重要性。但使用它似乎会从生物描述中移除所有颜色提及。它不出现在任何默认生物中。</td></tr>
+<tr><td><a href="#TLCM_NOUN">TLCM_NOUN</a></td><td>种姓层</td><td>名称 SINGULAR 或 PLURAL</td><td>命名组织层颜色修正，并决定名词。也被 <a href="../pages/Stonesense.html">Stonesense</a> 用于给身体部位着色。</td></tr>
+<tr><td><a href="#TLCM_TIMING">TLCM_TIMING</a></td><td>种姓层</td><td>ROOT 起始改变窗口 年 日 结束改变窗口 年 日</td><td>决定生物生命周期中颜色改变开始与结束的时间点。</td></tr>
+<tr><td><a href="#TL_CONNECTS">TL_CONNECTS</a></td><td>种姓层</td><td></td><td>给选定的层赋予 CONNECTS 属性。</td></tr>
+<tr><td><a href="#TL_HEALING_RATE">TL_HEALING_RATE</a></td><td>种姓层</td><td>值</td><td>改变选定组织层的 HEALING_RATE。</td></tr>
+<tr><td><a href="#TL_MAJOR_ARTERIES">TL_MAJOR_ARTERIES</a></td><td>种姓层</td><td></td><td>给选定的层赋予“major arteries（大动脉）”属性。用于给皮肤制成的喉咙添加大出血特性。</td></tr>
+<tr><td><a href="#TL_PAIN_RECEPTORS">TL_PAIN_RECEPTORS</a></td><td>种姓层</td><td>值</td><td>改变选定组织层的疼痛受体数量。</td></tr>
+<tr><td><a href="#TL_RELATIVE_THICKNESS">TL_RELATIVE_THICKNESS</a></td><td>种姓层</td><td>值</td><td>改变选定组织层的相对厚度。</td></tr>
+<tr><td><a href="#TL_VASCULAR">TL_VASCULAR</a></td><td>种姓层</td><td>值</td><td>为选定的组织层设定新的 VASCULAR 值（其调制出血）。</td></tr></tbody></table>
+<h2><span class="mw-headline" id="See_Also">另见</span></h2>
+<p><a href="Body_detail_plan_token.html" title="Body detail plan token">Body detail plan token（身体详细计划标记）</a> · <a href="Body_token.html" title="Body token">Body token（身体标记）</a> · <a href="Material_definition_token.html" title="Material definition token">Material definition token（材料定义标记）</a> · <a href="Syndrome.html" title="Syndrome">Syndrome（综合征）</a> · <a href="Tissue_definition_token.html" title="Tissue definition token">Tissue definition token（组织定义标记）</a> · <a href="Creature_examples.html" title="Creature examples">Creature examples（生物示例）</a></p>
+
+</div>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（原站渲染页转中文）</p></footer>
+</body></html>

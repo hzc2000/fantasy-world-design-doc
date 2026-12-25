@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breeding - 矮人要塞 Wiki 中文版</title><link rel="stylesheet" href="../style.css"></head>
+<body>
+<header class="top"><nav><a href="../index.html">🏠 中文阅读首页</a> ·
+<a href="../zh/quickstart.html">快速开始（中文）</a> ·
+<a href="https://dwarffortresswiki.org/index.php/Breeding" target="_blank" rel="noopener">原站页面 ↗</a> ·
+<a href="../pages/Breeding.html">英文原页</a></nav>
+<h1>Breeding<span class="badge">中文版</span></h1>
+<p class="meta">Dwarf Fortress Wiki 英文版离线 HTML 的中文翻译 · 修订 325250（2026-11-21T18:25:14Z）· <a href="https://dwarffortresswiki.org/index.php/Breeding" target="_blank" rel="noopener">在原站查看</a></p></header>
+<main>
+<p><span class="tpl">v53.17</span> · <a href="https://dwarffortresswiki.org/index.php/DF2014:Breeding">v0.47.05</a>——本文介绍 DF 当前版本。注意某些内容可能仍需更新。</p>
+<p><figure>🖼 <span class="fname">File:Breeding_preview.png</span><br>Breeding creatures are those which can produce offspring in fortress mode. Conversely, non-breeding creatures cannot reproduce in fortress mode, even though they presumably do so during worldgen. Breeding creatures are significantly more useful as stock for a meat industry than their non-breeding counterparts.（可繁殖生物（Breeding creatures）是在要塞模式中能产出后代的生物。相反，non-breeding creatures（非繁殖生物）在要塞模式中不能繁殖，尽管它们大概在 worldgen（世界生成）中会繁殖。繁殖生物作为肉产业（meat industry）库存比非繁殖对应物显著更有用。）</figure></p>
+<p><figure>🖼 <span class="fname">File:Catback.png</span></figure></p>
+<h2 id="Breeding_Mechanics">1 Breeding Mechanics（繁殖机制）</h2>
+<p>To be able to breed, a creature must have separate [MALE] and [FEMALE] castes. Genderless and one-gendered creatures are incapable of breeding. In addition, intelligent creatures must be married or otherwise "marriage-compatible", even if they do not actually marry ingame.（要能繁殖，生物须有分别的 [MALE] 与 [FEMALE] castes（种姓）。无性别与单性别生物 incapable of breeding（不能繁殖）。此外，智慧生物须 married（结婚）或 otherwise "marriage-compatible"（或其它“婚姻兼容”），即便它们 ingame（游戏内）并不实际结婚。）</p>
+<p>View the related category（查看相关类别）。</p>
+<p>When a compatible male and an uncaged female of the same species are on adjacent tiles, they'll breed when idle.（当同种 compatible male（兼容雄性）与 uncaged female（未被囚禁雌性）在相邻图块时，它们 idle（空闲）时会繁殖。）</p>
+<p>Breeding can be prevented by gelding males, separating males and females, caging females, or while (non-aquatic?) creatures are swimming. Caged males are still capable of breeding, assuming the female can approach the cage. Pregnant non-egglaying females can give birth in cages, but not get pregnant again unless released.（繁殖可由 gelding males（阉割雄性）、 separating males and females（分离雌雄）、caging females（囚禁雌性），或（non-aquatic?（非水生？））生物 swimming（游泳）时阻止。被囚禁雄性仍能繁殖，假设雌性能 approach the cage（接近笼子）。怀孕的 non-egglaying females（非产蛋雌性）可在笼中分娩，但除非释放否则不能再怀孕。）</p>
+<h3 id="Limits_on_breeding">1.2 Limits on breeding（繁殖限制）</h3>
+<p>Excluding your fortress citizens, there is a per-creature-type population cap of 50, past which breeding animals will not get pregnant; existing pregnancies will mature to term. Furthermore, animals will not reproduce if children make up more than 75% of their population - for creatures which take longer than a year to grow up (such as elephants, which take 10 years), this can slow breeding significantly. Once the population drops below these caps, the creatures will begin breeding again.（除要塞居民外，每种生物有 per-creature-type population cap（按生物类型的人口上限）50，超过此上限繁殖动物不会怀孕；existing pregnancies（已有怀孕）会 mature to term（足月）。此外，若 children（幼体）占 population（种群）超过 75%，动物不会繁殖——对 grow up（长大）超过一年的生物（如需 10 年的 elephants（大象）），这可显著减慢繁殖。一旦种群降到这些上限以下，生物将再次繁殖。）</p>
+<p>All non-sentient animals have a gestation period of 6 months (your citizens are 9 months), but there are several factors that can prevent them from breeding:（所有 non-sentient animals（非智慧动物）gestation period（妊娠期）6 个月（你的居民 9 个月），但有若干因素可阻止它们繁殖：）</p>
+<ol><li>Too many adults - if you have more than 50 per species, they will stop breeding.（成体太多——若每种超过 50，它们将停止繁殖。）</li>
+<li>Too many children - if more than 75% of that animal's population is juvenile, they will stop breeding until the young ones grow up.（幼体太多——若该动物种群超过 75% 是 juvenile（幼体），它们将停止繁殖直到幼体长大。）</li>
+<li>They're not interested - the animals in your "breeding pairs" are homosexual or otherwise uninterested in reproducing, which is the case for 5% of all animals.（它们不感兴趣——你的 "breeding pairs"（繁殖配对）中的动物是 homosexual（同性恋）或其它不感兴趣繁殖，这种情况占 all animals（所有动物）的 5%。）</li></ol>
+<h2 id="Off-map_breeding">2 Off-map breeding（地图外繁殖）</h2>
+<p>Invaders normally are incapable of breeding, but they have been observed to arrive on the map pregnant. Additionally, invaders (whether soldiers or mounts) can become pregnant and breed while on the map if they possess the [PET] or [PET_EXOTIC] tokens (and a [PET_VALUE]), but their parents will immediately attack their offspring unless they are separated from each other (such as via cage traps).（Invaders（入侵者）通常 incapable of breeding（不能繁殖），但被观察到 arrive on the map pregnant（抵达地图时怀孕）。此外，入侵者（无论 soldiers（士兵）或 mounts（坐骑））若 possess [PET] or [PET_EXOTIC] tokens（拥有 [PET] 或 [PET_EXOTIC] 标记）（及 [PET_VALUE]），可在地图上怀孕并繁殖，但 their parents will immediately attack their offspring（其父母将立即攻击后代）除非它们被 separated from each other（彼此分离）（如经 cage traps（笼陷阱））。）</p>
+<p>As non-historical non-pet fully-sentient figures cannot breed, visitors are more often able to breed than invaders, though this is countered by their relatively common separation from loved ones by distance or death.（As non-historical non-pet fully-sentient figures cannot breed（非历史非宠物完全智慧人物不能繁殖），visitors（访客）往往比 invaders 更能繁殖，尽管这被 their relatively common separation from loved ones by distance or death（他们与所爱之人因距离或死亡而相对常见的分离）抵消。）</p>
+<h3>It is intended for attributes to be inheritable DF Talk #8 (2010), but latest testing suggests there is minimal impact on either strength or body size.（据 DF Talk #8 (2010)，属性本意是可遗传的，但 latest testing（最新测试）表明对 strength（力量）或 body size（体型）影响 minimal（极小）。）</h3>
+</main>
+<footer class="bot"><p>来源：https://dwarffortresswiki.org/ 本地镜像（wikitext 转 HTML，模板未展开处保留参数文字）</p></footer>
+</body></html>
